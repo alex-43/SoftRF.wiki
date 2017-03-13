@@ -6,3 +6,5 @@ Welcome to the SoftRF wiki!
 * [Standalone Edition](https://github.com/lyusupov/SoftRF/wiki/Standalone Edition)
  * [Shield](https://github.com/lyusupov/SoftRF/wiki/Standalone Shield)
  * [Modules](https://github.com/lyusupov/SoftRF/wiki/Standalone Modules)
+* [UAV Edition](https://github.com/lyusupov/SoftRF/wiki/UAV Edition)
+ * [Bill of materials](https://github.com/lyusupov/SoftRF/wiki/UAV BOM)
