@@ -1,5 +1,7 @@
 Welcome to the SoftRF wiki!
 
+![](https://github.com/lyusupov/SoftRF/blob/master/documents/images/first-five-units.jpg)
+
 ## User Documentation
 
 * [SoftRF overview. Part 1](https://github.com/lyusupov/SoftRF/blob/master/documents/SoftRF-release-1.pdf)
