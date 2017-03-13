@@ -3,6 +3,6 @@ Welcome to the SoftRF wiki!
 ## User Documentation
 
 * [SoftRF overview. Part 1](https://github.com/lyusupov/SoftRF/blob/master/documents/SoftRF-release-1.pdf)
-* [Standalone Edition](https://github.com/lyusupov/SoftRF/wiki/Standalone)
+* [Standalone Edition](https://github.com/lyusupov/SoftRF/wiki/Standalone Edition)
  * [Shield](https://github.com/lyusupov/SoftRF/wiki/Standalone/Shield)
  * [Modules](https://github.com/lyusupov/SoftRF/wiki/Standalone/Modules)
