@@ -17,3 +17,4 @@ Number|Part|Qty|Picture|Source
 13|Capacitor 2uF x 6.3V|3|||
 14|Capacitor 100uF x 6.3V|4|||
 15|Switch|1|||
+16|2xAA battery holder|1|||
