@@ -4,9 +4,13 @@ Welcome to the SoftRF wiki!
 
 ## User Documentation
 
-* [SoftRF overview. Part 1](https://github.com/lyusupov/SoftRF/blob/master/documents/SoftRF-release-1.pdf)
+* SoftRF overview
+ * [Part 1](https://github.com/lyusupov/SoftRF/blob/master/documents/SoftRF-release-1.pdf)
+ * Part 2
 * [Standalone Edition](https://github.com/lyusupov/SoftRF/wiki/Standalone Edition)
+ * [Specifications](https://github.com/lyusupov/SoftRF/wiki/Standalone Specifications)
  * [Shield](https://github.com/lyusupov/SoftRF/wiki/Standalone Shield)
  * [Modules](https://github.com/lyusupov/SoftRF/wiki/Standalone Modules)
+ * [Enclosure](https://github.com/lyusupov/SoftRF/tree/master/case/v4)
 * [UAV Edition](https://github.com/lyusupov/SoftRF/wiki/UAV Edition)
  * [Bill of materials](https://github.com/lyusupov/SoftRF/wiki/UAV BOM)
