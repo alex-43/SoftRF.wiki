@@ -14,3 +14,4 @@ Welcome to the SoftRF wiki!
  * [Enclosure](https://github.com/lyusupov/SoftRF/tree/master/case/v4)
 * [UAV Edition](https://github.com/lyusupov/SoftRF/wiki/UAV Edition)
  * [Bill of materials](https://github.com/lyusupov/SoftRF/wiki/UAV BOM)
+ * [Enclosure](https://github.com/lyusupov/SoftRF/tree/master/case/UAV)
