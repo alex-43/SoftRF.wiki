@@ -1,3 +1,5 @@
+![](https://github.com/lyusupov/SoftRF/blob/master/hardware/SoftRF-Electronics.jpg)
+
 ## Plug-in modules and components
 
 Number|Part|Qty|Picture|Source
