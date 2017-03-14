@@ -12,3 +12,5 @@ Number|Part|Qty|Picture|Source
 6|LED ring|1|![](https://github.com/lyusupov/SoftRF/blob/master/documents/images/bom/8led.jpg)|[AliExpress](http://www.aliexpress.com/item/1pcs-RGB-LED-Ring-8Bit-WS2812-5050-RGB-LED-Integrated-Drivers/32737459775.html)
 7|LED|4|![](https://github.com/lyusupov/SoftRF/blob/master/documents/images/bom/10led.jpg)|[AliExpress](http://www.aliexpress.com/item/10pcs-x-mini-board-10mm-3mm-WS2812B-Heatsink-5V-WS2812-built-in-RGB-led-pixel-nodes/32514505314.html)
 8|Antenna 868 MHz|1|![](https://github.com/lyusupov/SoftRF/blob/master/documents/images/bom/ant1.jpg) ![](https://github.com/lyusupov/SoftRF/blob/master/documents/images/bom/ant2.jpg)|[EBay](http://www.ebay.com/itm/868mhz-antenna-868-mhz-WHIP-ANTENNA-Ham-Radio-long-range-transceiver-RF-Solution-/262595176897)
+9|1x40 male header 2.54mm|1|![](https://github.com/lyusupov/SoftRF/blob/master/documents/images/bom/m40.jpg)|Local
+10|1x40 male header 2.54mm R/A type|1|![](https://github.com/lyusupov/SoftRF/blob/master/documents/images/bom/ma40.jpg)|Local
