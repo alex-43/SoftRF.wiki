@@ -14,4 +14,5 @@ Welcome to the SoftRF wiki!
  * [Enclosure](https://github.com/lyusupov/SoftRF/tree/master/case/v4)
 * [UAV Edition](https://github.com/lyusupov/SoftRF/wiki/UAV Edition)
  * [Bill of materials](https://github.com/lyusupov/SoftRF/wiki/UAV BOM)
+ * [Wiring and pin-out](https://github.com/lyusupov/SoftRF/wiki/UAV Wiring)
  * [Enclosure](https://github.com/lyusupov/SoftRF/tree/master/case/UAV)
