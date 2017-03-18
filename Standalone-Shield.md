@@ -20,3 +20,8 @@ Number|Part|Qty|Picture|Source
 14|Capacitor 100uF x 10V|4|![](https://github.com/lyusupov/SoftRF/blob/master/documents/images/bom/C100.jpg)|Local
 15|Slide switch 3mm|1|![](https://github.com/lyusupov/SoftRF/blob/master/documents/images/bom/switch.jpg)|Local
 16|2xAA battery holder|1|![](https://github.com/lyusupov/SoftRF/blob/master/documents/images/bom/bathold.jpg)|[AliExpress](https://github.com/lyusupov/SoftRF/blob/master/documents/images/bom/bathold.jpg)
+17|Capacitor 100uF x 6.3V, Murata, 1206, GRM31CR60J107M|2|![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/bom/decoupler.jpg)|Local
+
+## DC-DC parasite noise reduction
+
+![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/bom/decoupler-mount.jpg) 
