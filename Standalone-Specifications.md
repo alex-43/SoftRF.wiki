@@ -26,7 +26,9 @@ NZ|869.25
 
 ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/software-mix.jpg)
 
-* **User interfaces**: LEDs, Bluetooth SPP, buzzer, Web over Wi-Fi
+* **Interfaces**
+    * **User**: LEDs, buzzer, Web browser
+    * **Hardware**: Wi-Fi, Bluetooth 
 
 ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/softrf_sw.jpg)
 * **Dimensions**: 120 x 62 x 62 mm
