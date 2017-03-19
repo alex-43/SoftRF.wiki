@@ -16,7 +16,7 @@
 
 * **Operating range**: 2 km
 ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/range.JPG)
-* **Radio compatibility**: fraction of FLARM(TM) AIR version 6
+* **Radio compatibility**: fraction of FLARM(TM) AIR protocol version 6
 
     * SoftRF Prime and LX9000/FLARM can see each other as shown on this picture
 
@@ -26,13 +26,13 @@
 
     ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/ogn_5.jpg)
 
-* **Data compatibility**: fraction of FLARM(TM) DATA version 3
+* **Data compatibility**: fraction of FLARM(TM) DATA protocol version 3
     * Known to work with XCSoar, LK8000, SeeYou Mobile, Cumulus 
 
     ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/software-mix.jpg)
 
 * **Interfaces**
-    * **User**: LEDs, buzzer, Web browser
+    * **User**: LEDs, buzzer, Web
     * **Hardware**: Wi-Fi, Bluetooth 
 
     ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/softrf_sw.jpg)
