@@ -37,7 +37,7 @@
 
     ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/softrf_sw.jpg)
 * **Dimensions**: 120 x 62 x 62 mm
-* **Form factor**: 57 mm
+* **Form factor**: 2.25 in (57 mm)
 * **Weight**: 250 gr
 * **Power source**: 2 x AA batteries
 * **Current consumption**: 300 mA average
