@@ -20,3 +20,9 @@ Welcome to the SoftRF wiki!
     * [Bill of materials](https://github.com/lyusupov/SoftRF/wiki/Prime-BOM)
     * [Wiring](https://github.com/lyusupov/SoftRF/wiki/Prime-Wiring)
     * [Enclosure](https://github.com/lyusupov/SoftRF/tree/master/case/v1)
+* Software
+    * Firmware
+        * [Binary](https://github.com/lyusupov/SoftRF/tree/master/software/firmware/binaries)
+        * [Source](https://github.com/lyusupov/SoftRF/tree/master/software/firmware/source)
+    * Applications
+        * [Emulator](https://github.com/lyusupov/SoftRF/tree/master/software/app/Emulator)
