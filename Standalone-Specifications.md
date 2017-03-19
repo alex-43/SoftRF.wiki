@@ -5,32 +5,37 @@
 * **Transmit power**: 10 mW
 * **Radio signal frequency**:
 
-Country code|Frequency, MHz
----|---
-RU|868.2 or 868.8
-EU|868.4
-US|915
-CN|433.2
-AU|921
-NZ|869.25
+    Country code|Frequency, MHz
+    ---|---
+    RU|868.2 or 868.8
+    EU|868.4
+    US|915
+    CN|433.2
+    AU|921
+    NZ|869.25
 
 * **Operating range**: 2 km
 ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/range.JPG)
-* **Radio compatibility**: FLARM(TM) Air version 6
+* **Radio compatibility**: fraction of FLARM(TM) AIR version 6
 
-![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/softrfvsflarm.jpg)
+    * SoftRF Prime and LX9000/FLARM can see each other as shown on this picture
 
-![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/ogn_5.jpg)
+    ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/softrfvsflarm.jpg)
 
-* **Data compatibility**: FLARM(TM) DATA version 3
+    * Infra of Open Glider Network can receive signal from a SoftRF unit located near Moscow 
 
-![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/software-mix.jpg)
+    ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/ogn_5.jpg)
+
+* **Data compatibility**: fraction of FLARM(TM) DATA version 3
+    * Known to work with XCSoar, LK8000, SeeYou Mobile, Cumulus 
+
+    ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/software-mix.jpg)
 
 * **Interfaces**
     * **User**: LEDs, buzzer, Web browser
     * **Hardware**: Wi-Fi, Bluetooth 
 
-![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/softrf_sw.jpg)
+    ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/softrf_sw.jpg)
 * **Dimensions**: 120 x 62 x 62 mm
 * **Form factor**: 57 mm
 * **Weight**: 250 gr
