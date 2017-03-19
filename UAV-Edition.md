@@ -3,3 +3,10 @@
 * [Enclosure](https://github.com/lyusupov/SoftRF/tree/master/case/UAV)
 
 ![](https://github.com/lyusupov/SoftRF/blob/master/documents/images/softrrf-case-uav-ext.jpg)
+
+SoftRF is using a wired connection to autopilot in order to pick current position and time stamp.
+MAVLINK 1.0 data protocol is involved.
+Please, make sure your autopilot is configured in Mission Planner as shown on this screenshot:
+
+![](https://github.com/lyusupov/SoftRF/blob/master/documents/images/MissionPlanner.jpg)
+
