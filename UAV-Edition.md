@@ -10,3 +10,9 @@ Please, make sure your autopilot is configured in Mission Planner as shown on th
 
 ![](https://github.com/lyusupov/SoftRF/blob/master/documents/images/MissionPlanner.jpg)
 
+
+You should also switch your SoftRF firmware operation into UAV mode:
+
+
+![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/firmware-settings-uav.jpg) 
+
