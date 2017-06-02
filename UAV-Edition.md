@@ -2,17 +2,33 @@
 * [Wiring and pin-out](https://github.com/lyusupov/SoftRF/wiki/UAV-Wiring)
 * [Enclosure](https://github.com/lyusupov/SoftRF/tree/master/case/UAV)
 
-![](https://github.com/lyusupov/SoftRF/blob/master/documents/images/softrrf-case-uav-ext.jpg)
 
-SoftRF is using a wired connection to autopilot in order to pick current position and time stamp.
-MAVLINK 1.0 data protocol is involved.
+Hookup:
+
+![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/uav-rx-hookup.jpg)
+
+SoftRF is using a wired connection to autopilot in order to pick current position and time stamp. MAVLINK 1.0 data protocol is involved.<br>
+It does also supply received air traffic data to an ADS-B capable AP,
+such as Pixhawk.
+ 
 Please, make sure your autopilot is configured in Mission Planner as shown on this screenshot:
 
 ![](https://github.com/lyusupov/SoftRF/blob/master/documents/images/MissionPlanner.jpg)
 
 
+
 You should also switch your SoftRF firmware operation into UAV mode:
+
+
 
 
 ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/firmware-settings-uav.jpg) 
 
+
+
+
+This picture is an illustration for RX capability of the SoftRF-UAV:<br>
+(AP firmware is ArduCopter 3.4.6 , Misssion Planner Version is 1.3.48)
+
+
+![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/uav-rx-MP.JPG)
