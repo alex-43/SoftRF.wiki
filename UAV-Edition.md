@@ -11,9 +11,8 @@ SoftRF is using a wired connection to autopilot in order to pick current positio
 It does also supply received air traffic data to an ADS-B capable AP,
 such as Pixhawk.
  
-Please, make sure your autopilot is configured in Mission Planner as shown on this screenshot:
-
-![](https://github.com/lyusupov/SoftRF/blob/master/documents/images/MissionPlanner.jpg)
+Please, make sure your autopilot is configured in Mission Planner as explained in this page:<br>
+[http://ardupilot.org/copter/docs/common-ads-b-receiver.html#setup-through-the-ground-station](http://ardupilot.org/copter/docs/common-ads-b-receiver.html#setup-through-the-ground-station)
 
 
 
@@ -28,7 +27,7 @@ You should also switch your SoftRF firmware operation into UAV mode:
 
 
 This picture is an illustration for RX capability of the SoftRF-UAV:<br>
-(AP firmware is ArduCopter 3.4.6 , Misssion Planner Version is 1.3.48)
+(AP firmware is ArduCopter 3.4.6 , Mission Planner Version is 1.3.48)
 
 
 ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/uav-rx-MP.JPG)
