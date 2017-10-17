@@ -27,4 +27,4 @@ Welcome to the SoftRF wiki!
     * Applications
         * [Emulator](https://github.com/lyusupov/SoftRF/tree/master/software/app/Emulator)
 * Extras
-    * [SoftRF-LoRa RF module](https://github.com/lyusupov/SoftRF/wiki/SoftRF-LoRa)
+    * [Long range (LoRa) RF module](https://github.com/lyusupov/SoftRF/wiki/SoftRF-LoRa)
