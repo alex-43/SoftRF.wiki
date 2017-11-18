@@ -1,0 +1,41 @@
+# Testbed
+
+The test unit has [SoftRF LoRa module](https://github.com/lyusupov/SoftRF/wiki/SoftRF-LoRa-module) connected.<br>
+A picture of the module (purple) in comparison with NRF905 (green):<br>
+<br>
+
+![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/rfm95w-nrf905-small.jpg)
+
+The link partner is a DIY [PilotAware](http://www.pilotaware.com/) "bridge" been temporarily built on top of a [Stratux](http://stratux.me/) assembly.<br>
+Instead of purchasing a commercial [PilotAware Bridge](http://pilotawarehardware.com/product/pilotawarebridge/) I've made my own by using NiceRF SV610 and MPL3115A2 (baro) modules being connected to Raspberry Pi 2 with jumper wires.<br>
+SV610 is a low Tx-power (100mW) version of the SV650 (400mW CE) module which is actually in use by genuine PilotAware Bridge.   
+<br>
+
+![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/Validation_DIY_PAW_bridge.jpg)
+
+# Transmission
+
+Test SoftRF unit has **F7FB35** device ID and is configured to communicate in accordance with P3I Open protocol:<br>
+<br>
+
+![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/WebUI_PAW_settings.jpg)
+
+The Raspberry PI is driven by **PilotAware-OGN** software that was downloaded using this reference page:<br>
+[http://wiki.glidernet.org/wiki:add-pilotaware-uplink](http://wiki.glidernet.org/wiki:add-pilotaware-uplink)
+
+**PilotAware-OGN** sits on top of a locally deployed OGN station installation (ogn-rf + ogn-decode).<br>
+When the **PilotAware-OGN** is running normally, it typically looks like this:<br>
+<br>
+
+![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/Validation_PAW_OGN_log.JPG) 
+
+**PilotAware-OGN** is having a built-in webserver and is listening on port number 8082.<br>
+Here is how the status page looks like:<br>
+<br>
+
+![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/Validation_PAW_OGN_status.JPG) 
+
+You can see on the picture above that the **PilotAware-OGN** has registered three local reporting stations.
+- first one of them (ID **33484F**) - is a DIY OGN tracker ;
+- second one (ID **F7FB35**) is a SoftRF unit running in PilotAware mode ;
+- and the third one (ID **FCA567**) - is another SoftRF unit running in "Legacy" (FLARM) mode.
