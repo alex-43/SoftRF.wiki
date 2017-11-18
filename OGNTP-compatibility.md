@@ -1,7 +1,7 @@
 # Testbed
 
 The test unit has "SoftRF LoRa module" connected.<br>
-A picture of the module:<br>
+A picture of the module (purple) in comparison with NRF905 (green):<br>
 <br>
 
 ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/rfm95w-nrf905-small.jpg)
