@@ -1,12 +1,12 @@
 # Testbed
 
-The test unit has "SoftRF LoRa module" connected.<br>
+The test unit has [SoftRF LoRa module](https://github.com/lyusupov/SoftRF/wiki/SoftRF-LoRa-module) connected.<br>
 A picture of the module (purple) in comparison with NRF905 (green):<br>
 <br>
 
 ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/rfm95w-nrf905-small.jpg)
 
-The link partner is a very basic assembly of DIY OGN tracker (Device ID is **33484F**) :<br>
+The link partner is a very basic assembly of [DIY OGN tracker](https://github.com/glidernet/diy-tracker) (Device ID is **33484F**) :<br>
 <br>
 
 ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/Validation_DIY_OGN_tracker.jpg)
