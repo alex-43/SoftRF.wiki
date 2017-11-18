@@ -39,3 +39,9 @@ You can see on the picture above that the **PilotAware-OGN** has registered thre
 - first one of them (ID **33484F**) - is a DIY OGN tracker ;
 - second one (ID **F7FB35**) is a SoftRF unit running in PilotAware mode ;
 - and the third one (ID **FCA567**) - is another SoftRF unit running in "Legacy" (FLARM) mode.
+
+And when I open live tracking page of the OGN site - I can see all these three different objects simultaneously:<br>
+<br>
+
+![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/ogn_6.JPG) 
+
