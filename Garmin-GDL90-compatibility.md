@@ -1,0 +1,32 @@
+While **FLARM datalink** NMEA is the most common GA traffic awareness protocol in Europe with support from major navigation software products, such as:
+- **SeeYou Mobile**, **XCSoar**, **LK8000**, **Cumulus**, ... ;
+- **SkyDemon**, **EasyVFR**, **RunwayHD**, **AirNavigationPro**, ...
+
+... there is also wide North America market where **Garmin GDL90** protocol is dominating for ADS-B solutions.<br>
+A variety of EFB software is able to "speak" this language:
+- **ForeFlight**, **Seattle Avionics FlyQ**, **AvNav EFB**, **Naviator**, **WingX Pro**,
+- **Avare**, **FltPlan Go**, **AerovieReports**, **AvPlan**, **iFly GPS**, **DroidEFB**,...
+
+SoftRF firmware has support to deliver traffic information toward connected software application using the **GDL90** datalink protocol.<br>
+
+Only the minimal required amount of message types is currently implemented:
+- Heartbeat ;
+- Ownership Report ;
+- Traffic Report.
+
+**Avare** for Android was taken as example of compatible app on instructions below.<br>
+   
+At first, you will need to install and set up an "Avare plug-in" as follows:
+
+
+
+![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/Avare-plugin.jpg)
+
+
+"Avare" app will show the FLARM (or OGN, or PilotAware) traffic on a moving map:
+
+
+
+![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/Avare.jpg)
+
+      
