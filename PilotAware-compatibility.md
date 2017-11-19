@@ -46,5 +46,18 @@ You can see on the picture above that the **PilotAware-OGN** has registered thre
 And when I open live tracking page of the OGN site - I can see all these three different objects simultaneously:<br>
 <br>
 
-![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/ogn_6.JPG) 
+![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/ogn_6.JPG)
+
+# Reception
+
+Approximately every 20 seconds the **PilotAware-OGN** ground station is transmitting a P3I radio "beacon" packet
+which contains location of the station.<br><br>
+"Aircraft type" specified in this packet is **1F** and "aircraft address" is equal to three least significant bytes of the Raspberry PI Ethernet adapter's MAC address.<br>
+In my case the ground station address is: **374780**<br><br>
+Even if there is no any PilotAware traffic flying around - reception of these regular P3I station beacons is sufficient to validate SoftRF's basic P3I compatibility.<br><br>
+NMEA data from the SoftRF unit gets delivered to XCSoar app.<br>
+This is a screenshot of the "radar screen":<br>
+
+![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/Validation_PAW_1.JPG) 
+
 
