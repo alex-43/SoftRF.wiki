@@ -24,7 +24,6 @@ The Raspberry PI is driven by **PilotAware-OGN** software that was downloaded us
 [http://wiki.glidernet.org/wiki:add-pilotaware-uplink](http://wiki.glidernet.org/wiki:add-pilotaware-uplink)
 
 **PilotAware-OGN** sits on top of a locally deployed OGN receiver installation (ogn-rf + ogn-decode).<br>
-<br>
 It is using **PilotAware Bridge** hardware (in Rx) to catch PAW traffic and **RTL-SDR** (OGN-R) to catch FLARM/OGN one.
 It is also using the **PilotAware Bridge** Tx-capability to uplink OGN local traffic data toward local PAW aircrafts.<br>  
 When the **PilotAware-OGN** is running normally, it typically looks like this:<br>
