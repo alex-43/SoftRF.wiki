@@ -54,7 +54,7 @@ Approximately every 20 seconds the **PilotAware-OGN** ground station is transmit
 which contains location of the station.<br><br>
 "Aircraft type" specified in this packet is **1F** and "aircraft address" is equal to three least significant bytes of the Raspberry PI Ethernet adapter's MAC address.<br>
 In my case the ground station address is: **374780**<br><br>
-Even if there is no any PilotAware traffic flying around - reception of these regular P3I station beacons is sufficient to validate SoftRF's basic P3I compatibility.<br><br>
+Even if there is no any PilotAware traffic flying around - reception of these regular P3I station beacons is sufficient to validate SoftRF's basic P3I Rx compatibility.<br><br>
 NMEA data from the SoftRF unit gets delivered to XCSoar app.<br>
 This is a screenshot of the "radar screen":<br>
 
