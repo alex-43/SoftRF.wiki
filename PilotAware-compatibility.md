@@ -15,7 +15,7 @@ Instead of purchasing a commercial [PilotAware Bridge](http://pilotawarehardware
 
 # Transmission
 
-Test SoftRF unit has **F7FB35** device ID and is configured to communicate in accordance with **P3I Open** protocol:<br>
+Test SoftRF unit has **D99C19** device ID and is configured to communicate in accordance with **P3I Open** protocol:<br>
 <br>
 
 ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/WebUI_PAW_settings.jpg)
@@ -38,9 +38,9 @@ Here is how the status page looks like:<br>
 ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/Validation_PAW_OGN_status.JPG) 
 
 You can see on the picture above that the **PilotAware-OGN** has registered three local reporting stations.
-- first one of them (ID **33484F**) - is a **DIY OGN tracker** ;
-- second one (ID **F7FB35**) is a **SoftRF** unit running **in PilotAware mode** ;
-- and the third one (ID **FCA567**) - is another **SoftRF** unit running in **"Legacy" (FLARM) mode**.
+- first one of them (ID **F7FB35**) - is a **SoftRF** unit operating in **DIY OGN tracker mode** ;
+- second one (ID **D99C19**) is another **SoftRF** unit but **in PilotAware mode** ;
+- and the third one (ID **FCA567**) - is a **SoftRF** instance number three running in **"Legacy" (FLARM) mode**.
 
 And when I open live tracking page of the OGN site - I can see all these three different objects simultaneously:<br>
 <br>
