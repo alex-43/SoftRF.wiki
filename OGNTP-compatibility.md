@@ -46,3 +46,20 @@ Then the OGN tracker (**33484F**) is displayed on the SoftRF "radar screen":<br>
 <br>
 
 ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/Validation_OGN_5.jpg)
+
+# OGN Live Tracking
+
+On the screenshots below three different instances of SoftRF unit are involved.<br>
+Each one is operating in specific compatibility mode.<br>
+
+First one is running in "Legacy" mode:
+
+![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/ogn_7.JPG)
+
+Second one is in DIY OGNTP tracker mode:
+
+![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/ogn_8.JPG)
+
+And the third one is in PilotAware mode:
+
+![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/ogn_6.JPG)
