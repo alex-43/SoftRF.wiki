@@ -6,6 +6,22 @@ A picture of the module (purple) in comparison with **NRF905** (green):<br>
 
 ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/rfm95w-nrf905-small.jpg)
 
+# Settings
+
+Test SoftRF unit has **D99C19** device ID and is configured to communicate in accordance with **P3I Open** protocol:<br>
+<br>
+
+![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/WebUI_PAW_settings.jpg)
+
+
+# PilotAware standalone
+On this screenshot the SoftRF unit is detected by PilotAware and is shown with SkyDemon:<br>
+
+![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/Validation_PAW_SKYDEMON.jpg) 
+
+
+# PilotAware-OGN
+
 The link partner is a DIY [PilotAware](http://www.pilotaware.com/) "bridge" been temporarily built on top of a [Stratux](http://stratux.me/) assembly.<br>
 Instead of purchasing a commercial [PilotAware Bridge](http://pilotawarehardware.com/product/pilotawarebridge/) I've made my own by using **NiceRF SV610** and **MPL3115A2** (baro) modules being connected to Raspberry Pi 2 with jumper wires.<br>
 **SV610** is a low Tx-power (100mW) version of the **SV650** (400mW CE) module which is actually in use by genuine **PilotAware Bridge**.   
@@ -13,12 +29,7 @@ Instead of purchasing a commercial [PilotAware Bridge](http://pilotawarehardware
 
 ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/Validation_DIY_PAW_bridge.jpg)
 
-# Transmission
-
-Test SoftRF unit has **D99C19** device ID and is configured to communicate in accordance with **P3I Open** protocol:<br>
-<br>
-
-![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/WebUI_PAW_settings.jpg)
+## Transmission
 
 The Raspberry PI is driven by **PilotAware-OGN** software that was downloaded using this reference page:<br>
 [http://wiki.glidernet.org/wiki:add-pilotaware-uplink](http://wiki.glidernet.org/wiki:add-pilotaware-uplink)
@@ -47,7 +58,7 @@ And when I open live tracking page of the OGN site - I can see all these three d
 
 ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/ogn_6.JPG)
 
-# Reception
+## Reception
 
 Approximately every 20 seconds the **PilotAware-OGN** ground station is transmitting a P3I radio "beacon" packet
 which contains location of the station.<br><br>
