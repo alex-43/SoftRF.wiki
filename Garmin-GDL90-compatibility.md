@@ -12,6 +12,7 @@ SoftRF firmware has support to deliver traffic information toward connected soft
 Only the minimal required amount of message types is currently implemented:
 - Heartbeat ;
 - Ownership Report ;
+- Ownership Geometric Altitude ;
 - Traffic Report.
 
 **Avare** for Android was taken as example of compatible app on instructions below.<br>
