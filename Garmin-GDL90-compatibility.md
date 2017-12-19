@@ -15,7 +15,21 @@ Only the minimal required amount of message types is currently implemented:
 - Ownership Geometric Altitude ;
 - Traffic Report.
 
-**Avare** for Android was taken as example of compatible app on instructions below.<br>
+# SkyDemon
+
+Connect your Tablet/Cellphone to SoftRF Wi-Fi Access Point.<br> 
+**SSID**: SoftRF-XXXXXX<br>
+**Key**: 12345678<br>
+ 
+Configure your SkyDemon as follows:
+
+![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/SkyDemon_GDL90.jpg)
+
+# Avare
+
+Connect your Tablet/Cellphone to SoftRF Wi-Fi Access Point.<br> 
+**SSID**: SoftRF-XXXXXX<br>
+**Key**: 12345678<br> 
    
 At first, you will need to install and set up an "Avare plug-in" as follows:
 
