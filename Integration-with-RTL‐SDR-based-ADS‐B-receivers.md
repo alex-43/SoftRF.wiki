@@ -34,7 +34,7 @@
     pi@raspberrypi:~ $
 ```
 
-5. Check if **dump1090** is already running:
+5. Check if **dump1090** is already up and running:
 
 ```
     pi@raspberrypi:~ $ ps -a | grep dump1090
