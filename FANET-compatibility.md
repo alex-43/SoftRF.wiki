@@ -63,4 +63,23 @@ This is explanation of four basic commands:
        #DGP 1
        #DGR OK
 ```  
- 
+4. Set FANET state:<br>
+   Syntax: #FNS \<lat\>,\<lon\>,\<alt\>,\<speed\>,\<climb\>,\<heading\>,\<turn\><br>
+   
+   Example:
+```
+       #FNS 56.0092,38.3710,50,10,3,45,7
+       #FNR OK
+``` 
+
+# Transmission
+
+As soon as FANET unit gets configured with **#FNA**, **#FNC** and **#DGP** instructions it starts to receive<br>
+packets been transmitted from nearby SoftRF unit:
+
+Reception of each packet is indicated by **#FNF** status line.<br>
+You may noticed that each line contains **D9,9C19** which is ID of the transmitting SoftRF unit.
+
+
+
+
