@@ -46,7 +46,7 @@ This is explanation of four basic commands:
    
    Example:
 ```
-       #FNA AD,CDEF
+       #FNA AB,CDEF
        #FNR OK
 ```
 2. Set aircraft type and online logging flag:<br>
@@ -70,7 +70,7 @@ This is explanation of four basic commands:
    
    Example:
 ```
-       #FNS 56.0092,38.3710,50,10,3,45,7
+       #FNS 56.0092,38.3710,430,10,3,45,7
        #FNR OK
 ``` 
 
@@ -84,6 +84,24 @@ packets been transmitted from nearby SoftRF unit:
 Reception of each packet is indicated by **#FNF** status line.<br>
 You may noticed that each line contains **D9,9C19** which is ID of the transmitting SoftRF unit.
 
+# Reception
 
+Let's configure FANET unit with this sequence:
+```
+       #FNA AB,CDEF
+       #FNC 1,1
+       #DGP 1
+``` 
+Then we set state of the unit multiple times:
+```
+       #FNS 56.0092,38.3710,430,10,3,45,7
+       #FNS 56.0092,38.3710,430,10,3,45,7
+       ...
+       #FNS 56.0092,38.3710,430,10,3,45,7
+``` 
+Each time the **#FNS** command is issued, the FANET unit is transmitting an RF packet.<br>
+SoftRF unit located nearby is receiving the packets and displaying the traffic on XCSoar's "FLARM view" screen:<br>
 
+![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/Validation_FANET_3.JPG)
+  
 
