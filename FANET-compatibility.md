@@ -15,11 +15,11 @@ Test SoftRF unit has **D99C19** device ID and is configured to communicate in ac
 
 # FANET link partner
 
-One of commercial implementations for FANET protocol is Skytraax:
+One of commercial implementations for FANET protocol is Skytraxx:
 
 ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/Skytraxx_2_fanet.jpg)
 
-But "behind the scenes" of the Skytraax is that the FANET was contributed there by **Juergen Eckert**.<br>
+But "behind the scenes" of the Skytraxx is that the FANET was contributed there by **Juergen Eckert**.<br>
 His FANET R&D is actually open for public and located at GitHub.<br>
 This is the link on FANET : https://github.com/3s1d/fanet <br>
 And this is the link on FANET+ : https://github.com/3s1d/fanet-stm32 <br>
