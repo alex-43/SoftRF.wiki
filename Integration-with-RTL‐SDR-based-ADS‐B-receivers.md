@@ -68,7 +68,11 @@ If not - bring up your own one:
 
 1. Connect your SoftRF unit with an USB cable to your Stratux ADS-B receiver ;
 
-2.
+2. Alter your SoftRF built-in USB-to-Serial converter's "Product ID" string from default value onto the custom one:
+
+```
+    root@raspberrypi:~# cp210x-program --write-cp210x -m 10C4:EA60 --set-product-string="DIY SoftRF"
+```
 
 3. Create new SoftRF **udev** rule and restart **udev** service:
 
@@ -82,11 +86,20 @@ If not - bring up your own one:
 4. Patch or manually edit your Stratux source code to match this **diff** output:
 
 ```
-    root@raspberrypi:/etc/udev/rules.d# cd
-    root@raspberrypi:~# cat /etc/udev/rules.d/99-softrf.rules
-    SUBSYSTEMS=="usb", ATTRS{idVendor}=="10c4", ATTRS{idProduct}=="ea60", ATTRS{product}=="DIY SoftRF", SYMLINK+="softrf"
-    root@raspberrypi:~# /etc/init.d/udev restart
+    diff --git a/main/ping.go b/main/ping.go
+    index 2039cfa..384898a 100644
+    --- a/main/ping.go
+    +++ b/main/ping.go
+    @@ -40,6 +40,9 @@ func initPingSerial() bool {
 
+            if _, err := os.Stat("/dev/ping"); err == nil {
+                    device = "/dev/ping"
+    +       } else if _, err := os.Stat("/dev/softrf"); err == nil {
+    +               device = "/dev/softrf"
+    +               baudrate = int(38400)
+            } else {
+                    log.Printf("No suitable Ping device found.\n")
+                    return false
 ```
 5. Re-build and re-install **/usr/bin/gen_gdl90** binary. Restart **stratux** service.
 
@@ -95,7 +108,9 @@ If not - bring up your own one:
 ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/dump1090_stratux_2.JPG)
 
 <br>
-7. Proceed into **Traffic** menu section and "Voila!":<br>
+
+7. Proceed into **Traffic** menu section and "Voila!":
+
 <br>
 
 ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/dump1090_stratux_1.JPG)
