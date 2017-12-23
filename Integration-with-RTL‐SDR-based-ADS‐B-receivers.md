@@ -77,11 +77,9 @@ If not - bring up your own one:
 3. Create new SoftRF **udev** rule and restart **udev** service:
 
 ```
-    root@raspberrypi:/etc/udev/rules.d# cd
     root@raspberrypi:~# cat /etc/udev/rules.d/99-softrf.rules
     SUBSYSTEMS=="usb", ATTRS{idVendor}=="10c4", ATTRS{idProduct}=="ea60", ATTRS{product}=="DIY SoftRF", SYMLINK+="softrf"
     root@raspberrypi:~# /etc/init.d/udev restart
-
 ```
 4. Patch or manually edit your Stratux source code to match this **diff** output:
 
