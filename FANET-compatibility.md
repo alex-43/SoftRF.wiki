@@ -37,6 +37,8 @@ Genuine FANET firmware is controlled over UART port at 115200 baud rate.<br>
 Full set of commands is listed here: https://github.com/3s1d/fanet/blob/master/com/serial.h<br>
 When entered instruction is invalid or empty, the CLI gives an error response:
 
+![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/Validation_FANET_1.JPG)
+
 This is explanation of four basic commands:
 
 1. Set vendor and device IDs of a FANET unit: <br>
@@ -76,6 +78,8 @@ This is explanation of four basic commands:
 
 As soon as FANET unit gets configured with **#FNA**, **#FNC** and **#DGP** instructions it starts to receive<br>
 packets been transmitted from nearby SoftRF unit:
+
+![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/Validation_FANET_2.JPG)
 
 Reception of each packet is indicated by **#FNF** status line.<br>
 You may noticed that each line contains **D9,9C19** which is ID of the transmitting SoftRF unit.
