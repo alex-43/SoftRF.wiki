@@ -63,3 +63,39 @@ If not - bring up your own one:
 8. Open up a web browser and go to your Raspberry Pi's IP and port number **8080**:
 
 ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/dump1090_WEBUI.JPG)
+
+# Stratux
+
+1. Connect your SoftRF unit with an USB cable to your Stratux ADS-B receiver ;
+
+2.
+
+3. Create new SoftRF **udev** rule and restart **udev** service:
+
+```
+    root@raspberrypi:/etc/udev/rules.d# cd
+    root@raspberrypi:~# cat /etc/udev/rules.d/99-softrf.rules
+    SUBSYSTEMS=="usb", ATTRS{idVendor}=="10c4", ATTRS{idProduct}=="ea60", ATTRS{product}=="DIY SoftRF", SYMLINK+="softrf"
+    root@raspberrypi:~# /etc/init.d/udev restart
+
+```
+4. Patch or manually edit your Stratux source code to match this **diff** output:
+
+```
+    root@raspberrypi:/etc/udev/rules.d# cd
+    root@raspberrypi:~# cat /etc/udev/rules.d/99-softrf.rules
+    SUBSYSTEMS=="usb", ATTRS{idVendor}=="10c4", ATTRS{idProduct}=="ea60", ATTRS{product}=="DIY SoftRF", SYMLINK+="softrf"
+    root@raspberrypi:~# /etc/init.d/udev restart
+
+```
+5. Re-build and re-install **/usr/bin/gen_gdl90** binary. Restart **stratux** service.
+
+6. Open up the Stratux **Settings** web page in a browser and enable **Ping ADS-B** option:
+
+![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/dump1090_stratux_2.JPG)
+
+<br>
+7. Proceed into **Traffic** menu section and "Voila!":<br>
+<br>
+
+![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/dump1090_stratux_1.JPG)
