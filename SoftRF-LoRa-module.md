@@ -1,4 +1,4 @@
-The module is designed to be pin-to-pin compatible with NRF905 module.<br>
+The module is designed to be pin-to-pin compatible with NRF905's one.<br>
 Physical dimensions are very close.
 
 ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/rfm95w-nrf905-small.jpg)
