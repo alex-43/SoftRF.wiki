@@ -1,4 +1,18 @@
+The module is designed to be pin-to-pin compatible with NRF905 module.<br>
+Physical dimensions are very close.
+
 ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/rfm95w-nrf905-small.jpg)
+
+# Pros:
+* better link budget ;
+* very flexible RF chip settings allow implementation for variety of radio protocols, such as (FSK modulated):
+    * "Legacy" (FLARM AIR V6) ;
+    * [P3I](https://github.com/lyusupov/SoftRF/wiki/PilotAware-compatibility) (PilotAware) ;
+    * [OGNTP](https://github.com/lyusupov/SoftRF/wiki/OGNTP-compatibility) (OGN tracker)
+* when Semtech's proprietary **LoRa** modulation is in use, operating range of the SoftRF is increasing<br>
+up to 8-10 times **under same Tx power level**.<br>
+One known good implementation of the **LoRa** modulation for aviation proximity awareness is:
+    * [FANET](https://github.com/lyusupov/SoftRF/wiki/FANET-compatibility) protocol (Skytraxx)
 
 # Schematics
 
