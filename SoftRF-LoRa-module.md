@@ -9,7 +9,7 @@ Physical dimensions are very close.
     * "Legacy" (FLARM AIR V6) ;
     * [P3I](https://github.com/lyusupov/SoftRF/wiki/PilotAware-compatibility) (PilotAware) ;
     * [OGNTP](https://github.com/lyusupov/SoftRF/wiki/OGNTP-compatibility) (OGN tracker)
-* when Semtech's proprietary **LoRa** modulation is in use, operating range of the SoftRF is increasing up to 4-8 times **under same Tx power level**.<br>
+* when Semtech's proprietary **LoRa** modulation is in use, operating range of the SoftRF is increasing up to 2-4 times **under same Tx power level**.<br>
 One known good implementation of the **LoRa** modulation for aviation proximity awareness is:
     * [FANET](https://github.com/lyusupov/SoftRF/wiki/FANET-compatibility) protocol (Skytraxx)
 
