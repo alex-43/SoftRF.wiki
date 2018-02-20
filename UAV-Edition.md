@@ -27,7 +27,7 @@ You should also switch your SoftRF firmware operation into UAV mode:
 In order to prevent radio interference with other onboard equipment, SoftRF's built-in Wi-Fi transmitter (2.4 Ghz) gets muted all over the time while UAV's AP is in armed state .<br> 
 
 This picture is an illustration for RX capability of the SoftRF-UAV:<br>
-(AP firmware is ArduCopter 3.4.6 , Mission Planner Version is 1.3.48)
+(AP's firmware is ArduCopter 3.4.6 , Mission Planner Version is 1.3.48)
 
 
 ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/uav-rx-MP.JPG)
