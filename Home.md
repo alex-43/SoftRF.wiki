@@ -22,6 +22,7 @@ Welcome to the SoftRF wiki!
     * [Enclosure](https://github.com/lyusupov/SoftRF/tree/master/case/v1)
 * Software
     * Firmware
+        * [Release information](https://github.com/lyusupov/SoftRF/releases) ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/new-icon.jpg)
         * [Binary](https://github.com/lyusupov/SoftRF/tree/master/software/firmware/binaries)
         * [Source](https://github.com/lyusupov/SoftRF/tree/master/software/firmware/source)
     * Applications
