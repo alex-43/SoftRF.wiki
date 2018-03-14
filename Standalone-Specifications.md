@@ -7,8 +7,8 @@
 
     Country code|Frequency, MHz
     ---|---
-    RU|868.2 or 868.8
     EU|868.4
+    RU|868.8
     US|915
     CN|433.2
     AU|921
