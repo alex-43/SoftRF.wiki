@@ -1,7 +1,8 @@
 This module is designed to be pin-to-pin compatible with Nordic NRF905-based one.<br>
 Physical dimensions are very close.
 
-![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/rfm95w-nrf905-small.jpg)
+<!-- ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/rfm95w-nrf905-small.jpg) -->
+![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/rfm95w-nrf905-1_2-small.jpg)
 
 # Pros:
 * better link budget ;
