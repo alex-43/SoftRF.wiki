@@ -16,9 +16,9 @@ One known good implementation of the **LoRa** modulation for aviation proximity 
 
 # Schematics
 
-![](https://github.com/lyusupov/SoftRF/blob/master/hardware/SoftRF-LoRa-schematics-rev1.1.png)
+![](https://github.com/lyusupov/SoftRF/blob/master/hardware/SoftRF-LoRa-schematics-rev1.2.png)
 
-If you would like to print the schematics I would suggest to use [this PDF file](https://github.com/lyusupov/SoftRF/blob/master/hardware/SoftRF-LoRa-schematics-rev1.1.pdf). 
+If you would like to print the schematics I would suggest to use [this PDF file](https://github.com/lyusupov/SoftRF/blob/master/hardware/SoftRF-LoRa-schematics-rev1.2.pdf). 
 
 # PCB manufacturing
 
