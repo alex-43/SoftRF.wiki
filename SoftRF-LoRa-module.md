@@ -55,6 +55,21 @@ Number|Part|Qty|Picture|Source
 No known errors.
 
 ## Revision 1.1
+This module revision has no connection between RFM95W's RESET pad and MCU.<br>
 <br>
-TBD
+Although there were no any issues detected in operation with current SoftRF firmware, in theory this may
+cause unwanted behaviour when SoftRF user switches RF protocol from any FSK-based (Legacy, PAW, OGN) onto LoRa-based (FANET) or backward.<br>
+<br>
+Full "power off" - "power on" cycle of the unit should help as a workaround.<br>
+
+### Fix
+
+Solder a wire as shown on this picture:<br>
+<br>
+
+![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/rfm95w-nrf905-1_1-errata.jpg)
+
+
+
+
 
