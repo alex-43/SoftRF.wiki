@@ -1,3 +1,9 @@
+* [Pros](https://github.com/lyusupov/SoftRF/wiki/SoftRF-LoRa-module#pros)
+* [Schematics](https://github.com/lyusupov/SoftRF/wiki/SoftRF-LoRa-module#schematics)
+* [PCB](https://github.com/lyusupov/SoftRF/wiki/SoftRF-LoRa-module#pcb-manufacturing)
+* [BOM](https://github.com/lyusupov/SoftRF/wiki/SoftRF-LoRa-module#bill-of-materials)
+* [Errata](https://github.com/lyusupov/SoftRF/wiki/SoftRF-LoRa-module#errata)
+
 This module is designed to be pin-to-pin compatible with Nordic NRF905-based one.<br>
 Physical dimensions are very close.
 
@@ -41,3 +47,14 @@ Number|Part|Qty|Picture|Source
 4|2x7 male header 2.54mm|1|![](https://github.com/lyusupov/SoftRF/blob/master/documents/images/bom/pld14.jpg)|Local
 5|Capacitor 10uF|1|![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/bom/decoupler.jpg)|Local
 6|1x40 male header 2.54mm|1|![](https://github.com/lyusupov/SoftRF/blob/master/documents/images/bom/m40.jpg)|[AliExpress](https://www.aliexpress.com/item/10pcs-40-Pin-1x40-Single-Row-Male-2-54-Breakable-Pin-Header-Connector-Strip-for-Arduino/32806313091.html)
+
+# Errata
+
+## Revision 1.2
+<br>
+No known errors.
+
+## Revision 1.1
+<br>
+TBD
+
