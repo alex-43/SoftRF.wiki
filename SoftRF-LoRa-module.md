@@ -37,6 +37,8 @@ Expect to wait:
 - 2 weeks for fabrication 
 - 1-2 weeks for delivery to your location
 
+Alternatively you may pick [these Gerber files](https://github.com/lyusupov/SoftRF/raw/master/hardware/SoftRF-LoRa-PCB-Gerber-rev1.2.zip) and order the PCB from a local manufacturer of your preference.
+
 # Bill of materials
 
 Number|Part|Qty|Picture|Source
