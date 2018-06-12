@@ -28,7 +28,8 @@ If you would like to print the schematics I would suggest to use [this PDF file]
 
 # PCB manufacturing
 
-You can order the PCB direct from manufacturer: <!-- <a href="https://oshpark.com/shared_projects/NxDuMzwo"><img src="https://oshpark.com/assets/badge-5b7ec47045b78aef6eb9d83b3bac6b1920de805e9a0c227658eac6e19a045b9c.png" alt="Order from OSH Park"></img></a> --> <a href="https://PCBs.io/share/rYeN0"><img src="https://s3.amazonaws.com/pcbs.io/share.png" alt="Order from PCBs.io"></img></a>
+You can order the PCB direct from manufacturer: <sup>1</sup>
+<!-- <a href="https://oshpark.com/shared_projects/NxDuMzwo"><img src="https://oshpark.com/assets/badge-5b7ec47045b78aef6eb9d83b3bac6b1920de805e9a0c227658eac6e19a045b9c.png" alt="Order from OSH Park"></img></a> --> <a href="https://PCBs.io/share/rYeN0"><img src="https://s3.amazonaws.com/pcbs.io/share.png" alt="Order from PCBs.io"></img></a>
 
 It should typically cost you around 3 USD for minimum 4 pcs of PCB with basic international shipping included in.
 
@@ -38,6 +39,8 @@ Expect to wait:
 - 1-2 weeks for delivery to your location
 
 Alternatively you may pick [these Gerber files](https://github.com/lyusupov/SoftRF/raw/master/hardware/SoftRF-LoRa-PCB-Gerber-rev1.2.zip) and order the PCB from a local manufacturer of your preference.
+
+<sup>1</sup> - SSL Cert error warning may come up - it is known to be safely ignored
 
 # Bill of materials
 
