@@ -21,6 +21,6 @@ Number|Part|Qty|Picture|Source
 ---|---|---|---|--- 
 1|TTGO T-Beam|1|<img src="https://github.com/lyusupov/SoftRF/raw/master/documents/images/TTGO_TBeam_1.jpg" height="300" width="300">|[AliExpress 1](https://www.aliexpress.com/store/product/TTGO-T-Beam-ESP32-Wi-Fi-Bluetooth-ESP-32-gps-NEO/2090076_32875743018.html)&nbsp;[2](https://www.aliexpress.com/item/-/32873069780.html)&nbsp;[3](https://www.aliexpress.com/item/-/32873105485.html)<br>[Ebay](https://www.ebay.com/itm/TTGO-T-Beam-ESP32-Wireless-Bluetooth-WiFi-Module-ESP-32-GPS-NEO-6M-SMA-LORA-32-/153024103073) 
 2|Antenna 868 MHz|1|![](https://github.com/lyusupov/SoftRF/blob/master/documents/images/bom/ant1.jpg)|[EBay](http://www.ebay.com/itm/868mhz-antenna-868-mhz-WHIP-ANTENNA-Ham-Radio-long-range-transceiver-RF-Solution-/262595176897)  
-
+3| Samsung 18650 Li-Ion battery|1|![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/bom/samsung-18650.jpg)|Local  
 
  
