@@ -28,4 +28,8 @@ Number|Part|Qty|Picture|Source
 2|Antenna 868 MHz|1|![](https://github.com/lyusupov/SoftRF/blob/master/documents/images/bom/ant1.jpg)|[EBay](http://www.ebay.com/itm/868mhz-antenna-868-mhz-WHIP-ANTENNA-Ham-Radio-long-range-transceiver-RF-Solution-/262595176897)  
 3| Samsung 18650 Li-Ion battery|1|![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/bom/samsung-18650.jpg)|Local  
 
- 
+## Additional information on T-Beam board
+
+1. [Schematics](http://ttgobbs.com/viewthread.php?tid=17131)
+2. [TTGO's GitHub](https://github.com/LilyGO/TTGO-T-Beam)
+3. [TTN Forum thread](https://www.thethingsnetwork.org/forum/t/big-esp32-sx127x-topic-part-2/11973)
