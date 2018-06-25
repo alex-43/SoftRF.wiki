@@ -11,7 +11,12 @@ Use this [Releases](https://github.com/lyusupov/SoftRF/releases) web page as a r
 
 ## Disclaimer
 
-Author of SoftRF:
+In general a lot of Chinese DIY electronics vendors are known to behave this way:
+- sometimes they may not apply necessary QC before releasing of a product from factory ;
+- they may arbitrary change schematics and electronic components from one batch to the next one ;
+- they may terminate manufacturing or selling of a product just few month after initial production. 
+ 
+Because of that, author of SoftRF:
 - will reject any hardware related claims associated with TTGO T-Beam board. Ask for support from seller or manufacturer ;
 - reserves the right to suspend or terminate support of TTGO T-Beam board at any time.
 
