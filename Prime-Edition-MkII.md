@@ -6,6 +6,9 @@ It is supposed to require minimal skills for a beginner to start with and evalua
 
 <p><img src="https://github.com/lyusupov/SoftRF/raw/master/documents/images/TTGO_TBeam_1.jpg" height="350" width="350"><img src="https://github.com/lyusupov/SoftRF/raw/master/documents/images/TTGO-TBeam_2.jpg" height="350" width="350"></p>
 
+You may consider to ask seller to pre-install most recent SoftRF firmware before shipping.<br>
+Use this [Releases](https://github.com/lyusupov/SoftRF/releases) web page as a reference.  
+
 ## Disclaimer
 
 Author of SoftRF:
