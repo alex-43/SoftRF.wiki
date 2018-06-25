@@ -1,4 +1,4 @@
-**Prime Edition MkII** is a successor of original [**Prime Edition**](https://github.com/lyusupov/SoftRF/wiki/Prime-Edition).<br>
+**Prime Edition MkII** is a successor of original SoftRF [**Prime Edition**](https://github.com/lyusupov/SoftRF/wiki/Prime-Edition).<br>
 <br>
 It is supposed to require minimal skills for a beginner to start with and evaluate the SoftRF technology for his/her needs.<br>
 <br>
