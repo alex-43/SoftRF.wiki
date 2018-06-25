@@ -12,7 +12,7 @@ Use this [Releases](https://github.com/lyusupov/SoftRF/releases) web page as a r
 ## Disclaimer
 
 In general a lot of Chinese DIY electronics manufacturers are known to behave this way:
-- sometimes they may not apply necessary QC before releasing of a product from factory ;
+- sometimes they may not apply necessary **Q.C.** before releasing of a product from factory ;
 - they may arbitrary change schematics and electronic components from one batch to the next one ;
 - they may terminate manufacturing of a product just few month after initial production. 
  
@@ -28,7 +28,7 @@ Number|Part|Qty|Picture|Source
 2|Antenna 868 MHz|1|![](https://github.com/lyusupov/SoftRF/blob/master/documents/images/bom/ant1.jpg)|[EBay](http://www.ebay.com/itm/868mhz-antenna-868-mhz-WHIP-ANTENNA-Ham-Radio-long-range-transceiver-RF-Solution-/262595176897)  
 3| Samsung 18650 Li-Ion battery|1|![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/bom/samsung-18650.jpg)|Local  
 
-## Additional information on T-Beam board
+## Additional information about T-Beam board
 
 1. [Schematics](http://ttgobbs.com/viewthread.php?tid=17131)
 2. [TTGO's GitHub](https://github.com/LilyGO/TTGO-T-Beam)
