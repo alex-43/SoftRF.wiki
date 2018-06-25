@@ -18,7 +18,7 @@ In general a lot of Chinese DIY electronics manufacturers are known to behave th
  
 Because of that, author of SoftRF:
 - will reject any hardware related claims associated with TTGO T-Beam board. Ask for support from seller or manufacturer ;
-- reserves the right to suspend or terminate support of TTGO T-Beam board at any time.
+- reserves the right to suspend or terminate TTGO T-Beam board support in the firmware at any time.
 
 ## Bill of materials
 
