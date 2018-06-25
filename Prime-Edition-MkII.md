@@ -1,8 +1,8 @@
-**Prime Edition MkII** is a successor of original SoftRF [**Prime Edition**](https://github.com/lyusupov/SoftRF/wiki/Prime-Edition).<br>
+**Prime Edition Mk II** is a successor of original SoftRF [**Prime Edition**](https://github.com/lyusupov/SoftRF/wiki/Prime-Edition).<br>
 <br>
 It is supposed to require minimal skills for a beginner to start with and evaluate the SoftRF technology for his/her needs.<br>
 <br>
-**Prime Edition MkII** is based on third-party's hardware - [**TTGO T-Beam**](https://www.aliexpress.com/store/product/TTGO-T-Beam-ESP32-Wi-Fi-Bluetooth-ESP-32-gps-NEO/2090076_32875743018.html) board, which is available for direct purchase from manufacturer at more or less reasonable price (30+ USD).
+**Prime Edition Mk II** is based on third-party's hardware - [**TTGO T-Beam**](https://www.aliexpress.com/store/product/TTGO-T-Beam-ESP32-Wi-Fi-Bluetooth-ESP-32-gps-NEO/2090076_32875743018.html) board, which is available for direct purchase from manufacturer at more or less reasonable price (30+ USD).
 
 <p><img src="https://github.com/lyusupov/SoftRF/raw/master/documents/images/TTGO_TBeam_1.jpg" height="350" width="350"><img src="https://github.com/lyusupov/SoftRF/raw/master/documents/images/TTGO-TBeam_2.jpg" height="350" width="350"></p>
 
