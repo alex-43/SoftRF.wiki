@@ -13,7 +13,7 @@ It is supposed to require minimal skills for a beginner to start with and evalua
 - 2.25 inch (58 mm) form-factor;
 - genuine Nordic NRF905 RF chip option.
 
-You may consider to ask seller to pre-install most recent SoftRF firmware before shipping.<br>
+You may consider to ask **TTGO T-Beam** seller to pre-install most recent SoftRF firmware before shipping.<br>
 Use this [Releases](https://github.com/lyusupov/SoftRF/releases) web page as a reference. The board is supported starting from [1.0-RC4](https://github.com/lyusupov/SoftRF/releases/tag/1.0-rc4) version of the firmware.  
 
 ## Disclaimer
