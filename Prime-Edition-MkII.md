@@ -1,6 +1,6 @@
 **Prime Edition Mark II** is a successor of original SoftRF [**Prime Edition**](https://github.com/lyusupov/SoftRF/wiki/Prime-Edition).<br>
 <br>
-It is supposed to require minimal skills for a beginner to start with and evaluate the SoftRF technology for his or her needs.<br>
+It is supposed to require minimal skills for a builder to start with and evaluate the SoftRF technology for his or her needs.<br>
 <br>
 **Prime Edition Mark II** is based on third-party's hardware - [**TTGO T-Beam**](https://www.aliexpress.com/store/product/TTGO-T-Beam-ESP32-Wi-Fi-Bluetooth-ESP-32-gps-NEO/2090076_32875743018.html) board, which is available for direct purchase from manufacturer at more or less reasonable price (30+ USD).
 
