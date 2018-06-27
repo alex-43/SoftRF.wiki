@@ -21,7 +21,7 @@ Use this [Releases](https://github.com/lyusupov/SoftRF/releases) web page as a r
 In general a lot of Chinese DIY electronics manufacturers are known to behave this way:
 - sometimes they may not apply necessary **Q.C.** before releasing of a product from factory ;
 - they may arbitrary change schematics and electronic components from one batch to the next one ;
-- they may terminate manufacturing of a product just few month after initial production. 
+- they may terminate manufacturing of a board just few month after initial production. 
  
 Because of that, author of SoftRF:
 - will reject any hardware related claims associated with TTGO T-Beam board. Ask for support from seller or manufacturer ;
