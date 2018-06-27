@@ -28,7 +28,7 @@ Because of that, author of SoftRF:
 - reserves the right to suspend or terminate support of TTGO T-Beam in the firmware at any time.
 
 For the time being (June'18) there were **no** critical hardware issues reported for current version of the T-Beam board. But things my change over the time.<br>
-If you have issues with bringing up your new T-Beam or unhappy with the board - just be prepared to execute your Purchase Protection plan.
+If you have issues with bringing up your new T-Beam or just not happy with the board - be prepared to execute your Purchase Protection plan.
 
 ## Bill of materials
 
