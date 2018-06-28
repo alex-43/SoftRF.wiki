@@ -6,7 +6,7 @@ It is supposed to require minimal skills from a builder to begin with and gives 
 
 <p><img src="https://github.com/lyusupov/SoftRF/raw/master/documents/images/TTGO_TBeam_1.jpg" height="350" width="350"><img src="https://github.com/lyusupov/SoftRF/raw/master/documents/images/TTGO-TBeam_2.jpg" height="350" width="350"></p>
 
-**Prime Mark II** has most of the features of the [**Standalone Edition**](https://github.com/lyusupov/SoftRF/wiki/Standalone-Edition), however it does **not** have the following:
+The **Prime Mark II** has most of the features of the [**Standalone Edition**](https://github.com/lyusupov/SoftRF/wiki/Standalone-Edition), however it does **not** have the following:
 - NeoPixel LED display;
 - Audio buzzer;
 - Barometric sensor;
