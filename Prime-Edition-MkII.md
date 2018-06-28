@@ -6,12 +6,11 @@ It is supposed to require minimal skills from a builder to begin with and gives 
 
 <p><img src="https://github.com/lyusupov/SoftRF/raw/master/documents/images/TTGO_TBeam_1.jpg" height="350" width="350"><img src="https://github.com/lyusupov/SoftRF/raw/master/documents/images/TTGO-TBeam_2.jpg" height="350" width="350"></p>
 
-**Prime Mark II** has most features of [**Standalone Edition**](https://github.com/lyusupov/SoftRF/wiki/Standalone-Edition) except:
-- NeoPixel LEDs;
-- buzzer;
-- 2.25 inch (58 mm) form-factor;
-- I2C barometric sensor option;
-- genuine Nordic NRF905 RFIC option.
+**Prime Mark II** has most of the features of the [**Standalone Edition**](https://github.com/lyusupov/SoftRF/wiki/Standalone-Edition), however it does **not** have the following:
+- NeoPixel LED display;
+- Audio buzzer;
+- Barometric sensor;
+- Option to fit a genuine Nordic NRF905.
 
 You may consider to ask **TTGO T-Beam** seller to pre-install most recent SoftRF firmware before shipping.<br>
 Use this [Releases](https://github.com/lyusupov/SoftRF/releases) web page as a reference. The board is supported starting from [1.0-RC4](https://github.com/lyusupov/SoftRF/releases/tag/1.0-rc4) version of the firmware.  
