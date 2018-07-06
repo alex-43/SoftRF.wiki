@@ -38,7 +38,7 @@ At first, you will need to install and set up an **Avare plug-in** as follows:
 ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/Avare-plugin.jpg)
 
 
-**Avare** app will show the FLARM, PilotAware, OGN or FANET traffic on a moving map:
+Then proceed to **Avare** app. It will show FLARM, PilotAware, OGN or FANET traffic on a moving map:
 
 
 
