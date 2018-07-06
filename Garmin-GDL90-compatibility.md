@@ -21,7 +21,7 @@ Connect your Tablet/Cellphone to SoftRF Wi-Fi Access Point.<br>
 **SSID**: SoftRF-XXXXXX<br>
 **Key**: 12345678<br>
  
-Configure your SkyDemon as follows:
+Configure your **SkyDemon** as follows:
 
 ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/SkyDemon_GDL90.jpg)
 
@@ -31,14 +31,14 @@ Connect your Tablet/Cellphone to SoftRF Wi-Fi Access Point.<br>
 **SSID**: SoftRF-XXXXXX<br>
 **Key**: 12345678<br> 
    
-At first, you will need to install and set up an "Avare plug-in" as follows:
+At first, you will need to install and set up an **Avare plug-in** as follows:
 
 
 
 ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/Avare-plugin.jpg)
 
 
-"Avare" app will show the FLARM (or OGN, or PilotAware) traffic on a moving map:
+**Avare** app will show the FLARM (or OGN, or PilotAware) traffic on a moving map:
 
 
 
