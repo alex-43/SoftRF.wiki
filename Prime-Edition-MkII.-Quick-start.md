@@ -35,6 +35,8 @@
 
 ![](https://raw.githubusercontent.com/lyusupov/SoftRF/master/documents/images/PE2_QS_p3.jpg)
 
+<br>
+<br>
 
 9. Select **Devices**:
 
@@ -47,7 +49,7 @@
 <br>
 <br>
 
-10. Push **Edit** button and configure the device as follows:
+10. Push **Edit** button then configure the device as follows:
 
 <br>
 <br>
@@ -86,7 +88,7 @@
 <br>
 
 
-12. Swipe three times to the left to reach **Radar View**. When any other traffic <sup>(**OGN Tracker** or another **Prime MkII**)</sup> is around you should see it on this screen:
+12. Swipe three times to the left to reach **Radar View**. When any other traffic <sup>(**OGN Tracker** or another **Prime MkII**)</sup> is around - you should see it on this screen:
 
 
 <br>
