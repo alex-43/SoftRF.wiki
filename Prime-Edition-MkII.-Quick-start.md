@@ -24,7 +24,9 @@
 <br>
 <br>
 
-7. Install [XCSoar app](https://play.google.com/store/apps/details?id=org.xcsoar) from Google Play.
+7. Disconnect from SoftRF AP and connect to internet.<br>
+Install [XCSoar app](https://play.google.com/store/apps/details?id=org.xcsoar) from Google Play.<br>
+Re-connect to SoftRF AP.<br>
 
 
 8. Open the **XCSoar** app in **Fly** mode. Double tap the screen then select **Config**:
