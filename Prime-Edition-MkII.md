@@ -11,9 +11,8 @@ The **Prime Mark II** has most of the features of the [**Standalone Edition**](h
 - Audio buzzer;
 - Barometric sensor;
 - Option to fit a genuine Nordic NRF905.
-
-You may consider to ask **TTGO T-Beam** seller to pre-install most recent SoftRF firmware before shipping.<br>
-Use this [Releases](https://github.com/lyusupov/SoftRF/releases) web page as a reference. The board is supported starting from [1.0-RC4](https://github.com/lyusupov/SoftRF/releases/tag/1.0-rc4) version of the firmware.  
+ 
+Effective from July 13th the **LilyGO** manufacturer has started to ship the **T-Beam** board with SoftRf firmware been pre-installed **by default**.
 
 ## Disclaimer
 
