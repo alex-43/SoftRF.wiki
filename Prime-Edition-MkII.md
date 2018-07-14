@@ -12,7 +12,7 @@ The **Prime Mark II** has most of the features of the [**Standalone Edition**](h
 - Barometric sensor;
 - Option to fit a genuine Nordic NRF905.
  
-Effective from July 13th the **LilyGO** manufacturer has started to ship the **T-Beam** board with SoftRf firmware been pre-installed **by default**.
+Effective from July 13th the **LilyGO** manufacturer has started to ship the **T-Beam** board with SoftRF firmware been pre-installed **by default**.
 
 ## Disclaimer
 
