@@ -94,5 +94,5 @@ Enable or disable 'Stealth' mode. Applicable for: **V6**, **OGNTP** protocols.
 
 ### No track
 
-Enable or disable of tracking permit for ground stations. Applicable for: **V6**, **FANET** protocols.
+Enable or disable a tracking permit for ground stations. Applicable for: **V6**, **FANET** protocols.
 
