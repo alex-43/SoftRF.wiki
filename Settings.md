@@ -23,3 +23,25 @@
 &nbsp;&nbsp;&nbsp;&nbsp; **NZ** &nbsp;&nbsp;&nbsp;&nbsp; - New Zealand, 869.25 MHz band ;<br>
 &nbsp;&nbsp;&nbsp;&nbsp; **UK** &nbsp;&nbsp;&nbsp;&nbsp; - United Kingdom (and Europe), 869.52 MHz band. Applicable for: **PilotAware** only ;<br>
 &nbsp;&nbsp;&nbsp;&nbsp; **AU** &nbsp;&nbsp;&nbsp;&nbsp; - Australia, 921 MHz band.<br>
+
+### Aircraft type
+
+&nbsp;&nbsp;&nbsp;&nbsp; **Glider** <br>
+&nbsp;&nbsp;&nbsp;&nbsp; **Towplane** <br>
+&nbsp;&nbsp;&nbsp;&nbsp; **Powered** <br>
+&nbsp;&nbsp;&nbsp;&nbsp; **Helicopter** <br>
+&nbsp;&nbsp;&nbsp;&nbsp; **UAV** <br>
+&nbsp;&nbsp;&nbsp;&nbsp; **Hangglider** <br>
+&nbsp;&nbsp;&nbsp;&nbsp; **Paraglider**<br>
+
+### Alarm trigger
+
+&nbsp;&nbsp;&nbsp;&nbsp; **None** &nbsp;&nbsp;&nbsp;&nbsp; - do not issue any alarms ;<br>
+&nbsp;&nbsp;&nbsp;&nbsp; **Distance** - issue a NMEA alarm message when traffic is in close proximity ;<br>
+&nbsp;&nbsp;&nbsp;&nbsp; **Vector** &nbsp;&nbsp;&nbsp; - issue a NMEA alarm message when traffic is on intersecting course .<br>
+
+### Tx Power
+
+&nbsp;&nbsp;&nbsp;&nbsp; **Full** - transmit position beacons at rated power (limited by regional regulations) ;<br>
+&nbsp;&nbsp;&nbsp;&nbsp; **Low** - transmit position beacons at 2 dBm or less ;<br>
+&nbsp;&nbsp;&nbsp;&nbsp; **Off** &nbsp; - disable transmitter .<br>
