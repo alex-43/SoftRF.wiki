@@ -43,13 +43,13 @@ Your aircraft type.
 
 &nbsp;&nbsp;&nbsp;&nbsp; **None** &nbsp;&nbsp;&nbsp;&nbsp; - do not issue any alarms ;<br>
 &nbsp;&nbsp;&nbsp;&nbsp; **Distance** - issue a NMEA ($PFLAA) alarm message when traffic is in close proximity ;<br>
-&nbsp;&nbsp;&nbsp;&nbsp; **Vector** &nbsp;&nbsp;&nbsp; - issue a NMEA ($PFLAA) alarm message when traffic is short on intersecting course .<br>
+&nbsp;&nbsp;&nbsp;&nbsp; **Vector** &nbsp;&nbsp;&nbsp; - issue a NMEA ($PFLAA) alarm message when traffic is short on intersecting course.<br>
 
 ### Tx Power
 
 &nbsp;&nbsp;&nbsp;&nbsp; **Full** - transmit position beacons at rated power (limited by regional regulations) ;<br>
 &nbsp;&nbsp;&nbsp;&nbsp; **Low** - transmit position beacons at 2 dBm or less ;<br>
-&nbsp;&nbsp;&nbsp;&nbsp; **Off** &nbsp; - disable transmitter .<br>
+&nbsp;&nbsp;&nbsp;&nbsp; **Off** &nbsp; - disable transmitter.<br>
 
 ### Volume
 
@@ -63,9 +63,9 @@ Control for volume level of Standalone Edition's built-in speaker. Not implement
 
 Applicable for Standalone Edition only.
 
-&nbsp;&nbsp;&nbsp;&nbsp; **CoG Up** &nbsp;&nbsp; - Course over ground is up ;<br>
+&nbsp;&nbsp;&nbsp;&nbsp; **CoG Up** &nbsp;&nbsp; - your aircraft's course over the ground is up ;<br>
 &nbsp;&nbsp;&nbsp;&nbsp; **North Up** - GNSS North is up ;<br>
-&nbsp;&nbsp;&nbsp;&nbsp; **Off** &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; - disable LED ring operation .<br>
+&nbsp;&nbsp;&nbsp;&nbsp; **Off** &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; - disable LED ring operation.<br>
 
 ### Built-in Bluetooth <sup>4</sup>
 
