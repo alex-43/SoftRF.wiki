@@ -69,7 +69,7 @@ Applicable for Standalone Edition only.
 
 &nbsp;&nbsp;&nbsp;&nbsp; **Off** - disable built-in Bluetooth operation ;<br>
 &nbsp;&nbsp;&nbsp;&nbsp; **SPP** - operate the Bluetooth in Serial Port Profile mode ;<br>
-&nbsp;&nbsp;&nbsp;&nbsp; **LE** &nbsp; - operate the Bluetooth in Low Energy "Serial port emulation" mode (compatible with HM-10 and XCSoar).<br>
+&nbsp;&nbsp;&nbsp;&nbsp; **LE** &nbsp; - operate the Bluetooth in Low Energy "Serial port emulation" mode (compatible with HM-10 module, as well as XCSoar software).<br>
 
 <sup>3</sup> - mode selection is available for SoftRF firmware running on ESP32 platform only.
 
