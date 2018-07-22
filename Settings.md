@@ -16,7 +16,7 @@
 
 ### Region
 
-&nbsp;&nbsp;&nbsp;&nbsp; **AUTO** - Auto-select regional RF ISM band settings based on your current GNSS location ;<br>
+&nbsp;&nbsp;&nbsp;&nbsp; **AUTO** <sup>3</sup> - Auto-select regional RF ISM band settings based on your current GNSS location ;<br>
 &nbsp;&nbsp;&nbsp;&nbsp; **EU** &nbsp;&nbsp;&nbsp;&nbsp;&nbsp; - Europe (and United Kingdom), 868.2 MHz band. Applicable for: **Legacy**, **OGNTP**, **FANET** ;<br>
 &nbsp;&nbsp;&nbsp;&nbsp; **RU** &nbsp;&nbsp;&nbsp;&nbsp; - Russia, 868.8 MHz band ;<br>
 &nbsp;&nbsp;&nbsp;&nbsp; **CN** &nbsp;&nbsp;&nbsp;&nbsp; - China, 470 MHz band ;<br>
@@ -24,6 +24,8 @@
 &nbsp;&nbsp;&nbsp;&nbsp; **NZ** &nbsp;&nbsp;&nbsp;&nbsp; - New Zealand, 869.25 MHz band ;<br>
 &nbsp;&nbsp;&nbsp;&nbsp; **UK** &nbsp;&nbsp;&nbsp;&nbsp; - United Kingdom (and Europe), 869.52 MHz band. Applicable for: **PilotAware** only ;<br>
 &nbsp;&nbsp;&nbsp;&nbsp; **AU** &nbsp;&nbsp;&nbsp;&nbsp; - Australia, 921 MHz band.<br>
+
+<sup>3</sup> - it is **not recommended** to use AUTO region setting right now. It may not work as expected.
 
 ### Aircraft type
 
@@ -65,13 +67,13 @@ Applicable for Standalone Edition only.
 &nbsp;&nbsp;&nbsp;&nbsp; **North Up** - GNSS North is up ;<br>
 &nbsp;&nbsp;&nbsp;&nbsp; **Off** &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; - disable LED ring operation .<br>
 
-### Built-in Bluetooth <sup>3</sup>
+### Built-in Bluetooth <sup>4</sup>
 
 &nbsp;&nbsp;&nbsp;&nbsp; **Off** - disable built-in Bluetooth operation ;<br>
 &nbsp;&nbsp;&nbsp;&nbsp; **SPP** - operate the Bluetooth in Serial Port Profile mode ;<br>
 &nbsp;&nbsp;&nbsp;&nbsp; **LE** &nbsp; - operate the Bluetooth in Low Energy "Serial port emulation" mode (compatible with HM-10 module, and with XCSoar software as well).<br>
 
-<sup>3</sup> - mode selection is available for SoftRF firmware running on ESP32 platform only.
+<sup>4</sup> - mode selection is available for SoftRF firmware running on ESP32 platform only.
 
 ### NMEA
 
