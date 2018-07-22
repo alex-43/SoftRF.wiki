@@ -12,12 +12,12 @@
 &nbsp;&nbsp;&nbsp;&nbsp; **FANET** &nbsp;&nbsp; - [Skytraxx](https://raw.githubusercontent.com/3s1d/fanet-stm32/master/Src/fanet/radio/protocol.txt) <sub>(and AirWhere)</sub>.<br>
 
 <sup>1</sup> - protocol selection is available for SX1276 (SoftRF LoRa) radio only ;<br>
-<sup>2</sup> - Air V6 is the only protocol available for nRF905 radio. It is active by default in this case.
+<sup>2</sup> - **Legacy** is the only protocol available for nRF905 radio. It is active by default in this case.
 
 ### Region
 
 &nbsp;&nbsp;&nbsp;&nbsp; **AUTO** - Auto-select regional RF ISM band settings based on your current GNSS location ;<br>
-&nbsp;&nbsp;&nbsp;&nbsp; **EU** &nbsp;&nbsp;&nbsp;&nbsp;&nbsp; - Europe (and United Kingdom), 868.2 MHz band. Applicable for: **V6**, **OGNTP**, **FANET** ;<br>
+&nbsp;&nbsp;&nbsp;&nbsp; **EU** &nbsp;&nbsp;&nbsp;&nbsp;&nbsp; - Europe (and United Kingdom), 868.2 MHz band. Applicable for: **Legacy**, **OGNTP**, **FANET** ;<br>
 &nbsp;&nbsp;&nbsp;&nbsp; **RU** &nbsp;&nbsp;&nbsp;&nbsp; - Russia, 868.8 MHz band ;<br>
 &nbsp;&nbsp;&nbsp;&nbsp; **CN** &nbsp;&nbsp;&nbsp;&nbsp; - China, 470 MHz band ;<br>
 &nbsp;&nbsp;&nbsp;&nbsp; **US/CA** - USA and Canada, 915 MHz band ;<br>
@@ -90,9 +90,9 @@ Enable or disable Dump1090 messages output. Applicable for UART port only.
 
 ### Stealth
 
-Enable or disable 'Stealth' mode. Applicable for: **V6**, **OGNTP** protocols.
+Enable or disable 'Stealth' mode. Applicable for: **Legacy**, **OGNTP** protocols.
 
 ### No track
 
-Enable or disable a tracking permit for ground stations. Applicable for: **V6**, **FANET** protocols.
+Enable or disable a tracking permit for ground stations. Applicable for: **Legacy**, **FANET** protocols.
 
