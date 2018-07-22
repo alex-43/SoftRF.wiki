@@ -78,7 +78,7 @@ Applicable for Standalone Edition only.
 &nbsp;&nbsp;&nbsp;&nbsp; **GNSS** &nbsp; - enable or disable NMEA GNSS messages output. Applicable for UART and Bluetooth ports ;<br>
 &nbsp;&nbsp;&nbsp;&nbsp; **Private** - enable or disable SoftRF private NMEA messages output. Applicable for UART port only ;<br>
 &nbsp;&nbsp;&nbsp;&nbsp; **Legacy** - enable or disable FLARM dataport NMEA messages output. Applicable for UART and Bluetooth ports ;<br>
-&nbsp;&nbsp;&nbsp;&nbsp; **UDP** &nbsp;&nbsp;&nbsp; - enable or disable  selected NMEA messages over Wi-Fi (UDP dest. port 10110).<br>
+&nbsp;&nbsp;&nbsp;&nbsp; **UDP** &nbsp;&nbsp;&nbsp; - enable or disable output of selected NMEA messages over Wi-Fi (UDP dest. port 10110).<br>
 
 ### GDL90
 
