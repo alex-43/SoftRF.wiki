@@ -27,6 +27,8 @@
 
 ### Aircraft type
 
+Your aircraft type.
+
 &nbsp;&nbsp;&nbsp;&nbsp; **Glider** <br>
 &nbsp;&nbsp;&nbsp;&nbsp; **Towplane** <br>
 &nbsp;&nbsp;&nbsp;&nbsp; **Powered** <br>
