@@ -40,8 +40,8 @@ Your aircraft type.
 ### Alarm trigger
 
 &nbsp;&nbsp;&nbsp;&nbsp; **None** &nbsp;&nbsp;&nbsp;&nbsp; - do not issue any alarms ;<br>
-&nbsp;&nbsp;&nbsp;&nbsp; **Distance** - issue a NMEA alarm message when traffic is in close proximity ;<br>
-&nbsp;&nbsp;&nbsp;&nbsp; **Vector** &nbsp;&nbsp;&nbsp; - issue a NMEA alarm message when traffic is short on intersecting course .<br>
+&nbsp;&nbsp;&nbsp;&nbsp; **Distance** - issue a NMEA ($PFLAA) alarm message when traffic is in close proximity ;<br>
+&nbsp;&nbsp;&nbsp;&nbsp; **Vector** &nbsp;&nbsp;&nbsp; - issue a NMEA ($PFLAA) alarm message when traffic is short on intersecting course .<br>
 
 ### Tx Power
 
