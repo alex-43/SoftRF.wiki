@@ -17,12 +17,12 @@
 ### Region
 
 &nbsp;&nbsp;&nbsp;&nbsp; **AUTO** - Auto-select regional RF ISM band settings based on your current GNSS location ;<br>
-&nbsp;&nbsp;&nbsp;&nbsp; **EU** &nbsp;&nbsp;&nbsp;&nbsp;&nbsp; - Europe (and United Kingdom), 868.2 MHz band. Applicable for: **V6**, **OGNTP**, **FANET** protocols ;<br>
+&nbsp;&nbsp;&nbsp;&nbsp; **EU** &nbsp;&nbsp;&nbsp;&nbsp;&nbsp; - Europe (and United Kingdom), 868.2 MHz band. Applicable for: **V6**, **OGNTP**, **FANET** ;<br>
 &nbsp;&nbsp;&nbsp;&nbsp; **RU** &nbsp;&nbsp;&nbsp;&nbsp; - Russia, 868.8 MHz band ;<br>
 &nbsp;&nbsp;&nbsp;&nbsp; **CN** &nbsp;&nbsp;&nbsp;&nbsp; - China, 470 MHz band ;<br>
 &nbsp;&nbsp;&nbsp;&nbsp; **US/CA** - USA and Canada, 915 MHz band ;<br>
 &nbsp;&nbsp;&nbsp;&nbsp; **NZ** &nbsp;&nbsp;&nbsp;&nbsp; - New Zealand, 869.25 MHz band ;<br>
-&nbsp;&nbsp;&nbsp;&nbsp; **UK** &nbsp;&nbsp;&nbsp;&nbsp; - United Kingdom (and Europe), 869.52 MHz band. Applicable for: **PilotAware** protocol only ;<br>
+&nbsp;&nbsp;&nbsp;&nbsp; **UK** &nbsp;&nbsp;&nbsp;&nbsp; - United Kingdom (and Europe), 869.52 MHz band. Applicable for: **PilotAware** only ;<br>
 &nbsp;&nbsp;&nbsp;&nbsp; **AU** &nbsp;&nbsp;&nbsp;&nbsp; - Australia, 921 MHz band.<br>
 
 ### Aircraft type
