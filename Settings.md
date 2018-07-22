@@ -46,3 +46,19 @@
 &nbsp;&nbsp;&nbsp;&nbsp; **Full** - transmit position beacons at rated power (limited by regional regulations) ;<br>
 &nbsp;&nbsp;&nbsp;&nbsp; **Low** - transmit position beacons at 2 dBm or less ;<br>
 &nbsp;&nbsp;&nbsp;&nbsp; **Off** &nbsp; - disable transmitter .<br>
+
+### Volume
+
+Control for volume level of Standalone Edition's built-in speaker. Not implemented yet.
+
+&nbsp;&nbsp;&nbsp;&nbsp; **Loud** <br>
+&nbsp;&nbsp;&nbsp;&nbsp; **Low** <br>
+&nbsp;&nbsp;&nbsp;&nbsp; **Off** <br>
+
+### LED ring direction
+
+Applicable for Standalone Edition only.
+
+&nbsp;&nbsp;&nbsp;&nbsp; **CoG Up** &nbsp;&nbsp; - Course over ground is up ;<br>
+&nbsp;&nbsp;&nbsp;&nbsp; **North Up** - GNSS North is up ;<br>
+&nbsp;&nbsp;&nbsp;&nbsp; **Off** &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; - disable LED ring operation .<br>
