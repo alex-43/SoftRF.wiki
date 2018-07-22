@@ -17,12 +17,12 @@
 ### Region
 
 &nbsp;&nbsp;&nbsp;&nbsp; **AUTO** - Auto-select regional RF ISM band settings based on your current GNSS location ;<br>
-&nbsp;&nbsp;&nbsp;&nbsp; **EU** &nbsp;&nbsp;&nbsp;&nbsp;&nbsp; - Europe (and United Kingdom), 868.2 MHz band. Applicable for: **V6**, **OGNTP**, **FANET** ;<br>
+&nbsp;&nbsp;&nbsp;&nbsp; **EU** &nbsp;&nbsp;&nbsp;&nbsp;&nbsp; - Europe (and United Kingdom), 868.2 MHz band. Applicable for: **V6**, **OGNTP**, **FANET** protocols ;<br>
 &nbsp;&nbsp;&nbsp;&nbsp; **RU** &nbsp;&nbsp;&nbsp;&nbsp; - Russia, 868.8 MHz band ;<br>
 &nbsp;&nbsp;&nbsp;&nbsp; **CN** &nbsp;&nbsp;&nbsp;&nbsp; - China, 470 MHz band ;<br>
 &nbsp;&nbsp;&nbsp;&nbsp; **US/CA** - USA and Canada, 915 MHz band ;<br>
 &nbsp;&nbsp;&nbsp;&nbsp; **NZ** &nbsp;&nbsp;&nbsp;&nbsp; - New Zealand, 869.25 MHz band ;<br>
-&nbsp;&nbsp;&nbsp;&nbsp; **UK** &nbsp;&nbsp;&nbsp;&nbsp; - United Kingdom (and Europe), 869.52 MHz band. Applicable for: **PilotAware** only ;<br>
+&nbsp;&nbsp;&nbsp;&nbsp; **UK** &nbsp;&nbsp;&nbsp;&nbsp; - United Kingdom (and Europe), 869.52 MHz band. Applicable for: **PilotAware** protocol only ;<br>
 &nbsp;&nbsp;&nbsp;&nbsp; **AU** &nbsp;&nbsp;&nbsp;&nbsp; - Australia, 921 MHz band.<br>
 
 ### Aircraft type
@@ -62,3 +62,35 @@ Applicable for Standalone Edition only.
 &nbsp;&nbsp;&nbsp;&nbsp; **CoG Up** &nbsp;&nbsp; - Course over ground is up ;<br>
 &nbsp;&nbsp;&nbsp;&nbsp; **North Up** - GNSS North is up ;<br>
 &nbsp;&nbsp;&nbsp;&nbsp; **Off** &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; - disable LED ring operation .<br>
+
+### Built-in Bluetooth <sup>3</sup>
+
+&nbsp;&nbsp;&nbsp;&nbsp; **Off** - disable built-in Bluetooth operation ;<br>
+&nbsp;&nbsp;&nbsp;&nbsp; **SPP** - operate the Bluetooth in Serial Port Profile mode ;<br>
+&nbsp;&nbsp;&nbsp;&nbsp; **LE** &nbsp; - operate the Bluetooth in Low Energy (HM-10 compatible) mode.<br>
+
+<sup>3</sup> - mode selection is available for SoftRF firmware running on ESP32 platform only.
+
+### NMEA
+
+&nbsp;&nbsp;&nbsp;&nbsp; **GNSS** &nbsp; - enable or disable NMEA GNSS messages output. Applicable for UART and Bluetooth ports ;<br>
+&nbsp;&nbsp;&nbsp;&nbsp; **Private** - enable or disable SoftRF private NMEA messages output. Applicable for UART port only ;<br>
+&nbsp;&nbsp;&nbsp;&nbsp; **Legacy** - enable or disable FLARM dataport NMEA messages output. Applicable for UART and Bluetooth ports ;<br>
+&nbsp;&nbsp;&nbsp;&nbsp; **UDP** &nbsp;&nbsp;&nbsp; - enable or disable  selected NMEA messages over Wi-Fi (UDP dest. port 10110).<br>
+
+### GDL90
+
+Enable or disable output of Garmin GDL90 messages over Wi-Fi (UDP dest. port 4000).
+
+### Dump1090
+
+Enable or disable Dump1090 messages output. Applicable for UART port only.
+
+### Stealth
+
+Enable or disable 'Stealth' mode. Applicable for: **V6**, **OGNTP** protocols.
+
+### No track
+
+Enable or disable of tracking permit for ground stations. Applicable for: **V6**, **FANET** protocols.
+
