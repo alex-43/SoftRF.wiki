@@ -42,8 +42,8 @@ Your aircraft type.
 ### Alarm trigger
 
 &nbsp;&nbsp;&nbsp;&nbsp; **None** &nbsp;&nbsp;&nbsp;&nbsp; - do not issue any alarms ;<br>
-&nbsp;&nbsp;&nbsp;&nbsp; **Distance** - issue a NMEA ($PFLAA) alarm message when traffic is in close proximity ;<br>
-&nbsp;&nbsp;&nbsp;&nbsp; **Vector** &nbsp;&nbsp;&nbsp; - issue a NMEA ($PFLAA) alarm message when traffic is short on intersecting course.<br>
+&nbsp;&nbsp;&nbsp;&nbsp; **Distance** - issue a NMEA ($PFLAA) alarm sentence when traffic is in close proximity ;<br>
+&nbsp;&nbsp;&nbsp;&nbsp; **Vector** &nbsp;&nbsp;&nbsp; - issue a NMEA ($PFLAA) alarm sentence when traffic is short on intersecting course.<br>
 
 ### Tx Power
 
@@ -77,18 +77,18 @@ Applicable for Standalone Edition only.
 
 ### NMEA
 
-&nbsp;&nbsp;&nbsp;&nbsp; **GNSS** &nbsp; - enable or disable NMEA GNSS messages output. Applicable for UART and Bluetooth ports ;<br>
-&nbsp;&nbsp;&nbsp;&nbsp; **Private** - enable or disable SoftRF private NMEA messages output. Applicable for UART port only ;<br>
-&nbsp;&nbsp;&nbsp;&nbsp; **Legacy** - enable or disable FLARM dataport NMEA messages output. Applicable for UART and Bluetooth ports ;<br>
-&nbsp;&nbsp;&nbsp;&nbsp; **UDP** &nbsp;&nbsp;&nbsp; - enable or disable output of selected NMEA messages over Wi-Fi (UDP dest. port 10110).<br>
+&nbsp;&nbsp;&nbsp;&nbsp; **GNSS** &nbsp; - enable or disable NMEA GNSS sentences output. Applicable for UART and Bluetooth ports ;<br>
+&nbsp;&nbsp;&nbsp;&nbsp; **Private** - enable or disable SoftRF private NMEA sentences output. Applicable for UART port only ;<br>
+&nbsp;&nbsp;&nbsp;&nbsp; **Legacy** - enable or disable FLARM dataport NMEA sentences output. Applicable for UART and Bluetooth ports ;<br>
+&nbsp;&nbsp;&nbsp;&nbsp; **UDP** &nbsp;&nbsp;&nbsp; - enable or disable output of selected NMEA sentences over Wi-Fi (UDP dest. port 10110).<br>
 
 ### GDL90
 
-Enable or disable output of Garmin GDL90 messages over Wi-Fi (UDP dest. port 4000).
+Enable or disable output of Garmin GDL90 data packets over Wi-Fi (UDP dest. port 4000).
 
 ### Dump1090
 
-Enable or disable Dump1090 messages output. Applicable for UART port only.
+Enable or disable output of Dump1090 sentences. Applicable for UART port only.
 
 ### Stealth
 
