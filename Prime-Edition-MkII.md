@@ -14,6 +14,15 @@ The **Prime Mark II** has most of the features of the [**Standalone Edition**](h
  
 Effective from July 13th the **LilyGO** manufacturer has started to ship the **T-Beam** board with SoftRF firmware been pre-installed **by default**.
 
+:exclamation: **NOTICE**: The manufacturer may ship you the board with outdated firmware (1.0-RC3) that had no support of **T-Beam**'s built-in GPS module yet :
+
+![](https://raw.githubusercontent.com/lyusupov/SoftRF/master/documents/images/webupdate-5.jpg) 
+
+<br>
+
+In this case follow [these instructions](https://github.com/lyusupov/SoftRF/wiki/Firmware-update-(Web-method)#esp32) to update your firmware onto the most recent one.
+<br>
+
 ## Disclaimer
 
 In general a lot of Chinese DIY electronics manufacturers are known to behave this way:
