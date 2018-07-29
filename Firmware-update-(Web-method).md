@@ -52,4 +52,8 @@
 ![](https://raw.githubusercontent.com/lyusupov/SoftRF/master/documents/images/webupdate-4.jpg)
 
 <br>
-<br>  
+<br>
+
+
+9. If you have not succeed with this firmware update method - proceed to [
+first-time firmware installation procedure](https://github.com/lyusupov/SoftRF/tree/master/software/firmware/binaries#esp32). 
