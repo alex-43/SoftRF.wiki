@@ -10,7 +10,7 @@
 **SSID**: SoftRF-XXXXXX<br>
 **Key**: 12345678<br>
 
-3. Open up a browser then proceed to this URL: _http://192.168.1.1_ ;
+3. Open up a browser then proceed to this URL: _http://192.168.1.1_ 
 
 4. Inspect your current firmware version ID. Touch "**Firmware update**" button ; 
 
@@ -65,7 +65,7 @@ first-time firmware installation procedure](https://github.com/lyusupov/SoftRF/t
 **SSID**: SoftRF-XXXXXX<br>
 **Key**: 12345678<br>
 
-4. Open up a browser then proceed to this URL: _http://192.168.1.1_ ;
+4. Open up a browser then proceed to this URL: _http://192.168.1.1_ 
 
 5. Inspect your current firmware version ID. Touch "**Firmware update**" button ; 
 
