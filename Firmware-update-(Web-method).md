@@ -1,7 +1,7 @@
 - [NodeMCU](https://github.com/lyusupov/SoftRF/wiki/Firmware-update-%28Web-method%29#nodemcu) (ESP8266)
 - [ESP32](https://github.com/lyusupov/SoftRF/wiki/Firmware-update-%28Web-method%29#esp32)
 
-## NodeMCU
+# NodeMCU
 
 1. Download **SoftRF-firmware-XXXXXX.bin** file of most recent firmware from [this location](https://github.com/lyusupov/SoftRF/tree/master/software/firmware/binaries/NodeMCU) ;
 
@@ -55,7 +55,7 @@
 8. If you have not succeed with this firmware update method - proceed to [
 first-time firmware installation procedure](https://github.com/lyusupov/SoftRF/tree/master/software/firmware/binaries#nodemcu). 
 
-## ESP32
+# ESP32
 
 1. Download **SoftRF-firmware-XXXXXX-ESP32.zip** file of most recent firmware from [this location](https://github.com/lyusupov/SoftRF/tree/master/software/firmware/binaries/ESP32) ;
 
