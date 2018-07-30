@@ -87,7 +87,7 @@ first-time firmware installation procedure](https://github.com/lyusupov/SoftRF/t
 <br>
 <br>
 
-7. Touch "**Update**" button and **wait 1-2 minutes**. **WARNING! There is no progress indicator!**
+7. Touch "**Update**" button and **wait 2-3 minutes**. **WARNING! There is no progress indicator!**
 
 <br>
 <br>
