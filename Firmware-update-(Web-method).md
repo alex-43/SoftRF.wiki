@@ -12,7 +12,9 @@
 
 3. Open up a browser then proceed to this URL: _http://192.168.1.1_ 
 
-4. Inspect your current firmware version ID. Touch "**Firmware update**" button ; 
+4. [Backup](https://github.com/lyusupov/SoftRF/wiki/Settings#backup-and-restore) your settings ;
+
+5. Inspect your current firmware version ID. Touch "**Firmware update**" button ; 
 
 <br>
 <br>
@@ -22,7 +24,7 @@
 <br>
 <br>
 
-5. Touch "**Choose file**" button then select **SoftRF-firmware-XXXXXX.bin** file ; 
+6. Touch "**Choose file**" button then select **SoftRF-firmware-XXXXXX.bin** file ; 
 
 <br>
 <br>
@@ -32,7 +34,7 @@
 <br>
 <br>
 
-6. Touch "**Update**" button and **wait 1 minute**. **WARNING! There is no progress indicator!**
+7. Touch "**Update**" button and **wait 1 minute**. **WARNING! There is no progress indicator!**
 
 <br>
 <br>
@@ -42,7 +44,7 @@
 <br>
 <br>
 
-7. Re-connect to the SoftRF Wi-Fi Access Point and inspect firmware version ID ;
+8. Re-connect to the SoftRF Wi-Fi Access Point and inspect firmware version ID ;
 
 <br>
 <br>
@@ -52,7 +54,9 @@
 <br>
 <br>
 
-8. If you have not succeed with this firmware update method - proceed to [
+9. [Restore](https://github.com/lyusupov/SoftRF/wiki/Settings#backup-and-restore) your settings if necessary ;
+
+10. If you have not succeed with this firmware update method - proceed to [
 first-time firmware installation procedure](https://github.com/lyusupov/SoftRF/tree/master/software/firmware/binaries#nodemcu). 
 
 # ESP32
@@ -67,7 +71,9 @@ first-time firmware installation procedure](https://github.com/lyusupov/SoftRF/t
 
 4. Open up a browser then proceed to this URL: _http://192.168.1.1_ 
 
-5. Inspect your current firmware version ID. Touch "**Firmware update**" button ; 
+5. [Backup](https://github.com/lyusupov/SoftRF/wiki/Settings#backup-and-restore) your settings ;
+
+6. Inspect your current firmware version ID. Touch "**Firmware update**" button ; 
 
 <br>
 <br>
@@ -77,7 +83,7 @@ first-time firmware installation procedure](https://github.com/lyusupov/SoftRF/t
 <br>
 <br>
 
-6. Touch "**Choose file**" button then select **SoftRF.ino.bin** file from unzipped firmware ; 
+7. Touch "**Choose file**" button then select **SoftRF.ino.bin** file from unzipped firmware ; 
 
 <br>
 <br>
@@ -87,7 +93,7 @@ first-time firmware installation procedure](https://github.com/lyusupov/SoftRF/t
 <br>
 <br>
 
-7. Touch "**Update**" button and **wait 2-3 minutes**. **WARNING! There is no progress indicator!**
+8. Touch "**Update**" button and **wait 2-3 minutes**. **WARNING! There is no progress indicator!**
 
 <br>
 <br>
@@ -97,7 +103,7 @@ first-time firmware installation procedure](https://github.com/lyusupov/SoftRF/t
 <br>
 <br>
 
-8. Re-connect to the SoftRF Wi-Fi Access Point and inspect firmware version ID ;
+9. Re-connect to the SoftRF Wi-Fi Access Point and inspect firmware version ID ;
 
 <br>
 <br>
@@ -107,6 +113,7 @@ first-time firmware installation procedure](https://github.com/lyusupov/SoftRF/t
 <br>
 <br>
 
+10. [Restore](https://github.com/lyusupov/SoftRF/wiki/Settings#backup-and-restore) your settings if necessary ;
 
-9. If you have not succeed with this firmware update method - proceed to [
+11. If you have not succeed with this firmware update method - proceed to [
 first-time firmware installation procedure](https://github.com/lyusupov/SoftRF/tree/master/software/firmware/binaries#esp32). 
