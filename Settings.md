@@ -98,3 +98,22 @@ Enable or disable 'Stealth' mode. Applicable for: **Legacy**, **OGNTP** protocol
 
 Enable or disable a tracking permit for ground stations. Applicable for: **Legacy**, **FANET** protocols.
 
+<br>
+
+# Defaults
+
+Below is an illustration of default settings for SoftRF firmware rev. 1.0-RC4+
+
+<br>
+
+![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/default_settings.jpg)
+
+<br>
+
+# Backup and restore
+
+To **backup** your settings - take a screenshot of the WebUI settings page.<br>
+To **restore** your settings - manually set all necessary selectors, buttons and knobs of the WebUI settings page while using earlier saved screenshot as a reference.
+
+
+ 
