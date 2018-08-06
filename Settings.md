@@ -1,7 +1,7 @@
 ### Mode
 
 &nbsp;&nbsp;&nbsp;&nbsp; **Normal** - Regular operation. GNSS module is in use as a source of positional information ;<br>
-&nbsp;&nbsp;&nbsp;&nbsp; **Bridge** &nbsp; - Raw data packets forwarding to and from a Wi-Fi client's application (Emulator) ;<br>
+&nbsp;&nbsp;&nbsp;&nbsp; **Bridge** &nbsp; - Raw data RF packets forwarding to and from a Wi-Fi client's application (Emulator [ UDP 12390 ] ) ;<br>
 &nbsp;&nbsp;&nbsp;&nbsp; **UAV** &nbsp;&nbsp;&nbsp;&nbsp; - for use with MAVLINK 1.0 compatible autopilot .<br>
 
 ### Protocol <sup>1</sup>
