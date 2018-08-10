@@ -57,7 +57,13 @@ Number|Part|Qty|Picture|Source
 
 ## Enclosure
 
-3D printable enclosure is available. For details, please, read [this page](https://github.com/lyusupov/SoftRF/tree/master/case/v5).
+STL files of 3D printable enclosure are available. For details, please, read [this page](https://github.com/lyusupov/SoftRF/tree/master/case/v5).
+
+<br>
+
+<img src="https://github.com/lyusupov/SoftRF/raw/master/documents/images/SoftRF-Case-v5-Components.jpg" height="296" width="350">
+
+<br>
 
 ## Additional information about T-Beam board
 
