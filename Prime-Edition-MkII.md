@@ -27,7 +27,7 @@ Effective from July 13th the **LilyGO** manufacturer has started to ship the **T
 
 <br>
 
-In this case, follow [these instructions](https://github.com/lyusupov/SoftRF/wiki/Firmware-update-(Web-method)#esp32) to update your firmware onto the most recent one.
+In this case, follow [these instructions](https://github.com/lyusupov/SoftRF/tree/master/software/firmware/binaries#esp32) to update your firmware onto the most recent one.
 <br>
 
 ## Disclaimer
