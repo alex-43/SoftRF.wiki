@@ -2,7 +2,7 @@
 
 2. Move your **PE MkII** into an area of good GPS/GLONASS reception, turn on and leave nearby.
 
-3. Connect your (Android) Tablet/Cellphone to SoftRF Wi-Fi Access Point.<br> 
+3. Connect your Tablet/Cellphone to SoftRF Wi-Fi Access Point.<br> 
 **SSID**: SoftRF-XXXXXX<br>
 **Key**: 12345678<br>
 
