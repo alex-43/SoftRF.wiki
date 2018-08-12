@@ -1,6 +1,6 @@
 1. Download firmware binaries into your **Prime Edition Mark II**. Follow [these instructions](https://github.com/lyusupov/SoftRF/tree/master/software/firmware/binaries#esp32).
 
-2. Move your **PE MkII** into an area of good GPS/GLONASS reception, turn on and leave nearby.
+2. Move your **Prime MkII** into an area of good GPS/GLONASS reception, turn on and leave nearby.
 
 3. Connect your Tablet/Cellphone to SoftRF Wi-Fi Access Point.<br> 
 **SSID**: SoftRF-XXXXXX<br>
