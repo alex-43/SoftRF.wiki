@@ -68,17 +68,22 @@ If not - bring up your own one:
 
 1. Connect your SoftRF unit with an USB cable to your Stratux ADS-B receiver ;
 
-2. Alter your SoftRF built-in USB-to-Serial converter's "Product ID" string from default value onto the custom one:
+2. Alter your SoftRF built-in USB-to-Serial converter's "Product ID" string from default value onto the custom one: <sup>1</sup>
 
 ```
     root@raspberrypi:~# cp210x-program --write-cp210x -m 10C4:EA60 --set-product-string="DIY SoftRF"
 ```
+<sup>1</sup> - It is not recommended to alter product ID string of TTGO T-Beam board because they use OTP (“One-Time Programmable”) CP2104 chip.<br>
 
 3. Create new SoftRF **udev** rule and restart **udev** service:
 
 ```
     root@raspberrypi:~# cat /etc/udev/rules.d/99-softrf.rules
+    # SoftRF Standalone (NodeMCU or DoIt ESP32 devkit with CP2102 chip)
     SUBSYSTEMS=="usb", ATTRS{idVendor}=="10c4", ATTRS{idProduct}=="ea60", ATTRS{product}=="DIY SoftRF", SYMLINK+="softrf"
+    # TTGO T-Beam (ESP32 with OTP CP2104 chip)
+    SUBSYSTEMS=="usb", ATTRS{idVendor}=="10c4", ATTRS{idProduct}=="ea60", ATTRS{product}=="CP2104 USB to UART Bridge Controller", SYMLINK+="softrf"
+
     root@raspberrypi:~# /etc/init.d/udev restart
 ```
 4. Patch or manually edit your Stratux source code to match this **diff** output:
