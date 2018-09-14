@@ -72,4 +72,4 @@ STL files of 3D printable enclosure are available. For details, please, read [th
 1. [Schematics](http://ttgobbs.com/viewthread.php?tid=17131)
 2. [TTGO's GitHub](https://github.com/LilyGO/TTGO-T-Beam)
 3. [TTN Forum thread](https://www.thethingsnetwork.org/forum/t/big-esp32-sx127x-topic-part-2/11973)
-4. [YouTube video review, made by A. Spiess ](https://www.youtube.com/watch?v=cjVwTf8iDFY)
+4. [YouTube video review](https://www.youtube.com/watch?v=cjVwTf8iDFY), made by A. Spiess
