@@ -66,6 +66,9 @@ If not - bring up your own one:
 
 # Stratux
 
+Effective from Sep 12th 2018, Stratux has [initial support for SoftRF](https://github.com/cyoung/stratux/commit/d0b447dc7a6efb2ecf30e5ffb71c0d57d3d6f387) as a companion device.<br>
+Make sure you are using [most recent build of Stratux software](http://updates.stratux.me/builds/). If not - please, update.
+ 
 1. Connect your SoftRF unit with an USB cable to your Stratux ADS-B receiver ;
 
 2. Alter your SoftRF built-in USB-to-Serial converter's "Product ID" string from default value onto the custom one: <sup>1</sup>
@@ -75,6 +78,8 @@ If not - bring up your own one:
 ```
 <sup>1</sup> - It is not recommended to alter product ID string of TTGO T-Beam board because they use OTP (“One-Time Programmable”) CP2104 chip.<br>
 
+3. Disconnect your SoftRF from Stratux USB port, then re-connect ;
+<!--
 3. Create new SoftRF **udev** rule and restart **udev** service:
 
 ```
@@ -105,14 +110,15 @@ If not - bring up your own one:
                     return false
 ```
 5. Re-build and re-install **/usr/bin/gen_gdl90** binary. Restart **stratux** service.
+-->
 
-6. Open up the Stratux **Settings** web page in a browser and enable **Ping ADS-B** option:
+4. Open up the Stratux **Settings** web page in a browser and enable **Ping ADS-B** option:
 
 ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/dump1090_stratux_2.JPG)
 
 <br>
 
-7. Proceed into **Traffic** menu section and "Voila!":
+5. Proceed into **Traffic** menu section and "Voila!":
 
 <br>
 
