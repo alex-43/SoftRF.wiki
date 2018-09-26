@@ -71,7 +71,7 @@ Make sure you are using [most recent build of Stratux software](http://updates.s
  
 1. Connect your SoftRF unit with an USB cable to your Stratux ADS-B receiver ;
 
-2. Alter your SoftRF built-in USB-to-Serial converter's "Product ID" string from default value onto the custom one: <sup>1</sup>
+2. Make use of [cp210x-program utility](https://github.com/VCTLabs/cp210x-program) and alter your SoftRF built-in USB-to-Serial converter's "Product ID" string from default value onto the custom one: <sup>1</sup>
 
 ```
     root@raspberrypi:~# cp210x-program --write-cp210x -m 10C4:EA60 --set-product-string="DIY SoftRF"
