@@ -55,7 +55,7 @@ Number|Part|Qty|Picture|Source
 2|Antenna 868 MHz <sup>1</sup>|1|![](https://github.com/lyusupov/SoftRF/blob/master/documents/images/bom/ant1.jpg)|[EBay](http://www.ebay.com/itm/868mhz-antenna-868-mhz-WHIP-ANTENNA-Ham-Radio-long-range-transceiver-RF-Solution-/262595176897)<br>[AliExpress 1](https://www.aliexpress.com/item/868MHz-whip-wireless-antenna-RF-Solution-antenna-SMA-Male-1pcs/32811207766.html)&nbsp;[2](https://www.aliexpress.com/item/Antenna-868-Mhz-3dbi-Rubber-antenna-with-SMA-Plug-straight-connector/1553321879.html)  
 3| Samsung 18650 Li-Ion battery|1|![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/bom/samsung-18650.jpg)|Local  
 
-<sup>1</sup> - **868 MHz** variant is applicable for: **EU**, **RU**, **NZ**, **SA**, **IN** ; **915 MHz** - **US**, **CA**, **AU** ; **433 MHz** - **CN** .
+<sup>1</sup> - **868 MHz** variant is applicable for these world regions: **EU**, **RU**, **NZ**, **SA**, **IN** ; **915 MHz** - **US**, **CA**, **AU** ; **433 MHz** - **CN** .
 <br>
 
 ## Enclosure
