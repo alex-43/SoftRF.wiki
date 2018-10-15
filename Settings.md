@@ -44,7 +44,9 @@ Your aircraft type.
 
 &nbsp;&nbsp;&nbsp;&nbsp; **None** &nbsp;&nbsp;&nbsp;&nbsp; - do not issue any alarms ;<br>
 &nbsp;&nbsp;&nbsp;&nbsp; **Distance** - issue a NMEA ($PFLAA) alarm sentence when traffic is in close proximity ;<br>
-&nbsp;&nbsp;&nbsp;&nbsp; **Vector** &nbsp;&nbsp;&nbsp; - issue a NMEA ($PFLAA) alarm sentence when traffic is short on intersecting course.<br>
+&nbsp;&nbsp;&nbsp;&nbsp; **Vector** <sup>4</sup>&nbsp; - issue a NMEA ($PFLAA) alarm sentence when traffic is short on intersecting course.<br>
+
+<sup>4</sup> - **Vector** trigger type is applicable for **OGNTP**, **P3I** and **FANET** protocols.
 
 ### Tx Power
 
@@ -68,13 +70,13 @@ Applicable for Standalone Edition only.
 &nbsp;&nbsp;&nbsp;&nbsp; **North Up** - GNSS North is up ;<br>
 &nbsp;&nbsp;&nbsp;&nbsp; **Off** &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; - disable LED ring operation.<br>
 
-### Built-in Bluetooth <sup>4</sup>
+### Built-in Bluetooth <sup>5</sup>
 
 &nbsp;&nbsp;&nbsp;&nbsp; **Off** - disable built-in Bluetooth operation ;<br>
 &nbsp;&nbsp;&nbsp;&nbsp; **SPP** - operate the Bluetooth in Serial Port Profile mode ;<br>
 &nbsp;&nbsp;&nbsp;&nbsp; **LE** &nbsp; - operate the Bluetooth in Low Energy "Serial port emulation" mode (compatible with HM-10 module, and with XCSoar software as well).<br>
 
-<sup>4</sup> - mode selection is available for SoftRF firmware running on ESP32 platform only.
+<sup>5</sup> - mode selection is available for SoftRF firmware running on ESP32 platform only.
 
 ### NMEA
 
