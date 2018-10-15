@@ -22,8 +22,9 @@
 &nbsp;&nbsp;&nbsp;&nbsp; **CN** &nbsp;&nbsp;&nbsp;&nbsp; - China, 470 MHz band ;<br>
 &nbsp;&nbsp;&nbsp;&nbsp; **US/CA** - USA and Canada, 915 MHz band ;<br>
 &nbsp;&nbsp;&nbsp;&nbsp; **NZ** &nbsp;&nbsp;&nbsp;&nbsp; - New Zealand, 869.25 MHz band ;<br>
-&nbsp;&nbsp;&nbsp;&nbsp; **UK** &nbsp;&nbsp;&nbsp;&nbsp; - United Kingdom (and Europe), 869.52 MHz band. Applicable for: **PilotAware** only ;<br>
-&nbsp;&nbsp;&nbsp;&nbsp; **AU** &nbsp;&nbsp;&nbsp;&nbsp; - Australia, 921 MHz band.<br>
+&nbsp;&nbsp;&nbsp;&nbsp; **UK** &nbsp;&nbsp;&nbsp;&nbsp; - United Kingdom (and Europe), 869.52 MHz band. Applicable for: **P3I** radio protocol only ;<br>
+&nbsp;&nbsp;&nbsp;&nbsp; **AU** &nbsp;&nbsp;&nbsp;&nbsp; - Australia, 921 MHz band ;<br>
+&nbsp;&nbsp;&nbsp;&nbsp; **IN** &nbsp;&nbsp;&nbsp;&nbsp;&nbsp; - India, 866 MHz band.<br>
 
 <sup>3</sup> - it is **not recommended** to use AUTO region setting right now. It may not work as expected.
 
