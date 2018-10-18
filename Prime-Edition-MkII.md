@@ -35,7 +35,7 @@ Data|FLARM NMEA|<p align="center">![](https://github.com/lyusupov/SoftRF/raw/mas
 
 <sup>1</sup> - it is necessary for a reader to distinguish the difference between statement "**compatible**"
 and statement "**fully compatible**".<br>
-&nbsp;&nbsp;&nbsp;&nbsp; SoftRF implements only a minimum or "close to minimum" protocols support.
+&nbsp;&nbsp;&nbsp;&nbsp; SoftRF implements only a reasonable minimum of the protocols specs.
 No "bells and whistles" so far.
 
 <!--
