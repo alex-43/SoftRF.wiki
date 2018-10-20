@@ -1,3 +1,11 @@
+* [Compatibility](https://github.com/lyusupov/SoftRF/wiki/Prime-Edition-MkII#compatibility-1)
+* [Disclaimer](https://github.com/lyusupov/SoftRF/wiki/Prime-Edition-MkII#disclaimer)
+* [Bill of materials](https://github.com/lyusupov/SoftRF/wiki/Prime-Edition-MkII#bill-of-materials)
+* [Quick start](https://github.com/lyusupov/SoftRF/wiki/Prime-Edition-MkII#quick-start)
+* [Settings](https://github.com/lyusupov/SoftRF/wiki/Prime-Edition-MkII#settings)
+* [Enclosure](https://github.com/lyusupov/SoftRF/wiki/Prime-Edition-MkII#enclosure)
+* [Links](https://github.com/lyusupov/SoftRF/wiki/Prime-Edition-MkII#additional-information-about-t-beam-board)
+
 **Prime Edition Mark II** is a successor of original SoftRF [**Prime Edition**](https://github.com/lyusupov/SoftRF/wiki/Prime-Edition).
 
 <br>
@@ -80,6 +88,10 @@ Number|Part|Qty|Picture|Source
 ## Quick start
 
 Use [these instructions](https://github.com/lyusupov/SoftRF/wiki/Prime-Edition-MkII.-Quick-start) to start operating with your delivered **Prime MkII** board.
+
+## Settings
+
+Description of Web UI settings is located [here](https://github.com/lyusupov/SoftRF/wiki/Settings).
 
 ## Enclosure
 
