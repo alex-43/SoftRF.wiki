@@ -47,7 +47,8 @@ Your aircraft type.
 &nbsp;&nbsp;&nbsp;&nbsp; **Distance** - issue a NMEA ($PFLAA) alarm sentence when traffic is in close proximity ;<br>
 &nbsp;&nbsp;&nbsp;&nbsp; **Vector** <sup>4</sup>&nbsp; - issue a NMEA ($PFLAA) alarm sentence when traffic is short on intersecting course.<br>
 
-<sup>4</sup> - **Vector** trigger type is applicable for **OGNTP**, **P3I** and **FANET** protocols.
+<sup>4</sup> - **Vector** trigger type is applicable for **OGNTP**, **P3I** and **FANET** protocols.<br>
+&nbsp;&nbsp;&nbsp;&nbsp; In order to use it with **Legacy** protocol - you need to build firmware from most recent source code, then update your SoftRF unit. 
 
 ### Tx Power
 
