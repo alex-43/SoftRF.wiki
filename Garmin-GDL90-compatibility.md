@@ -1,3 +1,7 @@
+* [SkyDemon](https://github.com/lyusupov/SoftRF/wiki/Garmin-GDL90-compatibility#skydemon)
+* [Avare](https://github.com/lyusupov/SoftRF/wiki/Garmin-GDL90-compatibility#avare)
+* [ForeFlight](https://github.com/lyusupov/SoftRF/wiki/Garmin-GDL90-compatibility#foreflight)
+
 While **FLARM datalink** NMEA is the most common GA traffic awareness protocol in Europe with support from major navigation software products, such as:
 - **SeeYou Mobile**, **XCSoar**, **LK8000**, **Cumulus**, ... ;
 - **SkyDemon**, **EasyVFR**, **RunwayHD**, **AirNavigationPro**, ...
@@ -44,4 +48,22 @@ Then proceed to **Avare** app. It will show FLARM, PilotAware, OGN or FANET traf
 
 ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/Avare.jpg)
 
-      
+<br>
+
+# ForeFlight
+
+<img src="https://github.com/lyusupov/SoftRF/raw/master/documents/images/ForeFlight-1.jpg" height="695" width="568">
+
+<br>
+<br>
+<br>
+
+<img src="https://github.com/lyusupov/SoftRF/raw/master/documents/images/ForeFlight-2.jpg" height="853" width="640">
+
+<br>
+<br>
+<br>
+
+<img src="https://github.com/lyusupov/SoftRF/raw/master/documents/images/ForeFlight-3.jpg" height="853" width="640">
+
+<br>
