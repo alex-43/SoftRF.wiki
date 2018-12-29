@@ -42,12 +42,16 @@ These features that available on ESP platform(s) are not included into the Raspb
 * Bluetooth
 * Wi-Fi
 
+They are to be superseded by built-in Raspberry Pi operating system capabilities. There are also chances that some of them will become ported later on.
 <br>
 
-**Summary for key differences of Raspberry Edition relative to other ones** :
+**Summary for key differences of the Raspberry Edition relative to other ones** :
 * **can receive ADS-B traffic** ;
-* **can relay (re-transmit) air traffic of one type (protocol) into a different one**.
+* **can relay (re-transmit) air traffic of one type (protocol) into a different one** ;
+* **system settings can be changed in runtime, "on-the-fly"** <sup>2</sup> ;
+* **command-line interface is the only one available now**.
 
+<sup>2</sup> - this makes possible of time shared multiple RF protocol operation.<br>
 <br>
 
 ## Hardware
