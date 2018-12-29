@@ -56,6 +56,38 @@ They are to be superseded by built-in Raspberry Pi operating system capabilities
 
 ## Hardware
 
+### Single-board computer
+
+Generally, any of Raspberry Pi's that have 40-pin GPIO connector should suffice,<br>
+but a multiple-core variant, such as 2 Model B (or more advanced 3 Model B), is highly recommended.
+
+<img src="https://upload.wikimedia.org/wikipedia/commons/d/d4/Raspberry-Pi-2-Bare-BR.jpg" height="338" width="425">
+
+### LoRa radio and GNSS
+
+#### Variant 1. Basic.
+
+1) [Dragino LoRa/GPS HAT](https://wiki.dragino.com/index.php?title=Lora/GPS_HAT)
+
+<img src="https://wiki.dragino.com/images/c/c2/Lora_GPS_HAT1.png" height="385" width="385">
+
+2) GPS antenna
+
+#### Variant 2. Advanced.
+
+1) [SoftRF LoRa module](https://github.com/lyusupov/SoftRF/wiki/SoftRF-LoRa-module) or other SX1276 breakout board.<br>
+
+If you want to make a relay (from one of RF protocols into other) - you will need two of these modules.<br>
+
+
+<img src="https://github.com/lyusupov/SoftRF/raw/master/documents/images/rfm95w-nrf905-1_1-errata.jpg" height="270" width="400">
+
+2) GNSS module
+
+3) female DuPont jumper wires
+
+<img src="https://github.com/lyusupov/SoftRF/blob/master/documents/images/bom/40DuPont.jpg" height="275" width="343">
+
 ## Software
 
 ## Use cases
