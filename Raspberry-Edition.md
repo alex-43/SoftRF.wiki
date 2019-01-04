@@ -67,26 +67,39 @@ but a multiple-core variant, such as 2 Model B (or more advanced 3 Model B), is 
 
 #### Variant 1. Basic.
 
-1) [Dragino LoRa/GPS HAT](https://wiki.dragino.com/index.php?title=Lora/GPS_HAT)
+[Dragino LoRa/GPS HAT](https://wiki.dragino.com/index.php?title=Lora/GPS_HAT)
 
-<img src="https://wiki.dragino.com/images/c/c2/Lora_GPS_HAT1.png" height="385" width="385">
+<!-- <img src="https://wiki.dragino.com/images/c/c2/Lora_GPS_HAT1.png" height="385" width="385"> -->
 
-2) GPS antenna
+#### Bill of materials
+
+Number|Part|Qty|Picture|Source
+---|---|---|---|---
+1|Dragino LoRa/GPS HAT|1|![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/bom/Dragino_HAT.jpg)|[AliExpress](http://s.click.aliexpress.com/e/clVjdbOo)
+2|GNSS antenna|1|![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/bom/gnss-antenna.jpg)|[AliExpress](http://s.click.aliexpress.com/e/cmHDmNTK)
+
 
 #### Variant 2. Advanced.
 
-1) [SoftRF LoRa module](https://github.com/lyusupov/SoftRF/wiki/SoftRF-LoRa-module) or other SX1276 breakout board.<br>
-
+[SoftRF LoRa module](https://github.com/lyusupov/SoftRF/wiki/SoftRF-LoRa-module) or other SX1276 breakout board.<br>
 If you want to make a relay (from one of RF protocols into other) - you will need two of these modules.<br>
 
+<img src="https://github.com/lyusupov/SoftRF/raw/master/documents/images/bom/rfm95w-nrf905-1-0.jpg" height="178" width="359">
 
-<img src="https://github.com/lyusupov/SoftRF/raw/master/documents/images/rfm95w-nrf905-1_1-errata.jpg" height="270" width="400">
+#### Bill of materials
 
-2) GNSS module
+Number|Part|Qty|Picture|Source
+---|---|---|---|---
+1|PCB|1|![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/SoftRF-LoRa-PCB-1.2.JPG)|<!-- <a href="https://oshpark.com/shared_projects/NxDuMzwo"><img src="https://oshpark.com/assets/badge-5b7ec47045b78aef6eb9d83b3bac6b1920de805e9a0c227658eac6e19a045b9c.png" alt="Order from OSH Park"></img></a> --><a href="https://PCBs.io/share/rYeN0"><img src="https://s3.amazonaws.com/pcbs.io/share.png" alt="Order from PCBs.io"></img></a>
+2|HopeRF RFM95-868|1|![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/bom/rfm95-868.jpg)|[AliExpress](https://www.aliexpress.com/item/RFM95-RFM95W-868-915-RFM95-868MHz-RFM95-915MHz-LORA-SX1276-wireless-transceiver-module-Best-quality/32832739318.html)
+3|Female SMA-KHD|1|![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/bom/sma-khd.jpg)|[AliExpress](https://www.aliexpress.com/item/10-Pcs-SMA-Female-Jack-Solder-Edge-1-6mm-Space-PCB-Mount-Straight-RF-Connector-New/32842094243.html) <!-- (https://www.aliexpress.com/item/Free-Shipping-10pcs-SMA-KE-Jack-Female-Connector-To-Edge-Mount-PCB-Board-Receptacle-Adaptor/1432181391.html) -->
+4|Antenna 868 MHz|1|![](https://github.com/lyusupov/SoftRF/blob/master/documents/images/bom/ant1.jpg)|[EBay](http://www.ebay.com/itm/868mhz-antenna-868-mhz-WHIP-ANTENNA-Ham-Radio-long-range-transceiver-RF-Solution-/262595176897)<br>[AliExpress 1](https://www.aliexpress.com/item/868MHz-whip-wireless-antenna-RF-Solution-antenna-SMA-Male-1pcs/32811207766.html)&nbsp;[2](https://www.aliexpress.com/item/Antenna-868-Mhz-3dbi-Rubber-antenna-with-SMA-Plug-straight-connector/1553321879.html)  
+5|GPS/GLONASS BN-880|1|![](https://github.com/lyusupov/SoftRF/blob/master/documents/images/bom/bn880.jpg)|[AliExpress](https://www.aliexpress.com/item/Beitian-BN-880-Flight-Control-GPS-Module-Dual-Module-With-Cable-Connecotr-For-RC-Multicopter-Camera/32823432449.html)
+6|2x7 male header 2.54mm|1|![](https://github.com/lyusupov/SoftRF/blob/master/documents/images/bom/pld14.jpg)|Local
+7|Capacitor 10uF|1|![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/bom/decoupler.jpg)|Local
+8|1x40 male header 2.54mm|1|![](https://github.com/lyusupov/SoftRF/blob/master/documents/images/bom/m40.jpg)|[AliExpress](https://www.aliexpress.com/item/10pcs-40-Pin-1x40-Single-Row-Male-2-54-Breakable-Pin-Header-Connector-Strip-for-Arduino/32806313091.html)
+9|40 pcs. female DuPont jumper wires|1|![](https://github.com/lyusupov/SoftRF/blob/master/documents/images/bom/40DuPont.jpg)|[AliExpress](http://www.aliexpress.com/item/40-pcs-30cm-1p-1p-female-to-female-2-54mm-Spacing-Jumper-Wire-Dupont-Cable/1905309688.html) 
 
-3) female DuPont jumper wires
-
-<img src="https://github.com/lyusupov/SoftRF/blob/master/documents/images/bom/40DuPont.jpg" height="275" width="343">
 
 ## Software
 
