@@ -112,7 +112,7 @@ A known good Raspbian version that fits this purpose is "Stretch".<br>
 Make sure that basic development package (binutils, g++, GNU make & etc) is installed.<br>
 
 ```
-pi@raspberrypi:/run/tmp/SoftRF/SoftRF $ make -f Makefile.RPi
+pi@raspberrypi: $ make -f Makefile.RPi
 (cd ../libraries/bcm2835/src/../ ; ./configure ; make)
 checking for a BSD-compatible install... /usr/bin/install -c
 checking whether build environment is sane... yes
