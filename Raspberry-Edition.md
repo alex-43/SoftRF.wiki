@@ -31,7 +31,7 @@ In addition to that, some new features, unique to Raspberry Edition has come up 
 * support for 2 RF ICs (transceivers) connected to one Raspberry Pi over both of SPI buses ;
 * Linux GPSD service can be used as GNSS data source ;
 * export and import of traffic information in uAvionix PingStation (JSON) format ;
-* transmit packets in arbitrary (raw) data format being HEX-packed inside JSON container. Can be useful for issuing OGNTP or FANET weather and other alerts. 
+* transmit packets in an arbitrary (raw) data format. The packet has to be "HEX-packed" inside JSON container. This can be useful for issuing OGNTP or FANET weather and other alerts. 
 
 These features that available on ESP platform(s) are not included into the Raspberry Pi port :
 * WebUI
@@ -104,12 +104,12 @@ Number|Part|Qty|Picture|Source
 
 ## Software
 
-Although CLI application source code for Raspberry Edition is located [at the same place](https://github.com/lyusupov/SoftRF/tree/master/software/firmware/source)<br> 
-and is shared with other SoftRF platforms, it's build instructions are different.
+Although CLI application's source code for Raspberry Edition is located [at the same place](https://github.com/lyusupov/SoftRF/tree/master/software/firmware/source)<br> 
+and is shared with other SoftRF platforms - build instructions for the code are different.
 
-The build has to be done on a Raspberry Pi.<br>
-A known good Raspbian version that fits this purpose is "Stretch".<br>
-Make sure that basic development package (binutils, g++, GNU make & etc) is installed.<br>
+This build has to be done on a Raspberry Pi host.<br>
+A known good Raspbian OS version that fits for this purpose is "Stretch".<br>
+Make sure that basic development packages (such as: binutils, g++, GNU make & etc) are installed.<br>
 
 ```
 pi@raspberrypi: $ make -f Makefile.RPi
