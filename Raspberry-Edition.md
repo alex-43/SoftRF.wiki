@@ -103,6 +103,28 @@ Number|Part|Qty|Picture|Source
 
 ## Software
 
+Although CLI application source code for Raspberry Edition is located [at the same place](https://github.com/lyusupov/SoftRF/tree/master/software/firmware/source)<br> 
+and is shared with other SoftRF platforms, it's build instructions are different.
+
+The build has to be done on a Raspberry Pi.<br>
+A known good Raspbian version that fits this purpose is "Stretch".<br>
+Make sure that basic development package (binutils, g++, GNU make & etc) is installed.<br>
+
+```
+pi@raspberrypi:/run/tmp/SoftRF/SoftRF $ make -f Makefile.RPi
+(cd ../libraries/bcm2835/src/../ ; ./configure ; make)
+checking for a BSD-compatible install... /usr/bin/install -c
+checking whether build environment is sane... yes
+checking for a thread-safe mkdir -p... /bin/mkdir -p
+checking for gawk... no
+
+< ... skipped ... >
+```
+
+As a result of the build, two program binaries will become created:
+- **SoftRF** - the program code designed to work with Raspberry Pi's primary SPI bus ;
+- **SoftRF-aux** - the same program but to run over auxiliary SPI bus.
+
 ## Use cases
 
-
+**TBD**
