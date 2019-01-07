@@ -46,7 +46,7 @@ They are to be superseded by built-in Raspberry Pi operating system capabilities
 <br>
 
 **Summary for key differences of the Raspberry Edition relative to other ones** :
-* **can receive ADS-B traffic** ;
+* **can receive ADS-B traffic** (with connected RTL-SDR USB "stick") ;
 * **can relay (re-transmit) air traffic of one type (protocol) into a different one** ;
 * **system settings can be changed in runtime, "on-the-fly"** <sup>2</sup> ;
 * **command-line interface is the only one available now**.
