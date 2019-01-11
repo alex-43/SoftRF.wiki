@@ -76,7 +76,7 @@ but a multiple-core variant, such as 2 Model B (or more advanced 3 Model B), is 
 
 Number|Part|Qty|Picture|Source
 ---|---|---|---|---
-1|Dragino LoRa/GPS HAT|1|![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/bom/Dragino_HAT.jpg)|[AliExpress 1](http://s.click.aliexpress.com/e/clVjdbOo)&nbsp;[2](https://www.aliexpress.com/item/-/32891200256.html)&nbsp;[3](http://s.click.aliexpress.com/e/gZK6Emk)
+1|Dragino LoRa/GPS HAT|1|![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/bom/Dragino_HAT.jpg)|[AliExpress 1](http://s.click.aliexpress.com/e/clVjdbOo)&nbsp;[2](https://www.aliexpress.com/item/-/32891200256.html)&nbsp;[3](http://s.click.aliexpress.com/e/cXxRctSC)&nbsp;[4](http://s.click.aliexpress.com/e/gZK6Emk)
 2|GNSS antenna|1|![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/bom/gnss-antenna.jpg)|[AliExpress](http://s.click.aliexpress.com/e/cmHDmNTK)
 
 
