@@ -135,4 +135,32 @@ As a result of the build, two program binaries will become created:
 
 ## Use cases
 
-**TBD**
+### Example 1. Basic operation. 
+
+Default settings: OGNTP protocol; send NMEA data over standard output stream.
+
+```
+pi@raspberrypi $ cat /dev/ttyAMA0 | sudo ./SoftRF
+SX1276 RFIC is detected.
+$GPGSA,A,3,02,30,05,06,07,09,,,,,,,5.09,3.19,3.97*04
+$GPRMC,145750.00,A,5XXX.XXX68,N,03XXX.XXX33,E,0.701,,051118,,,A*7E
+$GPGGA,145750.00,5XXX.XXX68,N,03XXX.XXX33,E,1,06,3.19,179.2,M,12.5,M,,*5E
+$PFLAA,3,0,0,0,2,C5D804!OGN_C5D804,0,,0,00000.0,1*60
+$PFLAU,1,1,2,1,3,-30,2,0,0*4E
+ 
+   < ... skipped ... >
+```
+
+### Example 2. Change settings onto P3I radio protocol. 
+
+```
+pi@raspberrypi $ { echo "{class:SOFTRF,protocol:P3I,band:UK}" ; cat /dev/ttyAMA0 ; } | sudo ./SoftRF
+SX1276 RFIC is detected.
+$GPGSA,A,3,02,30,05,06,07,09,,,,,,,5.09,3.19,3.97*04
+$GPRMC,145750.00,A,5XXX.XXX68,N,03XXX.XXX33,E,0.701,,051118,,,A*7E
+$GPGGA,145750.00,5XXX.XXX68,N,03XXX.XXX33,E,1,06,3.19,179.2,M,12.5,M,,*5E
+$PFLAA,3,0,0,0,2,C5D804!PAW_C5D804,0,,0,00000.0,1*60
+$PFLAU,1,1,2,1,3,-30,2,0,0*4E
+ 
+   < ... skipped ... >
+```
