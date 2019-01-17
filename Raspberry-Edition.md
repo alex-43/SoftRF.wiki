@@ -164,3 +164,15 @@ $PFLAU,1,1,2,1,3,-30,2,0,0*4E
  
    < ... skipped ... >
 ```
+
+### Example 3. NMEA TCP server. 
+
+Default settings.<br> 
+Listen on TCP port 10110 for incoming connections.<br>
+When a client is connected - NMEA data stream is transferred to the client's application. 
+
+```
+pi@raspberrypi $ cat /dev/ttyAMA0 | sudo ./SoftRF | netcat -l 10110 -k
+
+
+```
