@@ -192,7 +192,7 @@ $PFLAU,1,1,2,1,3,-30,2,0,0*4E
    < ... skipped ... >
 ```
 
-Open a concurrent shell session. Make sure that ***dump1090** (ADS-B) process is already runnning.<br>
+Open a concurrent shell session. Make sure that **dump1090** (ADS-B) process is already runnning.<br>
 
 ```
 pi@raspberrypi $ ps -ax | grep dump1090
