@@ -199,7 +199,7 @@ pi@raspberrypi $ ps -ax | grep dump1090
 2381 pts/1    Sl+    1:53 dump1090 --interactive --net
 ```
 
-Take current ADS-B traffic data from **dump1090** web output port and transfer it onto SoftRF's TCP input port:
+Take current ADS-B traffic data from **dump1090** web output port and transfer it onto SoftRF's TCP input port (30007):
 
 ```
 pi@raspberrypi $ wget -q -O - http://localhost:8080/data/aircraft.json | nc -N localhost 30007
