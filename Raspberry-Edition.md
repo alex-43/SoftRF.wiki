@@ -174,5 +174,34 @@ When a client is connected - NMEA data stream is transferred to the client's app
 ```
 pi@raspberrypi $ cat /dev/ttyAMA0 | sudo ./SoftRF | netcat -l 10110 -k
 
+```
+
+### Example 4. Mix with ADS-B traffic. 
+
+Default settings.
 
 ```
+pi@raspberrypi $ cat /dev/ttyAMA0 | sudo ./SoftRF
+SX1276 RFIC is detected.
+$GPGSA,A,3,02,30,05,06,07,09,,,,,,,5.09,3.19,3.97*04
+$GPRMC,145750.00,A,5XXX.XXX68,N,03XXX.XXX33,E,0.701,,051118,,,A*7E
+$GPGGA,145750.00,5XXX.XXX68,N,03XXX.XXX33,E,1,06,3.19,179.2,M,12.5,M,,*5E
+$PFLAA,3,0,0,0,2,C5D804!OGN_C5D804,0,,0,00000.0,1*60
+$PFLAU,1,1,2,1,3,-30,2,0,0*4E
+ 
+   < ... skipped ... >
+```
+
+Open a concurrent shell session. Make sure that ***dump1090** (ADS-B) process is already runnning.<br>
+
+```
+pi@raspberrypi $ ps -ax | grep dump1090
+2381 pts/1    Sl+    1:53 dump1090 --interactive --net
+```
+
+Take current ADS-B traffic data from **dump1090** web output port and transfer it onto SoftRF's TCP input port:
+
+```
+pi@raspberrypi $ wget -q -O - http://localhost:8080/data/aircraft.json | nc -N localhost 30007
+```
+ 
