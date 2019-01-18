@@ -261,7 +261,7 @@ Use primary radio:
 - redirect output onto secondary SoftRF TCP JSON input port.
 
 ```
-pi@raspberrypi $ { echo "{class:SOFTRF,protocol:P3I,band:UK,txpower:OFF,nmea:{output:OFF},json:PING}" ; cat /dev/ttyAMA0 ; } | sudo ./SoftRF | nc -N localhost 30007
+pi@raspberrypi $ { echo "{class:SOFTRF,protocol:P3I,band:UK,txpower:OFF,nmea:{output:OFF},json:PING}" ; cat /dev/ttyAMA0 ; } | sudo ./SoftRF | nc -N localhost 30008
 
 ```
 
