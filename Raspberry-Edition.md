@@ -245,14 +245,20 @@ To keep the traffic picture up to date - you need to repeat the transfer at cert
 First radio is receiving PilotAware traffic. Second one is re-transmitting the beacons for OGNTP traffic.<br>
 
 
-At first, drive secondary radio in "Relay" mode:
+1) Share your single GNSS receiver by means of Linux GPSD service:
 ```
-pi@raspberrypi $ { echo "{class:SOFTRF,mode:RELAY}" ; cat /dev/ttyAMA0 ; } | sudo ./SoftRF-aux
+pi@raspberrypi $ ps -ax | grep gpsd
+ 1705 ?        S<s    0:00 /usr/sbin/gpsd -N /dev/ttyAMA0 
+```
+
+2) Drive secondary radio in "Relay" mode:
+```
+pi@raspberrypi $ { echo "{class:SOFTRF,mode:RELAY}" ; gpspipe -r ; } | sudo ./SoftRF-aux
 SX1276 RFIC is detected.
 
 ```
 
-Use primary radio:
+3) Use primary radio:
 - in "Normal" mode ;
 - with P3I protocol ;
 - transmitter is off ;
@@ -261,7 +267,7 @@ Use primary radio:
 - redirect output onto secondary SoftRF TCP JSON input port.
 
 ```
-pi@raspberrypi $ { echo "{class:SOFTRF,protocol:P3I,band:UK,txpower:OFF,nmea:{output:OFF},json:PING}" ; cat /dev/ttyAMA0 ; } | sudo ./SoftRF | nc -N localhost 30008
+pi@raspberrypi $ { echo "{class:SOFTRF,protocol:P3I,band:UK,txpower:OFF,nmea:{output:OFF},json:PING}" ; gpspipe -r ; } | sudo ./SoftRF | nc -N localhost 30008
 
 ```
 
