@@ -241,7 +241,7 @@ To keep the traffic picture up to date - you need to repeat the transfer at cert
 
 ### Example 6. Ground station. Protocol "converter".
 
-["Advanced"](https://github.com/lyusupov/SoftRF/wiki/Raspberry-Edition#variant-2-advanced) hardware with two SoftRF-LoRa modules is required to run this example.<br>
+["Advanced"](https://github.com/lyusupov/SoftRF/wiki/Raspberry-Edition#variant-2-advanced) hardware with two [SoftRF-LoRa](https://github.com/lyusupov/SoftRF/wiki/SoftRF-LoRa-module) modules is required to run this example.<br>
 First radio is receiving PilotAware traffic. Second one is re-transmitting the beacons for OGNTP traffic.<br>
 
 
