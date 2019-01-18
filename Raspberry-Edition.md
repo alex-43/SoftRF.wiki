@@ -130,14 +130,19 @@ checking for gawk... no
 ```
 
 As a result of the build, two program binaries will become created:
-- **SoftRF** - the program code designed to work with Raspberry Pi's primary SPI bus ;
-- **SoftRF-aux** - the same program but to run over auxiliary SPI bus.
+- **SoftRF** - the program code designed to work with Raspberry Pi's primary SPI bus (SPI 0);
+- **SoftRF-aux** - the same program but to run over auxiliary SPI bus (SPI 1).
 
 ## Use cases
 
 ### Example 1. Basic operation. 
 
-Default settings: OGNTP protocol; send NMEA data over standard output stream.
+Default settings activity:
+- OGNTP radio protocol is in use ;
+- SoftRF takes NMEA GNSS sentences from standard input ;
+- it transmits own position report beacon into the RF air within certain time interval ;
+- it receives beacons from air traffic around and qualifies them as alerts ;
+- SoftRF sends the traffic reports in FLARM-compatible NMEA format over standard output stream.
 
 ```
 pi@raspberrypi $ cat /dev/ttyAMA0 | sudo ./SoftRF
