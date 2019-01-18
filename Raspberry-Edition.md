@@ -241,9 +241,29 @@ To keep the traffic picture up to date - you need to repeat the transfer at cert
 
 ### Example 6. Ground station. Protocol "converter".
 
-<br>
+["Advanced"](https://github.com/lyusupov/SoftRF/wiki/Raspberry-Edition#variant-2-advanced) hardware with two SoftRF-LoRa modules is required to run this example.<br>
+First radio is receiving PilotAware traffic. Second one is re-transmitting the beacons for OGNTP traffic.<br>
 
-**TBD**
+
+At first, drive secondary radio in "Relay" mode:
+```
+pi@raspberrypi $ { echo "{class:SOFTRF,mode:RELAY}" ; cat /dev/ttyAMA0 ; } | sudo ./SoftRF-aux
+SX1276 RFIC is detected.
+
+```
+
+Use primary radio:
+- in "Normal" mode ;
+- with P3I protocol ;
+- transmitter is off ;
+- no NMEA ;
+- output format is uAvionux JSON ;
+- redirect output onto secondary SoftRF TCP JSON input port.
+
+```
+pi@raspberrypi $ { echo "{class:SOFTRF,protocol:P3I,band:UK,txpower:OFF,nmea:{output:OFF},json:PING}" ; cat /dev/ttyAMA0 ; } | sudo ./SoftRF | nc -N localhost 30007
+
+```
 
 <br>
 
