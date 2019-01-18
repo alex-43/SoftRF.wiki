@@ -257,7 +257,7 @@ Use primary radio:
 - with P3I protocol ;
 - transmitter is off ;
 - no NMEA ;
-- output format is uAvionix JSON ;
+- output format is [uAvionix JSON](https://uavionix.com/downloads/pingstation/pingStation-ICD.pdf) ;
 - redirect output onto secondary SoftRF TCP JSON input port.
 
 ```
