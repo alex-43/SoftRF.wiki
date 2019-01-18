@@ -257,7 +257,7 @@ Use primary radio:
 - with P3I protocol ;
 - transmitter is off ;
 - no NMEA ;
-- output format is uAvionux JSON ;
+- output format is uAvionix JSON ;
 - redirect output onto secondary SoftRF TCP JSON input port.
 
 ```
