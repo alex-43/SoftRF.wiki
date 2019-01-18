@@ -3,6 +3,7 @@
 * [Hardware](https://github.com/lyusupov/SoftRF/wiki/Raspberry-Edition#hardware)
 * [Software](https://github.com/lyusupov/SoftRF/wiki/Raspberry-Edition#software)
 * [Use cases](https://github.com/lyusupov/SoftRF/wiki/Raspberry-Edition#use-cases)
+* [Settings](https://github.com/lyusupov/SoftRF/wiki/Raspberry-Edition#settings)
 
 ## Architecture
 
@@ -137,6 +138,7 @@ As a result of the build, two program binaries will become created:
 
 ### Example 1. Basic operation. 
 
+"Normal" operation mode.<br>
 Default settings activity:
 - OGNTP radio protocol is in use ;
 - SoftRF takes NMEA GNSS sentences from standard input ;
@@ -197,7 +199,7 @@ $PFLAU,1,1,2,1,3,-30,2,0,0*4E
    < ... skipped ... >
 ```
 
-Open a concurrent shell session. Make sure that **dump1090** (ADS-B) process is already runnning.<br>
+Open a concurrent shell session. Make sure that **dump1090** (ADS-B) process is already running.<br>
 
 ```
 pi@raspberrypi $ ps -ax | grep dump1090
@@ -211,3 +213,113 @@ pi@raspberrypi $ wget -q -O - http://localhost:8080/data/aircraft.json | nc -N l
 ```
 
 One time transfer is shown in the example. To keep the traffic picture up to date - you need to repeat the transfer at certain interval, say, 6-10 seconds.
+
+### Example 5. Ground station. Relay ADS-B traffic into air for use by OGNTP compatible airborne receivers.
+
+"Relay" operating mode. Rest of settings are default.
+
+```
+pi@raspberrypi $ { echo "{class:SOFTRF,mode:RELAY}" ; cat /dev/ttyAMA0 ; } | sudo ./SoftRF
+SX1276 RFIC is detected.
+
+```
+
+Open a concurrent shell session. Make sure that **dump1090** (ADS-B) process is already running.<br>
+
+```
+pi@raspberrypi $ ps -ax | grep dump1090
+2381 pts/1    Sl+    1:53 dump1090 --interactive --net
+```
+
+Take current ADS-B traffic data from **dump1090** web output port and transfer it onto SoftRF's TCP input port (30007):
+
+```
+pi@raspberrypi $ wget -q -O - http://localhost:8080/data/aircraft.json | nc -N localhost 30007
+```
+
+To keep the traffic picture up to date - you need to repeat the transfer at certain interval, say, 6-10 seconds.
+
+### Example 6. Ground station. Protocol "converter".
+
+<br>
+
+**TBD**
+
+<br>
+
+## Settings
+
+Settings are explained on [this page](https://github.com/lyusupov/SoftRF/wiki/Settings).
+
+**Raspberry Edition** specific JSON keywords are listed in this table:
+
+
+1|2|3|4|5
+---|---|---|---|---
+class|SOFTRF|mode|NORMAL
+ | | | |RELAY
+ | | | | |
+&nbsp; | &nbsp; |protocol|LEGACY
+&nbsp; | &nbsp; | |OGNTP
+&nbsp; | &nbsp; | |P3I
+&nbsp; | &nbsp; | |FANET
+ | | | | |
+&nbsp; | &nbsp; |band|AUTO
+&nbsp; | &nbsp; | |EU
+&nbsp; | &nbsp; | |RU
+&nbsp; | &nbsp; | |CN
+&nbsp; | &nbsp; | |US
+&nbsp; | &nbsp; | |AU
+&nbsp; | &nbsp; | |NZ
+&nbsp; | &nbsp; | |UK
+&nbsp; | &nbsp; | |IN
+ | | | | |
+&nbsp; | &nbsp; |aircraft_type|GLIDER
+&nbsp; | &nbsp; | |TOWPLANE
+&nbsp; | &nbsp; | |POWERED
+&nbsp; | &nbsp; | |HELICOPTER
+&nbsp; | &nbsp; | |UAV
+&nbsp; | &nbsp; | |HANGGLIDER
+&nbsp; | &nbsp; | |PARAGLIDER
+&nbsp; | &nbsp; | |BALLOON
+ | | | | |
+&nbsp; | &nbsp; |alarm|NONE
+&nbsp; | &nbsp; | |DISTANCE
+&nbsp; | &nbsp; | |VECTOR
+ | | | | |
+&nbsp; | &nbsp; |txpower|FULL
+&nbsp; | &nbsp; | |LOW
+&nbsp; | &nbsp; | |OFF
+ | | | | |
+&nbsp; | &nbsp; |nmea|gnss|TRUE
+&nbsp; | &nbsp; | &nbsp; | | FALSE
+ | | | | |
+&nbsp; | &nbsp; | &nbsp; |private|TRUE
+&nbsp; | &nbsp; | &nbsp; | | FALSE
+ | | | | |
+&nbsp; | &nbsp; | &nbsp; |legacy|TRUE
+&nbsp; | &nbsp; | &nbsp; | | FALSE
+ | | | | |
+&nbsp; | &nbsp; | &nbsp; |sensors|TRUE
+&nbsp; | &nbsp; | &nbsp; | | FALSE
+ | | | | |
+&nbsp; | &nbsp; | &nbsp; |output|OFF
+&nbsp; | &nbsp; | &nbsp; | | UART
+&nbsp; | &nbsp; | &nbsp; | | UDP
+ | | | | |
+&nbsp; | &nbsp; |gdl90|OFF
+&nbsp; | &nbsp; | |UART
+&nbsp; | &nbsp; | |UDP
+ | | | | |
+&nbsp; | &nbsp; |d1090|OFF
+&nbsp; | &nbsp; | |UART
+ | | | | |
+&nbsp; | &nbsp; |json|OFF
+&nbsp; | &nbsp; | |PING
+ | | | | |
+&nbsp; | &nbsp; |stealth|TRUE
+&nbsp; | &nbsp; | |FALSE
+ | | | | |
+&nbsp; | &nbsp; |no_track|TRUE
+&nbsp; | &nbsp; | |FALSE
+
