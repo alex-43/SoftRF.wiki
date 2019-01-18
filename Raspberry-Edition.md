@@ -209,4 +209,5 @@ Take current ADS-B traffic data from **dump1090** web output port and transfer i
 ```
 pi@raspberrypi $ wget -q -O - http://localhost:8080/data/aircraft.json | nc -N localhost 30007
 ```
- 
+
+One time transfer is shown in the example. To keep the traffic picture up to date - you need to repeat the transfer at certain interval, say, 6-10 seconds.
