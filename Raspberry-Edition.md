@@ -154,10 +154,11 @@ EFB software: **XCSoar**.
 
 <br>
 
-&nbsp;|&nbsp;|&nbsp;|&nbsp;
----|---|---|---
-<img src="https://github.com/lyusupov/SoftRF/raw/master/documents/images/instrument-panel-1.jpg">|<img src="https://thingiverse-production-new.s3.amazonaws.com/assets/be/b4/1b/2b/96/flask-mount-4.jpg">|<img src="https://thingiverse-production-new.s3.amazonaws.com/assets/58/18/43/94/1e/flask-mount-2.jpg">|<img src="https://thingiverse-production-new.s3.amazonaws.com/assets/d1/23/3e/dc/4c/pitot-static-joint-2.jpg">
+![Full picture](https://github.com/lyusupov/SoftRF/raw/master/documents/images/instrument-panel-1.jpg)|![](https://thingiverse-production-new.s3.amazonaws.com/assets/be/b4/1b/2b/96/flask-mount-4.jpg)|![](https://thingiverse-production-new.s3.amazonaws.com/assets/58/18/43/94/1e/flask-mount-2.jpg)|![](https://thingiverse-production-new.s3.amazonaws.com/assets/d1/23/3e/dc/4c/pitot-static-joint-2.jpg)
+:---:|:---:|:---:|:---:
+[Full picture](https://github.com/lyusupov/SoftRF/raw/master/documents/images/instrument-panel-1.jpg)|[Full picture](https://thingiverse-production-new.s3.amazonaws.com/assets/be/b4/1b/2b/96/flask-mount-4.jpg)|[Full picture](https://thingiverse-production-new.s3.amazonaws.com/assets/58/18/43/94/1e/flask-mount-2.jpg)|[Full picture](https://thingiverse-production-new.s3.amazonaws.com/assets/d1/23/3e/dc/4c/pitot-static-joint-2.jpg)
 
+<br>
 
 ### Example 1. Basic operation. 
 
