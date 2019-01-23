@@ -3,6 +3,13 @@
 * [Hardware](https://github.com/lyusupov/SoftRF/wiki/Raspberry-Edition#hardware)
 * [Software](https://github.com/lyusupov/SoftRF/wiki/Raspberry-Edition#software)
 * [Use cases](https://github.com/lyusupov/SoftRF/wiki/Raspberry-Edition#use-cases)
+    * [Example 1](https://github.com/lyusupov/SoftRF/wiki/Raspberry-Edition#example-1-basic-operation) &nbsp; Basic operation. 
+    * [Example 2](https://github.com/lyusupov/SoftRF/wiki/Raspberry-Edition#example-2-change-settings-onto-p3i-radio-protocol) &nbsp; Change settings onto P3I radio protocol.
+    * [Example 3](https://github.com/lyusupov/SoftRF/wiki/Raspberry-Edition#example-3-nmea-tcp-server) &nbsp; NMEA TCP server.
+    * [Example 4](https://github.com/lyusupov/SoftRF/wiki/Raspberry-Edition#example-4-mix-with-ads-b-traffic) &nbsp; Mix with ADS-B traffic.
+    * [Example 5](https://github.com/lyusupov/SoftRF/wiki/Raspberry-Edition#example-5-runtime-settings-update) &nbsp; Runtime settings update.
+    * [Example 6](https://github.com/lyusupov/SoftRF/wiki/Raspberry-Edition#example-6-ground-station-relay-ads-b-traffic-into-air-for-use-by-ogntp-compatible-airborne-receivers) &nbsp; **Ground station.** Relay ADS-B traffic into air for use by OGNTP compatible airborne receivers.
+    * [Example 7](https://github.com/lyusupov/SoftRF/wiki/Raspberry-Edition#example-7-ground-station-protocol-converter) &nbsp; **Ground station.** Protocol "converter".
 * [Settings](https://github.com/lyusupov/SoftRF/wiki/Raspberry-Edition#settings)
 
 ## Architecture
@@ -159,6 +166,17 @@ EFB software: **XCSoar**.
 [Full picture](https://github.com/lyusupov/SoftRF/raw/master/documents/images/instrument-panel-1.jpg)|[Full picture](https://thingiverse-production-new.s3.amazonaws.com/assets/be/b4/1b/2b/96/flask-mount-4.jpg)|[Full picture](https://thingiverse-production-new.s3.amazonaws.com/assets/58/18/43/94/1e/flask-mount-2.jpg)|[Full picture](https://thingiverse-production-new.s3.amazonaws.com/assets/d1/23/3e/dc/4c/pitot-static-joint-2.jpg)
 
 <br>
+<br>
+
+* [Example 1](https://github.com/lyusupov/SoftRF/wiki/Raspberry-Edition#example-1-basic-operation) &nbsp; Basic operation. 
+* [Example 2](https://github.com/lyusupov/SoftRF/wiki/Raspberry-Edition#example-2-change-settings-onto-p3i-radio-protocol) &nbsp; Change settings onto P3I radio protocol.
+* [Example 3](https://github.com/lyusupov/SoftRF/wiki/Raspberry-Edition#example-3-nmea-tcp-server) &nbsp; NMEA TCP server.
+* [Example 4](https://github.com/lyusupov/SoftRF/wiki/Raspberry-Edition#example-4-mix-with-ads-b-traffic) &nbsp; Mix with ADS-B traffic.
+* [Example 5](https://github.com/lyusupov/SoftRF/wiki/Raspberry-Edition#example-5-runtime-settings-update) &nbsp; Runtime settings update.
+* [Example 6](https://github.com/lyusupov/SoftRF/wiki/Raspberry-Edition#example-6-ground-station-relay-ads-b-traffic-into-air-for-use-by-ogntp-compatible-airborne-receivers) &nbsp; **Ground station.** Relay ADS-B traffic into air for use by OGNTP compatible airborne receivers.
+* [Example 7](https://github.com/lyusupov/SoftRF/wiki/Raspberry-Edition#example-7-ground-station-protocol-converter) &nbsp; **Ground station.** Protocol "converter".
+
+<br>
 
 ### Example 1. Basic operation. 
 
@@ -238,7 +256,29 @@ pi@raspberrypi $ wget -q -O - http://localhost:8080/data/aircraft.json | nc -N l
 
 One time transfer is shown in the example. To keep the traffic picture up to date - you need to repeat the transfer at certain interval, say, 6-10 seconds.
 
-### Example 5. Ground station. Relay ADS-B traffic into air for use by OGNTP compatible airborne receivers.
+### Example 5. Runtime settings update. 
+
+"Normal" operation mode. Default settings. <br>
+
+```
+pi@raspberrypi $ cat /dev/ttyAMA0 | sudo ./SoftRF
+SX1276 RFIC is detected.
+$GPGSA,A,3,02,30,05,06,07,09,,,,,,,5.09,3.19,3.97*04
+$GPRMC,145750.00,A,5XXX.XXX68,N,03XXX.XXX33,E,0.701,,051118,,,A*7E
+ 
+   < ... skipped ... >
+
+```
+
+Open a concurrent shell session.<br>
+Change protocol setting onto P3I:
+
+```
+pi@raspberrypi $ echo "{ class:SOFTRF,protocol:P3I }" | nc -N localhost 30007
+pi@raspberrypi $
+```
+
+### Example 6. Ground station. Relay ADS-B traffic into air for use by OGNTP compatible airborne receivers.
 
 "Relay" operating mode. Rest of settings are default.
 
@@ -263,7 +303,7 @@ pi@raspberrypi $ wget -q -O - http://localhost:8080/data/aircraft.json | nc -N l
 
 To keep the traffic picture up to date - you need to repeat the transfer at certain interval, say, 6-10 seconds.
 
-### Example 6. Ground station. Protocol "converter".
+### Example 7. Ground station. Protocol "converter".
 
 ["Advanced"](https://github.com/lyusupov/SoftRF/wiki/Raspberry-Edition#variant-2-advanced) hardware with two [SoftRF-LoRa](https://github.com/lyusupov/SoftRF/wiki/SoftRF-LoRa-module) modules is required to run this example.<br>
 First radio is receiving PilotAware traffic. Second one is re-transmitting the beacons for local OGNTP air traffic.<br>
