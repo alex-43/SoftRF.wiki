@@ -21,6 +21,7 @@ Despite that few new hardware components are now in use, majority of proven succ
     * Nordic nRF905 <sup>1</sup>
 * RF protocol encoders and decoders ;
     * "Legacy"
+    * UAT (ADS-B 978 MHz)
     * OGNTP
     * P3I
     * FANET+
@@ -128,23 +129,7 @@ Number|Part|Qty|Picture|Source
 
 ## Software
 
-Although CLI application's source code for Raspberry Edition is located [at the same place](https://github.com/lyusupov/SoftRF/tree/master/software/firmware/source)<br> 
-and is shared with other SoftRF platforms - build instructions for the code are different.
-
-This build has to be done on a Raspberry Pi host.<br>
-A known good Raspbian OS version that fits for this purpose is "Stretch".<br>
-Make sure that basic development packages (such as: binutils, g++, GNU make & etc) are installed.<br>
-
-```
-pi@raspberrypi: $ make -f Makefile.RPi
-(cd ../libraries/bcm2835/src/../ ; ./configure ; make)
-checking for a BSD-compatible install... /usr/bin/install -c
-checking whether build environment is sane... yes
-checking for a thread-safe mkdir -p... /bin/mkdir -p
-checking for gawk... no
-
-< ... skipped ... >
-```
+To build SoftRF software from source code, please, follow [these instructions](https://github.com/lyusupov/SoftRF/tree/master/software/firmware/source#raspberry-pi).
 
 As a result of the build, two program binaries will become created:
 - **SoftRF** - the program code designed to work with Raspberry Pi's primary SPI bus (SPI 0);
