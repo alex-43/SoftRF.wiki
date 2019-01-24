@@ -42,14 +42,14 @@ In addition to that, some new features, unique to Raspberry Edition has come up 
 * export and import of traffic information in uAvionix PingStation (JSON) format ;
 * transmit packets in an arbitrary (raw) data format. The packet has to be "HEX-packed" inside JSON container. This can be useful for issuing OGNTP or FANET weather and other alerts. 
 
-These features that available on ESP platform(s) are not included into the Raspberry Pi port :
-* WebUI
+**These features** that available on ESP platform(s) **are NOT included into the Raspberry Pi port** :
+* **WebUI**
+* **Wi-Fi**
 * LED ring
 * Audio
 * optional barometric sensor and/or OLED
 * MAVLink protocol
 * Bluetooth
-* Wi-Fi
 
 They are to be superseded by built-in Raspberry Pi operating system capabilities. There are also chances that some of them will become ported later on.
 <br>
