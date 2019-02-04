@@ -26,7 +26,7 @@ Despite that few new hardware components are now in use, majority of proven succ
     * P3I
     * FANET+
 * Data link protocols support ;
-    * NMEA
+    * FTD-12 NMEA
     * Garmin GDL90
     * Dump1090
 * GNSS input parser ;
