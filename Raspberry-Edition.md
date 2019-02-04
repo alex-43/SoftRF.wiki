@@ -47,7 +47,7 @@ In addition to that, some new features, unique to Raspberry Edition has come up 
 * **Wi-Fi**
 * LED ring
 * Audio
-* optional barometric sensor and/or OLED
+* optional barometric sensor and/or OLED display
 * MAVLink protocol
 * Bluetooth
 
