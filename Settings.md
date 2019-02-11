@@ -80,12 +80,22 @@ Applicable for Standalone Edition only.
 
 <sup>5</sup> - mode selection is available for SoftRF firmware running on ESP32 platform only.
 
-### NMEA
+### NMEA sentences
 
-&nbsp;&nbsp;&nbsp;&nbsp; **GNSS** &nbsp; - enable or disable NMEA GNSS sentences output. Applicable for UART and Bluetooth ports ;<br>
-&nbsp;&nbsp;&nbsp;&nbsp; **Private** - enable or disable SoftRF private NMEA sentences output. Applicable for UART port only ;<br>
-&nbsp;&nbsp;&nbsp;&nbsp; **Legacy** - enable or disable FLARM dataport NMEA sentences output. Applicable for UART and Bluetooth ports ;<br>
-&nbsp;&nbsp;&nbsp;&nbsp; **UDP** &nbsp;&nbsp;&nbsp; - enable or disable output of selected NMEA sentences over Wi-Fi (UDP dest. port 10110).<br>
+&nbsp;&nbsp;&nbsp;&nbsp; **GNSS** &nbsp;&nbsp;&nbsp;&nbsp; - enable or disable NMEA GNSS sentences ;<br>
+&nbsp;&nbsp;&nbsp;&nbsp; **Private** &nbsp;&nbsp; - enable or disable SoftRF private NMEA sentences. Applicable for UART port only ;<br>
+&nbsp;&nbsp;&nbsp;&nbsp; **Legacy** &nbsp;&nbsp; - enable or disable FLARM dataport NMEA sentences ;<br>
+&nbsp;&nbsp;&nbsp;&nbsp; **Sensors** &nbsp; - enable or disable NMEA sentences from (optional) I2C sensors.<br>
+
+### NMEA output
+
+&nbsp;&nbsp;&nbsp;&nbsp; **Off** &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; - do not deliver any of NMEA sentences ;<br>
+&nbsp;&nbsp;&nbsp;&nbsp; **Serial** &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; - deliver selected NMEA sentences over UART ;<br>
+&nbsp;&nbsp;&nbsp;&nbsp; **UDP** &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; - deliver selected NMEA sentences over Wi-Fi (UDP dest. port 10110) ;<br>
+&nbsp;&nbsp;&nbsp;&nbsp; **TCP** &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; - deliver selected NMEA sentences over Wi-Fi (TCP source port 2000) ;<br>
+&nbsp;&nbsp;&nbsp;&nbsp; **Bluetooth** - deliver selected NMEA sentences over Bluetooth. <sup>6</sup><br>
+
+<sup>6</sup> - Bluetooth output selection is available for SoftRF firmware running on ESP32 platform only.
 
 ### GDL90
 
@@ -107,7 +117,7 @@ Enable or disable a tracking permit for ground stations. Applicable for: **Legac
 
 # Defaults
 
-Below is an illustration of default settings for SoftRF firmware rev. 1.0-RC4+
+Below is an illustration of default settings for SoftRF firmware rev. 1.0-RC6
 
 <br>
 
@@ -119,6 +129,5 @@ Below is an illustration of default settings for SoftRF firmware rev. 1.0-RC4+
 
 To **backup** your settings - take a screenshot of the WebUI settings page.<br>
 To **restore** your settings - manually set all necessary selectors, buttons and knobs of the WebUI settings page while using earlier saved screenshot as a reference.
-
 
  
