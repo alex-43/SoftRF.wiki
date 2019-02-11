@@ -99,11 +99,20 @@ Applicable for Standalone Edition only.
 
 ### GDL90
 
-Enable or disable output of Garmin GDL90 data packets over Wi-Fi (UDP dest. port 4000).
+&nbsp;&nbsp;&nbsp;&nbsp; **Off** &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; - do not deliver Garmin  GDL90 data ;<br>
+&nbsp;&nbsp;&nbsp;&nbsp; **Serial** &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; - deliver Garmin GDL90 data over UART ;<br>
+&nbsp;&nbsp;&nbsp;&nbsp; **UDP** &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; - deliver Garmin GDL90 data packets over Wi-Fi (UDP dest. port 4000) ;<br>
+&nbsp;&nbsp;&nbsp;&nbsp; **Bluetooth** - deliver Garmin  GDL90 data over Bluetooth. <sup>7</sup><br>
+
+<sup>7</sup> - Bluetooth output selection is available for SoftRF firmware running on ESP32 platform only.
 
 ### Dump1090
 
-Enable or disable output of Dump1090 sentences. Applicable for UART port only.
+&nbsp;&nbsp;&nbsp;&nbsp; **Off** &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; - do not deliver Dump1090 sentences ;<br>
+&nbsp;&nbsp;&nbsp;&nbsp; **Serial** &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; - deliver Dump1090 sentences over UART ;<br>
+&nbsp;&nbsp;&nbsp;&nbsp; **Bluetooth** - deliver Dump1090 sentences over Bluetooth. <sup>8</sup><br>
+
+<sup>8</sup> - Bluetooth output selection is available for SoftRF firmware running on ESP32 platform only.
 
 ### Stealth
 
