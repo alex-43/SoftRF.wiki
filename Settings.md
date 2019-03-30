@@ -78,7 +78,7 @@ Applicable for Standalone Edition only.
 &nbsp;&nbsp;&nbsp;&nbsp; **SPP** - operate the Bluetooth in Serial Port Profile mode ;<br>
 &nbsp;&nbsp;&nbsp;&nbsp; **LE** &nbsp; - operate the Bluetooth in Low Energy "Serial port emulation" mode (compatible with HM-10 module, and with XCSoar software as well). <sup>6</sup><br>
 
-<sup>5</sup> - mode selection is available for SoftRF firmware running on ESP32 platform only.
+<sup>5</sup> - mode selection is available for SoftRF firmware running on ESP32 platform only.<br>
 <sup>6</sup> - LE mode may not work properly with iOS devices.
 
 ### NMEA sentences
