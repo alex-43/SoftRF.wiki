@@ -10,7 +10,7 @@
 
 <br>
 
-![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/skyview-5.jpg)
+![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/skyview-5-t5s.jpg)
 
 <br>
 
@@ -18,7 +18,7 @@
 
 <br>
 
-![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/skyview-8-no-data.jpg)
+![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/skyview-8-no-data-t5s.jpg)
 
 <br>
 
@@ -39,7 +39,7 @@
 
 8. A page like this should come up:<br>
 
-![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/skyview-3.jpg)
+![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/skyview-10.jpg)
 
 <br>
 
@@ -49,7 +49,7 @@ Press **Save and restart** button.
 
 <br>
 
-![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/skyview-2.jpg)
+![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/skyview-2-t5s.jpg)
 
 <br>
 
@@ -58,7 +58,7 @@ as shown on this picture:<br>
 
 <br>
 
-![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/skyview-3.jpg)
+![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/skyview-3-t5s.jpg)
 
 <br>
 
@@ -66,7 +66,7 @@ as shown on this picture:<br>
 
 <br>
 
-![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/skyview-6-no-fix.jpg)
+![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/skyview-6-no-fix-t5s.jpg)
 
 <br>
 
@@ -75,7 +75,7 @@ as shown on this picture:<br>
 
 <br>
 
-![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/skyview-7-no-traffic.jpg)
+![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/skyview-7-no-traffic-t5s.jpg)
 
 <br>
 
@@ -86,7 +86,7 @@ If your **SkyView** hardware is powered from battery, **BAT** navbox should indi
 
 <br>
 
-![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/skyview-1.jpg)
+![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/skyview-1-t5s.jpg)
 
 <br>
 
