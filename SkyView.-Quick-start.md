@@ -90,3 +90,20 @@ If your **SkyView** hardware is powered from battery, **BAT** navbox should indi
 
 <br>
 
+14. To switch between **SkyView**'s display modes, press the topmost (close to microSD slot) button once.<br>
+
+<br>
+
+![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/skyview-12.jpg)
+
+<br>
+
+
+15. To shut the **SkyView** unit down, press and hold the topmost button for at least 2 seconds.<br>
+
+<br>
+
+![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/skyview-11.jpg)
+
+<br>
+
