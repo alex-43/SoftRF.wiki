@@ -81,12 +81,12 @@ Number|Part|Qty|Picture|Source
 - retrieve aircrafts data, such as unique ID, registration number, CN, etc...
 - retrieve voice traffic alert files (stored in WAV format). 
 
-It also uses onboard I2S DAC IC to play the voice alerts. So, if you would like to use this feature - you will need to connect your T5S to a 4 Ohm speaker.  
+It also uses onboard I2S DAC IC to play the voice alerts. So, if you would like to use this feature - you will need to wire your TTGO T5S with a 4 Ohm speaker.  
 
 Number|Part|Qty|Picture|Source
 ---|---|---|---|--- 
-1|micro SD card|1|TBD|TBD
-2|4 Ohm speaker|1|TBD|TBD
+3|micro SD card|1|TBD|TBD
+4|4 Ohm speaker|1|TBD|TBD
 
 ## Quick start
 
