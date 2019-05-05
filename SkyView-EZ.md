@@ -1,0 +1,102 @@
+
+* [Disclaimer](https://github.com/lyusupov/SoftRF/wiki/SkyView-EZ#disclaimer)
+* [Bill of materials](https://github.com/lyusupov/SoftRF/wiki/SkyView-EZ#bill-of-materials)
+* [Quick start](https://github.com/lyusupov/SoftRF/wiki/SkyView-EZ#quick-start)
+
+* [Links](https://github.com/lyusupov/SoftRF/wiki/Prime-EZ#additional-information-about-t5s-board)
+
+<br>
+
+<!--
+<img src="https://github.com/lyusupov/SoftRF/raw/master/documents/images/SoftRF-Case-v5-Exterior-3dBi.jpg" height="679" width="400">
+
+<br>
+<br>
+
+It is supposed to require minimal skills from a builder to begin with and gives an opportunity to evaluate if the SoftRF technology is appropriate for your needs.<br>
+
+-->
+
+**SkyView EZ** is an add-on for SoftRF hardware which purpose is to visualize nearby traffic.
+
+<br>
+
+<img src="https://github.com/lyusupov/SoftRF/raw/master/documents/images/skyview-1-t5s.jpg" height="493" width="300">
+
+<br>
+<br>
+
+The **EZ** is considered as a "quick build kit" that requires very basic skills from a builder to assemble a complete unit.<br>
+ 
+This **SkyView**'s variant is based on third-party's hardware - [**TTGO T5S**](http://s.click.aliexpress.com/e/Zp4ygfQ) board, which is available for direct purchase from manufacturer at more or less reasonable price (30+ USD).
+
+<p><img src="https://github.com/lyusupov/SoftRF/raw/master/documents/images/ttgo-t5s-front.jpg" height="310" width="300"><img src="https://github.com/lyusupov/SoftRF/raw/master/documents/images/ttgo-t5s-rear.jpg" height="310" width="191"></p>
+
+<!--
+
+Effective from July 13th the **LilyGO** manufacturer has started to ship the **T5S** board with SkyView firmware been pre-installed **by default**.
+
+-->
+
+<!--
+:exclamation: **NOTICE**: The manufacturer may ship you the board with outdated firmware (1.0-RC3) that have no support of **T-Beam**'s built-in GPS receiver yet :
+
+![](https://raw.githubusercontent.com/lyusupov/SoftRF/master/documents/images/webupdate-5.jpg) 
+
+<br>
+
+In this case, follow [these instructions](https://github.com/lyusupov/SoftRF/tree/master/software/firmware/binaries#esp32) to update your firmware onto the most recent one.
+<br>
+-->
+
+## Disclaimer
+
+In general a lot of Chinese DIY electronics manufacturers are known to behave this way:
+- sometimes they may not apply necessary **Q.C.** before releasing of a product from factory ;
+- they may arbitrary change schematics and electronic components from one batch to the next one ;
+- they may terminate manufacturing of a board just few month after initial production. 
+ 
+Because of that, author of SkyView:
+- will reject any hardware related claims associated with TTGO T5S board. Ask for support from seller or manufacturer ;
+- reserves the right to suspend or terminate support of TTGO T5S in the firmware at any time.
+
+For the time being ( May '19 ) there were **no** critical hardware issues reported for current version of the T5S board. However things my change over the time...<br>
+If you have issues with bringing up your new TTGO T5S or just not happy with the board - be prepared to execute your Purchase Protection plan.
+
+
+## Bill of materials
+
+Number|Part|Qty|Picture|Source
+---|---|---|---|--- 
+1|TTGO T5S|1|<img src="https://github.com/lyusupov/SoftRF/raw/master/documents/images/ttgo-t5s-front.jpg" height="310" width="300">|[AliExpress 1](http://s.click.aliexpress.com/e/Zp4ygfQ)&nbsp;[2](https://www.aliexpress.com/store/product/TTGO-T5s-V2-1-ESP32-2-7-EPaper-Plus-Module-for-Alexa-I2S-DAC-MAX98357A-MEMS/2090076_32867880658.html)<!-- https://www.aliexpress.com/item/-/32873069780.html -->
+
+
+## Quick start
+
+Use [these instructions](https://github.com/lyusupov/SoftRF/wiki/SkyView.-Quick-start) to start operating with your delivered **SkyView EZ** board.
+
+## Settings
+
+TBD
+<!--
+Description of Web UI settings is located [here](https://github.com/lyusupov/SoftRF/wiki/Settings).
+-->
+
+## Enclosure
+
+TBD
+<!--
+STL files of 3D printable enclosure are available. For details, please, read [this page](https://github.com/lyusupov/SoftRF/tree/master/case/v5).
+
+<br>
+
+<img src="https://github.com/lyusupov/SoftRF/raw/master/documents/images/SoftRF-Case-v5-Components.jpg" height="296" width="350">
+
+<br>
+-->
+
+## Additional information about TTGO T5S board
+1. [LilyGO's website](http://www.lilygo.cn/claprod_view.aspx?TypeId=21&Id=996)
+2. [TTGO's GitHub](https://github.com/LilyGO/TTGO-T5S-Epaper)
+3. [Schematics](https://github.com/Xinyuan-LilyGO/T5-Ink-Screen-Series/blob/master/schematic/T5_V2.1.2.pdf)
+
