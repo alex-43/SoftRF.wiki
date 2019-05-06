@@ -91,7 +91,7 @@ Use [these instructions](https://github.com/lyusupov/SoftRF/wiki/Prime-Edition-M
 
 ## Settings
 
-Description of Web UI settings is located [here](https://github.com/lyusupov/SoftRF/wiki/SkyView-settings).
+Description of Web UI settings is located [here](https://github.com/lyusupov/SoftRF/wiki/Settings).
 
 ## Enclosure
 
