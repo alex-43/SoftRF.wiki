@@ -1,6 +1,7 @@
 * [Disclaimer](https://github.com/lyusupov/SoftRF/wiki/SkyView-EZ#disclaimer)
 * [Bill of materials](https://github.com/lyusupov/SoftRF/wiki/SkyView-EZ#bill-of-materials)
 * [Quick start](https://github.com/lyusupov/SoftRF/wiki/SkyView-EZ#quick-start)
+* [Settings](https://github.com/lyusupov/SoftRF/wiki/SkyView-EZ#settings)
 * [Links](https://github.com/lyusupov/SoftRF/wiki/Prime-EZ#additional-information-about-t5s-board)
 
 <br>
