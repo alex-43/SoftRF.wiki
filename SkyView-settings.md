@@ -117,18 +117,17 @@ Enable or disable 'Stealth' mode. Applicable for: **Legacy**, **OGNTP** protocol
 ### No track
 
 Enable or disable a tracking permit for ground stations. Applicable for: **Legacy**, **FANET** protocols.
-
-<br>
 -->
 
-<!--
+<br>
+
 # Defaults
 
-Below is an illustration of default settings for SoftRF firmware rev. 1.0-RC6
+Below is an illustration of default settings for SkyView firmware rev. 0.9<br>
 
 <br>
 
-![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/default_settings.jpg)
+![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/skyview-13.jpg)
 
 <br>
 
@@ -136,5 +135,5 @@ Below is an illustration of default settings for SoftRF firmware rev. 1.0-RC6
 
 To **backup** your settings - take a screenshot of the WebUI settings page.<br>
 To **restore** your settings - manually set all necessary selectors, buttons and knobs of the WebUI settings page while using earlier saved screenshot as a reference.
--->
+
  
