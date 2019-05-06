@@ -1,0 +1,138 @@
+### Display adapter
+
+&nbsp;&nbsp;&nbsp;&nbsp; **e-Paper TTGO T5S** &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; - "[SkyView EZ](https://github.com/lyusupov/SoftRF/wiki/SkyView-EZ)" ;<br>
+&nbsp;&nbsp;&nbsp;&nbsp; **e-Paper Waveshare ESP32** &nbsp; - [this board](https://www.waveshare.com/wiki/E-Paper_ESP32_Driver_Board) ;<br>
+&nbsp;&nbsp;&nbsp;&nbsp; **OLED**  <sup>1</sup>
+&nbsp;&nbsp; &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; - ESP32 DevKit with SPI 2.42" OLED display .<br>
+
+<sup>1</sup> - support for this adapter is not fully implemented yet.
+
+### Connection type
+
+&nbsp;&nbsp;&nbsp;&nbsp; **Serial** &nbsp;&nbsp;&nbsp;&nbsp; &nbsp;&nbsp;&nbsp; - wired connection (3.3V logic levels) ;<br>
+&nbsp;&nbsp;&nbsp;&nbsp; **WiFi UDP** <sup>2</sup> - wireless connection .<br>
+
+<sup>2</sup> - port 10110 for NMEA, port 4000 for GDL90.
+
+### Protocol
+
+&nbsp;&nbsp;&nbsp;&nbsp; **NMEA** &nbsp;&nbsp; - NMEA-0183 with (some) FLARM extensions ;<br>
+&nbsp;&nbsp;&nbsp;&nbsp; **GDL90** &nbsp; - [Garmin GDL90](https://www.faa.gov/nextgen/programs/adsb/Archival/media/GDL90_Public_ICD_RevA.PDF) .<br>
+
+### Baud rate
+
+Baud rate of **Serial** connection.
+
+&nbsp;&nbsp;&nbsp;&nbsp; **4800** <br>
+&nbsp;&nbsp;&nbsp;&nbsp; **9600** <br>
+&nbsp;&nbsp;&nbsp;&nbsp; **19200** <br>
+&nbsp;&nbsp;&nbsp;&nbsp; **38400** <br>
+&nbsp;&nbsp;&nbsp;&nbsp; **57600** <br>
+&nbsp;&nbsp;&nbsp;&nbsp; **115200** <br>
+&nbsp;&nbsp;&nbsp;&nbsp; **2000000**<br>
+
+### Source WiFi SSID
+
+SSID of Wi-Fi UDP NMEA or GDL90 data server (Access Point).<br>
+Typically, the "server" is one of **SoftRF** Editions. But other sources, such as **Stratux** or similar equipment, should also suffice.
+
+### Source WiFi PSK
+
+Wi-Fi key to access this server.
+
+### Units
+
+&nbsp;&nbsp;&nbsp;&nbsp; **metric** &nbsp;&nbsp; - display and say information in metric system of measurement ;<br>
+&nbsp;&nbsp;&nbsp;&nbsp; **imperial** - display and say information in imperial system of measurement ;<br>
+&nbsp;&nbsp;&nbsp;&nbsp; **mixed** &nbsp;&nbsp;&nbsp; - almost the same as **metric**, but all the altitudes are in feet .<br>
+
+### View mode
+
+An option to choose from different display modes.
+
+&nbsp;&nbsp;&nbsp;&nbsp; **radar** - Radar-alike view. "Scale" navbox gives a value of full span ;<br>
+&nbsp;&nbsp;&nbsp;&nbsp; **text** &nbsp;&nbsp; - plain text representation of traffic information .<br>
+
+### Radar orientation
+
+&nbsp;&nbsp;&nbsp;&nbsp; **CoG Up** &nbsp;&nbsp; - your aircraft's course over the ground is up ;<br>
+&nbsp;&nbsp;&nbsp;&nbsp; **North Up** - GNSS North is up .<br>
+
+### Zoom level
+
+Initial value of **radar view**'s zoom level (scale factor).<br>
+Depending on your **SkyView** hardware, you can change the zoom level in runtime by using **UP** and **DOWN** buttons.<br>
+If your hardware does not have the control buttons - this zoon level is fixed for entire session.<br> 
+
+&nbsp;&nbsp;&nbsp;&nbsp; **low** <br>
+&nbsp;&nbsp;&nbsp;&nbsp; **medium** <br>
+&nbsp;&nbsp;&nbsp;&nbsp; **high** <br>
+
+### Aircrafts data
+
+Your preferable database for decoding unique aircraft's ID code.<br>
+This option makes sense only when you've inserted **proper** memory card in **SkyView**'s micro SD slot.<br> 
+
+&nbsp;&nbsp;&nbsp;&nbsp; **auto** &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; - selection is to be made based upon aircraft's NMEA "ID type" value (when available) .<br>
+&nbsp;&nbsp;&nbsp;&nbsp; **FlarmNet** <br>
+&nbsp;&nbsp;&nbsp;&nbsp; **GliderNet** <br>
+&nbsp;&nbsp;&nbsp;&nbsp; **PilotAware** <br>
+
+### ID preference
+
+When an aircraft's record will be found, "**Text view**" will show text identification of this aircraft.<br>
+You can choose what particular field of the record will be displayed there.<br>
+If no any records found - hexadecimal ID value will be shown. 
+
+&nbsp;&nbsp;&nbsp;&nbsp; **registration** &nbsp;&nbsp;&nbsp;&nbsp; - registration number of this aircraft ;<br>
+&nbsp;&nbsp;&nbsp;&nbsp; **tail/CN** &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; - tail / competition number (when available) ;<br>
+&nbsp;&nbsp;&nbsp;&nbsp; **make & model** - make and model of the aircraft (when available) .<br>
+
+### Voice
+
+&nbsp;&nbsp;&nbsp;&nbsp; **off** &nbsp;&nbsp;&nbsp;&nbsp;&nbsp; - no voice traffic alerts ;<br>
+&nbsp;&nbsp;&nbsp;&nbsp; **voice 1** - Male voice ;<br>
+&nbsp;&nbsp;&nbsp;&nbsp; **voice 2** - Female voice ;<br>
+&nbsp;&nbsp;&nbsp;&nbsp; **voice 3** - Female voice (_allegro_) .<br>
+
+### e-Paper 'ghosts' removal
+
+Periodic full e-Paper screen refresh. Typically takes 1-2 seconds.<br>
+It helps to remove residual traces of previous information, so-called 'ghosts'.<br>
+'Ghosts' are known to be temperature and UV dependent.<br>
+
+&nbsp;&nbsp;&nbsp;&nbsp; **off** &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; - do not apply this full screen refresh ;<br>
+&nbsp;&nbsp;&nbsp;&nbsp; **2 minutes** &nbsp;&nbsp; - enforce full screen refresh every 2 minutes (counter against heavy 'ghosting' effect) ;<br>
+&nbsp;&nbsp;&nbsp;&nbsp; **5 minutes** &nbsp;&nbsp; - enforce full screen refresh every 5 minutes ;<br>
+&nbsp;&nbsp;&nbsp;&nbsp; **10 minutes** &nbsp; - enforce full screen refresh every 10 minutes (little or no 'ghosting') .<br>
+
+
+<!--
+### Stealth
+
+Enable or disable 'Stealth' mode. Applicable for: **Legacy**, **OGNTP** protocols.
+
+### No track
+
+Enable or disable a tracking permit for ground stations. Applicable for: **Legacy**, **FANET** protocols.
+
+<br>
+-->
+
+<!--
+# Defaults
+
+Below is an illustration of default settings for SoftRF firmware rev. 1.0-RC6
+
+<br>
+
+![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/default_settings.jpg)
+
+<br>
+
+# Backup and restore
+
+To **backup** your settings - take a screenshot of the WebUI settings page.<br>
+To **restore** your settings - manually set all necessary selectors, buttons and knobs of the WebUI settings page while using earlier saved screenshot as a reference.
+-->
+ 
