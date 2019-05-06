@@ -48,10 +48,12 @@ Wi-Fi key to access this server.
 
 ### View mode
 
-An option to choose from different display modes.
+An option to choose from two different display views.<br>
+Depending on your **SkyView** hardware, you can change the view in runtime by pressing **MODE** button.<br>
+If your hardware does not have the control button - this view is fixed throughout entire session.
 
-&nbsp;&nbsp;&nbsp;&nbsp; **radar** - Radar-alike view. "Scale" navbox gives a value of full span ;<br>
-&nbsp;&nbsp;&nbsp;&nbsp; **text** &nbsp;&nbsp; - plain text representation of traffic information .<br>
+&nbsp;&nbsp;&nbsp;&nbsp; **radar** &nbsp; - radar-alike view. "Scale" navbox gives a value of full span ;<br>
+&nbsp;&nbsp;&nbsp;&nbsp; **text** &nbsp;&nbsp;&nbsp; - plain text representation of traffic information .<br>
 
 ### Radar orientation
 
@@ -62,7 +64,7 @@ An option to choose from different display modes.
 
 Initial value of **radar view**'s zoom level (scale factor).<br>
 Depending on your **SkyView** hardware, you can change the zoom level in runtime by using **UP** and **DOWN** buttons.<br>
-If your hardware does not have the control buttons - this zoon level is fixed for entire session.<br> 
+If your hardware does not have the control buttons - this zoon level is fixed throughout entire session.<br> 
 
 &nbsp;&nbsp;&nbsp;&nbsp; **low** <br>
 &nbsp;&nbsp;&nbsp;&nbsp; **medium** <br>
@@ -102,7 +104,7 @@ It helps to remove residual traces of previous information, so-called 'ghosts'.<
 'Ghosts' are known to be temperature and UV dependent.<br>
 
 &nbsp;&nbsp;&nbsp;&nbsp; **off** &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; - do not apply this full screen refresh ;<br>
-&nbsp;&nbsp;&nbsp;&nbsp; **2 minutes** &nbsp;&nbsp; - enforce full screen refresh every 2 minutes (counter against heavy 'ghosting' effect) ;<br>
+&nbsp;&nbsp;&nbsp;&nbsp; **2 minutes** &nbsp;&nbsp; - enforce full screen refresh every 2 minutes (counter against heavy 'ghosting' effect);<br>
 &nbsp;&nbsp;&nbsp;&nbsp; **5 minutes** &nbsp;&nbsp; - enforce full screen refresh every 5 minutes ;<br>
 &nbsp;&nbsp;&nbsp;&nbsp; **10 minutes** &nbsp; - enforce full screen refresh every 10 minutes (little or no 'ghosting') .<br>
 
