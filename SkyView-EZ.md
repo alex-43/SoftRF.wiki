@@ -94,10 +94,7 @@ Use [these instructions](https://github.com/lyusupov/SoftRF/wiki/SkyView.-Quick-
 
 ## Settings
 
-TBD
-<!--
-Description of Web UI settings is located [here](https://github.com/lyusupov/SoftRF/wiki/Settings).
--->
+Description of Web UI settings is located [here](https://github.com/lyusupov/SoftRF/wiki/SkyView-settings).
 
 ## Enclosure
 
