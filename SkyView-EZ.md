@@ -6,21 +6,11 @@
 
 <br>
 
-<!--
-<img src="https://github.com/lyusupov/SoftRF/raw/master/documents/images/SoftRF-Case-v5-Exterior-3dBi.jpg" height="679" width="400">
-
-<br>
-<br>
-
-It is supposed to require minimal skills from a builder to begin with and gives an opportunity to evaluate if the SoftRF technology is appropriate for your needs.<br>
-
--->
-
 **SkyView EZ** is an add-on for SoftRF hardware which purpose is to visualize nearby traffic.
 
 <br>
 
-<img src="https://github.com/lyusupov/SoftRF/raw/master/documents/images/skyview-1-t5s.jpg" height="493" width="300">
+<img src="https://github.com/lyusupov/SoftRF/raw/master/documents/images/skyview-1-t5s.jpg" height="466" width="300">
 
 <br>
 <br>
@@ -70,7 +60,7 @@ If you have issues with bringing up your new TTGO T5S or just not happy with the
 Number|Part|Qty|Picture|Source
 ---|---|---|---|--- 
 1|TTGO T5S **B&W**&nbsp;<sup>1</sup>|1|<img src="https://github.com/lyusupov/SoftRF/raw/master/documents/images/ttgo-t5s-front.jpg" height="310" width="300">|[AliExpress 1](http://s.click.aliexpress.com/e/Zp4ygfQ)&nbsp;[2](https://www.aliexpress.com/store/product/TTGO-T5s-V2-1-ESP32-2-7-EPaper-Plus-Module-for-Alexa-I2S-DAC-MAX98357A-MEMS/2090076_32867880658.html)
-2|Li-Po battery 1450 mAh|1|TBD|[AliExpress 1](http://s.click.aliexpress.com/e/cL7SOKla)
+2|Li-Po battery 1450 mAh|1|<img src="https://github.com/lyusupov/SoftRF/raw/master/documents/images/bom/lipo-1450.jpg" height="171" width="300">|[AliExpress 1](http://s.click.aliexpress.com/e/cL7SOKla)
 
 <sup>1</sup> - **2-color** (black and white) version of the T5S **is the only one supported by SkyView's firmware**.
 
@@ -84,7 +74,7 @@ It also uses onboard I2S DAC IC to play the voice alerts. So, if you would like 
 
 Number|Part|Qty|Picture|Source
 ---|---|---|---|--- 
-3|micro SD card|1|TBD|TBD
+3|micro SD card|1|<img src="https://github.com/lyusupov/SoftRF/raw/master/documents/images/bom/microSD.jpg" height="188" width="252">|Local
 4|4 Ohm speaker|1|TBD|TBD
 
 ## Quick start
