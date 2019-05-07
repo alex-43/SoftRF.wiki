@@ -66,11 +66,11 @@ Number|Part|Qty|Picture|Source
 
 ### Recommended
 
-**SkyView EZ** is using a micro SD card to:
+**SkyView EZ** uses micro SD card to:
 - retrieve aircrafts data, such as unique ID, registration number, CN, etc...
 - retrieve voice traffic alert files (stored in WAV format). 
 
-It also uses onboard I2S DAC IC to play the voice alerts. So, if you would like to use this feature - you will need to wire your TTGO T5S with a 4 Ohm speaker.  
+It also uses onboard I2S DAC IC to play the voice alerts. So, if you would like to use this feature - you will need to wire your TTGO T5S with 4 Ohm speaker.  
 
 Number|Part|Qty|Picture|Source
 ---|---|---|---|--- 
@@ -81,7 +81,7 @@ Number|Part|Qty|Picture|Source
 
 ### Optional
 
-When wired RS232 connection to some legacy NMEA or GDL90 equipment is necessary - one may consider to use this type of adapters:<br>
+When wired RS232 connection to some legacy NMEA or GDL90 equipment is necessary - one may consider to use this type of adapters.<br>
 
 <img src="https://github.com/lyusupov/SoftRF/raw/master/documents/images/bom/max3232.jpg" height="260" width="300">
 
