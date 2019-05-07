@@ -93,7 +93,7 @@ With use of provided connection wires, **SkyView EZ** is able to operate togethe
 
 Number|Part|Qty|Picture|Source
 ---|---|---|---|--- 
-5|Bluetooth HC-05|1|<img src="https://github.com/lyusupov/SoftRF/blob/master/documents/images/bom/hc05.jpg" width="300">|[AliExpress](http://www.aliexpress.com/item/HC05-JY-MCU-anti-reverse-integrated-Bluetooth-serial-pass-through-module-HC-05-master-slave-6pin/32647868322.html)
+5|Bluetooth<br>HC-05|1|<img src="https://github.com/lyusupov/SoftRF/blob/master/documents/images/bom/hc05.jpg" width="300">|[AliExpress](http://www.aliexpress.com/item/HC05-JY-MCU-anti-reverse-integrated-Bluetooth-serial-pass-through-module-HC-05-master-slave-6pin/32647868322.html)
 
 <br>
 
