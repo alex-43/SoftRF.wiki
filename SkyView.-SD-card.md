@@ -13,7 +13,7 @@ Make sure that the card is empty and properly formatted.
 
 1. Create **Aircrafts** folder in root directory of your card ;
 
-2. Download **fln.db** , **ogn.db** and **paw.db** files from [this location](https://github.com/lyusupov/SoftRF/tree/master/software/data/Aircrafts) ;
+2. Download [**fln.db**](https://github.com/lyusupov/SoftRF/raw/master/software/data/Aircrafts/fln.db) , [**ogn.db**](https://github.com/lyusupov/SoftRF/raw/master/software/data/Aircrafts/ogn.db) and [**paw.db**](https://github.com/lyusupov/SoftRF/raw/master/software/data/Aircrafts/paw.db) files from [this location](https://github.com/lyusupov/SoftRF/tree/master/software/data/Aircrafts) ;
 
 3. Put these files into the **Aircrafts** folder ;
 
