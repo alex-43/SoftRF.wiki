@@ -81,11 +81,18 @@ Number|Part|Qty|Picture|Source
 
 ### Optional
 
-With use of provided connection wires, **SkyView EZ** is able to operate together with a Bluetooth module.<br>
+When wired RS232 connection to some legacy NMEA or GDL90 equipment is necessary - one may consider to use this type of adapters:<br>
+
+<img src="https://github.com/lyusupov/SoftRF/raw/master/documents/images/bom/max3232.jpg" height="260" width="300">
+
+<br>
+<br>
+
+It is also worth to mention, that with use of provided connection wires, **SkyView EZ** is able to operate together with a Bluetooth module.<br>
 
 <br>
 
-<img src="https://github.com/lyusupov/SoftRF/raw/da648fa94ea23bb756e2f96061f487711ea7f521/documents/images/skyview-14.jpg" height="564" width="400">
+<img src="https://github.com/lyusupov/SoftRF/raw/master/documents/images/skyview-14.jpg" height="564" width="400">
 
 <br>
 <br>
@@ -93,7 +100,8 @@ With use of provided connection wires, **SkyView EZ** is able to operate togethe
 
 Number|Part|Qty|Picture|Source
 ---|---|---|---|--- 
-5|Bluetooth<br>HC-05|1|<img src="https://github.com/lyusupov/SoftRF/blob/master/documents/images/bom/hc05.jpg" width="300">|[AliExpress](https://www.aliexpress.com/item/-/32995406065.html)
+5|MAX3232 RS232<br>TTL adapter|1|<img src="https://github.com/lyusupov/SoftRF/blob/master/documents/images/bom/max3232.jpg" height="260" width="300">|[AliExpress](https://www.aliexpress.com/item/-/32968604067.html)
+6|Bluetooth<br>HC-05|1|<img src="https://github.com/lyusupov/SoftRF/blob/master/documents/images/bom/hc05.jpg" width="300">|[AliExpress](https://www.aliexpress.com/item/-/32995406065.html)
 
 <br>
 
