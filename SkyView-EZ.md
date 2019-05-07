@@ -77,6 +77,26 @@ Number|Part|Qty|Picture|Source
 3|micro SD card|1|<img src="https://github.com/lyusupov/SoftRF/raw/master/documents/images/bom/microSD.jpg" height="188" width="252">|Local
 4|4 Ohm speaker|1|TBD|TBD
 
+<br>
+
+### Optional
+
+With use of provided connection wires, **SkyView EZ** is able to operate together with a Bluetooth module.<br>
+
+<br>
+
+<img src="https://github.com/lyusupov/SoftRF/raw/da648fa94ea23bb756e2f96061f487711ea7f521/documents/images/skyview-14.jpg" height="564" width="400">
+
+<br>
+<br>
+<br>
+
+Number|Part|Qty|Picture|Source
+---|---|---|---|--- 
+5|Bluetooth HC-05|1|<img src="https://github.com/lyusupov/SoftRF/blob/master/documents/images/bom/hc05.jpg" width="300">|[AliExpress](http://www.aliexpress.com/item/HC05-JY-MCU-anti-reverse-integrated-Bluetooth-serial-pass-through-module-HC-05-master-slave-6pin/32647868322.html)
+
+<br>
+
 ## Quick start
 
 Use [these instructions](https://github.com/lyusupov/SoftRF/wiki/SkyView.-Quick-start) to start operating with your delivered **SkyView EZ** board.
