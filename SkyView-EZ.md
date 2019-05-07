@@ -113,6 +113,10 @@ Use [these instructions](https://github.com/lyusupov/SoftRF/wiki/SkyView.-Quick-
 
 Description of Web UI settings is located [here](https://github.com/lyusupov/SoftRF/wiki/SkyView-settings).
 
+## SD card
+
+Use [these instructions](https://github.com/lyusupov/SoftRF/wiki/SkyView.-SD-card) on how to create a proper SD card for **SkyView** firmware.
+
 ## Enclosure
 
 TBD
