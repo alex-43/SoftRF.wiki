@@ -64,7 +64,7 @@ If your hardware does not have the control button - this view is fixed throughou
 
 Initial value of **radar view**'s zoom level (scale factor).<br>
 Depending on your **SkyView** hardware, you can change the zoom level in runtime by using **UP** and **DOWN** buttons.<br>
-If your hardware does not have the control buttons - this zoon level is fixed throughout entire session.<br> 
+If your hardware does not have control buttons - this zoon level is fixed throughout entire session.<br> 
 
 &nbsp;&nbsp;&nbsp;&nbsp; **low** <br>
 &nbsp;&nbsp;&nbsp;&nbsp; **medium** <br>
@@ -91,6 +91,9 @@ If no any records found - hexadecimal ID value will be shown.
 &nbsp;&nbsp;&nbsp;&nbsp; **make & model** - make and model of the aircraft (when available) .<br>
 
 ### Voice
+
+Voice of audio traffic alerts.<br>
+This option makes sense only when you've inserted **proper** memory card in **SkyView**'s micro SD slot.<br> 
 
 &nbsp;&nbsp;&nbsp;&nbsp; **off** &nbsp;&nbsp;&nbsp;&nbsp;&nbsp; - no voice traffic alerts ;<br>
 &nbsp;&nbsp;&nbsp;&nbsp; **voice 1** - Male voice ;<br>
