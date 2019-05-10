@@ -6,11 +6,14 @@
 
 <br>
 
-**SkyView EZ** is an add-on for SoftRF hardware which purpose is to visualize nearby traffic.
+**SkyView EZ** is **an add-on** for [SoftRF](https://github.com/lyusupov/SoftRF) hardware which purpose is to visualize nearby traffic.
 
 <br>
 
+<!--
 <img src="https://github.com/lyusupov/SoftRF/raw/master/documents/images/skyview-1-t5s.jpg" height="466" width="300">
+-->
+![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/skyview-16-ePaper-vs-OLED.jpg)
 
 <br>
 <br>
@@ -70,7 +73,13 @@ Number|Part|Qty|Picture|Source
 - retrieve aircrafts data, such as unique ID, registration number, CN, etc...
 - retrieve voice traffic alert files (stored in WAV format). 
 
-It also uses onboard I2S DAC IC to play the voice alerts. So, if you would like to use this feature - you will need to wire your TTGO T5S with 4 Ohm speaker.  
+It also uses onboard I2S DAC IC to play the voice alerts. So, if you would like to use this feature - you will need to wire your TTGO T5S with 4 Ohm speaker.
+
+<br>
+
+<p><img src="https://github.com/lyusupov/SoftRF/raw/master/documents/images/skyview-12.jpg" height="445" width="300">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="https://github.com/lyusupov/SoftRF/raw/master/documents/images/skyview-18.jpg" height="445" width="300"></p>
+
+<br>
 
 Number|Part|Qty|Picture|Source
 ---|---|---|---|--- 
