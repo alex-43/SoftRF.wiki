@@ -94,7 +94,7 @@ If your **SkyView** hardware is powered from battery, **BAT** navbox should indi
 
 <br>
 
-![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/skyview-12.jpg)
+![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/skyview-17.jpg)
 
 <br>
 
