@@ -2,11 +2,14 @@
 * [Bill of materials](https://github.com/lyusupov/SoftRF/wiki/SkyView-EZ#bill-of-materials)
 * [Quick start](https://github.com/lyusupov/SoftRF/wiki/SkyView-EZ#quick-start)
 * [Settings](https://github.com/lyusupov/SoftRF/wiki/SkyView-EZ#settings)
+* [SD card](https://github.com/lyusupov/SoftRF/wiki/SkyView-EZ#sd-card)
 * [Links](https://github.com/lyusupov/SoftRF/wiki/Prime-EZ#additional-information-about-t5s-board)
 
 <br>
 
-**SkyView EZ** is **an add-on** for [SoftRF](https://github.com/lyusupov/SoftRF) hardware which purpose is to visualize nearby traffic.
+**SkyView EZ** shows traffic information provided by a **FLARM NMEA** or **Garmin GDL90** data source device.<br>
+
+It is best suited to operate as **a companion device** for [SoftRF](https://github.com/lyusupov/SoftRF) hardware and it helps to visualize nearby traffic in a user friendly manner.
 
 <br>
 
@@ -16,6 +19,14 @@
 ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/skyview-16-ePaper-vs-OLED.jpg)
 
 <br>
+
+
+Data input is accepted over:
+- "classic" **serial interface** ;
+- **Wi-Fi** UDP connection ;
+- Bluetooth <sup>1</sup>
+
+<sup>1</sup> - with optional HC-05 (SPP) or HM-10 (LE) module.
 <br>
 
 The **EZ** is considered as a "quick build kit" that requires very basic skills from a builder to assemble a complete unit.<br>
@@ -62,10 +73,10 @@ If you have issues with bringing up your new TTGO T5S or just not happy with the
 
 Number|Part|Qty|Picture|Source
 ---|---|---|---|--- 
-1|TTGO T5S **B&W**&nbsp;<sup>1</sup>|1|<img src="https://github.com/lyusupov/SoftRF/raw/master/documents/images/ttgo-t5s-front.jpg" height="310" width="300">|[AliExpress 1](http://s.click.aliexpress.com/e/Zp4ygfQ)&nbsp;[2](https://www.aliexpress.com/store/product/TTGO-T5s-V2-1-ESP32-2-7-EPaper-Plus-Module-for-Alexa-I2S-DAC-MAX98357A-MEMS/2090076_32867880658.html)
+1|TTGO T5S **B&W**&nbsp;<sup>2</sup>|1|<img src="https://github.com/lyusupov/SoftRF/raw/master/documents/images/ttgo-t5s-front.jpg" height="310" width="300">|[AliExpress 1](http://s.click.aliexpress.com/e/Zp4ygfQ)&nbsp;[2](https://www.aliexpress.com/store/product/TTGO-T5s-V2-1-ESP32-2-7-EPaper-Plus-Module-for-Alexa-I2S-DAC-MAX98357A-MEMS/2090076_32867880658.html)
 2|Li-Po battery 1450 mAh|1|<img src="https://github.com/lyusupov/SoftRF/raw/master/documents/images/bom/lipo-1450.jpg" height="171" width="300">|[AliExpress 1](http://s.click.aliexpress.com/e/cL7SOKla)
 
-<sup>1</sup> - **2-color** (black and white) version of the T5S **is the only one supported by SkyView's firmware**.
+<sup>2</sup> - **2-color** (black and white) version of the T5S **is the only one supported by SkyView's firmware**.
 
 ### Recommended
 
