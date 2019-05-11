@@ -4,6 +4,7 @@
 * [Quick start](https://github.com/lyusupov/SoftRF/wiki/Prime-Edition-MkII#quick-start)
 * [Settings](https://github.com/lyusupov/SoftRF/wiki/Prime-Edition-MkII#settings)
 * [Enclosure](https://github.com/lyusupov/SoftRF/wiki/Prime-Edition-MkII#enclosure)
+* [Optional equipment](https://github.com/lyusupov/SoftRF/wiki/Prime-Edition-MkII#optional-equipment)
 * [Links](https://github.com/lyusupov/SoftRF/wiki/Prime-Edition-MkII#additional-information-about-t-beam-board)
 
 **Prime Edition Mark II** is a successor of original SoftRF [**Prime Edition**](https://github.com/lyusupov/SoftRF/wiki/Prime-Edition).
@@ -101,6 +102,16 @@ STL files of 3D printable enclosure are available. For details, please, read [th
 
 <img src="https://github.com/lyusupov/SoftRF/raw/master/documents/images/SoftRF-Case-v5-Components.jpg" height="296" width="350">
 
+<br>
+<br>
+
+## Optional equipment
+
+[**SkyView EZ**](https://github.com/lyusupov/SoftRF/wiki/SkyView-EZ) is a DIY companion device for **SoftRF Prime Mark II**.
+
+<img src="https://github.com/lyusupov/SoftRF/raw/master/documents/images/skyview-16-ePaper-vs-OLED.jpg" height="296" width="400">
+
+<br>
 <br>
 
 ## Additional information about T-Beam board
