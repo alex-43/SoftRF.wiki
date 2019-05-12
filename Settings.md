@@ -45,10 +45,7 @@ Your aircraft type.
 
 &nbsp;&nbsp;&nbsp;&nbsp; **None** &nbsp;&nbsp;&nbsp;&nbsp; - do not issue any alarms ;<br>
 &nbsp;&nbsp;&nbsp;&nbsp; **Distance** - issue a NMEA ($PFLAA) alarm sentence when traffic is in close proximity ;<br>
-&nbsp;&nbsp;&nbsp;&nbsp; **Vector** <sup>4</sup>&nbsp; - issue a NMEA ($PFLAA) alarm sentence when traffic is short on intersecting course.<br>
-
-<sup>4</sup> - **Vector** trigger type is applicable for **OGNTP**, **P3I** and **FANET** protocols.<br>
-&nbsp;&nbsp;&nbsp;&nbsp; In order to use it with **Legacy** protocol - you need to build firmware from most recent source code, then update your SoftRF unit. 
+&nbsp;&nbsp;&nbsp;&nbsp; **Vector** &nbsp;&nbsp; - issue a NMEA ($PFLAA) alarm sentence when traffic is short on intersecting course.<br>
 
 ### Tx Power
 
@@ -72,14 +69,14 @@ Applicable for Standalone Edition only.
 &nbsp;&nbsp;&nbsp;&nbsp; **North Up** - GNSS North is up ;<br>
 &nbsp;&nbsp;&nbsp;&nbsp; **Off** &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; - disable LED ring operation.<br>
 
-### Built-in Bluetooth <sup>5</sup>
+### Built-in Bluetooth <sup>4</sup>
 
 &nbsp;&nbsp;&nbsp;&nbsp; **Off** - disable built-in Bluetooth operation ;<br>
 &nbsp;&nbsp;&nbsp;&nbsp; **SPP** - operate the Bluetooth in Serial Port Profile mode ;<br>
-&nbsp;&nbsp;&nbsp;&nbsp; **LE** &nbsp; - operate the Bluetooth in Low Energy "Serial port emulation" mode (compatible with HM-10 module, and with XCSoar software as well). <sup>6</sup><br>
+&nbsp;&nbsp;&nbsp;&nbsp; **LE** &nbsp;<sup>5</sup> - operate the Bluetooth in Low Energy "Serial port emulation" mode (compatible with HM-10 module, and with XCSoar software as well).<br>
 
-<sup>5</sup> - mode selection is available for SoftRF firmware running on ESP32 platform only.<br>
-<sup>6</sup> - LE mode may not work properly with iOS devices.
+<sup>4</sup> - mode selection is available for SoftRF firmware running on ESP32 platform only.<br>
+<sup>5</sup> - LE mode may not work properly with iOS devices.
 
 ### NMEA sentences
 
@@ -94,26 +91,33 @@ Applicable for Standalone Edition only.
 &nbsp;&nbsp;&nbsp;&nbsp; **Serial** &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; - deliver selected NMEA sentences over UART ;<br>
 &nbsp;&nbsp;&nbsp;&nbsp; **UDP** &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; - deliver selected NMEA sentences over Wi-Fi (UDP dest. port 10110) ;<br>
 &nbsp;&nbsp;&nbsp;&nbsp; **TCP** &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; - deliver selected NMEA sentences over Wi-Fi (TCP source port 2000) ;<br>
-&nbsp;&nbsp;&nbsp;&nbsp; **Bluetooth** - deliver selected NMEA sentences over Bluetooth. <sup>7</sup><br>
+&nbsp;&nbsp;&nbsp;&nbsp; **Bluetooth** - deliver selected NMEA sentences over Bluetooth. <sup>6</sup><br>
 
-<sup>7</sup> - Bluetooth output selection is available for SoftRF firmware running on ESP32 platform only.
+<sup>6</sup> - Bluetooth output selection is available for SoftRF firmware running on ESP32 platform only.
 
 ### GDL90
 
 &nbsp;&nbsp;&nbsp;&nbsp; **Off** &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; - do not deliver Garmin  GDL90 data ;<br>
 &nbsp;&nbsp;&nbsp;&nbsp; **Serial** &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; - deliver Garmin GDL90 data over UART ;<br>
 &nbsp;&nbsp;&nbsp;&nbsp; **UDP** &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; - deliver Garmin GDL90 data packets over Wi-Fi (UDP dest. port 4000) ;<br>
-&nbsp;&nbsp;&nbsp;&nbsp; **Bluetooth** - deliver Garmin  GDL90 data over Bluetooth. <sup>8</sup><br>
+&nbsp;&nbsp;&nbsp;&nbsp; **Bluetooth** - deliver Garmin  GDL90 data over Bluetooth. <sup>7</sup><br>
 
-<sup>8</sup> - Bluetooth output selection is available for SoftRF firmware running on ESP32 platform only.
+<sup>7</sup> - Bluetooth output selection is available for SoftRF firmware running on ESP32 platform only.
 
 ### Dump1090
 
 &nbsp;&nbsp;&nbsp;&nbsp; **Off** &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; - do not deliver Dump1090 sentences ;<br>
 &nbsp;&nbsp;&nbsp;&nbsp; **Serial** &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; - deliver Dump1090 sentences over UART ;<br>
-&nbsp;&nbsp;&nbsp;&nbsp; **Bluetooth** - deliver Dump1090 sentences over Bluetooth. <sup>9</sup><br>
+&nbsp;&nbsp;&nbsp;&nbsp; **Bluetooth** - deliver Dump1090 sentences over Bluetooth. <sup>8</sup><br>
 
-<sup>9</sup> - Bluetooth output selection is available for SoftRF firmware running on ESP32 platform only.
+<sup>8</sup> - Bluetooth output selection is available for SoftRF firmware running on ESP32 platform only.
+
+### Power save
+
+&nbsp;&nbsp;&nbsp;&nbsp; **Disabled** &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; - do not use any of power saving methods ;<br>
+&nbsp;&nbsp;&nbsp;&nbsp; **WiFi OFF (10 min.)** <sup>9</sup> - turn SoftRF Wi-Fi AP off in 10 minutes after last client has closed it's connection .<br>
+
+<sup>9</sup> - in order to use **WiFi OFF** method, you need to build firmware from most recent source code, then update your SoftRF unit. 
 
 ### Stealth
 
