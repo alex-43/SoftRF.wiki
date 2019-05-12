@@ -95,7 +95,7 @@ It also uses onboard I2S DAC IC to play the voice alerts. So, if you would like 
 Number|Part|Qty|Picture|Source
 ---|---|---|---|--- 
 3|micro SD card|1|<img src="https://github.com/lyusupov/SoftRF/raw/master/documents/images/bom/microSD.jpg" height="188" width="252">|Local
-4|4 Ohm speaker|1|TBD|TBD
+4|4 Ohm speaker|1|![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/bom/speaker.jpg)|TBD
 
 <br>
 
