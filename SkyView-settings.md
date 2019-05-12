@@ -64,7 +64,7 @@ If your hardware does not have the control button - this view is fixed throughou
 
 Initial value of **radar view**'s zoom level (scale factor).<br>
 Depending on your **SkyView** hardware, you can change the zoom level in runtime by using **UP** and **DOWN** buttons.<br>
-If your hardware does not have control buttons - this zoon level is fixed throughout entire session.<br> 
+If your hardware does not have control buttons - this zoom level is fixed throughout entire session.<br> 
 
 &nbsp;&nbsp;&nbsp;&nbsp; **low** <br>
 &nbsp;&nbsp;&nbsp;&nbsp; **medium** <br>
