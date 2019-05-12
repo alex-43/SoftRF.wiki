@@ -18,7 +18,7 @@ Raspberry Edition takes most advantages of the SoftRF technology from ESP hardwa
 Despite that few new hardware components are now in use, majority of proven successful software features were transferred either unmodified or slightly adjusted onto this new platform, such as :
 * RF IC hardware drivers ;
     * SX1276 ("SoftRF LoRa")
-    * Nordic nRF905 <sup>1</sup>
+    * Nordic nRF905
 * RF protocol encoders and decoders ;
     * "Legacy"
     * UAT (ADS-B 978 MHz)
@@ -32,8 +32,6 @@ Despite that few new hardware components are now in use, majority of proven succ
 * GNSS input parser ;
 * Traffic processing core.
 
-
-<sup>1</sup> - nRF905 IC driver is not well tested yet on Raspberry Pi.<br>
 
 In addition to that, some new features, unique to Raspberry Edition has come up :
 * import of ADS-B traffic (both 1090 ES and 978 UAT) from connected USB RTL-SDR hardware and software (aircraft.json) ;
@@ -55,13 +53,13 @@ They are to be superseded by built-in Raspberry Pi operating system capabilities
 <br>
 
 **Summary for key differences of the Raspberry Edition relative to other ones** :
-* **can receive ADS-B traffic** <sup>2</sup> ;
+* **can receive ADS-B traffic** <sup>1</sup> ;
 * **can relay (re-transmit) air traffic of one type (protocol) into a different one** ;
-* **system settings can be changed in runtime, "on-the-fly"** <sup>3</sup> ;
+* **system settings can be changed in runtime, "on-the-fly"** <sup>2</sup> ;
 * **command-line interface is the only one available now**.
 
-<sup>2</sup> - with connected RTL-SDR USB "stick" ;<br>
-<sup>3</sup> - this makes possible of time shared multiple RF protocol operation.<br>
+<sup>1</sup> - with connected RTL-SDR USB "stick" ;<br>
+<sup>2</sup> - this makes possible of time shared multiple RF protocol operation.<br>
 <br>
 
 ## Hardware
