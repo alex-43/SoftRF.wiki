@@ -74,14 +74,14 @@ If you have issues with bringing up your new TTGO T5S or just not happy with the
 Number|Part|Qty|Picture|Source
 ---|---|---|---|--- 
 1|TTGO T5S **B&W**&nbsp;<sup>2</sup>|1|<img src="https://github.com/lyusupov/SoftRF/raw/master/documents/images/ttgo-t5s-front.jpg" height="310" width="300">|[AliExpress 1](http://s.click.aliexpress.com/e/Zp4ygfQ)&nbsp;[2](https://www.aliexpress.com/store/product/TTGO-T5s-V2-1-ESP32-2-7-EPaper-Plus-Module-for-Alexa-I2S-DAC-MAX98357A-MEMS/2090076_32867880658.html)
-2|Li-Po battery 1450 mAh|1|<img src="https://github.com/lyusupov/SoftRF/raw/master/documents/images/bom/lipo-1450.jpg" height="171" width="300">|[AliExpress 1](http://s.click.aliexpress.com/e/cL7SOKla)
+2|Li-Po battery<br>1450 mAh|1|<img src="https://github.com/lyusupov/SoftRF/raw/master/documents/images/bom/lipo-1450.jpg" height="171" width="300">|[AliExpress 1](http://s.click.aliexpress.com/e/cL7SOKla)
 
 <sup>2</sup> - **2-color** (black and white) version of the T5S **is the only one supported by SkyView's firmware**.
 
 ### Recommended
 
 **SkyView EZ** uses micro SD card to:
-- retrieve aircrafts data, such as unique ID, registration number, CN, etc...
+- retrieve aircraft's information, such as: registration number, tail/CN, make and model ;
 - retrieve voice traffic alert files (stored in WAV format). 
 
 It also uses onboard I2S DAC IC to play the voice alerts. So, if you would like to use this feature - you will need to wire your TTGO T5S with 4 Ohm speaker.
