@@ -8,7 +8,7 @@
 
 **ATTENTION**:&nbsp;&nbsp; Eject micro SD card from **EZ**'s memory card slot if any!<br> 
 
-Use **ERASE** UI "button" to apply full flash memory erase prior to first flashing with SkyViewF's firmware.<br>
+Use **ERASE** UI "button" to apply full flash memory erase prior to first flashing with SkyView's firmware.<br>
 Then press **START** button and wait for completion.
 
 <br>
