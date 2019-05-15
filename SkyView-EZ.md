@@ -2,7 +2,10 @@
 * [Bill of materials](https://github.com/lyusupov/SoftRF/wiki/SkyView-EZ#bill-of-materials)
 * [Quick start](https://github.com/lyusupov/SoftRF/wiki/SkyView-EZ#quick-start)
 * [Settings](https://github.com/lyusupov/SoftRF/wiki/SkyView-EZ#settings)
+* [Buttons](https://github.com/lyusupov/SoftRF/wiki/SkyView-EZ#buttons)
 * [SD card](https://github.com/lyusupov/SoftRF/wiki/SkyView-EZ#sd-card)
+* [Serial connection wiring](https://github.com/lyusupov/SoftRF/wiki/SkyView-EZ#serial-connection-wiring)
+* [Enclosure](https://github.com/lyusupov/SoftRF/wiki/SkyView-EZ#enclosure)
 * [Links](https://github.com/lyusupov/SoftRF/wiki/Prime-EZ#additional-information-about-t5s-board)
 
 <br>
@@ -133,9 +136,39 @@ Use [these instructions](https://github.com/lyusupov/SoftRF/wiki/SkyView.-Quick-
 
 Description of Web UI settings is located [here](https://github.com/lyusupov/SoftRF/wiki/SkyView-settings).
 
+## Buttons
+
+![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/skyview-19-buttons.jpg)
+
+
+**MODE**<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Short press and release &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; - change view mode<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Long press ( >2 sec. ) and release - soft power off<br>
+
+**UP**<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; **Radar** view - zoom out<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; **Text** view &nbsp;&nbsp; - previous aircraft info <br>
+
+**DOWN**<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; **Radar** view - zoom in<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; **Text** view &nbsp;&nbsp; - next aircraft info <br>
+
+**RESET**<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/bom/power_button.jpg)<br>
+
+<br>
+
 ## SD card
 
 Use [these instructions](https://github.com/lyusupov/SoftRF/wiki/SkyView.-SD-card) on how to make a proper SD card for **SkyView** firmware.
+
+<br>
+
+## Serial connection wiring
+
+![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/skyview-20-serial.jpg)
+
+<br>
 
 ## Enclosure
 
