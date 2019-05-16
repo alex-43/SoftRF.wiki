@@ -4,6 +4,7 @@
 * [Settings](https://github.com/lyusupov/SoftRF/wiki/SkyView-EZ#settings)
 * [Buttons](https://github.com/lyusupov/SoftRF/wiki/SkyView-EZ#buttons)
 * [SD card](https://github.com/lyusupov/SoftRF/wiki/SkyView-EZ#sd-card)
+* [Speaker](https://github.com/lyusupov/SoftRF/wiki/SkyView-EZ#speaker)
 * [Serial connection wiring](https://github.com/lyusupov/SoftRF/wiki/SkyView-EZ#serial-connection-wiring)
 * [Enclosure](https://github.com/lyusupov/SoftRF/wiki/SkyView-EZ#enclosure)
 * [Links](https://github.com/lyusupov/SoftRF/wiki/Prime-EZ#additional-information-about-t5s-board)
@@ -161,6 +162,14 @@ Description of Web UI settings is located [here](https://github.com/lyusupov/Sof
 ## SD card
 
 Use [these instructions](https://github.com/lyusupov/SoftRF/wiki/SkyView.-SD-card) on how to make a proper SD card for **SkyView** firmware.
+
+<br>
+
+## Speaker
+
+![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/skyview-21-speaker.jpg)
+
+Use pads **1** when you need to solder or pins **2** if you want to plug. 
 
 <br>
 
