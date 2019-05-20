@@ -181,16 +181,13 @@ Use pads **1** when you need to solder or pins **2** if you want to plug.
 
 ## Enclosure
 
-TBD
-<!--
-STL files of 3D printable enclosure are available. For details, please, read [this page](https://github.com/lyusupov/SoftRF/tree/master/case/v5).
+STL files of 3D printable enclosure are available. For details, please, read [this page](https://github.com/lyusupov/SoftRF/tree/master/case/SkyView).
 
 <br>
 
-<img src="https://github.com/lyusupov/SoftRF/raw/master/documents/images/SoftRF-Case-v5-Components.jpg" height="296" width="350">
+<img src="https://github.com/lyusupov/SoftRF/raw/master/documents/images/skyview-22-enclosure.jpg" height="241" width="350">
 
 <br>
--->
 
 ## Additional information about TTGO T5S board
 1. [LilyGO's website](http://www.lilygo.cn/claprod_view.aspx?TypeId=21&Id=996)
