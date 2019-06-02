@@ -185,7 +185,7 @@ STL files of 3D printable enclosure are available. For details, please, read [th
 
 <br>
 
-<img src="https://github.com/lyusupov/SoftRF/raw/master/documents/images/skyview-22-enclosure.jpg" height="241" width="350">
+<p><img src="https://github.com/lyusupov/SoftRF/raw/master/documents/images/skyview-22-enclosure.jpg" height="241" width="350">&nbsp;&nbsp;<img src="https://github.com/lyusupov/SoftRF/raw/master/documents/images/skyview-25.jpg" height="241" width="178">&nbsp;&nbsp;<img src="https://github.com/lyusupov/SoftRF/raw/master/documents/images/skyview-24.jpg" height="241" width="175"></p>
 
 <br>
 
