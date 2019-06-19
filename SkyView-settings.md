@@ -9,10 +9,12 @@
 
 ### Connection type
 
-&nbsp;&nbsp;&nbsp;&nbsp; **Serial** &nbsp;&nbsp;&nbsp;&nbsp; &nbsp;&nbsp;&nbsp; - wired connection (3.3V logic levels) ;<br>
-&nbsp;&nbsp;&nbsp;&nbsp; **WiFi UDP** <sup>2</sup> - wireless connection .<br>
+&nbsp;&nbsp;&nbsp;&nbsp; **Serial** &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; - wired connection (3.3V logic levels) ;<br>
+&nbsp;&nbsp;&nbsp;&nbsp; **WiFi UDP** <sup>2</sup> &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; - WiFi wireless connection ;<br>
+&nbsp;&nbsp;&nbsp;&nbsp; **Bluetooth SPP** <sup>3</sup> &nbsp; - Bluetooth wireless connection .<br>
 
-<sup>2</sup> - port 10110 for NMEA, port 4000 for GDL90.
+<sup>2</sup> - port 10110 for NMEA, port 4000 for GDL90 ;<br>
+<sup>3</sup> - in order to use **Bluetooth SPP** method, you need to build firmware from most recent source code, then update your SkyView EZ unit.
 
 ### Protocol
 
