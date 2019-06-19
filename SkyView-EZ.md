@@ -28,9 +28,10 @@ It is best suited to operate as **a companion device** for [SoftRF](https://gith
 Data input is accepted over:
 - "classic" **serial interface** ;
 - **Wi-Fi** UDP connection ;
-- Bluetooth <sup>1</sup>
+- **Bluetooth** SPP
+<!-- <sup>1</sup>
 
-<sup>1</sup> - with optional HC-05 (SPP) or HM-10 (LE) module.
+<sup>1</sup> - with optional HC-05 (SPP) or HM-10 (LE) module. -->
 <br>
 
 The **EZ** is considered as a "quick build kit" that requires very basic skills from a builder to assemble a complete unit.<br>
