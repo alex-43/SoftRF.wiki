@@ -41,9 +41,9 @@ Number|Component|Status|Comment
 8|HC-05 Bluetooth module|Yes|optional, output only
 9|USB port|Yes|optional, Serial-over-USB mode only
 10|built-in LED (on PC13)|Yes
-10|SD card adapter|No|
-11|potentiometer|No|
-12|RFM69W radio|No|
+11|SD card adapter|No|
+12|potentiometer|No|
+13|RFM69W radio|No|
 
 <br>
 
