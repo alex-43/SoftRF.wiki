@@ -119,9 +119,21 @@ To get more - think about to migrate your hardware onto RFM95W radio.<br>
 
 Use [these firmware build instructions](https://github.com/lyusupov/SoftRF/tree/master/software/firmware/source#stm32) in order to update your "**Blue Pill**"'s internal flash memory.
 
-## Conclusion
+## Epilogue
 
-TBD
+Once you decide to initiate upgrade of your OGN tracker onto SoftRF firmware, I would recommend you to:
+
+1) At first, build the binary of SoftRF firmware with 'OGN radio driver' activated and flash it into your tracker.<br>
+There will be no any hardware mods necessary in this case. After the update, the unit should work just fine, like it did before, but with no extra radio protocols available yet.<br>
+
+2) if you are ready to get more and fortunate to have RFM69HCW in your tracker - upgrade the module onto RFM95W and take advantage of three more radio protocols ;
+
+3) Want the same plus Wi-Fi and extra features ? Move toward SoftRF [Prime Edition MkII](https://github.com/lyusupov/SoftRF/wiki/Prime-Edition-MkII) , [Standalone Edition](https://github.com/lyusupov/SoftRF/wiki/Standalone-Edition) or [Raspberry Edition](https://github.com/lyusupov/SoftRF/wiki/Raspberry-Edition).  
+ 
+And, once again, I've created this port of SoftRF firmware **not** to give you **a SOLUTION** !<br>
+But to give you **a CHANCE** !<br>
+You have to decide yourself - use it or loose it...<br>
+
 
 
 
