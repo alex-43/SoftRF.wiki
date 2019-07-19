@@ -67,7 +67,53 @@ Number|Component|Status|Comment
 
 ## Radio
 
-TBD
+
+Different OGN tracker designs are typically using different radio modules.<br>
+Applicability of certain unit for SoftRF firmware depends on what particular radio module does it have :<br>
+
+### RFM95W (SX1276)
+
+**The best variant**.<br>
+SoftRF firmware has built-in native driver for this RF IC.<br>
+Provides access to all 4 radio protocols supported.<br>
+Genuine OGN tracker firmware does also have support for this module since year 2017.<br>
+
+### RFM69HCW (SX1231)
+
+SoftRF firmware has limited support for this Semtech SX1231 RF IC through genuine OGN driver.<br>
+However, **this module is known to be pin-to-pin compatible with RFM95W** ([full article](https://lowpowerlab.com/guide/moteino/transceivers/)) :<br>
+
+<br>
+
+![](https://lowpowerlab.com/wp-content/uploads/2016/09/LowPowerLab_transceivers-1.png)
+
+
+<br>
+<br>
+
+Because of that, it is highly recommended to upgrade your OGN tracker's PCB with SX1276 radio by un-soldering an old RFM69HCW and soldering new RFM95W module.<br>
+It is considered as "win-win" case, since genuine OGN tracker firmware does already have support for this new nodule.<br>
+So if you will decide to step back - there will be no need to return RFM69HCW onto the PCB.<br>
+
+
+### RFM69W (SX1231)
+
+Cheapest one.<br>
+Most widely used in a variety of different OGN tracker designs.<br>
+Unlike RFM69HCW , this module is **NOT** pin-to-pin compatible with RFM95W one.<br>
+In order to use it with SoftRF firmware you should uncomment these lines in [_Platform_STM32.h_](https://github.com/lyusupov/SoftRF/blob/0abe37c11d91348bff43e3084178d245cfb7c5c7/software/firmware/source/SoftRF/Platform_STM32.h#L100):
+
+```
+#define USE_OGN_RF_DRIVER
+//#define WITH_RFM95
+#define WITH_RFM69
+//#define WITH_SX1272
+//#define WITH_SI4X32
+```
+then [build the binary from source code](https://github.com/lyusupov/SoftRF/tree/master/software/firmware/source#stm32). 
+
+Be aware, that **OGNTP** is the only protocol available for this module and driver !<br>
+To get more - think about to migrate your hardware onto RFM95W radio.<br>
 
 ## Firmware
 
