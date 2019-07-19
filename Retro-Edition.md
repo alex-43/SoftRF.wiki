@@ -3,7 +3,14 @@
 
 **Purpose of this SoftRF Edition is NOT for new users!** Instead, [Prime Mk II Edition](https://github.com/lyusupov/SoftRF/wiki/Prime-Edition-MkII) is recommended for you to start with.<br>
 It has also little sense for current users of ESP- or RPi- based Editions to consider this platform as any kind of an alternative.
- 
+
+* [Purpose](https://github.com/lyusupov/SoftRF/wiki/Retro-Edition#purpose)
+* [Benefits](https://github.com/lyusupov/SoftRF/wiki/Retro-Edition#benefits)
+* [Status](https://github.com/lyusupov/SoftRF/wiki/Retro-Edition#status)
+* [Radio](https://github.com/lyusupov/SoftRF/wiki/Retro-Edition#radio)
+* [Firmware](https://github.com/lyusupov/SoftRF/wiki/Retro-Edition#firmware)
+* [Epilogue](https://github.com/lyusupov/SoftRF/wiki/Retro-Edition#epilogue)
+
 ## Purpose
 
 1) **Primary focus** of this port of SoftRF firmware onto STM32 platform - is to add support for recent AcSIP's S76G single chip LoRa tracking solution ;
