@@ -137,7 +137,7 @@ There will be no any hardware mods necessary in this case. After the update, the
 
 3) Want the same plus Wi-Fi and extra features ? Move toward SoftRF [Prime Edition MkII](https://github.com/lyusupov/SoftRF/wiki/Prime-Edition-MkII) , [Standalone Edition](https://github.com/lyusupov/SoftRF/wiki/Standalone-Edition) or [Raspberry Edition](https://github.com/lyusupov/SoftRF/wiki/Raspberry-Edition).  
  
-And, once again, I've created this port of SoftRF firmware **not** to give you **a SOLUTION** !<br>
+And, once again, I've created this port of SoftRF firmware on STM32 **not** to give you **a SOLUTION** !<br>
 But to give you **a CHANCE** !<br>
 You have to decide yourself - use it or loose it...<br>
 
