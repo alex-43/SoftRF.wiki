@@ -9,6 +9,23 @@ It has also little sense for current users of ESP- or RPi- based Editions to con
 1) **Primary focus** of this port of SoftRF firmware onto STM32 platform - is to add support for recent AcSIP's S76G single chip LoRa tracking solution ;
 2) **Secondary purpose** of this port - is to retrofit rapidly ageing [STM32 OGN tracker](http://wiki.glidernet.org/stm32-ogn-tracker)'s hardware and firmware (it has not been updated for almost a year). **This gives a chance for current users of STM32 OGN trackers** worldwide to extend service life of this hardware a little bit, then gradually transit onto leading edge SoftRF hardware solutions.
 
+## Benefits
+
+**In addition to** a single [**OGN T**racking radio **P**rotocol](http://wiki.glidernet.org/ogn-tracking-protocol) that comes with standard OGN tracker,<br>
+SoftRF firmware gives three more options to choose from : <sup>1</sup>
+
+&nbsp;&nbsp;&nbsp;&nbsp; **Legacy** &nbsp;&nbsp; - [Air V6](https://pastebin.com/YK2f8bfm) ;<br>
+&nbsp;&nbsp;&nbsp;&nbsp; **P3I** &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; - [PilotAware](http://www.pilotaware.com/wp-content/uploads/2017/03/Protocol.pdf) ;<br>
+&nbsp;&nbsp;&nbsp;&nbsp; **FANET** &nbsp;&nbsp; - [Skytraxx](https://raw.githubusercontent.com/3s1d/fanet-stm32/master/Src/fanet/radio/protocol.txt) .<br>
+
+<sup>1</sup> - valid for RFM95W (SX1276) radio module in conjunction with native SoftRF radio driver.
+
+And **in addition to** a single FLARM **NMEA data protocol** that comes with standard OGN tracker,<br>
+SoftRF firmware provides two more:
+
+- &nbsp; [**Garmin GDL90**](https://github.com/lyusupov/SoftRF/wiki/Garmin-GDL90-compatibility) ;<br>
+- &nbsp; [**Dump1090**](https://github.com/lyusupov/SoftRF/wiki/Integration-with-RTL‐SDR-based-ADS‐B-receivers) .<br>
+
 ## Status
 
 SoftRF/STM32 firmware operation has been validated on STM32F103C8 "**Blue Pill**" hardware platform.<br>
@@ -31,19 +48,20 @@ Pins assignment and wiring was intentionally chosen to match those of that genui
 
 Number|Component|Status|Comment
 ---|---|---|---
-1|STM32F103C8 MCU|Yes|revision with 128Kb of flash memory only
-2|GNSS module|Yes|
-3|RFM95W radio|Yes|
-4|BMPx80 barometric sensor|Yes|
-5|buzzer|Yes|
-6|battery voltage meter (on PB1)|Yes|
-7|0.96 OLED display|Yes|optional
-8|HC-05 Bluetooth module|Yes|optional, output only
-9|USB port|Yes|optional, Serial-over-USB mode only
-10|built-in LED (on PC13)|Yes
-11|SD card adapter|No|
-12|potentiometer|No|
-13|RFM69W radio|No|
+1|STM32F103C8 MCU|![](https://placehold.it/100x50/00A000/000000?text=Yes)|revision with 128Kb of flash memory only
+2|GNSS module|![](https://placehold.it/100x50/00A000/000000?text=Yes)|
+3|RFM95W radio|![](https://placehold.it/100x50/00A000/000000?text=Yes)|
+4|RFM69W radio|![](https://placehold.it/100x50/FFFF00/000000?text=Yes)|operates through OGN driver with OGNTP protocol only
+5|BMPx80 barometric sensor|![](https://placehold.it/100x50/00A000/000000?text=Yes)|
+6|buzzer|![](https://placehold.it/100x50/00A000/000000?text=Yes)|
+7|battery voltage meter (on PB1)|![](https://placehold.it/100x50/00A000/000000?text=Yes)|
+8|0.96 OLED display|![](https://placehold.it/100x50/00A000/000000?text=Yes)|optional
+9|HC-05 Bluetooth module|![](https://placehold.it/100x50/FFFF00/000000?text=Yes)|optional, output only
+10|USB port|![](https://placehold.it/100x50/00A000/000000?text=Yes)|optional, Serial-over-USB mode only
+11|built-in LED (on PC13)|![](https://placehold.it/100x50/00A000/000000?text=Yes)|
+12|SD card adapter|![](https://placehold.it/100x50/FF0000/000000?text=No)|
+13|potentiometer|![](https://placehold.it/100x50/FF0000/000000?text=No)|
+
 
 <br>
 
