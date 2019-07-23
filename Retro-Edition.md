@@ -60,7 +60,7 @@ Number|Component|Status|Comment
 3|RFM95W radio|![](https://placehold.it/100x50/00A000/000000?text=Yes)|
 4|RFM69W radio|![](https://placehold.it/100x50/FFFF00/000000?text=Yes)|operates through OGN driver with OGNTP protocol only
 5|BMPx80 barometric sensor|![](https://placehold.it/100x50/00A000/000000?text=Yes)|
-6|buzzer|![](https://placehold.it/100x50/00A000/000000?text=Yes)|
+6|buzzer|![](https://placehold.it/100x50/FFFF00/000000?text=Yes)|test tones only
 7|battery voltage meter (on PB1)|![](https://placehold.it/100x50/00A000/000000?text=Yes)|
 8|0.96 OLED display|![](https://placehold.it/100x50/00A000/000000?text=Yes)|optional
 9|HC-05 Bluetooth module|![](https://placehold.it/100x50/FFFF00/000000?text=Yes)|optional, output only
