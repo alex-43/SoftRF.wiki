@@ -34,6 +34,15 @@ Data input is accepted over:
 <sup>1</sup> - with optional HC-05 (SPP) or HM-10 (LE) module. -->
 <br>
 
+This illustration shows one traffic object 5+ km left, behind and below of SoftRF & SkyView aircraft carrier:<br>
+
+<br>
+
+<img src="https://github.com/lyusupov/SoftRF/raw/master/documents/images/skyview-30-distance.jpg" height="425" width="800">
+
+<br>
+<br>
+
 The **EZ** is considered as a "quick build kit" that requires very basic skills from a builder to assemble a complete unit.<br>
  
 This **SkyView**'s variant is based on third-party's hardware - [**TTGO T5S**](http://s.click.aliexpress.com/e/Zp4ygfQ) board, which is available for direct purchase from manufacturer at more or less reasonable price (30+ USD).
