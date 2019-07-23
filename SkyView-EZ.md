@@ -38,7 +38,7 @@ This illustration shows one traffic object 5+ km left, behind and below of SoftR
 
 <br>
 
-<img src="https://github.com/lyusupov/SoftRF/raw/master/documents/images/skyview-30-distance.jpg" height="425" width="800">
+<img src="https://github.com/lyusupov/SoftRF/raw/master/documents/images/skyview-30-distance.jpg" height="372" width="700">
 
 <br>
 <br>
