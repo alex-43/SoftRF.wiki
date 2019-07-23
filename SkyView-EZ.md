@@ -34,7 +34,7 @@ Data input is accepted over:
 <sup>1</sup> - with optional HC-05 (SPP) or HM-10 (LE) module. -->
 <br>
 
-This illustration shows one traffic object 5+ km left, behind and below of SoftRF & SkyView aircraft carrier:
+This illustration shows one traffic object 5+ km left, behind and below of SoftRF & SkyView carrier aircraft:
 <br>
 
 <img src="https://github.com/lyusupov/SoftRF/raw/master/documents/images/skyview-30-distance.jpg" height="372" width="700">
