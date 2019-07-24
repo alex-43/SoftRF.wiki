@@ -99,7 +99,7 @@ However, **this module is known to be pin-to-pin compatible with RFM95W** ([full
 <br>
 
 Because of that, it is highly recommended to upgrade your OGN tracker's PCB with SX1276 radio by un-soldering an old RFM69HCW and soldering new RFM95W module.<br>
-It is considered as "win-win" case, since genuine OGN tracker firmware does already have support for this new nodule.<br>
+It is considered as "win-win" case, since genuine OGN tracker firmware does already have support for this new module.<br>
 So if you will decide to step back - there will be no need to return RFM69HCW onto the PCB.<br>
 
 
