@@ -37,7 +37,7 @@ Baud rate of **Serial** connection.
 ### Source WiFi SSID
 
 SSID of Wi-Fi UDP NMEA or GDL90 data server (Access Point).<br>
-Typically, the "server" is one of **SoftRF** Editions. But other sources, such as **Stratux** or similar equipment, should also suffice.
+Typically, the "server" is one of **SoftRF** Editions. But other sources, such as **SkyEcho**, **PilotAware**, **Stratux** or similar equipment, should also suffice.
 
 ### Source WiFi PSK
 
