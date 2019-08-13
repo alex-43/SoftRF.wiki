@@ -100,7 +100,7 @@ This is an illustration of that compatibility -<br>
 I use RFM69**HC**W been soldered on the same [SoftRF LoRa](https://github.com/lyusupov/SoftRF/wiki/SoftRF-LoRa-module) PCB design, that RFM95W module uses as well :<br>
 <br>
 
-<img src="https://github.com/lyusupov/SoftRF/raw/eb5625e5b6b5b962a92334ae02bee938e7b9912b/documents/images/stm32_rfm69.jpg">
+<img src="https://raw.githubusercontent.com/lyusupov/SoftRF/master/documents/images/stm32_rfm69.jpg">
 
 <br>
 <br>
