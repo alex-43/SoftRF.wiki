@@ -94,6 +94,13 @@ However, **this module is known to be pin-to-pin compatible with RFM95W** ([full
 
 ![](https://lowpowerlab.com/wp-content/uploads/2016/09/LowPowerLab_transceivers-1.png)
 
+<br>
+
+This is an illustration of that compatibility -<br>
+I use RFM69**HC**W been soldered on the same [SoftRF LoRa](https://github.com/lyusupov/SoftRF/wiki/SoftRF-LoRa-module) PCB design, that RFM95W module uses as well :<br>
+<br>
+
+<img src="https://github.com/lyusupov/SoftRF/raw/eb5625e5b6b5b962a92334ae02bee938e7b9912b/documents/images/stm32_rfm69.jpg">
 
 <br>
 <br>
