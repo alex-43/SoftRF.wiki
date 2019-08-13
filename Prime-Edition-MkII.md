@@ -6,6 +6,7 @@
 * [Enclosure](https://github.com/lyusupov/SoftRF/wiki/Prime-Edition-MkII#enclosure)
 * [Optional equipment](https://github.com/lyusupov/SoftRF/wiki/Prime-Edition-MkII#optional-equipment)
 * [Links](https://github.com/lyusupov/SoftRF/wiki/Prime-Edition-MkII#additional-information-about-t-beam-board)
+* [What's new in rev. 10 of TTGO T-Beam](https://github.com/lyusupov/SoftRF/wiki/Prime-Edition-MkII#t-beam-v10) ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/new-icon.jpg)
 
 **Prime Edition Mark II** is a successor of original SoftRF [**Prime Edition**](https://github.com/lyusupov/SoftRF/wiki/Prime-Edition).
 
@@ -120,3 +121,34 @@ STL files of 3D printable enclosure are available. For details, please, read [th
 3. [TTN Forum thread](https://www.thethingsnetwork.org/forum/t/big-esp32-sx127x-topic-part-2/11973)
 4. [Introduction video](https://youtu.be/w1Saxj4Ete4), made by Lily Zhong  
 5. [YouTube video review](https://www.youtube.com/watch?v=cjVwTf8iDFY), made by Andreas Spiess
+
+## T-Beam V10
+
+Effective from August of year 2019 the **LilyGO** manufacturer has started to ship revision V10 (a.k.a. T22_V1.0 20190612) of the **T-Beam** board. Same as before, it comes with SoftRF firmware 1.0-RC6+ been pre-installed **by default**.<br>
+
+LilyGO engineers have made some major and minor improvements over previous revisions of the board, such as:
+- AXP192 PMU is now in use ;
+- GPS PPS output signal is connected to an ESP32's GPIO pin.
+ 
+They've applied some hardware bug fixes as well. To name a few: [#3](https://github.com/LilyGO/TTGO-T-Beam/issues/3) , [#8](https://github.com/LilyGO/TTGO-T-Beam/issues/8) .
+
+The board's PCB layout has been changed. RF antenna connector is now off-center:<br>
+
+![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/Prime2_T22_V10_1.jpg)
+
+Location of micro-USB connector and buttons is also a little bit different:<br>
+
+![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/Prime2_T22_V10_2.jpg) 
+
+<br>
+
+### Power button function <sup>2</sup>
+
+<sup>2</sup> - valid for V08-V10 T-Beam hardware with SoftRF RC6+ firmware revision(s)  only
+
+When unit is **Off**:<br>
+ - press and release power button to turn the unit **On**.
+
+When unit is **On**:<br>
+- press and keep holding power button for 3-5 seconds to put the unit in **Sleep mode**, or
+- press and keep holding the button for 6+ seconds to put the unit in complete **Power Off** state.
