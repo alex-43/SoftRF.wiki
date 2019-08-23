@@ -30,7 +30,7 @@ The **Prime Mark II** has most of the features of the [**Standalone Edition**](h
 - Barometric sensor;
 - Option to fit a genuine Nordic NRF905.
  
-Effective from July 13th of year 2018 the **LilyGO** manufacturer has started to ship the **T-Beam** board with SoftRF firmware been pre-installed **by default**.
+<!-- Effective from July 13th of year 2018 the **LilyGO** manufacturer has started to ship the **T-Beam** board with SoftRF firmware been pre-installed **by default**. -->
 
 ## FAI SGP Final 2019
 
@@ -135,7 +135,7 @@ STL files of 3D printable enclosure are available. For details, please, read [th
 
 ## T-Beam V10
 
-Effective from August of year 2019 the **LilyGO** manufacturer has started to ship revision V10 (a.k.a. T22_V1.0 20190612) of the **T-Beam** board. Same as before, it comes with SoftRF firmware 1.0-RC6+ been pre-installed **by default**.<br>
+Effective from August of year 2019 the **LilyGO** manufacturer has started to ship revision V10 (a.k.a. T22_V1.0 20190612) of the **T-Beam** board. <!-- Same as before, it comes with SoftRF firmware 1.0-RC6+ been pre-installed **by default**. --><br>
 
 LilyGO engineers have made some major and minor improvements over previous revisions of the board, such as:
 - AXP192 PMU is now in use ;
