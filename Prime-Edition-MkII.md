@@ -30,7 +30,7 @@ The **Prime Mark II** has most of the features of the [**Standalone Edition**](h
 - Barometric sensor;
 - Option to fit a genuine Nordic NRF905.
  
-<!-- Effective from July 13th of year 2018 the **LilyGO** manufacturer has started to ship the **T-Beam** board with SoftRF firmware been pre-installed **by default**. -->
+Effective from July 13th of year 2018 the **LilyGO** manufacturer has started to ship the **T-Beam** board with SoftRF firmware been pre-installed **by default**.
 
 ## FAI SGP Final 2019
 
@@ -152,6 +152,15 @@ Location of micro-USB connector and buttons is also a little bit different:<br>
 ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/Prime2_T22_V10_2.jpg) 
 
 <br>
+
+---
+**ATTENTION** !
+
+ There were reports that some of the **V10 boards has become delivered without SoftRF firmware** in it.<br>
+Contact to your seller and/or manually install the RC6+ firmware as follows:
+1) take [this file](https://github.com/lyusupov/SoftRF/raw/master/software/firmware/binaries/ESP32/SoftRF/SoftRF-firmware-v1.0-rc6%2B-ESP32.zip), and
+2) follow [these instructions](https://github.com/lyusupov/SoftRF/blob/master/software/firmware/binaries/README.md#esp32).
+---
 
 ### Power button function <sup>2</sup>
 
