@@ -12,7 +12,7 @@
 ---
 
 _This **Flight Recorder** is NOT certified by IGC GFAC as an "approved" flight data logger_.<br>
-_And there is no any intention to apply for the certification procedure soon or in the future_.
+_And there is no any intention to apply for the certification procedure either soon or in the future_.
 
 ---
 
