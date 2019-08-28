@@ -2,7 +2,7 @@
 
 ---
 
-_This **Flight Recorder** is NOT certified by IGC GFAC as "approved" flight data logger_.<br>
+_This **Flight Recorder** is NOT certified by IGC GFAC as an "approved" flight data logger_.<br>
 _And there is no any intention to apply for the certification procedure soon or in the future_.
 
 ---
@@ -38,4 +38,52 @@ If you have reasons not to buy a complete product, you may consider to build the
 <img src="https://github.com/lyusupov/SoftRF/raw/master/documents/images/iLogger-DIY.jpg" width="400" height="414">
 
 <br>
+<br>
+<br>
 
+## Buttons
+
+<br>
+
+<img src="https://github.com/lyusupov/SoftRF/raw/master/documents/images/iLogger-buttons.jpg" width="400" height="207">
+
+<br>
+<br>
+<br>
+
+**Power button function**
+
+When unit is **Off**:<br>
+ - press and release power button to turn the unit **On**.
+
+When unit is **On**:<br>
+* when backlit is **Off**:
+    * press and release power button to turn backlit on 
+* when backlit is **On**:
+    * press and release power button for 3-5 seconds to put the unit in **Sleep mode**, or
+    * press and keep holding the button for 6+ seconds to put the unit in complete **Power Off** state.
+
+
+## microSD card slot
+
+<br>
+
+<img src="https://github.com/lyusupov/SoftRF/raw/master/documents/images/iLogger-microSD.jpg" width="400" height="398">
+
+<br>
+<br>
+
+## Barometric pressure sensor
+
+The **Watch** has a 4-pin connector for (optional) external BMP/BME280 I2C barometric pressure sensor:
+<br>  
+
+<img src="https://github.com/lyusupov/SoftRF/raw/master/documents/images/iLogger-I2C.jpg" width="400" height="273">
+
+<br>
+<br>
+
+When the sensor is detected - both pressure and GNSS altitudes will be recorded.<br>
+If not - IGC **type B** records will contain GNSS altitude only.
+ 
+ 
