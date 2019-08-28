@@ -1,3 +1,12 @@
+* [Hardware](https://github.com/lyusupov/SoftRF/wiki/Flight-Recorder#hardware)
+* [Bill of materials](https://github.com/lyusupov/SoftRF/wiki/Flight-Recorder#bill-of-materials)
+* [Buttons](https://github.com/lyusupov/SoftRF/wiki/Flight-Recorder#buttons)
+* [microSD card slot](https://github.com/lyusupov/SoftRF/wiki/Flight-Recorder#microsd-card-slot)
+* [Barometric pressure sensor](https://github.com/lyusupov/SoftRF/wiki/Flight-Recorder#barometric-pressure-sensor)
+* [Quick start](https://github.com/lyusupov/SoftRF/wiki/Flight-Recorder#quick-start)
+
+<br>
+
 **ATTENTION** !
 
 ---
