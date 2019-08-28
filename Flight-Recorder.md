@@ -41,6 +41,27 @@ If you have reasons not to buy a complete product, you may consider to build the
 <br>
 <br>
 
+## Bill of materials
+
+Number|Part|Qty|Picture|Source
+---|---|---|---|--- 
+1|TTGO T-Watch<br>**with NEO-M8N GPS** (H326)|1|<img src="https://github.com/lyusupov/SoftRF/raw/master/documents/images/bom/t-watch-gps.jpg" width="300" height="272">|[AliExpress 1](https://www.aliexpress.com/item/33038999162.html)
+
+<br>
+
+Built-in **T-Watch** battery's capacity is rated to 200 mAh only.<br>
+The battery life time when **Flight Recorder** firmware is running - about 2.5 hours.<br>
+If you need more endurance time - think about external battery or a power bank, like this one:
+
+### Recommended
+     
+Number|Part|Qty|Picture|Source
+---|---|---|---|--- 
+1|Magnetic Power Bank<br>Type-C|1|<img src="https://github.com/lyusupov/SoftRF/raw/master/documents/images/bom/powerbank-typec.jpg" width="300" height="293">|[AliExpress 1](https://www.aliexpress.com/item/32973687737.html)
+
+<br>
+<br>
+
 ## Buttons
 
 <br>
