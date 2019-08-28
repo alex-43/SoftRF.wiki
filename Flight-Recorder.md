@@ -1,16 +1,17 @@
+**ATTENTION** !
+
+---
+
+_This **Flight Recorder** is NOT certified by IGC GFAC as "approved" flight data logger_.<br>
+_And there is no any intention to apply for the certification procedure soon or in the future_.
+
+---
 
 This equipment is designed to give a simple and affordable way to record a flight:
 - straight into **IGC** <sup>1</sup> data **format**, and 
 - direct onto an **SD card** storage. 
 
 <sup>1</sup> - **A** and **B** record types are the only two supported out of full [IGC FR standard](http://www.ukiws.demon.co.uk/GFAC/documents/tech_spec_gnss.pdf).
-
-**ATTENTION** !
-
-```
-This **Flight Recorder** is NOT certified by IGC GFAC as "approved" flight data logger.
-And there is no any intention to apply for the certification procedure soon or in the future. 
-```
 
 Below is an illustration of how the recorded file is shown in popular SeeYou flight analysis software:
 <br>
