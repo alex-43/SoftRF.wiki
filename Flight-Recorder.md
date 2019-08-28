@@ -90,7 +90,7 @@ When unit is **On**:<br>
 * when backlit is **Off**:
     * press and release power button to turn backlit on 
 * when backlit is **On**:
-    * press and release power button for 3-5 seconds to put the unit in **Sleep mode**, or
+    * press and release power button for 2-3 seconds to put the unit in **Sleep mode**, or
     * press and keep holding the button for 6+ seconds to put the unit in complete **Power Off** state.
 
 
