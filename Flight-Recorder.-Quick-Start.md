@@ -58,8 +58,8 @@ It will start recording automatically as soon as it gets very first fix.<br>
 <br>
 
 
-10. Take the microSD card out of the Watch and plug it into a PC/laptop or smartphone/tablet.<br>
-    Open up **Flights** folder of the card's filesystem in a 'File Manager' and look for files named alike:<br>
+10. Take the microSD card out of the **Watch** and plug it into a PC/laptop or smartphone/tablet.<br>
+    Open up **Flights** folder of the card's filesystem in a '_File Manager_' and look for files named alike:<br>
     **YYYY-MM-DD-XSR-HHH-NN.IGC**<br>
     (YYYY - year, MM - month, DD - day, HHH - HEX digits, NN - decimal digits)<br>
 
