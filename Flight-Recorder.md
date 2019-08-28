@@ -96,7 +96,7 @@ When unit is **On**:<br>
 
 ## Barometric pressure sensor
 
-The **Watch** has a 4-pin connector for (optional) external BMP/BME280 I2C barometric pressure sensor:
+The **Watch** has 4-pin connector for (optional) external BMP/BME280 I2C barometric pressure sensor:
 <br>  
 
 <img src="https://github.com/lyusupov/SoftRF/raw/master/documents/images/iLogger-I2C.jpg" width="400" height="273">
@@ -106,5 +106,9 @@ The **Watch** has a 4-pin connector for (optional) external BMP/BME280 I2C barom
 
 When the sensor is detected - both pressure and GNSS altitudes will be recorded.<br>
 If not - IGC **type B** records will contain GNSS altitude only.
- 
+
+## Quick start
+
+Use [these instructions](https://github.com/lyusupov/SoftRF/wiki/Flight-Recorder.-Quick-Start) to start operating with your delivered **T-Watch**.
+
  
