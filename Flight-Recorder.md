@@ -3,7 +3,14 @@ This equipment is designed to give a simple and affordable way to record a fligh
 - straight into **IGC** <sup>1</sup> data **format**, and 
 - direct onto an **SD card** storage. 
 
-<sup>1</sup> - record types **A** and **B** are the only two supported out of [IGC FR standard](http://www.ukiws.demon.co.uk/GFAC/documents/tech_spec_gnss.pdf).
+<sup>1</sup> - **A** and **B** record types are the only two supported out of full [IGC FR standard](http://www.ukiws.demon.co.uk/GFAC/documents/tech_spec_gnss.pdf).
+
+**ATTENTION** !
+
+```
+This **Flight Recorder** is NOT certified by IGC GFAC as "approved" flight data logger.
+And there is no any intention to apply for the certification procedure soon or in the future. 
+```
 
 Below is an illustration of how the recorded file is shown in popular SeeYou flight analysis software:
 <br>
@@ -27,7 +34,7 @@ Below is an illustration of how the recorded file is shown in popular SeeYou fli
 If you have reasons not to buy a complete product, you may consider to build the device by yourself:
 <br>
 
-<img src="https://github.com/lyusupov/SoftRF/raw/master/documents/images/iLogger-DIY.jpg">
+<img src="https://github.com/lyusupov/SoftRF/raw/master/documents/images/iLogger-DIY.jpg" width="400" height="414">
 
 <br>
 
