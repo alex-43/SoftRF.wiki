@@ -22,7 +22,7 @@ This equipment is designed to give a simple and affordable way to record a fligh
 
 <sup>1</sup> - **A** and **B** record types are the only two supported out of full [IGC FR standard](http://www.ukiws.demon.co.uk/GFAC/documents/tech_spec_gnss.pdf).
 
-Below is an illustration of how the recorded file is shown in popular SeeYou flight analysis software:
+Below is an illustration of how the recorded file is shown in popular [**SeeYou**](https://www.naviter.com/products/seeyou/) flight analysis software:
 <br>
 
 <img src="https://github.com/lyusupov/SoftRF/raw/master/documents/images/iLogger-SeeYou.JPG">
