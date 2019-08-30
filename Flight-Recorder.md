@@ -141,8 +141,8 @@ Use [these instructions](https://github.com/lyusupov/SoftRF/wiki/Flight-Recorder
 
 To alter logger's default settings onto your own ones:
 1) download [settings.py](https://raw.githubusercontent.com/lyusupov/SoftRF/master/software/firmware/source/iLogger/settings.py) file ;
-2) copy the file into root directory on your SD card ;
-3) edit **settings.py** file on SD card as follows -
+2) copy the file into root directory of your SD card ;
+3) edit **settings.py** file on the SD card as follows -
 
     Substitute:
     * 'John Doe' with 'Your Name'
