@@ -22,7 +22,7 @@ This equipment is designed to give a simple and affordable way to record a fligh
 
 <sup>1</sup> - **A** and **B** record types are the only two supported out of full [IGC FR technical specifications](http://www.ukiws.demon.co.uk/GFAC/documents/tech_spec_gnss.pdf).
 
-Below is an illustration of how the recorded file is shown in popular [**SeeYou**](https://www.naviter.com/products/seeyou/) flight analysis software:
+Below is an illustration of how the recorded file is shown in most commonly used [**SeeYou**](https://www.naviter.com/products/seeyou/) flight analysis software:
 <br>
 
 <img src="https://github.com/lyusupov/SoftRF/raw/master/documents/images/iLogger-SeeYou.JPG">
@@ -120,4 +120,22 @@ If not - IGC **type B** records will contain GNSS altitude only.
 
 Use [these instructions](https://github.com/lyusupov/SoftRF/wiki/Flight-Recorder.-Quick-Start) to start operating with your delivered **T-Watch**.
 
+## Settings
+
+To alter logger's default settings onto your own ones:
+1) download [settings.py](https://raw.githubusercontent.com/lyusupov/SoftRF/master/software/firmware/source/iLogger/settings.py) file ;
+2) copy the file into root directory on your SD card ;
+3) edit **settings.py** file on SD card as follows -
+
+    Substitute:
+    * 'John Doe' with 'Your Name'
+    * 'Jessica Alba' with 'Your copilot's Name', if any
+    * 'Duo Discus' with 'your aircraft's Model'
+    * 'RF-012345' with 'your aircraft's Registration'
+    * 'ZZ' with 'your aircraft's tail/CN' 
+    * 'Doubleseater' with 'your aircraft's Class'
+
+While doing these modifications, be careful and keep the syntax within the Python programming language one's.<br>
+Your device will likely fail to boot properly otherwise. If this happens to you - remove **settings.py** file from SD card, then repeat the instructions from the beginning.
+ 
  
