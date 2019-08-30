@@ -4,6 +4,8 @@
 * [microSD card slot](https://github.com/lyusupov/SoftRF/wiki/Flight-Recorder#microsd-card-slot)
 * [Barometric pressure sensor](https://github.com/lyusupov/SoftRF/wiki/Flight-Recorder#barometric-pressure-sensor)
 * [Quick start](https://github.com/lyusupov/SoftRF/wiki/Flight-Recorder#quick-start)
+* [Settings](https://github.com/lyusupov/SoftRF/wiki/Flight-Recorder#settings)
+* [Credits](https://github.com/lyusupov/SoftRF/wiki/Flight-Recorder#credits)
 
 <br>
 
@@ -137,5 +139,15 @@ To alter logger's default settings onto your own ones:
 
 While doing these modifications, be careful and keep the syntax within the Python programming language one's.<br>
 Your device will likely fail to boot properly otherwise. If this happens to you - remove **settings.py** file from SD card, then repeat the instructions from the beginning.
- 
+
+## Credits
+
+Name|Subject
+---|---
+[Tobias Bieniek](https://github.com/Turbo87)|Python [IGC format encoder](https://github.com/Turbo87/aerofiles)
+[LilyGO company](http://www.lilygo.cn/)|[TTGO T-Watch](http://www.lilygo.cn/claprod_view.aspx?TypeId=21&Id=1124&FId=t28:21:28)
+[Boris Lovosevic](https://github.com/loboris)|[port of MicroPython on ESP32](https://github.com/loboris/MicroPython_ESP32_psRAM_LoBo)
+[Lewis He](https://github.com/lewisxhe)|[MicroPython library for AXP202](https://github.com/lewisxhe/AXP202_PythonLibrary)
+
+
  
