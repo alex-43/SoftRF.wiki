@@ -1,4 +1,5 @@
 * [Hardware](https://github.com/lyusupov/SoftRF/wiki/Flight-Recorder#hardware)
+* [Disclaimer](https://github.com/lyusupov/SoftRF/wiki/Flight-Recorder#disclaimer)
 * [Bill of materials](https://github.com/lyusupov/SoftRF/wiki/Flight-Recorder#bill-of-materials)
 * [Buttons](https://github.com/lyusupov/SoftRF/wiki/Flight-Recorder#buttons)
 * [microSD card slot](https://github.com/lyusupov/SoftRF/wiki/Flight-Recorder#microsd-card-slot)
@@ -52,6 +53,20 @@ If you have reasons not to buy a complete product, you may consider to build the
 <br>
 <br>
 
+## Disclaimer
+
+In general a lot of Chinese DIY electronics manufacturers are known to behave this way:
+- sometimes they may not apply necessary **Q.C.** before releasing of a product from factory ;
+- they may arbitrary change schematics and electronic components from one batch to the next one ;
+- they may terminate manufacturing of a board just few month after initial production. 
+ 
+Because of that, author of Flight Recorder:
+- will reject any hardware related claims associated with TTGO T-Watch product. Ask for support from seller or manufacturer ;
+- reserves the right to suspend or terminate support of TTGO T-Watch in the firmware at any time.
+
+For the time being ( August '19 ) there were **no** critical hardware issues reported for current version of the T-Watch product. However things my change over the time...<br>
+If you have issues with bringing up your new TTGO T-Watch or just not happy with the product - be prepared to execute your Purchase Protection plan.
+
 ## Bill of materials
 
 Number|Part|Qty|Picture|Source
@@ -68,7 +83,7 @@ If you need more endurance - think about external battery or a power bank, like 
      
 Number|Part|Qty|Picture|Source
 ---|---|---|---|--- 
-1|Magnetic Power Bank<br>Type-C|1|<img src="https://github.com/lyusupov/SoftRF/raw/master/documents/images/bom/powerbank-typec.jpg" width="300" height="293">|[AliExpress 1](http://s.click.aliexpress.com/e/ODpXCWfW)
+1|Magnetic Power Bank<br>Type-C|1|<img src="https://github.com/lyusupov/SoftRF/raw/master/documents/images/bom/powerbank-typec.jpg" width="300" height="293">|[AliExpress 1](http://s.click.aliexpress.com/e/ODpXCWfW)&nbsp;[2](http://s.click.aliexpress.com/e/Ni6edMPe)
 
 <br>
 <br>
