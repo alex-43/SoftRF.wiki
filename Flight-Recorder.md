@@ -56,7 +56,7 @@ If you have reasons not to buy a complete product, you may consider to build the
 
 Number|Part|Qty|Picture|Source
 ---|---|---|---|--- 
-1|TTGO T-Watch<br>**with NEO-M8N GPS** (H326)|1|<img src="https://github.com/lyusupov/SoftRF/raw/master/documents/images/bom/t-watch-gps.jpg" width="300" height="272">|[AliExpress 1](https://www.aliexpress.com/item/33038999162.html)
+1|TTGO T-Watch<br>**with NEO-M8N GPS** (H326)|1|<img src="https://github.com/lyusupov/SoftRF/raw/master/documents/images/bom/t-watch-gps.jpg" width="300" height="272">|[AliExpress 1](http://s.click.aliexpress.com/e/KdVJjhL6)&nbsp;[2](https://www.aliexpress.com/item/33038999162.html)&nbsp;[3](http://s.click.aliexpress.com/e/LFKHlQVK)
 
 <br>
 
@@ -68,7 +68,7 @@ If you need more endurance - think about external battery or a power bank, like 
      
 Number|Part|Qty|Picture|Source
 ---|---|---|---|--- 
-1|Magnetic Power Bank<br>Type-C|1|<img src="https://github.com/lyusupov/SoftRF/raw/master/documents/images/bom/powerbank-typec.jpg" width="300" height="293">|[AliExpress 1](https://www.aliexpress.com/item/32973687737.html)
+1|Magnetic Power Bank<br>Type-C|1|<img src="https://github.com/lyusupov/SoftRF/raw/master/documents/images/bom/powerbank-typec.jpg" width="300" height="293">|[AliExpress 1](http://s.click.aliexpress.com/e/ODpXCWfW)
 
 <br>
 <br>
