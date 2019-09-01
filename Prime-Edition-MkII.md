@@ -127,7 +127,7 @@ STL files of 3D printable enclosure are available. For details, please, read [th
 
 [**Flight Recorder**](https://github.com/lyusupov/SoftRF/wiki/Flight-Recorder)
 
-<p><img src="https://github.com/lyusupov/SoftRF/raw/master/documents/images/iLogger-boot.jpg" width="200" height="280">&nbsp;<img src="https://github.com/lyusupov/SoftRF/raw/master/documents/images/iLogger-SeeYou.JPG" width="532" height="280"></p>
+<p><img src="https://github.com/lyusupov/SoftRF/raw/master/documents/images/iLogger-boot.jpg" width="186" height="260">&nbsp;<img src="https://github.com/lyusupov/SoftRF/raw/master/documents/images/iLogger-SeeYou.JPG" width="494" height="260"></p>
 
 <br>
 
