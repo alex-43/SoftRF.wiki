@@ -71,7 +71,7 @@ If you have issues with bringing up your new TTGO T-Watch or just not happy with
 
 Number|Part|Qty|Picture|Source
 ---|---|---|---|--- 
-1|TTGO T-Watch<br>**with NEO-M8N GPS** (H326)|1|<img src="https://github.com/lyusupov/SoftRF/raw/master/documents/images/bom/t-watch-gps.jpg" width="300" height="272">|[AliExpress 1](http://s.click.aliexpress.com/e/KdVJjhL6)&nbsp;[2](https://www.aliexpress.com/item/33038999162.html)&nbsp;[3](http://s.click.aliexpress.com/e/LFKHlQVK)
+1|TTGO T-Watch<br>**with NEO-M8N GPS** (H326)|1|<img src="https://github.com/lyusupov/SoftRF/raw/master/documents/images/bom/t-watch-gps.jpg" width="300" height="272">|[AliExpress 1](http://s.click.aliexpress.com/e/KdVJjhL6)&nbsp;[2](https://www.aliexpress.com/item/33038999162.html)&nbsp;[3](http://s.click.aliexpress.com/e/LFKHlQVK)<br>[Banggood 1](https://www.banggood.com/custlink/3GK3LCGngb)&nbsp;**+**&nbsp;[2](https://www.banggood.com/custlink/KKGmjphDQH)
 
 <br>
 
