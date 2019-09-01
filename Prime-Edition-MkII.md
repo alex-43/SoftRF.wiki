@@ -123,6 +123,10 @@ STL files of 3D printable enclosure are available. For details, please, read [th
 
 <p><img src="https://github.com/lyusupov/SoftRF/raw/master/documents/images/skyview-16-ePaper-vs-OLED.jpg" height="296" width="400">&nbsp;&nbsp;&nbsp;<img src="https://github.com/lyusupov/SoftRF/raw/master/documents/images/skyview-29-holder.jpg" height="296" width="243"></p>
 
+[**Flight Recorder**](https://github.com/lyusupov/SoftRF/wiki/Flight-Recorder)
+
+<p><img src="https://github.com/lyusupov/SoftRF/raw/master/documents/images/iLogger-boot.jpg" width="215" height="300">&nbsp;<img src="https://github.com/lyusupov/SoftRF/raw/master/documents/images/iLogger-SeeYou.JPG" width="572" height="300"></p>
+
 <br>
 
 ## Additional information about T-Beam board
