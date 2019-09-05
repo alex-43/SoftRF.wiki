@@ -133,7 +133,7 @@ STL files of 3D printable enclosure are available. For details, please, read [th
 
 ## Additional information about T-Beam board
 
-1. [Schematics](http://ttgobbs.com/viewthread.php?tid=17131)
+1. [Schematics](https://github.com/Xinyuan-LilyGO/TTGO-T-Beam/raw/master/schematic/T_BeamV1.0.pdf)
 2. [TTGO's GitHub](https://github.com/LilyGO/TTGO-T-Beam)
 3. [TTN Forum thread](https://www.thethingsnetwork.org/forum/t/big-esp32-sx127x-topic-part-2/11973)
 4. [Introduction video](https://youtu.be/w1Saxj4Ete4), made by Lily Zhong  
