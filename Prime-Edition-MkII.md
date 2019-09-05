@@ -6,7 +6,7 @@
 * [Settings](https://github.com/lyusupov/SoftRF/wiki/Prime-Edition-MkII#settings)
 * [Enclosure](https://github.com/lyusupov/SoftRF/wiki/Prime-Edition-MkII#enclosure)
 * [Optional equipment](https://github.com/lyusupov/SoftRF/wiki/Prime-Edition-MkII#optional-equipment)
-* [Links](https://github.com/lyusupov/SoftRF/wiki/Prime-Edition-MkII#additional-information-about-t-beam-board)
+* [Links](https://github.com/lyusupov/SoftRF/wiki/Prime-Edition-MkII#additional-information-about-t-beam-board) ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/updated-icon.gif)
 * [What's new in rev. 10 of TTGO T-Beam](https://github.com/lyusupov/SoftRF/wiki/Prime-Edition-MkII#t-beam-v10) ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/new-icon.jpg)
 
 **Prime Edition Mark II** is a successor of original SoftRF [**Prime Edition**](https://github.com/lyusupov/SoftRF/wiki/Prime-Edition).
@@ -133,7 +133,7 @@ STL files of 3D printable enclosure are available. For details, please, read [th
 
 ## Additional information about T-Beam board
 
-1. [Schematics](https://github.com/Xinyuan-LilyGO/TTGO-T-Beam/raw/master/schematic/T_BeamV1.0.pdf)
+1. [Schematics](https://github.com/Xinyuan-LilyGO/TTGO-T-Beam/raw/master/schematic/T_BeamV1.0.pdf) ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/updated-icon.gif)
 2. [TTGO's GitHub](https://github.com/LilyGO/TTGO-T-Beam)
 3. [TTN Forum thread](https://www.thethingsnetwork.org/forum/t/big-esp32-sx127x-topic-part-2/11973)
 4. [Introduction video](https://youtu.be/w1Saxj4Ete4), made by Lily Zhong  
