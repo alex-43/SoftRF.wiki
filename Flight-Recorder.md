@@ -76,7 +76,10 @@ Number|Part|Qty|Picture|Source
 <br>
 
 Built-in **T-Watch** battery's capacity is rated for 200 mAh only.<br>
-The battery life time when **Flight Recorder** firmware is running - about 2.5 hours.<br>
+The battery life time when **Flight Recorder** firmware is running - about 4 hours. <sup>2</sup><br>
+
+<sup>2</sup> - valid for most recent <sub>(not released yet)</sub> firmware revision.
+
 If you need more endurance - think about external battery or a power bank, like this one:
 
 ### Recommended
