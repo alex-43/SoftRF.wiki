@@ -9,7 +9,7 @@
 &nbsp;&nbsp;&nbsp;&nbsp; **Legacy** <sup>2</sup> - [Air V6](https://pastebin.com/YK2f8bfm) ;<br>
 &nbsp;&nbsp;&nbsp;&nbsp; **OGNTP** &nbsp; - [**OGN T**racking **P**rotocol](http://wiki.glidernet.org/ogn-tracking-protocol) ;<br>
 &nbsp;&nbsp;&nbsp;&nbsp; **P3I** &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; - [PilotAware](http://www.pilotaware.com/wp-content/uploads/2017/03/Protocol.pdf) ;<br>
-&nbsp;&nbsp;&nbsp;&nbsp; **FANET** &nbsp;&nbsp; - [Skytraxx](https://raw.githubusercontent.com/3s1d/fanet-stm32/master/Src/fanet/radio/protocol.txt) <sub>(and AirWhere)</sub>.<br>
+&nbsp;&nbsp;&nbsp;&nbsp; **FANET** &nbsp;&nbsp; - [Skytraxx](https://raw.githubusercontent.com/3s1d/fanet-stm32/master/Src/fanet/radio/protocol.txt) <!-- <sub>(and AirWhere)</sub>-->.<br>
 
 <sup>1</sup> - protocol selection is available for SX1276 ([SoftRF LoRa](https://github.com/lyusupov/SoftRF/wiki/SoftRF-LoRa-module) or [Prime MkII](https://github.com/lyusupov/SoftRF/wiki/Prime-Edition-MkII)) radio only ;<br>
 <sup>2</sup> - **Legacy** is the only protocol available for nRF905 radio. It is active by default in this case.
