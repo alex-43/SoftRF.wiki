@@ -3,7 +3,7 @@
 TTGO T-watch S7xG LoRa+GNSS board comes with factory preinstalled firmware been developed by AcSiP company.<br>
 Command line interface of this "stock" firmware is explained in these documents:
 * [LoRa](http://community.acsip.com.tw:2882/S7xS/Documentation/S7678S_Commands_Set_Reference_K_1.6.0_v2.pdf)
-* [GNSSS](https://github.com/Xinyuan-LilyGO/TTGO-T-Watch/blob/master/datasheet/S7678G_Commands_Set_Reference_1.6.5.pdf)
+* [GNSS](https://github.com/Xinyuan-LilyGO/TTGO-T-Watch/blob/master/datasheet/S7678G_Commands_Set_Reference_1.6.5.pdf)
 
 Native SoftRF firmware for S76G SiP is designed to replace the factory one.<br>
 
