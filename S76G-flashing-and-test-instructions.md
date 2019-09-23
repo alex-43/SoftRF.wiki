@@ -7,7 +7,7 @@ Command line interface of this "stock" firmware is explained in these documents:
 
 Native SoftRF firmware for S76G SiP is designed to replace the factory one.<br>
 
-You can always revert your S76G chip's state back into factory configuration by re-flashing the genuine AcSiP firmware,<br>
+You can always revert your S76G chip's state back into factory configuration by re-flashing the genuine AcSiP firmware,
 then issuing _**sip**_ _**factory**_\__**reset**_ command.
 
 Genuine AcSiP **v1.6.5-g9** firmware binary can be downloaded from [this location](https://github.com/lyusupov/SoftRF/tree/master/software/firmware/binaries/STM32/S76G/factory).
@@ -40,7 +40,7 @@ Few of the most common options are:
 
 Releases of SoftRF firmware for S76G SiP can be downloaded from [this location](https://github.com/lyusupov/SoftRF/tree/master/software/firmware/binaries/STM32/S76G).<br>
 At this moment, only test release [SoftRF-firmware-test.bin](https://github.com/lyusupov/SoftRF/raw/master/software/firmware/binaries/STM32/S76G/SoftRF-firmware-test.bin) file is available.<br>
-It's primary purpose if for LilyGO engineers to test the board before production.
+It's primary purpose is for LilyGO engineers to test the board(s) before production.
 
 ## T-Watch 'UART bypass' Arduino sketch
 
