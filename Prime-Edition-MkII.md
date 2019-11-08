@@ -163,14 +163,14 @@ Location of micro-USB connector and buttons is also a little bit different:<br>
 **ATTENTION** !
 
  There were reports that some of the **V10 boards has become delivered without SoftRF firmware** in it.<br>
-Contact to your seller and/or manually install the RC6+ firmware as follows:
-1) take [this file](https://github.com/lyusupov/SoftRF/raw/master/software/firmware/binaries/ESP32/SoftRF/SoftRF-firmware-v1.0-rc6%2B-ESP32.zip), and
+Contact to your seller and/or manually install most recent (1.0-**RC7**) firmware as follows:
+1) take [this file](https://github.com/lyusupov/SoftRF/raw/master/software/firmware/binaries/ESP32/SoftRF/SoftRF-firmware-v1.0-rc7-ESP32.zip), and
 2) follow [these instructions](https://github.com/lyusupov/SoftRF/blob/master/software/firmware/binaries/README.md#esp32).
 ---
 
 ### Power button function <sup>2</sup>
 
-<sup>2</sup> - valid for V08-V10 T-Beam hardware with SoftRF RC6+ firmware revision(s)  only
+<sup>2</sup> - valid for V08-V10 T-Beam hardware with [SoftRF RC7](https://github.com/lyusupov/SoftRF/releases/tag/1.0-rc7) (or RC6+) firmware revision(s)  only
 
 When unit is **Off**:<br>
  - press and release power button to turn the unit **On**.
