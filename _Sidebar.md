@@ -6,15 +6,13 @@ Hardware
 * [Prime MkII](https://github.com/lyusupov/SoftRF/wiki/Prime-Edition-MkII)  ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/hot_icon.jpg)
 * [UAV](https://github.com/lyusupov/SoftRF/wiki/UAV-Edition)
 * [Raspberry](https://github.com/lyusupov/SoftRF/wiki/Raspberry-Edition) ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/hot_icon.jpg)
+* [Retro](https://github.com/lyusupov/SoftRF/wiki/Retro-Edition) ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/new-icon.jpg)
 
 **SkyView**
 * [EZ](https://github.com/lyusupov/SoftRF/wiki/SkyView-EZ) ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/hot_icon.jpg)
 
 **Flight Recorder**
-* [Watch](https://github.com/lyusupov/SoftRF/wiki/Flight-Recorder)
-
-**Retro**
-* [STM32](https://github.com/lyusupov/SoftRF/wiki/Retro-Edition)
+* [Watch](https://github.com/lyusupov/SoftRF/wiki/Flight-Recorder) ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/new-icon.jpg)
 
 Software
 ---
@@ -29,6 +27,7 @@ Software
     * [OGNTP](https://github.com/lyusupov/SoftRF/wiki/OGNTP-compatibility)
     * [P3I](https://github.com/lyusupov/SoftRF/wiki/PilotAware-compatibility)
     * [FANET](https://github.com/lyusupov/SoftRF/wiki/FANET-compatibility)
+    * [UAT](https://github.com/lyusupov/SoftRF/tree/master/software/firmware/source/UATbridge)
 * Data
     * NMEA
     * [GDL90](https://github.com/lyusupov/SoftRF/wiki/Garmin-GDL90-compatibility)
