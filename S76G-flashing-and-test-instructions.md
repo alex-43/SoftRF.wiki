@@ -39,8 +39,7 @@ Few of the most common options are:
 ## SoftRF/S76G firmware binary
 
 Releases of SoftRF firmware for S76G SiP can be downloaded from [this location](https://github.com/lyusupov/SoftRF/tree/master/software/firmware/binaries/STM32/S76G).<br>
-At this moment, only test release [SoftRF-firmware-test.bin](https://github.com/lyusupov/SoftRF/raw/master/software/firmware/binaries/STM32/S76G/SoftRF-firmware-test.bin) file is available.<br>
-It's primary purpose is for LilyGO engineers to test the board(s) before production.
+At this moment, very first release [SoftRF-firmware-v1.0-rc7-S76G.bin](https://github.com/lyusupov/SoftRF/raw/master/software/firmware/binaries/STM32/S76G/SoftRF-firmware-v1.0-rc7-S76G.bin) of the file is available.<br>
 
 ## T-Watch 'UART bypass' Arduino sketch
 
@@ -62,7 +61,7 @@ AXP20X_Class axp;
 
 void setup()
 {
-    Serial.begin(38400);
+    Serial.begin(115200);
 
     Wire1.begin(SOC_GPIO_PIN_TWATCH_SEN_SDA , SOC_GPIO_PIN_TWATCH_SEN_SCL);
 
@@ -72,7 +71,7 @@ void setup()
     axp.setLDO4Voltage(AXP202_LDO4_1800MV);
     axp.setPowerOutPut(AXP202_LDO4, AXP202_ON); // S76G (Sony GNSS)
 
-    Serial1.begin(38400, SERIAL_8N1, SOC_GPIO_PIN_TWATCH_RX, SOC_GPIO_PIN_TWATCH_TX);
+    Serial1.begin(115200, SERIAL_8E1, SOC_GPIO_PIN_TWATCH_RX, SOC_GPIO_PIN_TWATCH_TX);
 }
 
 void loop()
@@ -99,7 +98,7 @@ Once you've flashed both:
 connect everything up (including S76G board GNSS antenna) and plug the T-Watch into a laptop or (mini)PC with use of bundled USB-C\<-\>USB adapter.
 
 Use a TTY terminal emulation software of your preference.<br>
-Serial port settings are: **38400**, **8N1**.<br>
+Serial port settings are: **115200**, **8N1**.<br>
 
 Below are illustrations been taken with **minicom** utility on a Raspberry Pi host.
 
