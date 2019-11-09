@@ -22,11 +22,12 @@ Welcome to the SoftRF wiki!
     * [Wiring and pin-out](https://github.com/lyusupov/ESP32-NODEMCU-ADAPTER)
     * [Enclosure](https://github.com/lyusupov/SoftRF/tree/master/case/UAV)
 * [Raspberry Edition](https://github.com/lyusupov/SoftRF/wiki/Raspberry-Edition) ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/hot_icon.jpg)
-* [SkyView EZ](https://github.com/lyusupov/SoftRF/wiki/SkyView-EZ) ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/new-icon.jpg)
+* [SkyView EZ](https://github.com/lyusupov/SoftRF/wiki/SkyView-EZ) ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/hot_icon.jpg)
     * [Quick start](https://github.com/lyusupov/SoftRF/wiki/SkyView.-Quick-start)
     * [Settings](https://github.com/lyusupov/SoftRF/wiki/SkyView-settings)
     * [Enclosure](https://github.com/lyusupov/SoftRF/tree/master/case/SkyView)
 * [Retro Edition](https://github.com/lyusupov/SoftRF/wiki/Retro-Edition) ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/new-icon.jpg)
+    * [T-Watch S76G exp. board flashing and test instructions](https://github.com/lyusupov/SoftRF/wiki/S76G-flashing-and-test-instructions)
 * [Flight Recorder](https://github.com/lyusupov/SoftRF/wiki/Flight-Recorder) ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/new-icon.jpg)
     * [Quick start](https://github.com/lyusupov/SoftRF/wiki/Flight-Recorder.-Quick-Start)
 
@@ -35,13 +36,13 @@ Welcome to the SoftRF wiki!
         * [Release information](https://github.com/lyusupov/SoftRF/releases) ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/updated-icon.gif)
         * [Binary](https://github.com/lyusupov/SoftRF/tree/master/software/firmware/binaries)
         * [Settings](https://github.com/lyusupov/SoftRF/wiki/Settings) ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/updated-icon.gif)
-        * [Update](https://github.com/lyusupov/SoftRF/wiki/Firmware-update-(Web-method))<!-- (Web method)  -->
+        * [Update](https://github.com/lyusupov/SoftRF/wiki/Firmware-update-(Web-method))
         * [Source](https://github.com/lyusupov/SoftRF/tree/master/software/firmware/source)
 * Extras
     * [Long range (LoRa) RF module](https://github.com/lyusupov/SoftRF/wiki/SoftRF-LoRa-module)
-    * [UAT (ADS-B 978 MHz) module](https://github.com/lyusupov/UAT-test-signal#variant-2-advanced) ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/new-icon.jpg)
+    * [UAT (ADS-B 978 MHz) module](https://github.com/lyusupov/UAT-test-signal#variant-2-advanced)
     * Protocols
-        * [UAT](https://github.com/lyusupov/SoftRF/tree/master/software/firmware/source/UATbridge) ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/new-icon.jpg)
+        * [UAT](https://github.com/lyusupov/SoftRF/tree/master/software/firmware/source/UATbridge)
         * [OGNTP](https://github.com/lyusupov/SoftRF/wiki/OGNTP-compatibility)
         * [P3I Open (PilotAware)](https://github.com/lyusupov/SoftRF/wiki/PilotAware-compatibility)
         * [FANET (Skytraxx)](https://github.com/lyusupov/SoftRF/wiki/FANET-compatibility)
@@ -50,7 +51,7 @@ Welcome to the SoftRF wiki!
         * [Avare](https://github.com/lyusupov/SoftRF/wiki/Garmin-GDL90-compatibility#avare)
         * [ForeFlight](https://github.com/lyusupov/SoftRF/wiki/Garmin-GDL90-compatibility#foreflight)
     * [Integration with airborne (Stratux, PilotAware,...) and groundstation (FlightRadar24, FlightAware,...) ADS-B receivers](https://github.com/lyusupov/SoftRF/wiki/Integration-with-RTL%E2%80%90SDR-based-ADS%E2%80%90B-receivers)
-    * [Combined use of multiple SoftRF units](https://github.com/lyusupov/SoftRF/tree/master/software/app/XCSoar7_preview12_plus) <!-- ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/new-icon.jpg) -->
+    * [Combined use of multiple SoftRF units](https://github.com/lyusupov/SoftRF/tree/master/software/app/XCSoar7_preview12_plus)
 
 * Archive
     * [Prime Edition](https://github.com/lyusupov/SoftRF/wiki/Prime-Edition)
