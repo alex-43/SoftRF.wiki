@@ -357,6 +357,7 @@ class|SOFTRF|mode|NORMAL
 &nbsp; | &nbsp; | |HANGGLIDER
 &nbsp; | &nbsp; | |PARAGLIDER
 &nbsp; | &nbsp; | |BALLOON
+&nbsp; | &nbsp; | |STATIC
  | | | | |
 &nbsp; | &nbsp; |alarm|NONE
 &nbsp; | &nbsp; | |DISTANCE
