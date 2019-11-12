@@ -40,6 +40,7 @@ Your aircraft type.
 &nbsp;&nbsp;&nbsp;&nbsp; **Hangglider** <br>
 &nbsp;&nbsp;&nbsp;&nbsp; **Paraglider**<br>
 &nbsp;&nbsp;&nbsp;&nbsp; **Balloon**<br>
+&nbsp;&nbsp;&nbsp;&nbsp; **Static**<br>
 
 ### Alarm trigger
 
