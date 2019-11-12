@@ -1,4 +1,4 @@
-* [FAI SGP Final'19 (Spain)](https://github.com/lyusupov/SoftRF/wiki/Prime-Edition-MkII#fai-sgp-final-2019)
+* [FAI SGP Final'19 (Spain)](https://github.com/lyusupov/SoftRF/wiki/Prime-Edition-MkII#fai-sailplane-grand-prix-world-final-2019)
 * [Compatibility](https://github.com/lyusupov/SoftRF/wiki/Prime-Edition-MkII#compatibility-1)
 * [Disclaimer](https://github.com/lyusupov/SoftRF/wiki/Prime-Edition-MkII#disclaimer)
 * [Bill of materials](https://github.com/lyusupov/SoftRF/wiki/Prime-Edition-MkII#bill-of-materials)
@@ -32,7 +32,7 @@ The **Prime Mark II** has most of the features of the [**Standalone Edition**](h
  
 Effective from July 13th of year 2018 the **LilyGO** manufacturer has started to ship the **T-Beam** board with SoftRF firmware been pre-installed **by default**.
 
-## FAI SGP Final 2019
+## FAI Sailplane Grand Prix World Final 2019
 
 [Photo 1](https://www.facebook.com/faisgp/photos/a.690760861013640/2219208191502225/)
 
