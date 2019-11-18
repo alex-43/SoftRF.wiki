@@ -28,6 +28,8 @@ Welcome to the SoftRF wiki!
     * [Enclosure](https://github.com/lyusupov/SoftRF/tree/master/case/SkyView)
 * [Retro Edition](https://github.com/lyusupov/SoftRF/wiki/Retro-Edition) ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/new-icon.jpg)
     * [T-Watch S76G exp. board flashing and test instructions](https://github.com/lyusupov/SoftRF/wiki/S76G-flashing-and-test-instructions)
+    * [T-Motion firmware installation procedure](https://github.com/lyusupov/SoftRF/wiki/AcSiP-S7xG-flashing-instructions)
+    * [On-line settings tool](http://soaringweather.no-ip.info/SoftRF/settings.html)
 * [Flight Recorder](https://github.com/lyusupov/SoftRF/wiki/Flight-Recorder) ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/new-icon.jpg)
     * [Quick start](https://github.com/lyusupov/SoftRF/wiki/Flight-Recorder.-Quick-Start)
 
