@@ -11,7 +11,7 @@ A variety of EFB software is able to "speak" this language:
 - **ForeFlight**, **Seattle Avionics FlyQ**, **AvNav EFB**, **Naviator**, **WingX Pro**,
 - **Avare**, **FltPlan Go**, **AerovieReports**, **AvPlan**, **iFly GPS**, **DroidEFB**,...
 
-SoftRF firmware has support to deliver traffic information toward connected software application using the **GDL90** datalink protocol.<br>
+SoftRF firmware has support for delivery of traffic information toward connected software application while using the **GDL90** datalink protocol.<br>
 
 Only the minimal required amount of message types is currently implemented:
 - Heartbeat ;
