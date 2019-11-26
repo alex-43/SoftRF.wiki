@@ -36,7 +36,7 @@
 <br>
 
 6. While using your pointing device (mouse, touchpad, etc), select an automatically generated "**NMEA control sentence**" line and do "**Copy**".<br>
-    Make sure that you've copied the sentence in full, because trailing invisible "Carriage Return" and "Line Feed" symbols does matter.<br>
+    Make sure that you've copied the sentence in full, because invisible trailing "Carriage Return" and "Line Feed" symbols does matter.<br>
 
 7. Switch onto your **PuTTY** window and do "**Paste**".<br>
     You should see that your settings has become applied and restart is initiated:<br>
