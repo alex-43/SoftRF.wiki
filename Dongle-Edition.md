@@ -25,13 +25,15 @@ and wait until the device will pick up GNSS satellites. It will start transmitti
 
 ### Transceiver
 
-The Dongle transfers received traffic data over USB port to a partner unit, such as:
+The Dongle transfers received air traffic data over USB port to a partner device, such as:
 * Smartphone <sup>1</sup>
 * Tablet <sup>1</sup>
 * e-Reader <sup>1</sup>
+* Desktop or laptop PC
 * Raspberry Pi
 * MiniPC
-* Desktop or laptop PC
+* Wi-Fi router <sup>1</sup>
+* Car multimedia <sup>1</sup>
 
 <sup>1</sup> - "USB Host" function is required
 
