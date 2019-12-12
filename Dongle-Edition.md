@@ -43,7 +43,7 @@ Example:
 
 ## Comparison with [Prime Mark II](https://github.com/lyusupov/SoftRF/wiki/Prime-Edition-MkII)
 
-This is picture of the **Dongle**s and **Prime Mk2**, side by side:
+This is a picture of the **Dongle**s and **Prime Mk2**, side by side:
 
 <br>
 
