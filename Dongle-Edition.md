@@ -9,8 +9,63 @@
 * [Links](https://github.com/lyusupov/SoftRF/wiki/Dongle-Edition#additional-information-about-t-motion-board) 
 
 
-TBD
+## Use cases
 
+### Transmitter only ("Beacon")
+
+![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/t-motion-22.jpg)
+
+Just plug the Dongle into:
+* USB power bank or
+* USB solar panel or
+* car's USB power outlet or
+* aircraft's USB power outlet
+
+and wait until the device will pick up GNSS satellites. It will start transmitting automatically.
+
+### Transceiver
+
+The Dongle transfers received traffic data over USB port to a partner unit, such as:
+* Smartphone <sup>1</sup>
+* Tablet <sup>1</sup>
+* e-Reader <sup>1</sup>
+* Raspberry Pi
+* MiniPC
+* Desktop or laptop PC
+
+<sup>1</sup> - "USB Host" function is required
+
+It is also capable to transfer the data via 3.3V TTL interface.<br>
+Example:
+* [SkyView EZ](https://github.com/lyusupov/SoftRF/wiki/Dongle-Edition#optional-equipment)
+
+<br>
+
+## Comparison with [Prime Mark II](https://github.com/lyusupov/SoftRF/wiki/Prime-Edition-MkII)
+
+This is picture of the **Dongle**s and **Prime Mk2**, side by side:
+
+<br>
+
+![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/t-motion-25.jpg)
+
+<br>
+
+[SoftRF Prime Mark II](https://github.com/lyusupov/SoftRF/wiki/Prime-Edition-MkII) is way more friendly and advanced device.<br>
+If you still don't own it - it is recommended to build it first and become familiar with.<br>
+
+"Pros" of **Prime Mark II** are:
+* it is self-powered
+* has much greater computational performance
+* wireless (Wi-Fi and Bluetooth)
+* has friendly WebUI interface 
+
+However, the **Dongle** is:
+* approx. 3-4 times **smaller**
+* **less heavy**
+* **does not contain flammable materials**
+* less expensive
+* a bit easier to start with
 
 ## Disclaimer
 
