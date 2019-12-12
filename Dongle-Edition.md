@@ -18,6 +18,8 @@ TBD
 
 ## Bill of materials
 
+### Required
+
 Number|Part|Qty|Picture|Source
 ---|---|---|---|--- 
 1|LilyGO&#174; & SoftRF T-Motion <sup>1</sup>|1|TBD|TBD<br> 
@@ -27,6 +29,13 @@ Number|Part|Qty|Picture|Source
 &nbsp;&nbsp;&nbsp;&nbsp; **915 MHz** - **US**, **CA**, **AU** ;<br>
 &nbsp;&nbsp;&nbsp;&nbsp; **433 MHz** - **CN** .<br>
 <br>
+
+### Recommended
+
+Number|Part|Qty|Picture|Source
+---|---|---|---|--- 
+1|TTGO 0.96" I<sup>2</sup>C OLED display|1|![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/bom/oled-096.jpg)|[AliExpress 1](https://www.aliexpress.com/item/32922106384.html)
+2|Bosch BMP280 sensor|1|![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/bom/bmp-280.jpg)|[AliExpress 1](https://www.aliexpress.com/item/32680504702.html)<br>
 
 ## Quick start
 
