@@ -11,7 +11,7 @@
 
 ## Use cases
 
-### Transmitter only ("Beacon")
+### 1) Transmitter only ("Beacon")
 
 ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/t-motion-22.jpg)
 
@@ -23,7 +23,7 @@ Just plug the Dongle into:
 
 and wait until the device will pick up GNSS satellites. It will start transmitting automatically.
 
-### Transceiver
+### 2) Transceiver
 
 The Dongle transfers received air traffic data over USB port to a partner device, such as:
 * Smartphone <sup>1</sup>
