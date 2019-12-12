@@ -16,10 +16,10 @@
 ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/t-motion-22.jpg)
 
 Just plug the Dongle into:
-* USB power bank or
-* USB solar panel or
-* car's USB power outlet or
-* aircraft's USB power outlet
+* USB power bank, or
+* USB solar panel, or
+* car's USB power outlet, or
+* aircraft's USB power outlet.
 
 and wait until the device will pick up GNSS satellites. It will start transmitting automatically.
 
@@ -37,7 +37,7 @@ The Dongle transfers received air traffic data over USB port to a partner device
 
 <sup>1</sup> - "USB Host" function is required
 
-It is also capable to transfer the data via 3.3V TTL interface.<br>
+It is also capable to transfer the data via 3.3V TTL interface, as well.<br>
 Example:
 * [SkyView EZ](https://github.com/lyusupov/SoftRF/wiki/Dongle-Edition#optional-equipment)
 
@@ -64,6 +64,7 @@ If you still don't own it - it is recommended to build it first and become famil
 
 However, the **Dongle** is:
 * approx. 3-4 times **smaller**
+* has **3-4 times less power consumption** (active average)
 * **less heavy**
 * **does not contain flammable materials**
 * less expensive
