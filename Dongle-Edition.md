@@ -55,7 +55,7 @@ Example of output sentences:
 
 However, when you are going to use it on the ground, it is recommended to either:
 - disable radio transmit in [the device settings](https://github.com/lyusupov/SoftRF/wiki/Dongle-Edition#settings), or
-- disconnect it's SMA antenna and substitute it with a 50 Ohm 'dummy load' 
+- disconnect it's SMA antenna and substitute it with a 50 Ohm [_dummy load_](https://www.aliexpress.com/item/4000121678425.html).
 
 ## Comparison with [Prime Mark II](https://github.com/lyusupov/SoftRF/wiki/Prime-Edition-MkII)
 
