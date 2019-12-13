@@ -41,7 +41,21 @@ It is also capable to transfer the data via 3.3V TTL interface, as well.<br>
 Example:
 * [SkyView EZ](https://github.com/lyusupov/SoftRF/wiki/Dongle-Edition#optional-equipment)
 
-<br>
+### 3) USB GNSS Receiver
+
+If you are not flying today, you can still use this device as a generic USB GNSS receiver.<br>
+By default, the Dongle is producing a NMEA output, which contains most important navigation sentences, such as:
+- **RMC**
+- **GGA**
+- **GSA**  
+
+Example of output sentences:
+
+![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/t-motion-17.jpg)
+
+However, when you are going to use it on the ground, it is recommended to either:
+- disable radio transmit in [the device settings](https://github.com/lyusupov/SoftRF/wiki/Dongle-Edition#settings), or
+- disconnect it's SMA antenna and substitute it with a 50 Ohm 'dummy load' 
 
 ## Comparison with [Prime Mark II](https://github.com/lyusupov/SoftRF/wiki/Prime-Edition-MkII)
 
