@@ -81,7 +81,9 @@ This option makes sense only when you've inserted **proper** memory card in **Sk
 &nbsp;&nbsp;&nbsp;&nbsp; **auto** &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; - selection is to be made based upon aircraft's NMEA "ID type" value (when available) .<br>
 &nbsp;&nbsp;&nbsp;&nbsp; **FlarmNet** <br>
 &nbsp;&nbsp;&nbsp;&nbsp; **GliderNet** <br>
-&nbsp;&nbsp;&nbsp;&nbsp; **ICAO** <br>
+&nbsp;&nbsp;&nbsp;&nbsp; **ICAO** <sup>4</sup><br>
+
+<sup>4</sup> - [OpenSky](https://opensky-network.org/aircraft-database) aircraft database
 
 ### ID preference
 
