@@ -109,6 +109,19 @@ Number|Part|Qty|Picture|Source
 1|TTGO 0.96" I<sup>2</sup>C OLED display|1|![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/bom/oled-096.jpg)|[AliExpress 1](https://www.aliexpress.com/item/32922106384.html)
 2|Bosch BMP280 sensor|1|![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/bom/bmp-280.jpg)|[AliExpress 1](https://www.aliexpress.com/item/32680504702.html)<br>
 
+### Optional
+
+Depending on your Dongle installation location, you may need to use a USB extension cable and/or alternative RF antenna to get better satellites reception and/or "line of sight" radio signal propagation.
+
+Number|Part|Qty|Picture|Source
+---|---|---|---|--- 
+1|868 MHz SMA dipole antenna <sup>2</sup>|1|![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/bom/ant_868_1.jpg)|[AliExpress 1](https://www.aliexpress.com/item/32811191641.html)
+2|USB Extension Cable|1|![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/bom/usb-ext.jpg)|[AliExpress 1](https://www.aliexpress.com/item/4000259705619.html)<br>
+
+<sup>2</sup> - **868 MHz** variant is applicable for these world regions: **EU**, **RU**, **NZ**, **SA**, **IN** ;<br>
+&nbsp;&nbsp;&nbsp;&nbsp; **915 MHz** - **US**, **CA**, **AU** ;<br>
+&nbsp;&nbsp;&nbsp;&nbsp; **433 MHz** - **CN** .<br>
+
 ## Quick start
 
 TBD
