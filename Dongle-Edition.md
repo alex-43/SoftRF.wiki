@@ -86,7 +86,15 @@ However, the **Dongle** is:
 
 ## Disclaimer
 
-TBD
+SoftRF firmware for Dongle Edition is distributed in the hope that it will be useful, but WITHOUT ANY WARRANTY;<br>
+without even the implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  
+
+Author of SoftRF firmware:
+- will reject any hardware related claims associated with TTGO T-Motion board. Ask for support from seller or manufacturer ;
+- reserves the right to suspend or terminate support of TTGO T-Motion in the firmware at any time.
+
+For the time being ( Dec '19 ) there were **no** critical hardware issues reported for current version of the T-Motion board. However things my change over the time...<br>
+If you have issues with bringing up your new TTGO T-Motion or just not happy with the board - be prepared to execute your Purchase Protection plan.
 
 ## Bill of materials
 
