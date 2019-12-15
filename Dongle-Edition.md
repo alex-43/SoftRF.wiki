@@ -1,11 +1,16 @@
 
-
+* [Use cases](https://github.com/lyusupov/SoftRF/wiki/Dongle-Edition#use-cases)
+    * [Transmitter](https://github.com/lyusupov/SoftRF/wiki/Dongle-Edition#1-transmitter-only-beacon)
+    * [Transceiver](https://github.com/lyusupov/SoftRF/wiki/Dongle-Edition#2-transceiver)
+    * [USB GNSS Receiver](https://github.com/lyusupov/SoftRF/wiki/Dongle-Edition#3-usb-gnss-receiver)
+* [Comparison with **Prime Mark II**](https://github.com/lyusupov/SoftRF/wiki/Dongle-Edition#comparison-with-prime-mark-ii)
 * [Disclaimer](https://github.com/lyusupov/SoftRF/wiki/Dongle-Edition#disclaimer)
 * [Bill of materials](https://github.com/lyusupov/SoftRF/wiki/Dongle-Edition#bill-of-materials)
 * [Quick start](https://github.com/lyusupov/SoftRF/wiki/Dongle-Edition#quick-start)
 * [Settings](https://github.com/lyusupov/SoftRF/wiki/Dongle-Edition#settings)
 * [Enclosure](https://github.com/lyusupov/SoftRF/wiki/Dongle-Edition#enclosure)
 * [Optional equipment](https://github.com/lyusupov/SoftRF/wiki/Dongle-Edition#optional-equipment)
+* [Alternative power source](https://github.com/lyusupov/SoftRF/wiki/Dongle-Edition#alternative-power-source)
 * [Links](https://github.com/lyusupov/SoftRF/wiki/Dongle-Edition#additional-information-about-t-motion-board) 
 
 
@@ -113,17 +118,19 @@ Number|Part|Qty|Picture|Source
 
 Number|Part|Qty|Picture|Source
 ---|---|---|---|--- 
-1|TTGO 0.96" I<sup>2</sup>C OLED display|1|![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/bom/oled-096.jpg)|[AliExpress 1](https://www.aliexpress.com/item/32922106384.html)
-2|Bosch BMP280 sensor|1|![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/bom/bmp-280.jpg)|[AliExpress 1](https://www.aliexpress.com/item/32680504702.html)<br>
+1|TTGO 0.96" I<sup>2</sup>C OLED display|1|![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/bom/oled-096.jpg)|[AliExpress](https://www.aliexpress.com/item/32922106384.html)
+2|Bosch BMP280 sensor|1|![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/bom/bmp-280.jpg)|[AliExpress](https://www.aliexpress.com/item/32680504702.html)<br>
 
 ### Optional
 
-Depending on your Dongle installation location, you may need to use a USB extension cable and/or alternative RF antenna to get better satellites reception and/or "line of sight" radio signal propagation.
+Depending on your Dongle installation location, you may need to use a USB extension cable and/or alternative RF antenna to get better satellites reception and/or "line of sight" radio signal propagation.<br>
+When a wireless connection to your smartphone or tablet is required (and use of [Prime Mk II](https://github.com/lyusupov/SoftRF/wiki/Prime-Edition-MkII) is not applicable ) - Bluetooth HC-05 module could serve for this purpose.<br>
 
 Number|Part|Qty|Picture|Source
 ---|---|---|---|--- 
-1|868 MHz SMA dipole antenna <sup>2</sup>|1|![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/bom/ant_868_1.jpg)|[AliExpress 1](https://www.aliexpress.com/item/32811191641.html)
-2|USB Extension Cable|1|![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/bom/usb-ext.jpg)|[AliExpress 1](https://www.aliexpress.com/item/4000259705619.html)<br>
+1|868 MHz SMA dipole antenna <sup>2</sup>|1|![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/bom/ant_868_1.jpg)|[AliExpress](https://www.aliexpress.com/item/32811191641.html)
+2|USB Extension Cable|1|![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/bom/usb-ext.jpg)|[AliExpress](https://www.aliexpress.com/item/4000259705619.html)
+3|Bluetooth<br>HC-05|1|<img src="https://github.com/lyusupov/SoftRF/blob/master/documents/images/bom/hc05.jpg" width="300">|[AliExpress](https://www.aliexpress.com/item/-/32995406065.html)<br>
 
 <sup>2</sup> - **868 MHz** variant is applicable for these world regions: **EU**, **RU**, **NZ**, **SA**, **IN** ;<br>
 &nbsp;&nbsp;&nbsp;&nbsp; **915 MHz** - **US**, **CA**, **AU** ;<br>
@@ -160,6 +167,10 @@ STL files of 3D printable enclosure are available. For details, please, read [th
 <p><img src="https://github.com/lyusupov/SoftRF/raw/master/documents/images/t-motion-24.jpg" height="296" width="292">&nbsp;&nbsp;&nbsp;<img src="https://github.com/lyusupov/SoftRF/raw/master/documents/images/skyview-29-holder.jpg" height="296" width="243"></p>
 
 <br>
+
+## Alternative power source
+
+TBD
 
 ## Additional information about T-Motion board
 
