@@ -155,7 +155,7 @@ When a basic cover from moisture, grease and dust is sufficient for you - it is 
 
 PLACEHOLDER
 
-However, it is recommended to take a look onto solid and much better looking plastic case, like this one:
+However, it is recommended to consider more solid and much better looking plastic case, like this one:
 
 <img src="https://github.com/lyusupov/SoftRF/raw/master/documents/images/t-motion-21.jpg" height="188" width="400">
 
@@ -178,4 +178,5 @@ TBD
 
 ## Additional information about T-Motion board
 
-TBD
+1. [Outdoor GNSS TTFF test video](https://drive.google.com/open?id=10u-KHQOnb3_quHc_Drc9wpnufucqOCK8)
+
