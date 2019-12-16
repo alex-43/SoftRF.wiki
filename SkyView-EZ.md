@@ -192,13 +192,16 @@ Example of connecting the **EZ** to a **Dongle Edition**:
 
 <br>
 
-![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/t-motion-24.jpg)
+<img src="https://github.com/lyusupov/SoftRF/raw/master/documents/images/t-motion-24.jpg" height="607" width="600">
 
+<br>
 <br>
 
 Associated **Dongle** pins mapping:
 
-![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/t-motion-28.jpg)
+<br>
+
+<img src="https://github.com/lyusupov/SoftRF/raw/master/documents/images/t-motion-28.jpg" height="339" width="600">
 
 <br>
 
