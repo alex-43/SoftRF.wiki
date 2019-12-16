@@ -188,6 +188,20 @@ Use pads **1** when you need to solder or pins **2** if you want to plug.
 
 <br>
 
+Example of connecting the **EZ** to a **Dongle Edition**:
+
+<br>
+
+![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/t-motion-24.jpg)
+
+<br>
+
+Associated **Dongle** pins mapping:
+
+![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/t-motion-28.jpg)
+
+<br>
+
 ## Enclosure
 
 STL files of 3D printable enclosure are available. For details, please, read [this page](https://github.com/lyusupov/SoftRF/tree/master/case/SkyView).
