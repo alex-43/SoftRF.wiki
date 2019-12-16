@@ -181,7 +181,7 @@ STL files of this 3D printable enclosure are available. For details, please, rea
 
 ## Alternative power source
 
-TBD
+If you are going to supply power to the board from a source other than certified USB outlet - please, consider to become familiar with [this information](https://github.com/lyusupov/SoftRF/wiki/Dongle-Edition.-External-power-source).
 
 ## Additional information about T-Motion board
 
