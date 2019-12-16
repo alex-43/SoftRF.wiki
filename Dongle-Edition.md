@@ -153,13 +153,20 @@ If you are an application developer and you think about to add the Dongle config
 
 When a basic cover from moisture, grease and dust is sufficient for you - it is quite typical to use a [heat shrink tube](https://www.aliexpress.com/item/32957058065.html) for this purpose. Matching diameter for the T-Motion board is 22-24 mm.<br>
 
-PLACEHOLDER
+![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/t-motion-26.jpg)
+
+<br>
 
 However, it is recommended to consider more solid and much better looking plastic case, like this one:
 
-<img src="https://github.com/lyusupov/SoftRF/raw/master/documents/images/t-motion-21.jpg" height="188" width="400">
-
 <br>
+
+![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/t-motion-21.jpg)
+
+<!--
+<img src="https://github.com/lyusupov/SoftRF/raw/master/documents/images/t-motion-21.jpg" height="188" width="400">
+-->
+
 <br>
 
 STL files of this 3D printable enclosure are available. For details, please, read [that page](https://github.com/lyusupov/SoftRF/tree/master/case/Dongle).
