@@ -42,7 +42,7 @@ In between the transmit sessions, the Dongle receives air traffic data with buil
 
 <sup>1</sup> - "USB Host" function is required
 
-It is also capable to transfer the data via 3.3V TTL interface, as well.<br>
+It is also capable to transfer the data via 3.3 Volts UART interface, as well.<br>
 Example:
 * [SkyView EZ](https://github.com/lyusupov/SoftRF/wiki/Dongle-Edition#optional-equipment)
 
