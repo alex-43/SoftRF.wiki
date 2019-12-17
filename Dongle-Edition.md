@@ -30,7 +30,7 @@ and wait until the device will pick up GNSS satellites. It will start transmitti
 
 ### 2) Transceiver
 
-The Dongle transfers received air traffic data over USB port to a partner device, such as:
+In between the transmit sessions, the Dongle receives air traffic data with built-in radio, then delivers the data over USB port to a partner device, such as:
 * Smartphone <sup>1</sup>
 * Tablet <sup>1</sup>
 * e-Reader <sup>1</sup>
@@ -124,7 +124,7 @@ Number|Part|Qty|Picture|Source
 ### Optional
 
 Depending on your Dongle installation location, you may need to use a USB extension cable and/or alternative RF antenna to get better satellites reception and/or "line of sight" radio signal propagation.<br>
-When a wireless connection to your smartphone or tablet is required (and use of [Prime Mk II](https://github.com/lyusupov/SoftRF/wiki/Prime-Edition-MkII) is not applicable ) - Bluetooth HC-05 module could serve for this purpose.<br>
+When a wireless connection to your smartphone or tablet is required (and use of [Prime Mk II](https://github.com/lyusupov/SoftRF/wiki/Prime-Edition-MkII) is not applicable ) - Bluetooth HC-05 module could serve you for this particular purpose.<br>
 
 Number|Part|Qty|Picture|Source
 ---|---|---|---|--- 
@@ -143,7 +143,7 @@ TBD
 ## Settings
 
 Procedure of settings change is explained [here](https://github.com/lyusupov/SoftRF/wiki/Dongle-settings).<br>
-Description of the settings themselves is located [there](https://github.com/lyusupov/SoftRF/wiki/Settings).
+Settings description is located [there](https://github.com/lyusupov/SoftRF/wiki/Settings).
 
 If you are an application developer and you think about to add the Dongle configuration menu into your software, please, use:
 * [C/C++ header file](https://github.com/lyusupov/SoftRF/blob/master/software/app/interface/SoftRF.h) and
@@ -163,10 +163,6 @@ However, it is recommended to consider more solid and much better looking plasti
 
 ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/t-motion-21.jpg)
 
-<!--
-<img src="https://github.com/lyusupov/SoftRF/raw/master/documents/images/t-motion-21.jpg" height="188" width="400">
--->
-
 <br>
 
 STL files of this 3D printable enclosure are available. For details, please, read [that page](https://github.com/lyusupov/SoftRF/tree/master/case/Dongle).
@@ -181,7 +177,7 @@ STL files of this 3D printable enclosure are available. For details, please, rea
 
 ## Alternative power source
 
-If you are going to supply power to the board from a source other than certified USB outlet - please, consider to become familiar with [this information](https://github.com/lyusupov/SoftRF/wiki/Dongle-Edition.-External-power-source).
+If you are going to supply power to the board from a source other than certified USB outlet - please, consider to become familiar with [this information](https://github.com/lyusupov/SoftRF/wiki/Dongle-Edition.-External-power-source) first.
 
 ## Additional information about T-Motion board
 
