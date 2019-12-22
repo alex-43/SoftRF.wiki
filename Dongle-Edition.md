@@ -125,7 +125,7 @@ Number|Part|Qty|Picture|Source
 Number|Part|Qty|Picture|Source
 ---|---|---|---|--- 
 1|TTGO 0.96" I<sup>2</sup>C OLED display|1|![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/bom/oled-096.jpg)|[AliExpress](https://www.aliexpress.com/item/32922106384.html)
-2|Bosch BMP280 sensor|1|![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/bom/bmp-280.jpg)|[AliExpress](https://www.aliexpress.com/item/32680504702.html)<br>
+2|Bosch BMP280 sensor|1|![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/bom/bmp-280.jpg)|[AliExpress](http://s.click.aliexpress.com/e/Ole590MC)<br>
 
 ### Optional
 
@@ -135,7 +135,7 @@ When a wireless connection to your smartphone or tablet is required (and use of 
 Number|Part|Qty|Picture|Source
 ---|---|---|---|--- 
 1|868 MHz SMA dipole antenna <sup>2</sup>|1|![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/bom/ant_868_1.jpg)|[AliExpress](https://www.aliexpress.com/item/32811191641.html)
-2|USB Extension Cable|1|![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/bom/usb-ext.jpg)|[AliExpress](https://www.aliexpress.com/item/4000259705619.html)
+2|USB Extension Cable|1|![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/bom/usb-ext.jpg)|[AliExpress](http://s.click.aliexpress.com/e/Mj2bmXHe)
 3|Bluetooth<br>HC-05|1|<img src="https://github.com/lyusupov/SoftRF/blob/master/documents/images/bom/hc05.jpg" width="300">|[AliExpress](https://www.aliexpress.com/item/-/32995406065.html)<br>
 
 <sup>2</sup> - **868 MHz** variant is applicable for these world regions: **EU**, **RU**, **NZ**, **SA**, **IN** ;<br>
@@ -157,7 +157,7 @@ If you are an application developer and you think about to add the Dongle config
 
 ## Enclosure
 
-When a basic cover from moisture, grease and dust is sufficient for you - it is quite typical to use a [heat shrink tube](https://www.aliexpress.com/item/32957058065.html) for this purpose. Matching diameter for the T-Motion board is 22-24 mm.<br>
+When a basic cover from moisture, grease and dust is sufficient for you - it is quite typical to use a [heat shrink tube](http://s.click.aliexpress.com/e/BZ2bGfUG) for this purpose. Matching diameter for the T-Motion board is 22-24 mm.<br>
 
 ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/t-motion-26.jpg)
 
