@@ -32,10 +32,10 @@ and wait until the device will pick up GNSS satellites. It will start transmitti
 
 In between the transmit sessions, the Dongle receives air traffic data with built-in radio, then delivers the data over USB port to a partner device, such as:
 * Smartphone <sup>1</sup>
-* Tablet <sup>1</sup>
-* e-Reader <sup>1</sup>
+* **Tablet** <sup>1</sup>
+* **e-Reader** <sup>1</sup>
 * Desktop or laptop PC
-* Raspberry Pi
+* **Raspberry Pi**
 * MiniPC
 * Wi-Fi router <sup>1</sup>
 * Car multimedia <sup>1</sup>
