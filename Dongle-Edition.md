@@ -157,7 +157,7 @@ If you are an application developer and you think about to add the Dongle config
 
 ## Enclosure
 
-When a basic cover from moisture, grease and dust is sufficient for you - it is quite typical to use a [heat shrink tube](http://s.click.aliexpress.com/e/BZ2bGfUG) for this purpose. Matching diameter for the T-Motion board is 22-24 mm.<br>
+When a basic cover from moisture, grease and dust is sufficient for you - it is quite typical to use a [heat shrink tube](http://s.click.aliexpress.com/e/BZ2bGfUG) for this purpose. Matching diameter of the tube for T-Motion board is 22-24 mm.<br>
 
 ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/t-motion-26.jpg)
 
