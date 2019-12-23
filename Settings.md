@@ -115,10 +115,8 @@ Applicable for Standalone Edition only.
 
 ### Power save
 
-&nbsp;&nbsp;&nbsp;&nbsp; **Disabled** &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; - do not use any of power saving methods ;<br>
-&nbsp;&nbsp;&nbsp;&nbsp; **WiFi OFF (10 min.)** <sup>9</sup> - turn SoftRF Wi-Fi AP off in 10 minutes after last client has closed it's connection .<br>
-
-<sup>9</sup> - in order to use **WiFi OFF** method, you need to build firmware from most recent source code, then update your SoftRF unit. 
+&nbsp;&nbsp;&nbsp;&nbsp; **Disabled** &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; - do not use any of power saving methods ;<br>
+&nbsp;&nbsp;&nbsp;&nbsp; **WiFi OFF (10 min.)** - turn SoftRF Wi-Fi AP off in 10 minutes after last client has closed it's connection .<br>
 
 ### Stealth
 
@@ -132,7 +130,7 @@ Enable or disable a tracking permit for ground stations. Applicable for: **Legac
 
 # Defaults
 
-Below is an illustration of default settings for SoftRF firmware rev. 1.0-RC6
+Below is an illustration of default settings for SoftRF firmware rev. 1.0-RC7
 
 <br>
 
