@@ -95,7 +95,7 @@
 
 <br>
 
-7. Touch _Send_ icon. You should see that your settings has become applied and restart is initiated:<br>
+9. Touch _Send_ icon. You should see that your settings has become applied and restart is initiated:<br>
 
 <br>
 
@@ -103,4 +103,4 @@
 
 <br>
 
-8. Your device is ready to go. Plug it out and use for intended purpose.<br>
+10. Your device is ready to go. Plug it out and use for intended purpose.<br>
