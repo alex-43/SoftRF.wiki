@@ -11,9 +11,15 @@ Electric current consumption is:
 * about 40-50 mA of active average
 * with short peaks of up to 180 mA when the board is transmitting over RF circuit 
 
+The peak current value depends on S76G built-in RF component's (SX1276) transmit power setting, thus consider
+* \+ 120mA @ +20dBm 
+* \+ 90 mA @ +17dBm 
+* \+ 29 mA @ +13dBm _( EU legal limit for 868.2 - 868.4 MHz )_<br>
+in addition to 'active average' value specified above.
+
 If you are supplying power from a battery source, you may consider to utilize onboard ADC circuit. SoftRF firmware is able to monitor supply voltage and will shut the device down if the voltage drops below a threshold level.<br>
 The threshold level value is **3.2 Volts**.<br>
 
-To activate the monitor you need to short **Vs**(5V) and **ADC** pads of the board's pin header:
+To activate the monitor you need to short **Vs** (5V) and **ADC** pads of the board's pin header:
 
 ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/t-motion-27.jpg)
