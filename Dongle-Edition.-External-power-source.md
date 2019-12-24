@@ -11,7 +11,7 @@ Electric current consumption is:
 * about 40-50 mA of active average
 * with short peaks of up to 180 mA when the board is transmitting over RF circuit 
 
-The peak current value depends on S76G built-in RF component's (SX1276) transmit power setting, thus consider
+The peak current value depends on S76G built-in RF component's (SX1276) transmit power setting, thus take in account
 * \+ 120mA @ +20dBm 
 * \+ 90 mA @ +17dBm 
 * \+ 29 mA @ +13dBm _( EU legal limit for 868.2 - 868.4 MHz )_<br>
