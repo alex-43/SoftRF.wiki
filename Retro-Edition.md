@@ -9,12 +9,13 @@ It has also little sense for current users of ESP- or RPi- based Editions to con
 * [Status](https://github.com/lyusupov/SoftRF/wiki/Retro-Edition#status)
 * [Radio](https://github.com/lyusupov/SoftRF/wiki/Retro-Edition#radio)
 * [Firmware](https://github.com/lyusupov/SoftRF/wiki/Retro-Edition#firmware)
+* [Settings](https://github.com/lyusupov/SoftRF/wiki/Retro-Edition#settings)
 * [Epilogue](https://github.com/lyusupov/SoftRF/wiki/Retro-Edition#epilogue)
 
 ## Purpose
 
-1) **Primary focus** of this port of SoftRF firmware onto STM32 platform - is to add support for recent AcSIP's S76G single chip LoRa tracking solution ;
-2) **Secondary purpose** of this port - is to retrofit rapidly ageing [STM32 OGN tracker](http://wiki.glidernet.org/stm32-ogn-tracker)'s hardware and firmware (it has not been updated for almost a year). **This gives a chance for current users of STM32 OGN trackers** worldwide to extend service life of this hardware a little bit, then gradually transit onto leading edge SoftRF hardware solutions.
+1) **Primary focus** for this port of SoftRF onto STM32 platform - is to develop the firmware for recent AcSIP's S76G single chip LoRa tracking solution ;
+2) **Secondary purpose** of this port - is to retrofit rapidly ageing [STM32 OGN tracker](http://wiki.glidernet.org/stm32-ogn-tracker)'s hardware and firmware (it has not been updated for more than a year). **This gives a chance for current users of STM32 OGN trackers** worldwide to extend service life of this hardware a little bit, then gradually transit onto leading edge SoftRF hardware solutions.
 
 ## Benefits
 
@@ -133,18 +134,28 @@ To get more - think about to migrate your hardware onto RFM95W radio.<br>
 
 Use [these firmware build instructions](https://github.com/lyusupov/SoftRF/tree/master/software/firmware/source#stm32) in order to update your "**Blue Pill**"'s internal flash memory.
 
+An evaluation binary of **SoftRF** firmware for "**Blue Pill**" board is located [here](https://github.com/lyusupov/SoftRF/tree/master/software/firmware/binaries/STM32/BluePill).
+
+## Settings
+
+Procedure of settings change is explained [here](https://github.com/lyusupov/SoftRF/wiki/Dongle-settings).<br>
+Settings description is located [there](https://github.com/lyusupov/SoftRF/wiki/Settings).
+
 ## Epilogue
 
-Once you decide to initiate upgrade of your OGN tracker onto SoftRF firmware, I would recommend you to:
+Once you decide to initiate upgrade of your OGN tracker onto **SoftRF** firmware, I would recommend you to:
 
-1) At first, build the binary of SoftRF firmware with 'OGN radio driver' activated and flash it into your tracker.<br>
+1) At first, build the binary of **SoftRF** firmware with 'OGN radio driver' activated and flash it into your tracker.<br>
 There will be no any hardware mods necessary in this case. After the update, the unit should work just fine, like it did before, but with no extra radio protocols available yet.<br>
 
 2) if you are ready to get more and fortunate to have RFM69HCW in your tracker - upgrade the module onto RFM95W and take advantage of three more radio protocols ;
 
-3) Want the same plus Wi-Fi and extra features ? Move toward SoftRF [Prime Edition MkII](https://github.com/lyusupov/SoftRF/wiki/Prime-Edition-MkII) , [Standalone Edition](https://github.com/lyusupov/SoftRF/wiki/Standalone-Edition) or [Raspberry Edition](https://github.com/lyusupov/SoftRF/wiki/Raspberry-Edition).  
+3) Want the same plus Wi-Fi and extra features ? Move toward:
+* **SoftRF** [Prime Edition MkII](https://github.com/lyusupov/SoftRF/wiki/Prime-Edition-MkII) ,
+* [Standalone Edition](https://github.com/lyusupov/SoftRF/wiki/Standalone-Edition) or
+* [Raspberry Edition](https://github.com/lyusupov/SoftRF/wiki/Raspberry-Edition).  
  
-And, once again, I've created this port of SoftRF firmware on STM32 **not** to give you **a SOLUTION** !<br>
+And, once again, I've created this port of **SoftRF** firmware on STM32 **not** to give you **a SOLUTION** !<br>
 But to give you **a CHANCE** !<br>
 You have to decide yourself - use it or loose it...<br>
 
