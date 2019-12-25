@@ -30,7 +30,7 @@ and wait until the device will pick up GNSS satellites. It will start transmitti
 
 ### 2) Transceiver
 
-In between the transmit sessions, the Dongle receives air traffic data with built-in radio, then delivers the data over USB port to a partner device, such as:
+In between short transmit sessions, the Dongle receives air traffic data with built-in radio, then delivers the data over USB port to a partner device, such as:
 * Smartphone <sup>1</sup>
 * **Tablet** <sup>1</sup>
 * **e-Reader** <sup>1</sup>
