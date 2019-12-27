@@ -1,6 +1,6 @@
 
 * [Use cases](https://github.com/lyusupov/SoftRF/wiki/Dongle-Edition#use-cases)
-    * [Transmitter](https://github.com/lyusupov/SoftRF/wiki/Dongle-Edition#1-transmitter-only-beacon)
+    * [Transmitter](https://github.com/lyusupov/SoftRF/wiki/Dongle-Edition#1-transmitter)
     * [Transceiver](https://github.com/lyusupov/SoftRF/wiki/Dongle-Edition#2-transceiver)
     * [USB GNSS Receiver](https://github.com/lyusupov/SoftRF/wiki/Dongle-Edition#3-usb-gnss-receiver)
 * [Comparison with **Prime Mark II**](https://github.com/lyusupov/SoftRF/wiki/Dongle-Edition#comparison-with-prime-mark-ii)
@@ -16,11 +16,13 @@
 
 ## Use cases
 
-### 1) Transmitter only ("Beacon")
+### 1) Transmitter
+
+**Aircraft**, **UAV** <sup>1</sup> or ground **vehicle** onboard location beacon:<br>
 
 ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/t-motion-22.jpg)
 
-Just plug the Dongle into:
+Just plug the **Dongle** into:
 * USB power bank, or
 * USB solar panel, or
 * car's USB power outlet, or
@@ -28,9 +30,11 @@ Just plug the Dongle into:
 
 and wait until the device will pick up GNSS satellites. It will start transmitting automatically.
 
+<sup>1</sup> - for **UAV** power supply restrictions, please read [this section](https://github.com/lyusupov/SoftRF/wiki/Dongle-Edition#alternative-power-source).
+
 ### 2) Transceiver
 
-In between short transmit sessions, the Dongle receives air traffic data with built-in radio, then delivers the data over USB port to a partner device, such as:
+In between short transmit sessions, the **Dongle** receives air traffic data with built-in radio, then delivers the data over USB port to a partner device, such as:
 * Smartphone <sup>1</sup>
 * **Tablet** <sup>1</sup>
 * **e-Reader** <sup>1</sup>
@@ -48,14 +52,14 @@ In between short transmit sessions, the Dongle receives air traffic data with bu
 
 <br>
 
-The Dongle is also capable to transfer the data via 3.3 Volts UART interface (38400, 8N1), as well.<br>
+The **Dongle** is also capable to transfer the data via 3.3 Volts UART interface (38400, 8N1), as well.<br>
 Example of use:
 * [SkyView EZ](https://github.com/lyusupov/SoftRF/wiki/Dongle-Edition#optional-equipment)
 
 ### 3) USB GNSS Receiver
 
 If you are not flying today, you can still use this device as a generic USB GNSS receiver.<br>
-By default, the Dongle is producing a NMEA output, which contains most important navigation sentences, such as:
+By default, the **Dongle** is producing a NMEA output, which contains most important navigation sentences, such as:
 - **RMC**
 - **GGA**
 - **GSA**  
@@ -112,10 +116,10 @@ If you have issues with bringing up your new TTGO T-Motion or just not happy wit
 
 Number|Part|Qty|Picture|Source
 ---|---|---|---|--- 
-1|LilyGO&#174; & SoftRF T-Motion <sup>1</sup>|1|TBD|TBD<br> 
+1|LilyGO&#174; & SoftRF T-Motion <sup>2</sup>|1|TBD|TBD<br> 
 
 
-<sup>1</sup> - **868 MHz** variant is applicable for these world regions: **EU**, **RU**, **NZ**, **SA**, **IN** ;<br>
+<sup>2</sup> - **868 MHz** variant is applicable for these world regions: **EU**, **RU**, **NZ**, **SA**, **IN** ;<br>
 &nbsp;&nbsp;&nbsp;&nbsp; **915 MHz** - **US**, **CA**, **AU** ;<br>
 &nbsp;&nbsp;&nbsp;&nbsp; **433 MHz** - **CN** .<br>
 <br>
@@ -134,11 +138,11 @@ When a wireless connection to your smartphone or tablet is required (and use of 
 
 Number|Part|Qty|Picture|Source
 ---|---|---|---|--- 
-1|868 MHz SMA dipole antenna <sup>2</sup>|1|![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/bom/ant_868_1.jpg)|[AliExpress](https://www.aliexpress.com/item/32811191641.html)
+1|868 MHz SMA dipole antenna <sup>3</sup>|1|![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/bom/ant_868_1.jpg)|[AliExpress](https://www.aliexpress.com/item/32811191641.html)
 2|USB Extension Cable|1|![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/bom/usb-ext.jpg)|[AliExpress](http://s.click.aliexpress.com/e/Mj2bmXHe)
 3|Bluetooth<br>HC-05|1|<img src="https://github.com/lyusupov/SoftRF/blob/master/documents/images/bom/hc05.jpg" width="300">|[AliExpress](https://www.aliexpress.com/item/-/32995406065.html)<br>
 
-<sup>2</sup> - **868 MHz** variant is applicable for these world regions: **EU**, **RU**, **NZ**, **SA**, **IN** ;<br>
+<sup>3</sup> - **868 MHz** variant is applicable for these world regions: **EU**, **RU**, **NZ**, **SA**, **IN** ;<br>
 &nbsp;&nbsp;&nbsp;&nbsp; **915 MHz** - **US**, **CA**, **AU** ;<br>
 &nbsp;&nbsp;&nbsp;&nbsp; **433 MHz** - **CN** .<br>
 
