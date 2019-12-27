@@ -35,16 +35,16 @@ and wait until the device will pick up GNSS satellites. It will start transmitti
 ### 2) Transceiver
 
 In between short transmit sessions, the **Dongle** receives air traffic data with built-in radio, then delivers the data over USB port to a partner device, such as:
-* Smartphone <sup>1</sup>
-* **Tablet** <sup>1</sup>
-* **e-Reader** <sup>1</sup>
+* Smartphone <sup>2</sup>
+* **Tablet** <sup>2</sup>
+* **e-Reader** <sup>2</sup>
 * Desktop or laptop PC
 * **Raspberry Pi**
 * MiniPC
-* Wi-Fi router <sup>1</sup>
-* Car multimedia <sup>1</sup>
+* Wi-Fi router <sup>2</sup>
+* Car multimedia <sup>2</sup>
 
-<sup>1</sup> - "USB Host" function is required
+<sup>2</sup> - "USB Host" function is required
 
 <br>
 
@@ -116,10 +116,10 @@ If you have issues with bringing up your new TTGO T-Motion or just not happy wit
 
 Number|Part|Qty|Picture|Source
 ---|---|---|---|--- 
-1|LilyGO&#174; & SoftRF T-Motion <sup>2</sup>|1|TBD|TBD<br> 
+1|LilyGO&#174; & SoftRF T-Motion <sup>3</sup>|1|TBD|TBD<br> 
 
 
-<sup>2</sup> - **868 MHz** variant is applicable for these world regions: **EU**, **RU**, **NZ**, **SA**, **IN** ;<br>
+<sup>3</sup> - **868 MHz** variant is applicable for these world regions: **EU**, **RU**, **NZ**, **SA**, **IN** ;<br>
 &nbsp;&nbsp;&nbsp;&nbsp; **915 MHz** - **US**, **CA**, **AU** ;<br>
 &nbsp;&nbsp;&nbsp;&nbsp; **433 MHz** - **CN** .<br>
 <br>
@@ -138,11 +138,11 @@ When a wireless connection to your smartphone or tablet is required (and use of 
 
 Number|Part|Qty|Picture|Source
 ---|---|---|---|--- 
-1|868 MHz SMA dipole antenna <sup>3</sup>|1|![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/bom/ant_868_1.jpg)|[AliExpress](https://www.aliexpress.com/item/32811191641.html)
+1|868 MHz SMA dipole antenna <sup>4</sup>|1|![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/bom/ant_868_1.jpg)|[AliExpress](https://www.aliexpress.com/item/32811191641.html)
 2|USB Extension Cable|1|![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/bom/usb-ext.jpg)|[AliExpress](http://s.click.aliexpress.com/e/Mj2bmXHe)
 3|Bluetooth<br>HC-05|1|<img src="https://github.com/lyusupov/SoftRF/blob/master/documents/images/bom/hc05.jpg" width="300">|[AliExpress](https://www.aliexpress.com/item/-/32995406065.html)<br>
 
-<sup>3</sup> - **868 MHz** variant is applicable for these world regions: **EU**, **RU**, **NZ**, **SA**, **IN** ;<br>
+<sup>4</sup> - **868 MHz** variant is applicable for these world regions: **EU**, **RU**, **NZ**, **SA**, **IN** ;<br>
 &nbsp;&nbsp;&nbsp;&nbsp; **915 MHz** - **US**, **CA**, **AU** ;<br>
 &nbsp;&nbsp;&nbsp;&nbsp; **433 MHz** - **CN** .<br>
 
