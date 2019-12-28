@@ -7,6 +7,8 @@ The **Dongle**'s operating range is:
 * supply voltage should not exceed **6 Volts**
 * supply voltage should not drop below **3.1 Volts**
 
+**Your power source should supply DC with little or no AC component** - a lot of HF noise over power lines will definitely ruin the **Dongle**'s GNSS and/or ISM RF receiver(s) performance.
+
 Electric current consumption is:
 * about 40-50 mA of active average
 * with short peaks of up to 180 mA when the board is transmitting over RF circuit 
