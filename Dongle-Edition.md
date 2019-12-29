@@ -131,7 +131,7 @@ However, when you are going to use it on the ground, it is recommended to either
 
 ### 4) Summary
 
-There is a wide rage of application scenarios for the **Dongle** including, but not limited to, these ones:
+There is a wide range of application scenarios for the **Dongle** including, but not limited to, these ones:
 
 - You already own a [Prime Mark II](https://github.com/lyusupov/SoftRF/wiki/Prime-Edition-MkII) or a [Standalone](https://github.com/lyusupov/SoftRF/wiki/Standalone-Edition), you happy with it, but you want to operate SoftRF over more radio protocols in order to increase your safety :
 
