@@ -1,4 +1,5 @@
 
+* [Compatibility](https://github.com/lyusupov/SoftRF/wiki/Dongle-Edition#compatibility)
 * [Use cases](https://github.com/lyusupov/SoftRF/wiki/Dongle-Edition#use-cases)
     * [Transmitter](https://github.com/lyusupov/SoftRF/wiki/Dongle-Edition#1-transmitter)
     * [Transceiver](https://github.com/lyusupov/SoftRF/wiki/Dongle-Edition#2-transceiver)
@@ -13,12 +14,34 @@
 * [Alternative power source](https://github.com/lyusupov/SoftRF/wiki/Dongle-Edition#alternative-power-source)
 * [Links](https://github.com/lyusupov/SoftRF/wiki/Dongle-Edition#additional-information-about-t-motion-board) 
 
+**Dongle Edition** is a variant of [SoftRF](https://github.com/lyusupov/SoftRF) DIY GA proximity awareness device been implemented in a small, lightweight "USB stick" form factor.
+
+It is supposed to require minimal skills from a builder to begin with and gives an opportunity to evaluate if the SoftRF technology is appropriate for your needs.<br>
+<br>
+The **Dongle** is based on third-party's hardware - **TTGO T-Motion** board, which is available for direct purchase from manufacturer at more or less reasonable price.
+
+## Compatibility <sup>1</sup>
+Type|Protocol|FLARM|OGN tracker|PilotAware|Skytraxx|SoftRF
+---|---|---|---|---|---|---
+Radio|FLARM AIR V6|<p align="center">![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/check-mark_32.png)</p>|||<p align="center">![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/check-mark_yellow_32.png)</p>|<p align="center">![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/check-mark_32.png)</p>
+&nbsp;|<p align="center">OGNTP</p>||<p align="center">![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/check-mark_32.png)</p>|||<p align="center">![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/check-mark_32.png)</p>
+&nbsp;|<p align="center">P3I</p>|||<p align="center">![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/check-mark_32.png)</p>||<p align="center">![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/check-mark_32.png)</p>
+&nbsp;|<p align="center">FANET+</p>||||<p align="center">![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/check-mark_32.png)</p>|<p align="center">![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/check-mark_32.png)</p>
+Data|FLARM NMEA|<p align="center">![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/check-mark_32.png)</p>|<p align="center">![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/check-mark_32.png)</p>|<p align="center">![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/check-mark_32.png)</p>||<p align="center">![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/check-mark_32.png)</p>
+&nbsp;|Garmin GDL90|||<p align="center">![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/check-mark_32.png)</p>||<p align="center">![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/check-mark_32.png)</p>
+&nbsp;|<p align="center">MAVLINK</p>|<p align="center">![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/check-mark_32.png)</p>|<p align="center">![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/check-mark_32.png)</p>|||<p align="center">![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/check-mark_32.png)</p>
+&nbsp;|<p align="center">Dump1090 &nbsp;</p>|||||<p align="center">![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/check-mark_32.png)</p>
+
+<sup>1</sup> - it is necessary for a reader to distinguish the difference between statement "**compatible**"
+and statement "**fully compatible**".<br>
+&nbsp;&nbsp;&nbsp;&nbsp; SoftRF implements only a reasonable minimum of the protocols specs.
+No "bells and whistles" so far.
 
 ## Use cases
 
 ### 1) Transmitter
 
-**Aircraft**, **UAV** <sup>1</sup> or ground **vehicle** onboard location beacon:<br>
+**Aircraft**, **UAV** <sup>2</sup> or ground **vehicle** onboard location beacon:<br>
 
 ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/t-motion-22.jpg)
 
@@ -30,21 +53,21 @@ Just plug the **Dongle** into:
 
 and wait until the device will pick up GNSS satellites. It will start transmitting automatically.
 
-<sup>1</sup> - for **UAV** power supply restrictions, please read [this section](https://github.com/lyusupov/SoftRF/wiki/Dongle-Edition#alternative-power-source).
+<sup>2</sup> - for **UAV** power supply restrictions, please read [this section](https://github.com/lyusupov/SoftRF/wiki/Dongle-Edition#alternative-power-source).
 
 ### 2) Transceiver
 
 In between short transmit sessions, the **Dongle** receives air traffic data with built-in radio, then delivers the data over USB port to a partner device, such as:
-* Smartphone <sup>2</sup>
-* **Tablet** <sup>2</sup>
-* **e-Reader** <sup>2</sup>
+* Smartphone <sup>3</sup>
+* **Tablet** <sup>3</sup>
+* **e-Reader** <sup>3</sup>
 * Desktop or laptop PC
 * **Raspberry Pi**
 * MiniPC
-* Wi-Fi router <sup>2</sup>
-* Car multimedia <sup>2</sup>
+* Wi-Fi router <sup>3</sup>
+* Car multimedia <sup>3</sup>
 
-<sup>2</sup> - "USB Host" function is required
+<sup>3</sup> - "USB Host" function is required
 
 <br>
 
@@ -116,10 +139,10 @@ If you have issues with bringing up your new TTGO T-Motion or just not happy wit
 
 Number|Part|Qty|Picture|Source
 ---|---|---|---|--- 
-1|LilyGO&#174; & SoftRF T-Motion <sup>3</sup>|1|TBD|TBD<br> 
+1|LilyGO&#174; & SoftRF T-Motion <sup>4</sup>|1|TBD|TBD<br> 
 
 
-<sup>3</sup> - **868 MHz** variant is applicable for these world regions: **EU**, **RU**, **NZ**, **SA**, **IN** ;<br>
+<sup>4</sup> - **868 MHz** variant is applicable for these world regions: **EU**, **RU**, **NZ**, **SA**, **IN** ;<br>
 &nbsp;&nbsp;&nbsp;&nbsp; **915 MHz** - **US**, **CA**, **AU** ;<br>
 &nbsp;&nbsp;&nbsp;&nbsp; **433 MHz** - **CN** .<br>
 <br>
@@ -138,11 +161,12 @@ When a wireless connection to your smartphone or tablet is required (and use of 
 
 Number|Part|Qty|Picture|Source
 ---|---|---|---|--- 
-1|868 MHz SMA dipole antenna <sup>4</sup>|1|![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/bom/ant_868_1.jpg)|[AliExpress](https://www.aliexpress.com/item/32811191641.html)
+1|868 MHz SMA dipole antenna <sup>5</sup>|1|![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/bom/ant_868_1.jpg)|[AliExpress](https://www.aliexpress.com/item/32811191641.html)
 2|USB Extension Cable|1|![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/bom/usb-ext.jpg)|[AliExpress](http://s.click.aliexpress.com/e/Mj2bmXHe)
-3|Bluetooth<br>HC-05|1|<img src="https://github.com/lyusupov/SoftRF/blob/master/documents/images/bom/hc05.jpg" width="300">|[AliExpress](https://www.aliexpress.com/item/-/32995406065.html)<br>
+3|Bluetooth<br>HC-05|1|<img src="https://github.com/lyusupov/SoftRF/blob/master/documents/images/bom/hc05.jpg" width="300">|[AliExpress](https://www.aliexpress.com/item/-/32995406065.html)
+4|micro-USB or Type-C OTG adapter|1|![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/bom/musb-typec.jpg)|[AliExpress](http://s.click.aliexpress.com/e/B3mumMaM)<br>
 
-<sup>4</sup> - **868 MHz** variant is applicable for these world regions: **EU**, **RU**, **NZ**, **SA**, **IN** ;<br>
+<sup>5</sup> - **868 MHz** variant is applicable for these world regions: **EU**, **RU**, **NZ**, **SA**, **IN** ;<br>
 &nbsp;&nbsp;&nbsp;&nbsp; **915 MHz** - **US**, **CA**, **AU** ;<br>
 &nbsp;&nbsp;&nbsp;&nbsp; **433 MHz** - **CN** .<br>
 
