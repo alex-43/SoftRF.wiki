@@ -1,5 +1,5 @@
 
-* [Compatibility](https://github.com/lyusupov/SoftRF/wiki/Dongle-Edition#compatibility)
+* [Compatibility](https://github.com/lyusupov/SoftRF/wiki/Dongle-Edition#compatibility-1)
 * [Use cases](https://github.com/lyusupov/SoftRF/wiki/Dongle-Edition#use-cases)
     * [Transmitter](https://github.com/lyusupov/SoftRF/wiki/Dongle-Edition#1-transmitter)
     * [Transceiver](https://github.com/lyusupov/SoftRF/wiki/Dongle-Edition#2-transceiver)
@@ -15,6 +15,12 @@
 * [Links](https://github.com/lyusupov/SoftRF/wiki/Dongle-Edition#additional-information-about-t-motion-board) 
 
 **Dongle Edition** is a variant of [SoftRF](https://github.com/lyusupov/SoftRF) DIY GA proximity awareness device been implemented in a small, lightweight "USB stick" form factor.
+
+<br>
+
+![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/t-motion-21.jpg)
+
+<br>
 
 It is supposed to require minimal skills from a builder to begin with and gives an opportunity to evaluate if the SoftRF technology is appropriate for your needs.<br>
 <br>
