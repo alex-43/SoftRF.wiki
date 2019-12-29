@@ -175,6 +175,7 @@ Number|Part|Qty|Picture|Source
 &nbsp;&nbsp;&nbsp;&nbsp; **915 MHz** - **US**, **CA**, **AU** ;<br>
 &nbsp;&nbsp;&nbsp;&nbsp; **433 MHz** - **CN** .<br>
 <br>
+**NOTICE**: Use comments area of your order to ask seller if they can pre-install SoftRF firmware into your T-Motion board(s) before shipping.<br>
 
 ### Recommended
 
