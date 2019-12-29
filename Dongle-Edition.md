@@ -1,10 +1,11 @@
 
 * [Compatibility](https://github.com/lyusupov/SoftRF/wiki/Dongle-Edition#compatibility-1)
+* [Comparison with **Prime Mark II**](https://github.com/lyusupov/SoftRF/wiki/Dongle-Edition#comparison-with-prime-mark-ii)
 * [Use cases](https://github.com/lyusupov/SoftRF/wiki/Dongle-Edition#use-cases)
     * [Transmitter](https://github.com/lyusupov/SoftRF/wiki/Dongle-Edition#1-transmitter)
     * [Transceiver](https://github.com/lyusupov/SoftRF/wiki/Dongle-Edition#2-transceiver)
     * [USB GNSS Receiver](https://github.com/lyusupov/SoftRF/wiki/Dongle-Edition#3-usb-gnss-receiver)
-* [Comparison with **Prime Mark II**](https://github.com/lyusupov/SoftRF/wiki/Dongle-Edition#comparison-with-prime-mark-ii)
+    * [Summary](https://github.com/lyusupov/SoftRF/wiki/Dongle-Edition#4-summary)
 * [Disclaimer](https://github.com/lyusupov/SoftRF/wiki/Dongle-Edition#disclaimer)
 * [Bill of materials](https://github.com/lyusupov/SoftRF/wiki/Dongle-Edition#bill-of-materials)
 * [Quick start](https://github.com/lyusupov/SoftRF/wiki/Dongle-Edition#quick-start)
@@ -42,6 +43,33 @@ Data|FLARM NMEA|<p align="center">![](https://github.com/lyusupov/SoftRF/raw/mas
 and statement "**fully compatible**".<br>
 &nbsp;&nbsp;&nbsp;&nbsp; SoftRF implements only a reasonable minimum of the protocols specs.
 No "bells and whistles" so far.
+
+## Comparison with [Prime Mark II](https://github.com/lyusupov/SoftRF/wiki/Prime-Edition-MkII)
+
+This is a picture of the **Dongle**s and **Prime Mk2**, side by side:
+
+<br>
+
+![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/t-motion-25.jpg)
+
+<br>
+
+[SoftRF Prime Mark II](https://github.com/lyusupov/SoftRF/wiki/Prime-Edition-MkII) is way more friendly and advanced device.<br>
+If you still don't own it - it is recommended to build it first and become familiar with.<br>
+
+"Pros" of **Prime Mark II** are:
+* it is self-powered
+* has much greater computational performance
+* wireless (Wi-Fi and Bluetooth)
+* has friendly WebUI interface 
+
+However, the **Dongle** is:
+* approx. 3-4 times **smaller**
+* has **3-4 times less power consumption** (active average)
+* **less heavy**
+* **does not contain flammable materials**
+* less expensive
+* a bit easier to start with
 
 ## Use cases
 
@@ -101,32 +129,27 @@ However, when you are going to use it on the ground, it is recommended to either
 - disable radio transmit in [the device settings](https://github.com/lyusupov/SoftRF/wiki/Dongle-Edition#settings), or
 - disconnect it's SMA antenna and substitute it with a 50 Ohm [_dummy load_](http://s.click.aliexpress.com/e/eIkjgJ5q).
 
-## Comparison with [Prime Mark II](https://github.com/lyusupov/SoftRF/wiki/Prime-Edition-MkII)
+### 4) Summary
 
-This is a picture of the **Dongle**s and **Prime Mk2**, side by side:
+There is a wide rage of application scenarios for the **Dongle** including, but not limited to, these ones:
 
-<br>
+- You already own a [Prime Mark II](https://github.com/lyusupov/SoftRF/wiki/Prime-Edition-MkII) or a [Standalone](https://github.com/lyusupov/SoftRF/wiki/Standalone-Edition), you happy with it, but you want to operate SoftRF over more radio protocols in order to increase your safety:
 
-![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/t-motion-25.jpg)
+    while keeping in use of **Prime MkII** with your most favorite protocol, purchase a **Dongle**, set it up and operate it on your _secondary_ protocol of choice. Even if the **Dongle** will 'transmit only' - other air traffic will able to see you and avoid ;
+ 
+- You fly with **OpenVario**, **Stratux**, **PilotAware** or other Raspberry Pi or mini-PC based flight assistant which already uses a generic USB GPS dongle as a source of time, location and speed data:
 
-<br>
+    you may consider to substitute your "GPS stick" with a SoftRF **Dongle**. The **Dongle** will keep supplying you with GNSS data, but it will also transmit your current location over ISM RF radio and provide your application software with most recent air traffic information as well ;
 
-[SoftRF Prime Mark II](https://github.com/lyusupov/SoftRF/wiki/Prime-Edition-MkII) is way more friendly and advanced device.<br>
-If you still don't own it - it is recommended to build it first and become familiar with.<br>
+- You have a Wi-Fi router available on the ground of your home base airfield and you want to monitor local area air traffic whenever you are located now:
 
-"Pros" of **Prime Mark II** are:
-* it is self-powered
-* has much greater computational performance
-* wireless (Wi-Fi and Bluetooth)
-* has friendly WebUI interface 
+    plug the **Dongle** into the router's USB slot, configure "Serial to TCP/UDP" mapping, setup port forwarding into local (Wi-Fi) network and/or Internet, take care about basic security. Once everything is set up - you will be able to read NMEA, GDL90 or D1090 airport traffic data from your **Dongle** anywhere in the world ;
 
-However, the **Dongle** is:
-* approx. 3-4 times **smaller**
-* has **3-4 times less power consumption** (active average)
-* **less heavy**
-* **does not contain flammable materials**
-* less expensive
-* a bit easier to start with
+- You operate a UAV and you want for other air traffic to be able to see it and avoid :
+
+     set **Dongle**'s radio protocol of your preference, mount the device to your UAV (while taking care about best satellites view possible), connect it with power supply wires and that's it ;    
+
+If you have your own use case, you've implemented it and you've succeeded with using it for a while - don't hesitate to share your experience with other SoftRF users over this Community Support Gitter channel: &nbsp;&nbsp;&nbsp; [![Join the chat at https://gitter.im/lyusupov/SoftRF](https://badges.gitter.im/Join%20Chat.svg)](https://gitter.im/lyusupov/SoftRF?utm_source=badge&utm_medium=badge&utm_campaign=pr-badge&utm_content=badge)
 
 ## Disclaimer
 
