@@ -147,7 +147,7 @@ There is a wide rage of application scenarios for the **Dongle** including, but 
 
 - You operate a UAV and you want for other air traffic to be able to see it and avoid :
 
-     set **Dongle**'s radio protocol of your preference, mount the device to your UAV (while taking care about best satellites view possible), connect it with power supply wires and that's it ;    
+     set **Dongle**'s radio protocol of your preference, mount the device to your UAV (while taking care of best satellites view possible), connect it with power supply wires and that's it ;    
 
 If you have your own use case, you've implemented it and you've succeeded with using it for a while - don't hesitate to share your experience with other SoftRF users over this Community Support Gitter channel: &nbsp;&nbsp;&nbsp; [![Join the chat at https://gitter.im/lyusupov/SoftRF](https://badges.gitter.im/Join%20Chat.svg)](https://gitter.im/lyusupov/SoftRF?utm_source=badge&utm_medium=badge&utm_campaign=pr-badge&utm_content=badge)
 
