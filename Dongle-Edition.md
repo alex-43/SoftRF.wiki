@@ -137,7 +137,7 @@ There is a wide range of application scenarios for the **Dongle** including, but
 
     while keeping in use of **Prime MkII** with your most favorite protocol, purchase a **Dongle**, set it up and operate it on your _secondary_ protocol of choice. Even if the **Dongle** will 'transmit only' - other air traffic will able to see you and avoid ;
  
-- You fly with **OpenVario**, **Stratux**, **PilotAware** or other Raspberry Pi or mini-PC based flight assistant which already uses a generic USB GPS dongle as a source of time, location and speed data :
+- You fly with [**OpenVario**](https://www.openvario.org), [**Stratux**](http://stratux.me/), [**PilotAware**](https://pilotaware.com/pilotawareintroduction/) or other Raspberry Pi or mini-PC based flight assistant which already uses a generic USB GPS dongle as a source of time, location and speed data :
 
     you may consider to substitute your "GPS stick" with a SoftRF **Dongle**. The **Dongle** will keep supplying you with GNSS data, but it will also transmit your current location over ISM RF radio and provide your application software with most recent air traffic information as well ;
 
