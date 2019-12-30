@@ -139,7 +139,7 @@ There is a wide range of application scenarios for the **Dongle** including, but
  
 - You fly with [**OpenVario**](https://www.openvario.org), [**Stratux**](http://stratux.me/), [**PilotAware**](https://pilotaware.com/pilotawareintroduction/) or other Raspberry Pi or mini-PC based flight assistant which already uses a generic USB GPS dongle as a source of time, location and speed data :
 
-    you may consider to substitute your "GPS stick" with a SoftRF **Dongle**. The **Dongle** will keep supplying you with GNSS data, but it will also transmit your current location over ISM RF radio and provide your application software with most recent air traffic information as well ;
+    you may consider to substitute your "GPS stick" with a SoftRF **Dongle**. The **Dongle** will keep supplying you with GNSS data, but it also transmits your current location over ISM RF radio and provides your application software with most recent air traffic information as well ;
 
 - You have a Wi-Fi router available on the ground of your home base airfield and you want to monitor local area air traffic from a place whenever you are located now :
 
