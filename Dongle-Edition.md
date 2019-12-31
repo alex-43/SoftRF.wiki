@@ -113,6 +113,8 @@ In between short transmit sessions, the **Dongle** receives air traffic data wit
 
 <sup>3</sup> - "USB Host" function is required
 
+This gives an opportunity for you, as a pilot, to see and avoid other nearby air traffic.  
+
 <br>
 
 ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/t-motion-35.jpg)
