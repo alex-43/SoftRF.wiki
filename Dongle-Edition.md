@@ -91,6 +91,14 @@ and wait until the device will pick up GNSS satellites. It will start transmitti
 
 <sup>2</sup> - for **UAV** power supply restrictions, please read [this section](https://github.com/lyusupov/SoftRF/wiki/Dongle-Edition#alternative-power-source).
 
+By default, the **Dongle** is configured to operate over **OGNTP** radio protocol. You can further select other protocol through [settings change procedure](https://github.com/lyusupov/SoftRF/wiki/Dongle-Edition#settings).   
+
+When other air traffic with the same radio protocol enabled will fly around - the pilot will be able to see you and avoid.
+
+Depending on the protocol selection and availability of proper ground stations nearby you may or may not see your active **Dongle** device on a [Open Glider Network](http://wiki.glidernet.org/) live traffic portals, such as: http://glidertracker.org/
+
+![](https://raw.githubusercontent.com/lyusupov/SoftRF/master/documents/images/t-motion-5.jpg)
+
 ### 2) Transceiver
 
 In between short transmit sessions, the **Dongle** receives air traffic data with built-in radio, then delivers the data over USB port to a partner device, such as:
