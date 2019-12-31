@@ -93,7 +93,7 @@ and wait until the device will pick up GNSS satellites. It will start transmitti
 
 By default, the **Dongle** is configured to operate over **OGNTP** radio protocol. You can further select other protocol through [settings change procedure](https://github.com/lyusupov/SoftRF/wiki/Dongle-Edition#settings).   
 
-When other air traffic with the same radio protocol enabled will fly around - the pilot will be able to see you and avoid.
+When other air traffic with the same radio protocol been enabled will fly around - the pilot will be able to see you and avoid.
 
 Depending on the protocol selection and availability of proper ground stations nearby you may or may not see your active **Dongle** device on a [Open Glider Network](http://wiki.glidernet.org/) live traffic portals, such as: http://glidertracker.org/
 
