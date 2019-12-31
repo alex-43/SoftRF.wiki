@@ -95,7 +95,7 @@ By default, the **Dongle** is configured to operate over **OGNTP** radio protoco
 
 When other air traffic with the same radio protocol been enabled will fly around - the pilot will be able to see you and avoid.
 
-Depending on the protocol selection and availability of proper ground stations nearby you may or may not see your active **Dongle** device on a [Open Glider Network](http://wiki.glidernet.org/) live traffic portals, such as: http://glidertracker.org/
+Depending on the protocol selection and availability of proper ground stations nearby you may or may not see your active **Dongle** device on a [Open Glider Network](http://wiki.glidernet.org/) live traffic portal(s), such as: http://glidertracker.org/
 
 ![](https://raw.githubusercontent.com/lyusupov/SoftRF/master/documents/images/t-motion-5.jpg)
 
