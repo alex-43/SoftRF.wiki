@@ -34,7 +34,7 @@ The **T-Motion** is an example of cutting edge technology. It contains (_some of
 * Semtech SX127x Long Range Low Power RF Transceiver ;
 * Sony CXD5603GF Low Power GNSS Receiver<br>
 
-\- inside very compact [AcSiP's S7xG](http://www.acsip.com.tw/index.php?action=products-detail&fid1=19&fid2=&fid3=&id=41) "3-in-1" system-in-package.
+\- inside very compact [AcSiP's S7xG](http://www.acsip.com.tw/index.php?action=products-detail&fid1=19&fid2=&fid3=&id=41&lang=3) "3-in-1" system-in-package.
 
 ## Compatibility <sup>1</sup>
 Type|Protocol|FLARM|OGN tracker|PilotAware|Skytraxx|SoftRF
