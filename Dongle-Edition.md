@@ -29,7 +29,7 @@ The **Dongle** is based upon a partner's hardware - **TTGO T-Motion** board, whi
 <br>
 **T-Motion** is a multipurpose, DIY-friendly, low power, LoRaWAN GNSS assets tracker's board. The board's **design is a joint development** of both **LilyGO&#174;** company and **SoftRF** project.<br>
 <br>
-The **T-Motion** is an example of cutting edge technology. It contains (_one of the most popular_):
+The **T-Motion** is an example of cutting edge technology. It contains (_some of the most popular_):
 * STMicroelectronics STM32L073RZ Low Power MCU ;
 * Semtech SX127x Long Range Low Power RF Transceiver ;
 * Sony CXD5603GF Low Power GNSS Receiver<br>
