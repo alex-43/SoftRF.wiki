@@ -25,7 +25,16 @@
 
 It is supposed to require minimal skills from a builder to begin with and gives an opportunity to evaluate if the SoftRF technology is appropriate for your needs.<br>
 <br>
-The **Dongle** is based on third-party's hardware - **TTGO T-Motion** board, which is available for direct purchase from manufacturer at more or less reasonable price.
+The **Dongle** is based on third-party's hardware - **TTGO T-Motion** board, which is available for direct purchase from manufacturer at more or less reasonable price.<br>
+<br>
+**T-Motion** is a multipurpose, DIY-friendly, low power, LoRaWAN GNSS assets tracker's board. The board's **design is a joint development** of both **LilyGO&#174;** company and **SoftRF** project.<br>
+<br>
+The **T-Motion** is an example of cutting edge technology. It contains (_one of the most popular_):
+* STMicroelectronics STM32L073RZ Low Power MCU ;
+* Semtech SX127x Long Range Low Power RF Transceiver ;
+* Sony CXD5603GF Low Power GNSS Receiver<br>
+
+\- inside very compact [AcSiP's S7xG](http://www.acsip.com.tw/index.php?action=products-detail&fid1=19&fid2=&fid3=&id=41) "3-in-1" system-in-package.
 
 ## Compatibility <sup>1</sup>
 Type|Protocol|FLARM|OGN tracker|PilotAware|Skytraxx|SoftRF
