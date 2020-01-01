@@ -25,7 +25,7 @@
 
 It is supposed to require minimal skills from a builder to begin with and gives an opportunity to evaluate if the SoftRF technology is appropriate for your needs.<br>
 <br>
-The **Dongle** is based on partner's hardware - **TTGO T-Motion** board, which is available for direct purchase from manufacturer at more or less reasonable price.<br>
+The **Dongle** is based upon a partner's hardware - **TTGO T-Motion** board, which is available for direct purchase from manufacturer at more or less reasonable price.<br>
 <br>
 **T-Motion** is a multipurpose, DIY-friendly, low power, LoRaWAN GNSS assets tracker's board. The board's **design is a joint development** of both **LilyGO&#174;** company and **SoftRF** project.<br>
 <br>
