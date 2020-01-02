@@ -125,7 +125,7 @@ STL files of 3D printable enclosure are available. For details, please, read [th
 
 <br>
 
-[**Dongle Edition**](https://github.com/lyusupov/SoftRF/wiki/Dongle-Edition)
+[**Dongle Edition**](https://github.com/lyusupov/SoftRF/wiki/Dongle-Edition) ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/new-icon.jpg)
 
 <p><img src="https://github.com/lyusupov/SoftRF/raw/master/documents/images/t-motion-22.jpg" width="303" height="160">&nbsp;<img src="https://github.com/lyusupov/SoftRF/raw/master/documents/images/t-motion-21.jpg" width="340" height="160"></p>
 
