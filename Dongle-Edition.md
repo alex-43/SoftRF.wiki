@@ -25,8 +25,11 @@
 
 It is supposed to require minimal skills from a builder to begin with and gives an opportunity to evaluate if the SoftRF technology is appropriate for your needs.<br>
 <br>
-The **Dongle** is based upon a partner's hardware - **TTGO T-Motion** board, which is available for direct purchase from manufacturer at more or less reasonable price.<br>
-<br>
+The **Dongle** is based upon a partner's hardware - **TTGO T-Motion** board, which is available for direct purchase from manufacturer at more or less reasonable price (25+ USD).<br>
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="https://github.com/lyusupov/SoftRF/blob/master/documents/images/bom/t-motion.jpg" width="400" height="400">
+
+
 **T-Motion** is:
 * a multipurpose ,
 * DIY-friendly ,
@@ -197,7 +200,7 @@ If you have issues with bringing up your new TTGO T-Motion or just not happy wit
 
 Number|Part|Qty|Picture|Source
 ---|---|---|---|--- 
-1|LilyGO&#174; & SoftRF T-Motion <sup>4</sup>|1|TBD|TBD<br> 
+1|LilyGO&#174; & SoftRF T-Motion <sup>4</sup>|1|<img src="https://github.com/lyusupov/SoftRF/blob/master/documents/images/bom/t-motion.jpg" width="400" height="400">|[AliExpress](https://www.aliexpress.com/item/4000571051141.html)<br> 
 
 
 <sup>4</sup> - **868 MHz** variant is applicable for these world regions: **EU**, **RU**, **NZ**, **SA**, **IN** ;<br>
