@@ -211,6 +211,9 @@ Number|Part|Qty|Picture|Source
 
 ### Recommended
 
+The **T-Motion** has been designed as a multipurpose development board with very limited power consumption. Because of that, **T-Motion** has bare minimum of built-in service features. As an example of that - it is has no any LEDs available.<br>
+In order for your familiarization process with the board to proceed smoothly, it is **highly recommended** to purchase **external 0.96" OLED status display**, listed below.<br> 
+
 Number|Part|Qty|Picture|Source
 ---|---|---|---|--- 
 1|TTGO 0.96" I<sup>2</sup>C OLED display|1|![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/bom/oled-096.jpg)|[AliExpress](https://www.aliexpress.com/item/32922106384.html)
