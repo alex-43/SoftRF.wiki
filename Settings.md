@@ -11,7 +11,7 @@
 &nbsp;&nbsp;&nbsp;&nbsp; **P3I** &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; - [PilotAware](http://www.pilotaware.com/wp-content/uploads/2017/03/Protocol.pdf) ;<br>
 &nbsp;&nbsp;&nbsp;&nbsp; **FANET** &nbsp;&nbsp; - [Skytraxx](https://raw.githubusercontent.com/3s1d/fanet-stm32/master/Src/fanet/radio/protocol.txt) <!-- <sub>(and AirWhere)</sub>-->.<br>
 
-<sup>1</sup> - protocol selection is available for SX1276 ([SoftRF LoRa](https://github.com/lyusupov/SoftRF/wiki/SoftRF-LoRa-module) or [Prime MkII](https://github.com/lyusupov/SoftRF/wiki/Prime-Edition-MkII)) radio only ;<br>
+<sup>1</sup> - protocol selection is available for SX1276 ([SoftRF LoRa](https://github.com/lyusupov/SoftRF/wiki/SoftRF-LoRa-module), [Prime MkII](https://github.com/lyusupov/SoftRF/wiki/Prime-Edition-MkII) or [Dongle](https://github.com/lyusupov/SoftRF/wiki/Dongle-Edition)) radio only ;<br>
 <sup>2</sup> - **Legacy** is the only protocol available for nRF905 radio. It is active by default in this case.
 
 ### Region
