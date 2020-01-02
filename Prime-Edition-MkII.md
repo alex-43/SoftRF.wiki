@@ -125,6 +125,12 @@ STL files of 3D printable enclosure are available. For details, please, read [th
 
 <br>
 
+[**Dongle Edition**](https://github.com/lyusupov/SoftRF/wiki/Dongle-Edition)
+
+<p><img src="https://github.com/lyusupov/SoftRF/raw/master/documents/images/t-motion-22.jpg" width="303" height="160">&nbsp;<img src="https://github.com/lyusupov/SoftRF/raw/master/documents/images/t-motion-21.jpg" width="340" height="160"></p>
+
+<br>
+
 [**Flight Recorder**](https://github.com/lyusupov/SoftRF/wiki/Flight-Recorder)
 
 <p><img src="https://github.com/lyusupov/SoftRF/raw/master/documents/images/iLogger-boot.jpg" width="186" height="260">&nbsp;<img src="https://github.com/lyusupov/SoftRF/raw/master/documents/images/iLogger-SeeYou.JPG" width="494" height="260"></p>
