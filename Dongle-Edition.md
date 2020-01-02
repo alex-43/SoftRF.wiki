@@ -162,13 +162,13 @@ However, when you are going to use it on the ground, it is recommended to either
 
 There is a wide range of application scenarios for the **Dongle** including, but not limited to, these ones:
 
-- You already own a [Prime Mark II](https://github.com/lyusupov/SoftRF/wiki/Prime-Edition-MkII) or a [Standalone](https://github.com/lyusupov/SoftRF/wiki/Standalone-Edition), you happy with it, but you want to operate SoftRF over more radio protocols in order to increase your safety :
+- You already own a [Prime Mark II](https://github.com/lyusupov/SoftRF/wiki/Prime-Edition-MkII) or a [Standalone](https://github.com/lyusupov/SoftRF/wiki/Standalone-Edition), you are happy with the device, but you want to operate SoftRF over more radio protocols, in order to increase your safety :
 
     while keeping in use of **Prime MkII** with your most favorite protocol, purchase a **Dongle**, set it up and operate it on your _secondary_ protocol of choice. Even if the **Dongle** will 'transmit only' - other air traffic will able to see you and avoid ;
  
 - You fly with [**OpenVario**](https://www.openvario.org), [**Stratux**](http://stratux.me/), [**PilotAware**](https://pilotaware.com/pilotawareintroduction/) or other Raspberry Pi or mini-PC based flight assistant which already uses a generic USB GPS dongle as a source of time, location and speed data :
 
-    you may consider to substitute your "GPS stick" with a SoftRF **Dongle**. The **Dongle** will keep supplying you with GNSS data, but it also transmits your current location over ISM RF radio and provides your application software with most recent air traffic information as well ;
+    you may consider to substitute your "GPS stick" with a SoftRF **Dongle**. The **Dongle** will keep supplying your flight assistant with GNSS data, but it also transmits your current location over ISM RF radio and provides your application software with most recent air traffic information as well ;
 
 - You have a Wi-Fi router available on the ground of your home base airfield and you want to monitor local area air traffic from a place whenever you are located now :
 
