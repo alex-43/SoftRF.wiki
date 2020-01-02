@@ -188,7 +188,7 @@ Use pads **1** when you need to solder or pins **2** if you want to plug.
 
 <br>
 
-Example of connecting the **EZ** to a **Dongle Edition**:
+Example of connecting the **EZ** to a [**Dongle Edition**](https://github.com/lyusupov/SoftRF/wiki/Dongle-Edition):
 
 <br>
 
