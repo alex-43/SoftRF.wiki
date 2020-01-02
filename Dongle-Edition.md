@@ -200,7 +200,7 @@ If you have issues with bringing up your new TTGO T-Motion or just not happy wit
 
 Number|Part|Qty|Picture|Source
 ---|---|---|---|--- 
-1|LilyGO&#174; & SoftRF T-Motion <sup>4</sup>|1|<img src="https://github.com/lyusupov/SoftRF/blob/master/documents/images/bom/t-motion.jpg">|[AliExpress](https://www.aliexpress.com/item/4000571051141.html)<br> 
+1|LilyGO&#174; & SoftRF T-Motion <sup>4</sup>|1|![](https://github.com/lyusupov/SoftRF/blob/master/documents/images/bom/t-motion.jpg)|[AliExpress](http://s.click.aliexpress.com/e/mXuHXFTw)<br><!-- https://www.aliexpress.com/item/4000571051141.html) --> 
 
 
 <sup>4</sup> - **868 MHz** variant is applicable for these world regions: **EU**, **RU**, **NZ**, **SA**, **IN** ;<br>
