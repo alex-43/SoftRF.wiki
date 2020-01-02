@@ -97,7 +97,7 @@ However, the **Dongle** is:
 
 ### 1) Transmitter
 
-**Aircraft**, **UAV** <sup>2</sup> or ground **vehicle** onboard location beacon:<br>
+**Aircraft**, **UAV** <sup>2</sup> , **balloon** or ground **vehicle** onboard location beacon:<br>
 
 ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/t-motion-22.jpg)
 
@@ -177,9 +177,9 @@ There is a wide range of application scenarios for the **Dongle** including, but
 
     plug the **Dongle** into the router's USB slot, configure "Serial to TCP/UDP" mapping, setup port forwarding into local (Wi-Fi) network and/or Internet, take care about basic security. Once everything is set up - you will be able to read NMEA, GDL90 or D1090 airport traffic data from your **Dongle** anywhere in the world ;
 
-- You operate a UAV and you want for other air traffic to be able to see it and avoid :
+- You operate a **UAV** (or **balloon**) and you want for other air traffic to be able to see it and avoid :
 
-     [set](https://github.com/lyusupov/SoftRF/wiki/Dongle-Edition#settings) **Dongle**'s radio protocol of your preference, mount the device onto your UAV (while taking care of best satellites view possible), [connect it with power supply wires](https://github.com/lyusupov/SoftRF/wiki/Dongle-Edition#alternative-power-source) and that's it ;    
+     [set](https://github.com/lyusupov/SoftRF/wiki/Dongle-Edition#settings) **Dongle**'s radio protocol of your preference, mount the device onto your **UAV** or **balloon** (while taking care of best satellites view possible), [connect it with power supply wires](https://github.com/lyusupov/SoftRF/wiki/Dongle-Edition#alternative-power-source) and that's it ;    
 
 If you have your own **Dongle**'s use case, you've implemented it and you've succeeded with using it for a while - don't hesitate to share your experience with other SoftRF users over this Community Support Gitter channel: &nbsp;&nbsp;&nbsp; [![Join the chat at https://gitter.im/lyusupov/SoftRF](https://badges.gitter.im/Join%20Chat.svg)](https://gitter.im/lyusupov/SoftRF?utm_source=badge&utm_medium=badge&utm_campaign=pr-badge&utm_content=badge)
 
