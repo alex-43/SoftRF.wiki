@@ -298,6 +298,10 @@ pi@raspberrypi $ wget -q -O - http://localhost:8080/data/aircraft.json | nc -N l
 
 To keep the traffic picture up to date - you need to repeat the transfer at certain interval, say, 6-10 seconds.
 
+<br>
+
+<img src="https://user-images.githubusercontent.com/5849637/71777975-9a73f500-2fb8-11ea-8157-00394014524f.JPG" height="450" width="600">
+
 ### Example 7. Ground station. Protocol "converter".
 
 ["Advanced"](https://github.com/lyusupov/SoftRF/wiki/Raspberry-Edition#variant-2-advanced) hardware with two [SoftRF-LoRa](https://github.com/lyusupov/SoftRF/wiki/SoftRF-LoRa-module) modules is required to run this example.<br>
