@@ -270,9 +270,9 @@ pi@raspberrypi $ echo "{ class:SOFTRF,protocol:P3I }" | nc -N localhost 30007
 pi@raspberrypi $
 ```
 
-### Example 6. Ground station <sup>5</sup>. Relay ADS-B traffic into air for use by OGNTP compatible airborne receivers.
+### Example 6. Ground station. Relay ADS-B traffic into air for use by OGNTP compatible airborne receivers.
 
-"Relay" operating mode. Rest of settings are default.
+"Relay" operating mode.<sup>5</sup>&nbsp; Rest of settings are default.
 
 ```
 pi@raspberrypi $ stty -F /dev/ttyAMA0 9600 raw
