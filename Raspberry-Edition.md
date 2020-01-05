@@ -174,6 +174,7 @@ Default settings activity:
 - SoftRF sends the traffic reports in FLARM-compatible NMEA format over standard output stream.
 
 ```
+pi@raspberrypi $ stty -F /dev/ttyAMA0 9600 raw
 pi@raspberrypi $ cat /dev/ttyAMA0 | sudo ./SoftRF
 SX1276 RFIC is detected.
 $GPGSA,A,3,02,30,05,06,07,09,,,,,,,5.09,3.19,3.97*04
@@ -188,6 +189,7 @@ $PFLAU,1,1,2,1,3,-30,2,0,0*4E
 ### Example 2. Change settings onto P3I radio protocol. 
 
 ```
+pi@raspberrypi $ stty -F /dev/ttyAMA0 9600 raw
 pi@raspberrypi $ { echo "{class:SOFTRF,protocol:P3I,band:UK}" ; cat /dev/ttyAMA0 ; } | sudo ./SoftRF
 SX1276 RFIC is detected.
 $GPGSA,A,3,02,30,05,06,07,09,,,,,,,5.09,3.19,3.97*04
@@ -206,6 +208,7 @@ Listen on TCP port 10110 for incoming connections.<br>
 When a client is connected - NMEA data stream is transferred to the client's application. 
 
 ```
+pi@raspberrypi $ stty -F /dev/ttyAMA0 9600 raw
 pi@raspberrypi $ cat /dev/ttyAMA0 | sudo ./SoftRF | netcat -l 10110 -k
 
 ```
@@ -215,6 +218,7 @@ pi@raspberrypi $ cat /dev/ttyAMA0 | sudo ./SoftRF | netcat -l 10110 -k
 Default settings.
 
 ```
+pi@raspberrypi $ stty -F /dev/ttyAMA0 9600 raw
 pi@raspberrypi $ cat /dev/ttyAMA0 | sudo ./SoftRF
 SX1276 RFIC is detected.
 $GPGSA,A,3,02,30,05,06,07,09,,,,,,,5.09,3.19,3.97*04
@@ -226,12 +230,14 @@ $PFLAU,1,1,2,1,3,-30,2,0,0*4E
    < ... skipped ... >
 ```
 
-Open a concurrent shell session. Make sure that **dump1090** (ADS-B) process is already running.<br>
+Open a concurrent shell session. Make sure that **dump1090** <sup>4</sup> (ADS-B) process is already up and running.<br>
 
 ```
 pi@raspberrypi $ ps -ax | grep dump1090
 2381 pts/1    Sl+    1:53 dump1090 --interactive --net
 ```
+
+<sup>4</sup> - Oliver Jowett's (mutability) variant of **dump1090** from [unmaintained](https://github.com/mutability/dump1090/tree/unmaintained) branch is the only one that is currently supported by SoftRF. Other variants of **dump1090** are known to use a different format of JSON output which is not compatible with **Raspberry Edition**.
 
 Take current ADS-B traffic data from **dump1090** web output port and transfer it onto SoftRF's TCP input port (30007):
 
@@ -246,6 +252,7 @@ One time transfer is shown in the example. To keep the traffic picture up to dat
 "Normal" operation mode. Default settings. <br>
 
 ```
+pi@raspberrypi $ stty -F /dev/ttyAMA0 9600 raw
 pi@raspberrypi $ cat /dev/ttyAMA0 | sudo ./SoftRF
 SX1276 RFIC is detected.
 $GPGSA,A,3,02,30,05,06,07,09,,,,,,,5.09,3.19,3.97*04
@@ -268,17 +275,20 @@ pi@raspberrypi $
 "Relay" operating mode. Rest of settings are default.
 
 ```
+pi@raspberrypi $ stty -F /dev/ttyAMA0 9600 raw
 pi@raspberrypi $ { echo "{class:SOFTRF,mode:RELAY}" ; cat /dev/ttyAMA0 ; } | sudo ./SoftRF
 SX1276 RFIC is detected.
 
 ```
 
-Open a concurrent shell session. Make sure that **dump1090** (ADS-B) process is already running.<br>
+Open a concurrent shell session. Make sure that **dump1090** <sup>5</sup> (ADS-B) process is already up and running.<br>
 
 ```
 pi@raspberrypi $ ps -ax | grep dump1090
 2381 pts/1    Sl+    1:53 dump1090 --interactive --net
 ```
+
+<sup>5</sup> - Oliver Jowett's (mutability) variant of **dump1090** from [unmaintained](https://github.com/mutability/dump1090/tree/unmaintained) branch is the only one that is currently supported by SoftRF. Other variants of **dump1090** are known to use a different format of JSON output which is not compatible with **Raspberry Edition**.
 
 Take current ADS-B traffic data from **dump1090** web output port and transfer it onto SoftRF's TCP input port (30007):
 
