@@ -270,7 +270,7 @@ pi@raspberrypi $ echo "{ class:SOFTRF,protocol:P3I }" | nc -N localhost 30007
 pi@raspberrypi $
 ```
 
-### Example 6. Ground station. Relay ADS-B traffic into air for use by OGNTP compatible airborne receivers.
+### Example 6. Ground station <sup>5</sup>. Relay ADS-B traffic into air for use by OGNTP compatible airborne receivers.
 
 "Relay" operating mode. Rest of settings are default.
 
@@ -281,14 +281,16 @@ SX1276 RFIC is detected.
 
 ```
 
-Open a concurrent shell session. Make sure that **dump1090** <sup>5</sup> (ADS-B) process is already up and running.<br>
+<sup>5</sup> - SoftRF application has to be restarted once per every 49 days of uptime to avoid possible issues associated with rollover of 32-bit wide milliseconds counter (drawback of Arduino backend).
+
+Open a concurrent shell session. Make sure that **dump1090** <sup>6</sup> (ADS-B) process is already up and running.<br>
 
 ```
 pi@raspberrypi $ ps -ax | grep dump1090
 2381 pts/1    Sl+    1:53 dump1090 --interactive --net
 ```
 
-<sup>5</sup> - Oliver Jowett's (mutability) variant of **dump1090** from [unmaintained](https://github.com/mutability/dump1090/tree/unmaintained) branch is the only one that is currently supported by SoftRF. Other variants of **dump1090** are known to use a different format of JSON output which is not compatible with **Raspberry Edition**.
+<sup>6</sup> - Oliver Jowett's (mutability) variant of **dump1090** from [unmaintained](https://github.com/mutability/dump1090/tree/unmaintained) branch is the only one that is currently supported by SoftRF. Other variants of **dump1090** are known to use a different format of JSON output which is not compatible with **Raspberry Edition**.
 
 Take current ADS-B traffic data from **dump1090** web output port and transfer it onto SoftRF's TCP input port (30007):
 
