@@ -377,21 +377,21 @@ class|SOFTRF|mode|NORMAL
 &nbsp; | &nbsp; | |LOW
 &nbsp; | &nbsp; | |OFF
  | | | | |
-&nbsp; | &nbsp; |nmea|gnss|TRUE
-&nbsp; | &nbsp; | &nbsp; | | FALSE
+&nbsp; | &nbsp; |nmea|gnss|true
+&nbsp; | &nbsp; | &nbsp; | |false
  | | | | |
-&nbsp; | &nbsp; | &nbsp; |private|TRUE
-&nbsp; | &nbsp; | &nbsp; | | FALSE
+&nbsp; | &nbsp; | &nbsp; |private|true
+&nbsp; | &nbsp; | &nbsp; | |false
  | | | | |
-&nbsp; | &nbsp; | &nbsp; |legacy|TRUE
-&nbsp; | &nbsp; | &nbsp; | | FALSE
+&nbsp; | &nbsp; | &nbsp; |legacy|true
+&nbsp; | &nbsp; | &nbsp; | |false
  | | | | |
-&nbsp; | &nbsp; | &nbsp; |sensors|TRUE
-&nbsp; | &nbsp; | &nbsp; | | FALSE
+&nbsp; | &nbsp; | &nbsp; |sensors|true
+&nbsp; | &nbsp; | &nbsp; | |false
  | | | | |
 &nbsp; | &nbsp; | &nbsp; |output|OFF
-&nbsp; | &nbsp; | &nbsp; | | UART
-&nbsp; | &nbsp; | &nbsp; | | UDP
+&nbsp; | &nbsp; | &nbsp; | |UART
+&nbsp; | &nbsp; | &nbsp; | |UDP
  | | | | |
 &nbsp; | &nbsp; |gdl90|OFF
 &nbsp; | &nbsp; | |UART
@@ -403,9 +403,9 @@ class|SOFTRF|mode|NORMAL
 &nbsp; | &nbsp; |json|OFF
 &nbsp; | &nbsp; | |PING
  | | | | |
-&nbsp; | &nbsp; |stealth|TRUE
-&nbsp; | &nbsp; | |FALSE
+&nbsp; | &nbsp; |stealth|true
+&nbsp; | &nbsp; | |false
  | | | | |
-&nbsp; | &nbsp; |no_track|TRUE
-&nbsp; | &nbsp; | |FALSE
+&nbsp; | &nbsp; |no_track|true
+&nbsp; | &nbsp; | |false
 
