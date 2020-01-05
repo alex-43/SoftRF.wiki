@@ -230,7 +230,7 @@ $PFLAU,1,1,2,1,3,-30,2,0,0*4E
    < ... skipped ... >
 ```
 
-Open a concurrent shell session. Make sure that **dump1090** <sup>4</sup> (ADS-B) process is already up and running.<br>
+Open a concurrent shell session. Make sure that **dump1090** <sup>4</sup> (ADS-B) process is running.<br>
 
 ```
 pi@raspberrypi $ ps -ax | grep dump1090
@@ -283,7 +283,7 @@ SX1276 RFIC is detected.
 
 <sup>5</sup> - SoftRF application has to be restarted once per every 49 days of uptime to avoid possible issues associated with rollover of 32-bit wide milliseconds counter (drawback of Arduino backend).
 
-Open a concurrent shell session. Make sure that **dump1090** <sup>6</sup> (ADS-B) process is already up and running.<br>
+Open a concurrent shell session. Make sure that **dump1090** <sup>6</sup> (ADS-B) process is running.<br>
 
 ```
 pi@raspberrypi $ ps -ax | grep dump1090
