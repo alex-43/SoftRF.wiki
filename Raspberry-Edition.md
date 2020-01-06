@@ -306,9 +306,10 @@ To keep the traffic picture up to date - you need to repeat the transfer at cert
 
 ### Example 7. Ground station. Protocol "converter".
 
-["Advanced"](https://github.com/lyusupov/SoftRF/wiki/Raspberry-Edition#variant-2-advanced) hardware with two [SoftRF-LoRa](https://github.com/lyusupov/SoftRF/wiki/SoftRF-LoRa-module) modules is required to run this example.<br>
+["Advanced"](https://github.com/lyusupov/SoftRF/wiki/Raspberry-Edition#variant-2-advanced) hardware with two [SoftRF-LoRa](https://github.com/lyusupov/SoftRF/wiki/SoftRF-LoRa-module) modules is required to run this example. <sup>7</sup><br>
 First radio is receiving PilotAware traffic. Second one is re-transmitting the beacons for local OGNTP air traffic.<br>
 
+<sup>7</sup> - due to [libBCM2835](https://www.airspayce.com/mikem/bcm2835/) GPIO h/w resource locking, two SoftRF processes may not currently work on one Raspberry Pi at the same time.<br>
 
 1) Share your single GNSS receiver by means of Linux GPSD service:
 ```
