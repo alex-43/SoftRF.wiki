@@ -9,8 +9,8 @@
     * [Example 4](https://github.com/lyusupov/SoftRF/wiki/Raspberry-Edition#example-4-mix-with-ads-b-traffic) &nbsp; Mix with ADS-B traffic.
     * [Example 5](https://github.com/lyusupov/SoftRF/wiki/Raspberry-Edition#example-5-runtime-settings-update) &nbsp; Runtime settings update.
     * [Example 6](https://github.com/lyusupov/SoftRF/wiki/Raspberry-Edition#example-6-ground-station-relay-ads-b-traffic-into-air-for-use-by-ogntp-compatible-airborne-receivers) &nbsp; **Ground station.** Relay ADS-B traffic into air for use by OGNTP compatible airborne receivers.
-    * [Example 7](https://github.com/lyusupov/SoftRF/wiki/Raspberry-Edition#example-7-ground-station-protocol-converter) &nbsp; **Ground station.** Protocol "converter".
 * [Settings](https://github.com/lyusupov/SoftRF/wiki/Raspberry-Edition#settings)
+<!-- * [Example 7](https://github.com/lyusupov/SoftRF/wiki/Raspberry-Edition#example-7-ground-station-protocol-converter) &nbsp; **Ground station.** Protocol "converter". -->
 
 ## Architecture
 
@@ -304,6 +304,7 @@ To keep the traffic picture up to date - you need to repeat the transfer at cert
 
 <img src="https://user-images.githubusercontent.com/5849637/71777975-9a73f500-2fb8-11ea-8157-00394014524f.JPG" height="450" width="600">
 
+<!--
 ### Example 7. Ground station. Protocol "converter".
 
 ["Advanced"](https://github.com/lyusupov/SoftRF/wiki/Raspberry-Edition#variant-2-advanced) hardware with two [SoftRF-LoRa](https://github.com/lyusupov/SoftRF/wiki/SoftRF-LoRa-module) modules is required to run this example. <sup>7</sup><br>
@@ -336,6 +337,7 @@ SX1276 RFIC is detected.
 pi@raspberrypi $ { echo "{class:SOFTRF,protocol:P3I,band:UK,txpower:OFF,nmea:{output:OFF},json:PING}" ; gpspipe -r ; } | sudo ./SoftRF | nc -N localhost 30008
 
 ```
+-->
 
 <br>
 
