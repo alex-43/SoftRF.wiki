@@ -1,8 +1,8 @@
 
 **ATTENTION** !
 
-**Purpose of this SoftRF Edition is NOT for new users!** Instead, [Prime Mk II Edition](https://github.com/lyusupov/SoftRF/wiki/Prime-Edition-MkII) is recommended for you to start with.<br>
-It has also little sense for current users of ESP- or RPi- based Editions to consider this platform as any kind of an alternative.
+**Purpose of this SoftRF Edition is NOT for new users!** Instead, [Prime Mk II](https://github.com/lyusupov/SoftRF/wiki/Prime-Edition-MkII) or [Dongle](https://github.com/lyusupov/SoftRF/wiki/Dongle-Edition) Editions are recommended for you to start with.<br>
+It has also little sense for current users of ESP-, RPi- or S76G- based Editions to consider this platform as any kind of an alternative.
 
 * [Purpose](https://github.com/lyusupov/SoftRF/wiki/Retro-Edition#purpose)
 * [Benefits](https://github.com/lyusupov/SoftRF/wiki/Retro-Edition#benefits)
@@ -152,10 +152,11 @@ There will be no any hardware mods necessary in this case. After the update, the
 
 3) Want the same plus Wi-Fi and extra features ? Move toward:
 * **SoftRF** [Prime Edition MkII](https://github.com/lyusupov/SoftRF/wiki/Prime-Edition-MkII) ,
+* [Dongle Edition](https://github.com/lyusupov/SoftRF/wiki/Dongle-Edition) ,
 * [Standalone Edition](https://github.com/lyusupov/SoftRF/wiki/Standalone-Edition) or
 * [Raspberry Edition](https://github.com/lyusupov/SoftRF/wiki/Raspberry-Edition).  
  
-And, once again, I've created this port of **SoftRF** firmware on STM32 **not** to give you **a SOLUTION** !<br>
+And, once again, I've created this port of **SoftRF** firmware on STM32F103C8 **not** to give you **a SOLUTION** !<br>
 But to give you **a CHANCE** !<br>
 You have to decide yourself - use it or loose it...<br>
 
