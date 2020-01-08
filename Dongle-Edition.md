@@ -167,7 +167,7 @@ There is a wide range of application scenarios for the **Dongle** including, but
 
 - You already own a [Prime Mark II](https://github.com/lyusupov/SoftRF/wiki/Prime-Edition-MkII) or a [Standalone](https://github.com/lyusupov/SoftRF/wiki/Standalone-Edition), you are happy with the device, but you want to operate SoftRF over more radio protocols, in order to increase your safety :
 
-    while keeping in use of **Prime MkII** or **Standalone** with your most favorite protocol, build a **Dongle**, set it up and operate it on your _secondary_ protocol of choice. Even if the **Dongle** will 'transmit only' - other air traffic will able to see you and avoid ;
+    while keeping in use of **Prime MkII** or **Standalone** with your most favorite protocol, build a **Dongle**, set it up and operate it on your _secondary_ protocol of preference. Even if the **Dongle** will 'transmit only' - other air traffic will able to see you and avoid ;
  
 - You fly with [**OpenVario**](https://www.openvario.org), [**Stratux**](http://stratux.me/), [**PilotAware**](https://pilotaware.com/pilotawareintroduction/) or other Raspberry Pi or mini-PC based flight assistant which already uses a generic USB GPS dongle as a source of time, location and speed data :
 
