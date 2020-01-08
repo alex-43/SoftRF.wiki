@@ -1,16 +1,20 @@
-1. Install [**LK8000 Beta** app](https://play.google.com/store/apps/details?id=org.lk8000.test) onto your Android tablet from Google Play
+1. Download firmware binaries into your **Dongle Edition**. Follow [these instructions](https://github.com/lyusupov/SoftRF/wiki/AcSiP-S7xG-flashing-instructions). <sup>1</sup>
 
-2. Execute the application, then select "_FLY_" mode
+    <sup>1</sup> - this operation is typically not required when the **T-Motion** board comes with factory pre-installed SoftRF firmware.
 
-3. Plug the **Dongle** into the tablet's USB slot. Confirm connection of the app to the USB device in pop-up window, if necessary.
+2. Install [**LK8000 Beta** app](https://play.google.com/store/apps/details?id=org.lk8000.test) (_ver. 7.1g or greater_) onto your Android tablet from Google Play
 
-4. Touch "**M**enu" screen area:
+3. Execute the application, then select "_FLY_" mode
+
+4. Plug the **Dongle** into the tablet's USB slot. Confirm connection of the app to the USB device in pop-up window, if necessary.
+
+5. Touch "**M**enu" screen area:
 
 <br>
 
 ![](https://raw.githubusercontent.com/lyusupov/SoftRF/master/documents/images/t-motion-36.jpg)
 
-5. Select _Config_ -> _Config 2/3_ -> _LK8000 Setup_ -> _Device Setup_ ,<br>
+6. Select _Config_ -> _Config 2/3_ -> _LK8000 Setup_ -> _Device Setup_ ,<br>
    then choose connection settings as follows:
 
 <br>
@@ -19,15 +23,15 @@
 
 <br>
 
-6. Touch _Terminal_ button. You should see a flow of NMEA messages, similar to shown on this picture:
+7. Touch _Terminal_ button. You should see a flow of NMEA messages, similar to shown on this picture:
 
 <br>
 
 ![](https://raw.githubusercontent.com/lyusupov/SoftRF/master/documents/images/t-motion-33.jpg)
 
-7. Return back to LK8000 main screen.<br>
+8. Return back to LK8000 main screen.<br>
 
-8. Move your tablet (with the **Dongle**) into an area of good GPS/GLONASS reception and wait until it will pick satellites up. The app will show your current location on the map:
+9. Move your tablet (with the **Dongle**) into an area of good GPS/GLONASS reception and wait until it will pick satellites up. The app will show your current location on the map:
 
 <br>
 
@@ -35,7 +39,7 @@
 
 <br>
 
-9. Tap few times right to reach **Radar View**. When any other traffic <sup>(**OGN Tracker** or another **SoftRF** unit)</sup> is around - you should see it on this screen:
+10. Tap few times right to reach **Radar View**. When any other traffic <sup>(**OGN Tracker** or another **SoftRF** unit)</sup> is around - you should see it on this screen:
 
 <br>
 
