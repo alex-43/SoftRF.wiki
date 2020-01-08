@@ -1,4 +1,6 @@
-1. Download firmware binaries into your **Prime Edition Mark II**. Follow [these instructions](https://github.com/lyusupov/SoftRF/tree/master/software/firmware/binaries#esp32).
+1. Download firmware binaries into your **Prime Edition Mark II**. Follow [these instructions](https://github.com/lyusupov/SoftRF/tree/master/software/firmware/binaries#esp32). <sup>1</sup>
+
+    <sup>1</sup> - this operation is typically not required when the **T-Beam** board comes with factory pre-installed SoftRF firmware.
 
 2. Move your **Prime MkII** into an area of good GPS/GLONASS reception, turn on and leave nearby.
 
