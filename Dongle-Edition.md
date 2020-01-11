@@ -219,6 +219,18 @@ Number|Part|Qty|Picture|Source
 1|TTGO 0.96" I<sup>2</sup>C OLED display|1|![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/bom/oled-096.jpg)|[AliExpress](https://www.aliexpress.com/item/32922106384.html)
 2|Bosch BMP280 sensor|1|![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/bom/bmp-280.jpg)|[AliExpress](http://s.click.aliexpress.com/e/Ole590MC)<br>
 
+#### Example:
+
+1) Isolate:
+    * BMP280 **CSB** and **SDD** from touching **Dongle**'s pads
+    * **OLED** elements from touching **GNSS antenna** surface
+2) Solder:
+    * 4 I<sup>2</sup>C bus wires
+
+<img src="https://github.com/lyusupov/SoftRF/raw/master/documents/images/t-motion-41.jpg" width="600" height="299">
+
+<br>
+
 ### Optional
 
 Depending on your Dongle installation location, you may need to use a USB extension cable and/or alternative RF antenna to get better satellites reception and/or "line of sight" radio signal propagation.<br>
