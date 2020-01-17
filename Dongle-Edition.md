@@ -202,7 +202,7 @@ If you have issues with bringing up your new TTGO T-Motion or just not happy wit
 
 Number|Part|Qty|Picture|Source
 ---|---|---|---|--- 
-1|LilyGO&#174;&nbsp;&&nbsp;SoftRF<br>T\-Motion&nbsp;<sup>4</sup>|1|![](https://github.com/lyusupov/SoftRF/blob/master/documents/images/bom/t-motion.jpg)|[AliExpress 1](http://s.click.aliexpress.com/e/ezmTZqhw)&nbsp;[2](https://www.aliexpress.com/item/4000571051141.html)<br><!-- (http://s.click.aliexpress.com/e/mXuHXFTw) --> 
+1|LilyGO&#174;&nbsp;&&nbsp;SoftRF<br>T-Motion&nbsp;<sup>4</sup>|1|![](https://github.com/lyusupov/SoftRF/blob/master/documents/images/bom/t-motion.jpg)|[AliExpress 1](http://s.click.aliexpress.com/e/ezmTZqhw)&nbsp;[2](https://www.aliexpress.com/item/4000571051141.html)<br><!-- (http://s.click.aliexpress.com/e/mXuHXFTw) --> 
 
 
 <sup>4</sup> - **868 MHz** variant is applicable for these world regions: **EU**, **RU**, **NZ**, **SA**, **IN** ;<br>
@@ -221,7 +221,7 @@ In order for your familiarization process with the board to proceed smoothly, it
 Number|Part|Qty|Picture|Source
 ---|---|---|---|--- 
 1|TTGO 0.96" I<sup>2</sup>C OLED display|1|![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/bom/oled-096.jpg)|[AliExpress](https://www.aliexpress.com/item/32922106384.html)
-2|Bosch BMP280 sensor|1|![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/bom/bmp-280.jpg)|[AliExpress](http://s.click.aliexpress.com/e/Ole590MC)<br>
+2|Bosch BMP280<br>pressure<br>sensor|1|![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/bom/bmp-280.jpg)|[AliExpress](http://s.click.aliexpress.com/e/Ole590MC)<br>
 
 #### Example:
 
