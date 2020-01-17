@@ -47,6 +47,8 @@ The **T-Motion** is an example of cutting edge technology. It contains (_some of
 
 \- inside very compact [AcSiP's S7xG](http://www.acsip.com.tw/index.php?action=products-detail&fid1=19&fid2=&fid3=&id=41&lang=3) "3-in-1" system-in-package.
 
+Effective from January 16th of year 2020 the **LilyGO&#174;** manufacturer has started to ship the **T-Motion** board with SoftRF firmware been pre-installed **by default**.
+
 ## Compatibility <sup>1</sup>
 Type|Protocol|FLARM|OGN tracker|PilotAware|Skytraxx|SoftRF
 ---|---|---|---|---|---|---
@@ -200,14 +202,16 @@ If you have issues with bringing up your new TTGO T-Motion or just not happy wit
 
 Number|Part|Qty|Picture|Source
 ---|---|---|---|--- 
-1|LilyGO&#174; & SoftRF T-Motion <sup>4</sup>|1|![](https://github.com/lyusupov/SoftRF/blob/master/documents/images/bom/t-motion.jpg)|[AliExpress 1](http://s.click.aliexpress.com/e/ezmTZqhw)&nbsp;[2](https://www.aliexpress.com/item/4000571051141.html)<br><!-- (http://s.click.aliexpress.com/e/mXuHXFTw) --> 
+1|LilyGO&#174; and SoftRF<br>T-Motion <sup>4</sup>|1|![](https://github.com/lyusupov/SoftRF/blob/master/documents/images/bom/t-motion.jpg)|[AliExpress 1](http://s.click.aliexpress.com/e/ezmTZqhw)&nbsp;[2](https://www.aliexpress.com/item/4000571051141.html)<br><!-- (http://s.click.aliexpress.com/e/mXuHXFTw) --> 
 
 
 <sup>4</sup> - **868 MHz** variant is applicable for these world regions: **EU**, **RU**, **NZ**, **SA**, **IN** ;<br>
 &nbsp;&nbsp;&nbsp;&nbsp; **915 MHz** - **US**, **CA**, **AU** ;<br>
 &nbsp;&nbsp;&nbsp;&nbsp; **433 MHz** - **CN** .<br>
 <br>
+<!--
 **NOTICE**: Use comments area of your order to ask seller if they can pre-install SoftRF firmware into your T-Motion board(s) before shipping.<br>
+-->
 
 ### Recommended
 
