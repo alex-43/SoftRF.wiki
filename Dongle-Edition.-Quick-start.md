@@ -2,7 +2,7 @@
 
     <sup>1</sup> - this operation is typically not required when the **T-Motion** board comes with factory pre-installed SoftRF firmware.
 
-2. Install [**LK8000 Beta** app](https://play.google.com/store/apps/details?id=org.lk8000.test) (_ver. 7.1g or greater_) onto your Android tablet from Google Play
+2. Install [**LK8000 Beta** app](https://play.google.com/store/apps/details?id=org.lk8000.test) <!--(_ver. 7.1g or greater_)--> onto your Android tablet from **Google Play**
 
 3. Execute the application, then select "_FLY_" mode
 
