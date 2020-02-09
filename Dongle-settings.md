@@ -1,5 +1,6 @@
 * [Windows PC or laptop](https://github.com/lyusupov/SoftRF/wiki/Dongle-settings#windows-pc-or-laptop)
 * [Android tablet](https://github.com/lyusupov/SoftRF/wiki/Dongle-settings#android-tablet)
+* [Reset into default values](https://github.com/lyusupov/SoftRF/wiki/Dongle-settings#reset)
 
 ## Windows PC or laptop
 
@@ -104,3 +105,23 @@
 <br>
 
 10. Your device is ready to go. Plug it out and use for intended purpose.<br>
+
+<br>
+
+## Reset
+
+Unlike to other SoftRF Editions, the **Dongle** stores settings into a dedicated 6 Kbytes EEPROM memory region. Because of this fact, [full firmware install/update procedure](https://github.com/lyusupov/SoftRF/wiki/AcSiP-S7xG-flashing-instructions) will not clear these settings.
+
+In order to reset them into default values:
+* download genuine AcSiP S76G factory firmware from [this location](https://github.com/lyusupov/SoftRF/tree/master/software/firmware/binaries/STM32/S76G/factory/DFU), then extract the ZIP archive
+* use [these instructions](https://github.com/lyusupov/SoftRF/wiki/AcSiP-S7xG-flashing-instructions) as a reference, but
+    * substitute that DFU file with **s76g_data.dfu** from the ZIP and
+    * select 2nd 'Target Id' (DATA Memory)
+
+![](https://raw.githubusercontent.com/lyusupov/SoftRF/master/documents/images/t-motion-42.jpg)
+
+<br>
+
+To make sure that the **Dongle** settings has become cleared - connect it to a terminal emulation software like **PuTTY** utility or similar:
+
+![](https://raw.githubusercontent.com/lyusupov/SoftRF/master/documents/images/t-motion-43.JPG) 
