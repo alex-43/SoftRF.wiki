@@ -37,7 +37,7 @@ Baud rate of **Serial** connection.
 ### Source Id
 
 For a Wi-Fi connection &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; - SSID of Wi-Fi UDP NMEA or GDL90 data server (Access Point) ;<br>
-For a Bluetooth connection - advertised 'Name' of a Bloothoth device you want to connect to.<br> 
+For a Bluetooth connection - advertised 'Name' of a Bluetooth device you want to connect to.<br> 
 
 Typically, the "server" is one of **SoftRF** Editions. But other sources, such as **SkyEcho**, **PilotAware**, **Stratux** or similar equipment, should also suffice.
 
