@@ -2,20 +2,20 @@
 
 &nbsp;&nbsp;&nbsp;&nbsp; **e-Paper TTGO T5S** &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; - "[SkyView EZ](https://github.com/lyusupov/SoftRF/wiki/SkyView-EZ)" ;<br>
 &nbsp;&nbsp;&nbsp;&nbsp; **e-Paper Waveshare ESP32** &nbsp; - [this board](https://www.waveshare.com/wiki/E-Paper_ESP32_Driver_Board) ;<br>
-&nbsp;&nbsp;&nbsp;&nbsp; **OLED**  <sup>1</sup>
+<!-- &nbsp;&nbsp;&nbsp;&nbsp; **OLED**  <sup>1</sup>
 &nbsp;&nbsp; &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; - ESP32 DevKit with SPI 2.42" OLED display .<br>
 
-<sup>1</sup> - support for this adapter is not fully implemented yet.
+<sup>1</sup> - support for this adapter is not fully implemented yet. -->
 
 ### Connection type
 
 &nbsp;&nbsp;&nbsp;&nbsp; **Serial** &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; - wired connection (3.3V logic levels) ;<br>
 &nbsp;&nbsp;&nbsp;&nbsp; **WiFi UDP** <sup>2</sup> &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; - WiFi wireless connection ;<br>
-&nbsp;&nbsp;&nbsp;&nbsp; **Bluetooth SPP** <sup>3</sup> &nbsp; - Bluetooth wireless connection .<br>
+&nbsp;&nbsp;&nbsp;&nbsp; **Bluetooth SPP** <sup>3</sup> &nbsp; - 'Classic' Bluetooth wireless connection ;<br>
+&nbsp;&nbsp;&nbsp;&nbsp; **Bluetooth LE** <sup>3</sup> &nbsp;&nbsp;&nbsp;&nbsp; - Bluetooth LE connection (HM-10 compatible).  ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/new-icon.jpg)<br>
 
 <sup>2</sup> - port 10110 for NMEA, port 4000 for GDL90 ;<br>
-<sup>3</sup> - this feature is **EXPERIMENTAL** and may not work as expected.<br>
-&nbsp;&nbsp;&nbsp;&nbsp;In order to use **Bluetooth SPP** method, you need to build firmware from most recent source code, then update your SkyView EZ unit.
+<sup>3</sup> - In order to use **Bluetooth SPP** or **LE** method(s) you need to build firmware from most recent source code, then update your SkyView EZ unit.
 
 ### Protocol
 
@@ -34,14 +34,20 @@ Baud rate of **Serial** connection.
 &nbsp;&nbsp;&nbsp;&nbsp; **115200** <br>
 &nbsp;&nbsp;&nbsp;&nbsp; **2000000**<br>
 
-### Source WiFi SSID
+### Source Id
 
-SSID of Wi-Fi UDP NMEA or GDL90 data server (Access Point).<br>
+For a Wi-Fi connection &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; - SSID of Wi-Fi UDP NMEA or GDL90 data server (Access Point) ;<br>
+For a Bluetooth connection - advertised 'Name' of a Bloothoth device you want to connect to.<br> 
+
 Typically, the "server" is one of **SoftRF** Editions. But other sources, such as **SkyEcho**, **PilotAware**, **Stratux** or similar equipment, should also suffice.
 
-### Source WiFi PSK
 
-Wi-Fi key to access this server.
+### Key
+
+For a Wi-Fi connection &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; - Wi-Fi AP PSK key ;<br>
+For a Bluetooth connection - 'Pin' of the Bluetooth device mentioned above. <sup>4</sup><br> 
+
+<sup>4</sup> - 'SimpleSecure' (key-less) Bluetooth pairing method is the only one that is supported at this time. 
 
 ### Units
 
@@ -81,9 +87,9 @@ This option makes sense only when you've inserted **proper** memory card in **Sk
 &nbsp;&nbsp;&nbsp;&nbsp; **auto** &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; - selection is to be made based upon aircraft's NMEA "ID type" value (when available) .<br>
 &nbsp;&nbsp;&nbsp;&nbsp; **FlarmNet** <br>
 &nbsp;&nbsp;&nbsp;&nbsp; **GliderNet** <br>
-&nbsp;&nbsp;&nbsp;&nbsp; **ICAO** <sup>4</sup><br>
+&nbsp;&nbsp;&nbsp;&nbsp; **ICAO** <sup>5</sup><br>
 
-<sup>4</sup> - [OpenSky](https://opensky-network.org/aircraft-database) aircraft database
+<sup>5</sup> - [OpenSky](https://opensky-network.org/aircraft-database) aircraft database
 
 ### ID preference
 
@@ -116,16 +122,19 @@ It helps to remove residual traces of previous information, so-called 'ghosts'.<
 &nbsp;&nbsp;&nbsp;&nbsp; **5 minutes** &nbsp;&nbsp; - enforce full screen refresh every 5 minutes ;<br>
 &nbsp;&nbsp;&nbsp;&nbsp; **10 minutes** &nbsp; - enforce full screen refresh every 10 minutes (little or no 'ghosting') .<br>
 
+### Traffic filter ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/new-icon.jpg)
 
-<!--
-### Stealth
+In order to use this feature you need to build firmware from most recent source code, then update your SkyView EZ unit.
 
-Enable or disable 'Stealth' mode. Applicable for: **Legacy**, **OGNTP** protocols.
+&nbsp;&nbsp;&nbsp;&nbsp; **off** &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; - do not apply any filters ;<br>
+&nbsp;&nbsp;&nbsp;&nbsp; **by Altitude (&#177; 500 meters)** &nbsp;&nbsp; - process air traffic that is not higher and not lower than 500 meters relative to your aircraft's altitude .<br>
 
-### No track
+### Power save ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/new-icon.jpg)
 
-Enable or disable a tracking permit for ground stations. Applicable for: **Legacy**, **FANET** protocols.
--->
+In order to use this feature you need to build firmware from most recent source code, then update your SkyView EZ unit.
+
+&nbsp;&nbsp;&nbsp;&nbsp; **Disabled** &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; - do not use any of power saving methods ;<br>
+&nbsp;&nbsp;&nbsp;&nbsp; **WiFi OFF (10 min.)** - turn SkyView Wi-Fi AP off in 10 minutes after last client has closed it's connection .<br>
 
 <br>
 
