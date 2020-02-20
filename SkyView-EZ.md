@@ -28,7 +28,8 @@ It is best suited to operate as **a companion device** for [SoftRF](https://gith
 Data input is accepted over:
 - "classic" **serial interface** ;
 - **Wi-Fi** UDP connection ;
-- **Bluetooth** SPP
+- Bluetooth **SPP** ;
+- Bluetooth **LE**
 <!-- <sup>1</sup>
 
 <sup>1</sup> - with optional HC-05 (SPP) or HM-10 (LE) module. -->
