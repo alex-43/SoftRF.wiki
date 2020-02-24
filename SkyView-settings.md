@@ -136,6 +136,17 @@ In order to use this feature you need to build firmware from most recent source 
 &nbsp;&nbsp;&nbsp;&nbsp; **Disabled** &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; - do not use any of power saving methods ;<br>
 &nbsp;&nbsp;&nbsp;&nbsp; **WiFi OFF (10 min.)** - turn SkyView Wi-Fi AP off in 10 minutes after last client has closed it's connection .<br>
 
+### Team Member Id ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/new-icon.jpg)
+
+In order to use this feature you need to build firmware from most recent source code, then update your SkyView EZ unit.
+
+**Team Id** is a 6-digit hexadecimal unique identifier of your team member's device _( SoftRF, ICAO, FLARM, Skytraxx, OGN, PAW, etc ...)_<br>
+**SkyView** will depict this team member on the _Radar screen_ in a different manner.<br>
+
+&nbsp;&nbsp;&nbsp;&nbsp; **Example**:<br>
+
+<img src="https://github.com/lyusupov/SoftRF/raw/master/documents/images/skyview-32-team.jpg" height="199" width="600">
+ 
 <br>
 
 # Defaults
