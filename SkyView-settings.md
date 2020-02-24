@@ -143,7 +143,7 @@ In order to use this feature you need to build firmware from most recent source 
 **Team Id** is a 6-digit hexadecimal unique identifier of your team member's device _( SoftRF, ICAO, FLARM, Skytraxx, OGN, PAW, etc ...)_<br>
 **SkyView** will depict this team member on the _Radar screen_ in a different manner.<br>
 
-&nbsp;&nbsp;&nbsp;&nbsp; **Example**:<br>
+&nbsp;&nbsp;&nbsp;&nbsp; **Example** _(traffic is above your aircraft)_:<br>
 
 <img src="https://github.com/lyusupov/SoftRF/raw/master/documents/images/skyview-32-team.jpg" height="199" width="600">
  
