@@ -11,11 +11,10 @@
 
 &nbsp;&nbsp;&nbsp;&nbsp; **Serial** &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; - wired connection (3.3V logic levels) ;<br>
 &nbsp;&nbsp;&nbsp;&nbsp; **WiFi UDP** <sup>2</sup> &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; - WiFi wireless connection ;<br>
-&nbsp;&nbsp;&nbsp;&nbsp; **Bluetooth SPP** <sup>3</sup> &nbsp; - 'Classic' Bluetooth wireless connection ;<br>
-&nbsp;&nbsp;&nbsp;&nbsp; **Bluetooth LE** <sup>3</sup> &nbsp;&nbsp;&nbsp;&nbsp; - Bluetooth LE connection (HM-10 compatible).  ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/new-icon.jpg)<br>
+&nbsp;&nbsp;&nbsp;&nbsp; **Bluetooth SPP** &nbsp; - 'Classic' Bluetooth wireless connection ;<br>
+&nbsp;&nbsp;&nbsp;&nbsp; **Bluetooth LE** &nbsp;&nbsp;&nbsp;&nbsp; - Bluetooth LE connection (HM-10 compatible).  ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/new-icon.jpg)<br>
 
 <sup>2</sup> - port 10110 for NMEA, port 4000 for GDL90 ;<br>
-<sup>3</sup> - In order to use **Bluetooth SPP** or **LE** method(s) you need to build firmware from most recent source code, then update your SkyView EZ unit.
 
 ### Protocol
 
@@ -45,9 +44,9 @@ Typically, the "server" is one of **SoftRF** Editions. But other sources, such a
 ### Key
 
 For a Wi-Fi connection &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; - Wi-Fi AP PSK key ;<br>
-For a Bluetooth connection - 'Pin' of the Bluetooth device mentioned above. <sup>4</sup><br> 
+For a Bluetooth connection - 'Pin' of the Bluetooth device mentioned above. <sup>3</sup><br> 
 
-<sup>4</sup> - 'SimpleSecure' (key-less) Bluetooth pairing method is the only one that is supported at this time. 
+<sup>3</sup> - only Bluetooth 'Simple Pairing' (no key) method is currently supported. 
 
 ### Units
 
@@ -87,9 +86,9 @@ This option makes sense only when you've inserted **proper** memory card in **Sk
 &nbsp;&nbsp;&nbsp;&nbsp; **auto** &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; - selection is to be made based upon aircraft's NMEA "ID type" value (when available) .<br>
 &nbsp;&nbsp;&nbsp;&nbsp; **FlarmNet** <br>
 &nbsp;&nbsp;&nbsp;&nbsp; **GliderNet** <br>
-&nbsp;&nbsp;&nbsp;&nbsp; **ICAO** <sup>5</sup><br>
+&nbsp;&nbsp;&nbsp;&nbsp; **ICAO** <sup>4</sup><br>
 
-<sup>5</sup> - [OpenSky](https://opensky-network.org/aircraft-database) aircraft database
+<sup>4</sup> - [OpenSky](https://opensky-network.org/aircraft-database) aircraft database
 
 ### ID preference
 
@@ -124,21 +123,15 @@ It helps to remove residual traces of previous information, so-called 'ghosts'.<
 
 ### Traffic filter ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/new-icon.jpg)
 
-In order to use this feature you need to build firmware from most recent source code, then update your SkyView EZ unit.
-
 &nbsp;&nbsp;&nbsp;&nbsp; **off** &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; - do not apply any filters ;<br>
 &nbsp;&nbsp;&nbsp;&nbsp; **by Altitude (&#177; 500 meters)** &nbsp;&nbsp; - process air traffic that is not higher and not lower than 500 meters relative to your aircraft's altitude .<br>
 
 ### Power save ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/new-icon.jpg)
 
-In order to use this feature you need to build firmware from most recent source code, then update your SkyView EZ unit.
-
 &nbsp;&nbsp;&nbsp;&nbsp; **Disabled** &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; - do not use any of power saving methods ;<br>
 &nbsp;&nbsp;&nbsp;&nbsp; **WiFi OFF (10 min.)** - turn SkyView Wi-Fi AP off in 10 minutes after last client has closed it's connection .<br>
 
 ### Team Member Id ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/new-icon.jpg)
-
-In order to use this feature you need to build firmware from most recent source code, then update your SkyView EZ unit.
 
 **Team Id** is a 6-digit hexadecimal unique identifier of your team member's device _( SoftRF, ICAO, FLARM, Skytraxx, OGN, PAW, etc ...)_<br>
 **SkyView** will depict this team member on the _Radar screen_ in a different manner.<br>
@@ -151,7 +144,7 @@ In order to use this feature you need to build firmware from most recent source 
 
 # Defaults
 
-Below is an illustration of default settings for SkyView firmware rev. 0.9<br>
+Below is an illustration of default settings for SkyView firmware rev. 0.10<br>
 
 <br>
 
