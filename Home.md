@@ -31,6 +31,7 @@ Welcome to the SoftRF wiki!
     * [Quick start](https://github.com/lyusupov/SoftRF/wiki/SkyView.-Quick-start)
     * [Settings](https://github.com/lyusupov/SoftRF/wiki/SkyView-settings)
     * [Enclosure](https://github.com/lyusupov/SoftRF/tree/master/case/SkyView)
+    * [Dual boot](https://github.com/lyusupov/SoftRF/wiki/SkyView.-Dual-boot) ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/new-icon.jpg)
 * [Flight Recorder](https://github.com/lyusupov/SoftRF/wiki/Flight-Recorder) ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/new-icon.jpg)
     * [Quick start](https://github.com/lyusupov/SoftRF/wiki/Flight-Recorder.-Quick-Start)
 * [Retro Edition](https://github.com/lyusupov/SoftRF/wiki/Retro-Edition)
