@@ -8,7 +8,7 @@ To activate the 'secondary' application - one needs to hold an assigned button d
 
 In order to use this ESP32 feature - it is necessary to write flash memory areas in accordance with specific partition layout. <sup>1</sup> <br>
 
-<sup>1</sup> - **NOTICE**: 'Dual boot' feature does conflict with 'OTA firmware update' option. SkyView's 'Web update' UI function will not work when a 'dual boot' partition layout is in use.
+<sup>1</sup> - **NOTICE**: 'Dual boot' feature does conflict with 'OTA firmware update' option. SkyView's 'Web update' UI function will not work properly when a 'dual boot' partition layout is in use.
 
 To prepare your SkyView EZ for 'Dual boot':
 1) take **SkyView** + **iArradio DEMO** firmware ZIP file from [this location](https://github.com/lyusupov/SoftRF/tree/master/software/firmware/binaries/ESP32/SkyView)
