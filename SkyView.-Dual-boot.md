@@ -25,3 +25,4 @@ To activate **iArradio** demo - one should follow this illustration:
 
 ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/skyview-33.jpg)
 
+**CAUTION**: do not press and hold RST/PWR button down for 2 seconds or more - ON/OFF feature will no longer function until you disconnect/reconnect battery. Watch [this video](https://www.youtube.com/watch?v=R-qp-GwPrRk) as an illustration.
