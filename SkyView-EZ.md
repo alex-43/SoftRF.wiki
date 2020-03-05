@@ -164,8 +164,10 @@ Description of Web UI settings is located [here](https://github.com/lyusupov/Sof
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; **Radar** view - zoom in<br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; **Text** view &nbsp;&nbsp; - next aircraft info <br>
 
-**RESET**<br>
+**RESET**&nbsp;<sup>3</sup><br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/bom/power_button.jpg)<br>
+
+<sup>3</sup> - **CAUTION**: do not press and hold RESET button down for 2 seconds or more - ON/OFF feature will no longer function until you disconnect/reconnect battery. Watch [this video](https://www.youtube.com/watch?v=R-qp-GwPrRk) as an illustration.
 
 <br>
 
@@ -221,6 +223,6 @@ STL files of 3D printable enclosure are available. For details, please, read [th
 1. [LilyGO's website](http://www.lilygo.cn/claprod_view.aspx?TypeId=21&Id=996)
 2. [TTGO's GitHub](https://github.com/LilyGO/TTGO-T5S-Epaper)
 3. [Schematics](https://github.com/Xinyuan-LilyGO/T5-Ink-Screen-Series/blob/master/schematic/T5_V2.1.2.pdf)
-4. [Internet Radio](https://github.com/TioRuben/iArradio)
+4. [Dual boot](https://github.com/lyusupov/SoftRF/wiki/SkyView.-Dual-boot) and [Internet Radio](https://github.com/TioRuben/iArradio)
 
 <img src="https://files.gitter.im/lyusupov/SoftRF/jfjh/ez-webradio.jpg" height="253" width="400">
