@@ -167,8 +167,8 @@ Description of Web UI settings is located [here](https://github.com/lyusupov/Sof
 **RESET**&nbsp;<sup>3</sup><br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/bom/power_button.jpg)<br>
 
-<sup>3</sup> - **V2.8**: ON/OFF function is not applicable for this revision of the T5S board;<br>
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**V1.9** and **V2.1**: do not press and hold RESET button down for 2 seconds or more - ON/OFF feature will no longer function until you disconnect/reconnect battery. Watch [this video](https://www.youtube.com/watch?v=R-qp-GwPrRk) as an illustration.
+<sup>3</sup> - **T5S V2.8**: ON/OFF function is not applicable for this revision of the board;<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**T5S V1.9** and **V2.1**: do not press and hold RESET button down for 2 seconds or more - ON/OFF feature will no longer function until you disconnect/reconnect battery. Watch [this video](https://www.youtube.com/watch?v=R-qp-GwPrRk) as an illustration.
 
 <br>
 
