@@ -227,3 +227,10 @@ STL files of 3D printable enclosure are available. For details, please, read [th
 4. [Dual boot](https://github.com/lyusupov/SoftRF/wiki/SkyView.-Dual-boot) and [Internet Radio](https://github.com/TioRuben/iArradio)
 
 <img src="https://files.gitter.im/lyusupov/SoftRF/jfjh/ez-webradio.jpg" height="253" width="400">
+
+<br>
+<br>
+
+5. [CALE.es](https://cale.es/) - e-Paper screen content organizer
+
+<img src="https://user-images.githubusercontent.com/5849637/76404991-8376c800-6398-11ea-8d49-8a4d4f7b046b.png" height="250" width="400">
