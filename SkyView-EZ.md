@@ -223,7 +223,7 @@ STL files of 3D printable enclosure are available. For details, please, read [th
 ## Additional information about TTGO T5S board
 1. [LilyGO's website](http://www.lilygo.cn/claprod_view.aspx?TypeId=21&Id=996)
 2. [TTGO's GitHub](https://github.com/LilyGO/TTGO-T5S-Epaper)
-3. [Schematics](https://github.com/Xinyuan-LilyGO/T5-Ink-Screen-Series/blob/master/schematic/T5_V2.1.2.pdf)
+3. Schematics: [V2.1](https://github.com/Xinyuan-LilyGO/T5-Ink-Screen-Series/blob/master/schematic/T5_V2.1.2.pdf) and [V2.8](https://github.com/Xinyuan-LilyGO/T5-Ink-Screen-Series/blob/master/schematic/T5_v2.8_27.pdf)
 4. [Dual boot](https://github.com/lyusupov/SoftRF/wiki/SkyView.-Dual-boot) and [Internet Radio](https://github.com/TioRuben/iArradio)
 
 <img src="https://files.gitter.im/lyusupov/SoftRF/jfjh/ez-webradio.jpg" height="253" width="400">
