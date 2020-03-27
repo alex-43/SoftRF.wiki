@@ -1,3 +1,8 @@
+Table of measured <sub>(at room temperature)</sub> values for carrier frequency deviation.<br>
+Positive numbers have no sign prefix. Negative numbers have 'minus' sign prefix.<br>
+
+<br>
+
 Make|Model|Version|Radio module|IC|Deviation (kHz)|YoM
 ---|---|---|---|---|---|---
 &nbsp;|&nbsp;|&nbsp;|Noname RF905G|NRF905|![](https://placehold.it/100x50/FF0000/000000?text=29)|2016 
