@@ -88,7 +88,10 @@ It is not a lot to do at this point - just plug the e-Papaer display into 40 pin
 <p><img src="https://github.com/lyusupov/SoftRF/raw/master/documents/images/skyview-35.jpg" height="455" width="342">&nbsp;
 <img src="https://github.com/lyusupov/SoftRF/raw/master/documents/images/skyview-36.jpg" height="455" width="350"></p>
 
-Then connect your Pi to a power supply and connect your **SoftRF Dongle** to the Pi by means of mincro-USB to USB Type-A  adapter.
+Then connect your Pi to:
+* a 5V power supply unit ( or 'power bank' ) ;
+* your **SoftRF Dongle** ( by means of mincro-USB to USB Type-A  adapter ) ;
+* <sub>(optional)</sub> amplified speaker or headphones.
 
 ## Software
 
