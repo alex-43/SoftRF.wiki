@@ -9,8 +9,8 @@
 Any of Raspberry Pi's that have 40-pin GPIO connector should suffice.<br>
 
 
-<p><img src="https://upload.wikimedia.org/wikipedia/commons/7/7e/Raspberry-Pi-Zero-FL.jpg" height="338" width="425">&nbsp;
-<img src="https://upload.wikimedia.org/wikipedia/commons/d/d4/Raspberry-Pi-2-Bare-BR.jpg" height="338" width="425"></p>
+<p><img src="https://upload.wikimedia.org/wikipedia/commons/7/7e/Raspberry-Pi-Zero-FL.jpg" height="278" width="350">&nbsp;
+<img src="https://upload.wikimedia.org/wikipedia/commons/d/d4/Raspberry-Pi-2-Bare-BR.jpg" height="278" width="350"></p>
 
 
 ## Bill of materials
@@ -40,8 +40,8 @@ Number|Part|Qty|Picture|Source
 
 ## Assembly
 
-<p><img src="https://github.com/lyusupov/SoftRF/raw/master/documents/images/skyview-35.jpg" height="521" width="391">&nbsp;
-<img src="https://github.com/lyusupov/SoftRF/raw/master/documents/images/skyview-36.jpg" height="521" width="400"></p>
+<p><img src="https://github.com/lyusupov/SoftRF/raw/master/documents/images/skyview-35.jpg" height="455" width="342">&nbsp;
+<img src="https://github.com/lyusupov/SoftRF/raw/master/documents/images/skyview-36.jpg" height="455" width="350"></p>
 
 ## Software
 
