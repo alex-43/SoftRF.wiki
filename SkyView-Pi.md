@@ -11,6 +11,7 @@
     * [Example 1](https://github.com/lyusupov/SoftRF/wiki/SkyView-Pi#example-1-operation-together-with-softrf-dongle-edition) &nbsp; Operation together with [SoftRF Dongle Edition](https://github.com/lyusupov/SoftRF/wiki/Dongle-Edition).
     * [Example 2](https://github.com/lyusupov/SoftRF/wiki/SkyView-Pi#example-2-operation-together-with-softrf-prime-mark-ii) &nbsp; Operation together with [SoftRF Prime Mark II](https://github.com/lyusupov/SoftRF/wiki/Prime-Edition-MkII).
     * [Example 3](https://github.com/lyusupov/SoftRF/wiki/SkyView-Pi#example-3-change-of-radar-view-orientation-and-initial-zoom-level) &nbsp; Change of radar view orientation and initial zoom level.
+* [Settings](https://github.com/lyusupov/SoftRF/wiki/SkyView-Pi#settings)
 
 ## Purpose
 
@@ -172,3 +173,11 @@ $GNRMC,130514.00,V,,,,,,,030420,,,N*64
 
    < ... skipped ... >
 ```
+
+## Settings
+
+Settings are explained on [this page](https://github.com/lyusupov/SoftRF/wiki/SkyView-EZ#settings).
+
+**SkyView Pi** specific JSON keywords are listed in this table:
+
+**TBD**
