@@ -286,8 +286,13 @@ STL files of this 3D printable enclosure are available. For details, please, rea
 
 [**SkyView EZ**](https://github.com/lyusupov/SoftRF/wiki/SkyView-EZ) and [**SkyView Pi**](https://github.com/lyusupov/SoftRF/wiki/SkyView-Pi) are DIY companion devices for **SoftRF Dongle Edition**.
 
+<br>
+
+[**EZ**](https://github.com/lyusupov/SoftRF/wiki/SkyView-EZ)
 <p><img src="https://github.com/lyusupov/SoftRF/raw/master/documents/images/t-motion-24.jpg" height="296" width="292">&nbsp;&nbsp;&nbsp;<img src="https://github.com/lyusupov/SoftRF/raw/master/documents/images/skyview-29-holder.jpg" height="296" width="243"></p>
-<img src="https://github.com/lyusupov/SoftRF/raw/master/documents/images/skyview-37.jpg" height="422" width="400">
+
+[**Pi**](https://github.com/lyusupov/SoftRF/wiki/SkyView-Pi)
+<p><img src="https://github.com/lyusupov/SoftRF/raw/master/documents/images/skyview-37.jpg" height="422" width="400"></p>
 
 <br>
 
