@@ -229,4 +229,59 @@ Settings are explained on [this page](https://github.com/lyusupov/SoftRF/wiki/Sk
 
 **SkyView Pi** specific JSON keywords are listed in this table:
 
-**TBD**
+1|2|3|4
+---|---|---|---
+class|SKYVIEW|adapter|HAT27
+ | | | | |
+&nbsp; | &nbsp; |connection|SERIAL
+ | | | | |
+&nbsp; | &nbsp; |baudrate|4800
+&nbsp; | &nbsp; | |9600
+&nbsp; | &nbsp; | |19200
+&nbsp; | &nbsp; | |38400
+&nbsp; | &nbsp; | |57600
+&nbsp; | &nbsp; | |115200
+&nbsp; | &nbsp; | |2000000
+ | | | | |
+&nbsp; | &nbsp; |protocol|NMEA
+&nbsp; | &nbsp; | |GDL90
+ | | | | |
+&nbsp; | &nbsp; |orientation|NORTH
+&nbsp; | &nbsp; | |TRACK
+ | | | | |
+&nbsp; | &nbsp; |units|METRIC
+&nbsp; | &nbsp; | |IMPERIAL
+&nbsp; | &nbsp; | |MIXED
+ | | | | |
+&nbsp; | &nbsp; |vmode|RADAR
+&nbsp; | &nbsp; | |TEXT
+ | | | | |
+&nbsp; | &nbsp; |zoom|LOWEST
+&nbsp; | &nbsp; | |LOW
+&nbsp; | &nbsp; | |MEDIUM
+&nbsp; | &nbsp; | |HIGH
+ | | | | |
+&nbsp; | &nbsp; |adb|NONE
+&nbsp; | &nbsp; | |AUTO
+&nbsp; | &nbsp; | |FLN
+&nbsp; | &nbsp; | |OGN
+&nbsp; | &nbsp; | |ICAO
+ | | | | |
+&nbsp; | &nbsp; |idpref|REG
+&nbsp; | &nbsp; | |TAIL
+&nbsp; | &nbsp; | |MAM
+ | | | | |
+&nbsp; | &nbsp; |voice|OFF
+&nbsp; | &nbsp; | |VOICE1
+&nbsp; | &nbsp; | |VOICE2
+&nbsp; | &nbsp; | |VOICE3
+ | | | | |
+&nbsp; | &nbsp; |aghost|OFF
+&nbsp; | &nbsp; | |AUTO
+&nbsp; | &nbsp; | |2MIN
+&nbsp; | &nbsp; | |5MIN
+&nbsp; | &nbsp; | |10MIN
+ | | | | |
+&nbsp; | &nbsp; |filter|OFF
+&nbsp; | &nbsp; | |500M
+&nbsp; | &nbsp; | |1500M
