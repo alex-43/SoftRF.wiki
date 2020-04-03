@@ -83,8 +83,12 @@ Number|Part|Qty|Picture|Source
 
 ## Assembly
 
+It is not a lot to do at this point - just plug the e-Papaer display into 40 pin socket of your Raspberry Pi.
+
 <p><img src="https://github.com/lyusupov/SoftRF/raw/master/documents/images/skyview-35.jpg" height="455" width="342">&nbsp;
 <img src="https://github.com/lyusupov/SoftRF/raw/master/documents/images/skyview-36.jpg" height="455" width="350"></p>
+
+Then connect your Pi to a power supply and connect your **SoftRF Dongle** to the Pi by means of mincro-USB to USB Type-A  adapter.
 
 ## Software
 
@@ -154,6 +158,10 @@ drwxr-xr-x 1 pi pi    4096 Apr  2 14:33 Audio
 <br>
 
 ## Use cases
+
+I suppose here that a reader is already familiar with [**SkyView EZ**](https://github.com/lyusupov/SoftRF/wiki/SkyView-EZ) operation. If not - please, read [**Quick Start**](https://github.com/lyusupov/SoftRF/wiki/SkyView.-Quick-start) instructions of the **EZ** first. **Pi** variant is in general operates very similar to the **EZ** one.
+
+However, **SkyView** software for the Pi - is an application, not a firmware. So the application execution procedure is just a little bit different: 
 
 ### Example 1. Operation together with [SoftRF Dongle Edition](https://github.com/lyusupov/SoftRF/wiki/Dongle-Edition). 
 
