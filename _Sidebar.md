@@ -11,9 +11,10 @@ Hardware
 
 **SkyView**
 * [EZ](https://github.com/lyusupov/SoftRF/wiki/SkyView-EZ) ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/hot_icon.jpg)
+* [Pi](https://github.com/lyusupov/SoftRF/wiki/SkyView-Pi) ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/new-icon.jpg)
 
 **Flight Recorder**
-* [Watch](https://github.com/lyusupov/SoftRF/wiki/Flight-Recorder) ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/new-icon.jpg)
+* [Watch](https://github.com/lyusupov/SoftRF/wiki/Flight-Recorder)
 
 Software
 ---
