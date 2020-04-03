@@ -11,6 +11,7 @@
     * [Example 1](https://github.com/lyusupov/SoftRF/wiki/SkyView-Pi#example-1-operation-together-with-softrf-dongle-edition) &nbsp; Operation together with [SoftRF Dongle Edition](https://github.com/lyusupov/SoftRF/wiki/Dongle-Edition).
     * [Example 2](https://github.com/lyusupov/SoftRF/wiki/SkyView-Pi#example-2-operation-together-with-softrf-prime-mark-ii) &nbsp; Operation together with [SoftRF Prime Mark II](https://github.com/lyusupov/SoftRF/wiki/Prime-Edition-MkII).
     * [Example 3](https://github.com/lyusupov/SoftRF/wiki/SkyView-Pi#example-3-change-of-radar-view-orientation-and-initial-zoom-level) &nbsp; Change of radar view orientation and initial zoom level.
+* [Buttons](https://github.com/lyusupov/SoftRF/wiki/SkyView-Pi#buttons)
 * [Settings](https://github.com/lyusupov/SoftRF/wiki/SkyView-Pi#settings)
 
 ## Purpose
@@ -173,6 +174,24 @@ $GNRMC,130514.00,V,,,,,,,030420,,,N*64
 
    < ... skipped ... >
 ```
+
+## Buttons
+
+![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/skyview-38-buttons.jpg)
+
+
+**MODE**<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Short press and release &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; - change view mode<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Long press ( >2 sec. ) and release - soft power off<br>
+
+**LEFT**<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; **Radar** view - zoom out<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; **Text** view &nbsp;&nbsp; - previous aircraft info <br>
+
+**RIGHT**<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; **Radar** view - zoom in<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; **Text** view &nbsp;&nbsp; - next aircraft info <br>
+<br>
 
 ## Settings
 
