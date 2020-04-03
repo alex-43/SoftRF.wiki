@@ -171,7 +171,7 @@ There is a wide range of application scenarios for the **Dongle** including, but
 
     while keeping in use of **Prime MkII** or **Standalone** with your most favorite protocol, build a **Dongle**, set it up and operate it on your _secondary_ protocol of preference. Even if the **Dongle** will 'transmit only' - other air traffic will able to see you and avoid ;
  
-- You fly with [**OpenVario**](https://www.openvario.org), [**Stratux**](http://stratux.me/), [**PilotAware**](https://pilotaware.com/pilotawareintroduction/) or other Raspberry Pi or mini-PC based flight assistant which already uses a generic USB GPS dongle as a source of time, location and speed data :
+- You fly with [**SkyView Pi**](https://github.com/lyusupov/SoftRF/wiki/SkyView-Pi), [**OpenVario**](https://www.openvario.org), [**Stratux**](http://stratux.me/), [**PilotAware**](https://pilotaware.com/pilotawareintroduction/) or other Raspberry Pi or mini-PC based flight assistant which already uses a generic USB GPS dongle as a source of time, location and speed data :
 
     you may consider to substitute your "GPS stick" with a SoftRF **Dongle**. The **Dongle** will keep supplying your flight assistant with GNSS data, but it also transmits your current location over ISM RF radio and provides your application software with most recent air traffic information as well ;
 
@@ -284,9 +284,10 @@ STL files of this 3D printable enclosure are available. For details, please, rea
 
 ## Optional equipment
 
-[**SkyView EZ**](https://github.com/lyusupov/SoftRF/wiki/SkyView-EZ) is a DIY companion device for **SoftRF Dongle Edition**.
+[**SkyView EZ**](https://github.com/lyusupov/SoftRF/wiki/SkyView-EZ) and [**SkyView Pi**](https://github.com/lyusupov/SoftRF/wiki/SkyView-Pi) are DIY companion devices for **SoftRF Dongle Edition**.
 
 <p><img src="https://github.com/lyusupov/SoftRF/raw/master/documents/images/t-motion-24.jpg" height="296" width="292">&nbsp;&nbsp;&nbsp;<img src="https://github.com/lyusupov/SoftRF/raw/master/documents/images/skyview-29-holder.jpg" height="296" width="243"></p>
+<img src="https://github.com/lyusupov/SoftRF/raw/master/documents/images/skyview-37.jpg" height="422" width="400">
 
 <br>
 
