@@ -8,7 +8,7 @@
 * [Assembly](https://github.com/lyusupov/SoftRF/wiki/SkyView-Pi#assembly)
 * [Software](https://github.com/lyusupov/SoftRF/wiki/SkyView-Pi#software)
 * [Use cases](https://github.com/lyusupov/SoftRF/wiki/SkyView-Pi#use-cases)
-    * [Example 1](https://github.com/lyusupov/SoftRF/wiki/SkyView-Pi#example-1-operation-together-with-softrf-dongle-edition) &nbsp; Operation together with [SoftRF Dongle Edition](https://github.com/lyusupov/SoftRF/wiki/Dongle-Edition).
+    * [Example 1](https://github.com/lyusupov/SoftRF/wiki/SkyView-Pi#example-1-operation-together-with-softrf-dongle-edition) &nbsp; Operation together with [**SoftRF Dongle Edition**](https://github.com/lyusupov/SoftRF/wiki/Dongle-Edition).
     * [Example 2](https://github.com/lyusupov/SoftRF/wiki/SkyView-Pi#example-2-operation-together-with-softrf-prime-mark-ii) &nbsp; Operation together with [SoftRF Prime Mark II](https://github.com/lyusupov/SoftRF/wiki/Prime-Edition-MkII).
     * [Example 3](https://github.com/lyusupov/SoftRF/wiki/SkyView-Pi#example-3-change-of-radar-view-orientation-and-initial-zoom-level) &nbsp; Change of radar view orientation and initial zoom level.
 * [Buttons](https://github.com/lyusupov/SoftRF/wiki/SkyView-Pi#buttons)
@@ -68,7 +68,7 @@ Number|Part|Qty|Picture|Source
 
 ### Recommended
 
-**SkyView Pi** is designed to best operate together with [SoftRF Dongle Edition](https://github.com/lyusupov/SoftRF/wiki/Dongle-Edition). 
+**SkyView Pi** is designed to best operate together with [**SoftRF Dongle Edition**](https://github.com/lyusupov/SoftRF/wiki/Dongle-Edition). 
 
 
 Number|Part|Qty|Picture|Source
