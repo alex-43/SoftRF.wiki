@@ -2,6 +2,34 @@
 
 <br>
 
+* [Hardware](https://github.com/lyusupov/SoftRF/wiki/SkyView-Pi#hardware)
+* [Disclaimer](https://github.com/lyusupov/SoftRF/wiki/SkyView-Pi#disclaimer)
+* [Bill of materials](https://github.com/lyusupov/SoftRF/wiki/SkyView-Pi#bill-of-materials)
+* [Assembly](https://github.com/lyusupov/SoftRF/wiki/SkyView-Pi#assembly)
+* [Software](https://github.com/lyusupov/SoftRF/wiki/SkyView-Pi#software)
+* [Use cases](https://github.com/lyusupov/SoftRF/wiki/SkyView-Pi#use-cases)
+    * [Example 1](https://github.com/lyusupov/SoftRF/wiki/SkyView-Pi#example-1-operation-together-with-softrf-dongle-edition) &nbsp; Operation together with [SoftRF Dongle Edition](https://github.com/lyusupov/SoftRF/wiki/Dongle-Edition).
+    * [Example 2](https://github.com/lyusupov/SoftRF/wiki/SkyView-Pi#example-2-operation-together-with-softrf-prime-mark-ii) &nbsp; Operation together with [SoftRF Prime Mark II](https://github.com/lyusupov/SoftRF/wiki/Prime-Edition-MkII).
+    * [Example 3](https://github.com/lyusupov/SoftRF/wiki/SkyView-Pi#example-3-change-of-radar-view-orientation-and-initial-zoom-level) &nbsp; Change of radar view orientation and initial zoom level.
+
+## Purpose
+
+**SkyView Pi** shows traffic information provided by a **FLARM NMEA** or **Garmin GDL90** data source device.<br>
+
+It is best suited to operate as **a companion device** for [SoftRF](https://github.com/lyusupov/SoftRF) hardware and it helps to visualize nearby traffic in a user friendly manner.
+
+Data input is accepted over:
+- Serial interface ;
+- USB interface.
+
+**SkyView Pi** has a lot of similarities with [**SkyView EZ**](https://github.com/lyusupov/SoftRF/wiki/SkyView-EZ).
+However, **these features** that available on ESP platform(s) **are NOT included into the Raspberry Pi port** :
+* **WebUI**
+* **Wi-Fi**
+* Bluetooth
+
+They are to be superseded by built-in Raspberry Pi operating system capabilities. There are also chances that some of them will become ported later on.
+
 ## Hardware
 
 ### Single-board computer
@@ -12,6 +40,19 @@ Any of Raspberry Pi's that have 40-pin GPIO connector should suffice.<br>
 <p><img src="https://upload.wikimedia.org/wikipedia/commons/7/7e/Raspberry-Pi-Zero-FL.jpg" height="278" width="350">&nbsp;
 <img src="https://upload.wikimedia.org/wikipedia/commons/d/d4/Raspberry-Pi-2-Bare-BR.jpg" height="278" width="350"></p>
 
+## Disclaimer
+
+In general a lot of Chinese DIY electronics manufacturers are known to behave this way:
+- sometimes they may not apply necessary **Q.C.** before releasing of a product from factory ;
+- they may arbitrary change schematics and electronic components from one batch to the next one ;
+- they may terminate manufacturing of a board just few month after initial production. 
+ 
+Because of that, author of SkyView:
+- will reject any hardware related claims associated with Waveshare 2.7 inch e-Paper HAT board. Ask for support from seller or manufacturer ;
+- reserves the right to suspend or terminate support of the e-Paper HAT in the firmware at any time.
+
+For the time being ( April '20 ) there were **no** critical hardware issues reported for current version of the HAT board. However things my change over the time...<br>
+If you have issues with bringing up your new Waveshare 2.7 inch e-Paper HAT or just not happy with the board - be prepared to execute your Purchase Protection plan.
 
 ## Bill of materials
 
@@ -114,7 +155,7 @@ Intializing E-ink display module (may take up to 10 seconds)...  done.
    < ... skipped ... >
 ```
 
-### Example 3. Change of radar view orientation and initial zoom level. 
+### Example 3. Change of radar view orientation and initial zoom level.
 
 ```
 
