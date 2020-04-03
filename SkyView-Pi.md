@@ -225,7 +225,7 @@ $GNRMC,130514.00,V,,,,,,,030420,,,N*64
 
 ## Settings
 
-Settings are explained on [this page](https://github.com/lyusupov/SoftRF/wiki/SkyView-EZ#settings).
+Settings are explained on [this page](https://github.com/lyusupov/SoftRF/wiki/SkyView-settings).
 
 **SkyView Pi** specific JSON keywords are listed in this table:
 
