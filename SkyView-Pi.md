@@ -88,6 +88,8 @@ Number|Part|Qty|Picture|Source
 
 ## Software
 
+### Executable
+
 Although CLI application's source code for Raspberry Edition is located [at the same place](https://github.com/lyusupov/SoftRF/tree/master/software/firmware/source)<br> 
 and is shared with other SkyView platforms - build instructions for the code are different.
 
@@ -119,6 +121,34 @@ As a result of the build, **SkyView** program binary will become created:
 pi@raspberrypi: $ ls -l SkyView
 -rwxr-xr-x 1 pi pi 1119848 Apr  3 13:16 SkyView
 
+```
+
+### Data
+
+1. Create **Aircrafts** folder in the same directory with **SkyView** executable ;
+
+2. Download [**fln.db**](https://github.com/lyusupov/SoftRF/raw/master/software/data/Aircrafts/fln.db) , [**ogn.db**](https://github.com/lyusupov/SoftRF/raw/master/software/data/Aircrafts/ogn.db) and [**icao.db**](https://github.com/lyusupov/SoftRF/raw/master/software/data/Aircrafts/icao.db) files from [this location](https://github.com/lyusupov/SoftRF/tree/master/software/data/Aircrafts) ;
+
+3. Put these files into the **Aircrafts** folder ;
+
+4. Create **Audio** folder in the same directory with **SkyView** executable ;
+
+5. Download [this ZIP file](https://github.com/lyusupov/SoftRF/raw/master/software/data/Audio/google_speech_voices.zip) from [this location](https://github.com/lyusupov/SoftRF/tree/master/software/data/Audio) ;
+
+6. Extract files from the ZIP archive into the **Audio** folder .
+
+<br>
+
+Final structure of your **SkyView** folder should look like this:<br>
+
+```
+pi@raspberrypi: $ ls -la
+total 2264
+drwxr-xr-x 1 pi pi      60 Apr  3 12:55 .
+drwxrwxrwt 1 pi pi      60 Apr  3 12:55 ..
+drwxr-xr-x 1 pi pi     100 Apr  3 12:55 Aircrafts
+drwxr-xr-x 1 pi pi    4096 Apr  2 14:33 Audio
+-rwxr-xr-x 1 pi pi 1119848 Apr  3 13:16 SkyView
 ```
 
 <br>
