@@ -8,9 +8,10 @@
 * [Assembly](https://github.com/lyusupov/SoftRF/wiki/SkyView-Pi#assembly)
 * [Software](https://github.com/lyusupov/SoftRF/wiki/SkyView-Pi#software)
 * [Use cases](https://github.com/lyusupov/SoftRF/wiki/SkyView-Pi#use-cases)
-    * [Example 1](https://github.com/lyusupov/SoftRF/wiki/SkyView-Pi#example-1-operation-together-with-softrf-dongle-edition) &nbsp; Operation together with [**SoftRF Dongle Edition**](https://github.com/lyusupov/SoftRF/wiki/Dongle-Edition).
-    * [Example 2](https://github.com/lyusupov/SoftRF/wiki/SkyView-Pi#example-2-operation-together-with-softrf-prime-mark-ii) &nbsp; Operation together with [SoftRF Prime Mark II](https://github.com/lyusupov/SoftRF/wiki/Prime-Edition-MkII).
-    * [Example 3](https://github.com/lyusupov/SoftRF/wiki/SkyView-Pi#example-3-change-of-radar-view-orientation-and-initial-zoom-level) &nbsp; Change of radar view orientation and initial zoom level.
+    * [Example 1](https://github.com/lyusupov/SoftRF/wiki/SkyView-Pi#example-1-operation-together-with-softrf-dongle-edition) &nbsp; Operation together with [**SoftRF Dongle Edition**](https://github.com/lyusupov/SoftRF/wiki/Dongle-Edition)
+    * [Example 2](https://github.com/lyusupov/SoftRF/wiki/SkyView-Pi#example-2-operation-together-with-softrf-prime-mark-ii) &nbsp; Operation together with [SoftRF Prime Mark II](https://github.com/lyusupov/SoftRF/wiki/Prime-Edition-MkII)
+    * [Example 3](https://github.com/lyusupov/SoftRF/wiki/SkyView-Pi/_edit#example-3-operation-together-with-generic-serial-input-on-rpi-rxtx-gpio-pins) &nbsp; Operation together with generic serial input on RPi Rx/Tx GPIO pins
+    * [Example 4](https://github.com/lyusupov/SoftRF/wiki/SkyView-Pi#example-4-change-of-radar-view-orientation-and-initial-zoom-level) &nbsp; Change of radar view orientation and initial zoom level
 * [Buttons](https://github.com/lyusupov/SoftRF/wiki/SkyView-Pi#buttons)
 * [Settings](https://github.com/lyusupov/SoftRF/wiki/SkyView-Pi#settings)
 
@@ -88,9 +89,9 @@ It is not a lot to do at this point - just plug the e-Papaer display into 40 pin
 <p><img src="https://github.com/lyusupov/SoftRF/raw/master/documents/images/skyview-35.jpg" height="455" width="342">&nbsp;
 <img src="https://github.com/lyusupov/SoftRF/raw/master/documents/images/skyview-36.jpg" height="455" width="350"></p>
 
-Then connect your Pi to:
-* a 5V power supply unit ( or 'power bank' ) ;
-* your **SoftRF Dongle** ( by means of mincro-USB to USB Type-A  adapter ) ;
+Then, connect your Pi to:
+* a 5V power supply unit or 'power bank' ;
+* your [**SoftRF Dongle**](https://github.com/lyusupov/SoftRF/wiki/Dongle-Edition) ;
 * <sub>(optional)</sub> amplified speaker or headphones.
 
 ## Software
@@ -197,8 +198,19 @@ Intializing E-ink display module (may take up to 10 seconds)...  done.
 
    < ... skipped ... >
 ```
+### Example 3. Operation together with generic serial input on RPi Rx/Tx GPIO pins.
 
-### Example 3. Change of radar view orientation and initial zoom level.
+```
+pi@raspberrypi $ sudo TTYSERIAL_DEVICE_NAME=/dev/ttyAMA0 ./SkyView
+
+SkyView-RPi FW.REV: 0.10 DEV.ID: 58E098B
+Copyright (C) 2019-2020 Linar Yusupov. All rights reserved.
+Intializing E-ink display module (may take up to 10 seconds)...  done.
+
+   < ... skipped ... >
+```
+
+### Example 4. Change of radar view orientation and initial zoom level.
 
 ```
 
@@ -232,6 +244,9 @@ $GNRMC,130514.00,V,,,,,,,030420,,,N*64
 **RIGHT**<br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; **Radar** view - zoom in<br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; **Text** view &nbsp;&nbsp; - next aircraft info <br>
+
+**RESVD**<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Reserved for UI of settings menu. If you an application developer - you may think about to [CONTRIBUTE](https://github.com/lyusupov/SoftRF/blob/master/CONTRIBUTING.md) this feature into the project.<br>
 <br>
 
 ## Settings
@@ -295,4 +310,4 @@ class|SKYVIEW|adapter|HAT27
  | | | | |
 &nbsp; | &nbsp; |filter|OFF
 &nbsp; | &nbsp; | |500M
-&nbsp; | &nbsp; | |1500M
+
