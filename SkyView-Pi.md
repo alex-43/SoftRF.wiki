@@ -13,6 +13,7 @@
     * [Example 3](https://github.com/lyusupov/SoftRF/wiki/SkyView-Pi/_edit#example-3-operation-together-with-generic-serial-input-on-rpi-rxtx-gpio-pins) &nbsp; Operation together with generic serial input on RPi Rx/Tx GPIO pins
     * [Example 4](https://github.com/lyusupov/SoftRF/wiki/SkyView-Pi#example-4-change-of-radar-view-orientation-and-initial-zoom-level) &nbsp; Change of radar view orientation and initial zoom level
 * [Buttons](https://github.com/lyusupov/SoftRF/wiki/SkyView-Pi#buttons)
+* [Enclosure](https://github.com/lyusupov/SoftRF/wiki/SkyView-Pi#enclosure)
 * [Settings](https://github.com/lyusupov/SoftRF/wiki/SkyView-Pi#settings)
 
 ## Purpose
@@ -248,6 +249,15 @@ $GNRMC,130514.00,V,,,,,,,030420,,,N*64
 **RESVD**<br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Reserved for UI of settings menu. If you an application developer - you may think about to [CONTRIBUTE](https://github.com/lyusupov/SoftRF/blob/master/CONTRIBUTING.md) this feature into the project.<br>
 <br>
+
+## Enclosure
+
+Decision was not to create a unique 3D design of enclosure for **SkyView Pi** purpose becuase there are plenty of **Raspberry Pi** and **Waveshare** cases on [Thingiverse](https://www.thingiverse.com/). Use [Raspberry Pi](https://www.thingiverse.com/search?q=Raspberry+Pi&type=things&sort=relevant) and [Waveshare epaper](https://www.thingiverse.com/search?q=Waveshare+epaper&type=things&sort=relevant) keywords for your search requests.
+
+This is just [one example](https://www.thingiverse.com/thing:3942216) of such public design:
+
+![](https://cdn.thingiverse.com/assets/d1/66/08/7d/4a/featured_preview_Pwnagotchi_w_WaveShare_2.7_-_1.jpg)
+
 
 ## Settings
 
