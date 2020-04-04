@@ -66,7 +66,7 @@ Number|Part|Qty|Picture|Source
 ---|---|---|---|---
 1|Waveshare 2.7 inch e-Paper HAT **B&W**&nbsp;<sup>1</sup>|1|![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/bom/epaper-hat.jpg)|[AliExpress 1](https://s.click.aliexpress.com/e/_eL7YS1)&nbsp;[2](https://s.click.aliexpress.com/e/_eNoqu9)&nbsp;[3](https://www.aliexpress.com/item/4000451042057.html)&nbsp;[4](https://s.click.aliexpress.com/e/_eLU3UN)
 
-<sup>1</sup> - **2-color** (black and white) version of the e-Paper HAT **is the only one supported by SkyView's firmware**.
+<sup>1</sup> - **2-color** (black and white) version of the e-Paper HAT **is the only one supported by SkyView software**.
 
 ### Recommended
 
