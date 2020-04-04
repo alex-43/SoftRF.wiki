@@ -2,7 +2,7 @@
 
     <sup>1</sup> - this operation is typically not required when the **T-Motion** board comes with factory pre-installed SoftRF firmware.<br>
 
-**NOTICE**: [There were reports](https://gitter.im/lyusupov/SoftRF?at=5e38a8f3594a0517c265cfa8) that **T-Motion** boards been shipped out in January or February of year 2020 may have wrong factory pre-installed SoftRF firmware revision. If you are affected - please, consider to update [the firmware](https://github.com/lyusupov/SoftRF/blob/master/software/firmware/binaries/STM32/S76G/SoftRF-firmware-v1.0-rc7-S76G.dfu) by yourself.
+<!-- **NOTICE**: [There were reports](https://gitter.im/lyusupov/SoftRF?at=5e38a8f3594a0517c265cfa8) that **T-Motion** boards been shipped out in January or February of year 2020 may have wrong factory pre-installed SoftRF firmware revision. If you are affected - please, consider to update [the firmware](https://github.com/lyusupov/SoftRF/blob/master/software/firmware/binaries/STM32/S76G/SoftRF-firmware-v1.0-rc7-S76G.dfu) by yourself. -->
 
 2. Install [**LK8000 Beta** app](https://play.google.com/store/apps/details?id=org.lk8000.test) <!--(_ver. 7.1g or greater_)--> onto your Android tablet from **Google Play**
 
