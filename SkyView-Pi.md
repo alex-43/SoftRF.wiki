@@ -252,7 +252,7 @@ $GNRMC,130514.00,V,,,,,,,030420,,,N*64
 
 ## Enclosure
 
-Decision was not to create a unique 3D design of enclosure for **SkyView Pi** purpose becuase there are plenty of **Raspberry Pi** and **Waveshare** cases on [Thingiverse](https://www.thingiverse.com/). Use [Raspberry Pi](https://www.thingiverse.com/search?q=Raspberry+Pi&type=things&sort=relevant) and [Waveshare epaper](https://www.thingiverse.com/search?q=Waveshare+epaper&type=things&sort=relevant) keywords for your search requests.
+Decision was not to create a unique 3D design of enclosure for **SkyView Pi** purpose because there are plenty of **Raspberry Pi** and **Waveshare** cases on [Thingiverse](https://www.thingiverse.com/). Use [Raspberry Pi](https://www.thingiverse.com/search?q=Raspberry+Pi&type=things&sort=relevant) and [Waveshare epaper](https://www.thingiverse.com/search?q=Waveshare+epaper&type=things&sort=relevant) keywords for your search requests.
 
 This is just [one example](https://www.thingiverse.com/thing:3942216) of such public design:
 
