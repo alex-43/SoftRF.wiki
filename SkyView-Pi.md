@@ -10,8 +10,10 @@
 * [Use cases](https://github.com/lyusupov/SoftRF/wiki/SkyView-Pi#use-cases)
     * [Example 1](https://github.com/lyusupov/SoftRF/wiki/SkyView-Pi#example-1-operation-together-with-softrf-dongle-edition) &nbsp; Operation together with [**SoftRF Dongle Edition**](https://github.com/lyusupov/SoftRF/wiki/Dongle-Edition)
     * [Example 2](https://github.com/lyusupov/SoftRF/wiki/SkyView-Pi#example-2-operation-together-with-softrf-prime-mark-ii) &nbsp; Operation together with [SoftRF Prime Mark II](https://github.com/lyusupov/SoftRF/wiki/Prime-Edition-MkII)
-    * [Example 3](https://github.com/lyusupov/SoftRF/wiki/SkyView-Pi/_edit#example-3-operation-together-with-generic-serial-input-on-rpi-rxtx-gpio-pins) &nbsp; Operation together with generic serial input on RPi Rx/Tx GPIO pins
+    * [Example 3](https://github.com/lyusupov/SoftRF/wiki/SkyView-Pi#example-3-operation-together-with-generic-serial-input-on-rpi-rxtx-gpio-pins) &nbsp; Operation together with generic serial input on RPi Rx/Tx GPIO pins
     * [Example 4](https://github.com/lyusupov/SoftRF/wiki/SkyView-Pi#example-4-change-of-radar-view-orientation-and-initial-zoom-level) &nbsp; Change of radar view orientation and initial zoom level
+    * [Example 5](https://github.com/lyusupov/SoftRF/wiki/SkyView-Pi#example-5-auto-start-the-skyview-application-upon-power-up) &nbsp; Auto-start the SkyView application upon power up
+    * [Example 6](https://github.com/lyusupov/SoftRF/wiki/SkyView-Pi#example-6-display-please-wait-splash-screen-at-power-up) &nbsp;  Display PLEASE WAIT splash screen at power up
 * [Buttons](https://github.com/lyusupov/SoftRF/wiki/SkyView-Pi#buttons)
 * [Enclosure](https://github.com/lyusupov/SoftRF/wiki/SkyView-Pi#enclosure)
 * [Settings](https://github.com/lyusupov/SoftRF/wiki/SkyView-Pi#settings)
@@ -227,6 +229,90 @@ $GNGSA,A,1,,,,,,,,,,,,,,,*00
 $GNRMC,130514.00,V,,,,,,,030420,,,N*64
 
    < ... skipped ... >
+```
+
+### Example 5. Auto-start the SkyView application upon power up.
+
+/etc/inittab :
+```
+   < ... skipped ... >
+
+#1:2345:respawn:/sbin/getty --noclear 38400 tty1
+1:2345:respawn:/bin/login -f pi tty1 </dev/tty1 >/dev/tty1 2>&1
+
+   < ... skipped ... >
+```
+
+/home/pi/.profile :
+```
+   < ... skipped ... >
+
+MYTTY=`tty`
+if [ "$MYTTY" = "/dev/tty1" ]; then
+        amixer cset numid=3 1
+        sleep 1
+#       amixer sset PCM,0 60%
+#       sleep 1
+
+        cd /home/pi/SkyView;
+        sudo ./SkyView >/dev/null 2>&1
+        sleep 1
+        sudo shutdown -h now
+fi
+
+   < ... skipped ... >
+```
+
+### Example 6. Display PLEASE WAIT splash screen at power up.
+
+/etc/init.d/asplashscreen :
+```
+#! /bin/sh
+### BEGIN INIT INFO
+# Provides:          asplashscreen
+# Required-Start:
+# Required-Stop:
+# Should-Start:
+# Default-Start:     S
+# Default-Stop:
+# Short-Description: Show custom splashscreen
+# Description:       Show custom splashscreen
+### END INIT INFO
+
+do_start () {
+    if [ -x /home/pi/SkyView/SkyView ]; then
+       sudo /home/pi/SkyView/SkyView -b >/dev/null 2>&1 &
+    fi
+    exit 0
+}
+
+case "$1" in
+  start|"")
+    do_start
+    ;;
+  restart|reload|force-reload)
+    echo "Error: argument '$1' not supported" >&2
+    exit 3
+    ;;
+  stop)
+    # No-op
+    ;;
+  status)
+    exit 0
+    ;;
+  *)
+    echo "Usage: asplashscreen [start|stop]" >&2
+    exit 3
+    ;;
+esac
+
+```
+
+symlink :
+```
+pi@raspberrypi ~ $ ls -l /etc/rcS.d/S01asplashscreen
+lrwxrwxrwx 1 root root 23 May  9  2015 /etc/rcS.d/S01asplashscreen -> ../init.d/asplashscreen
+pi@raspberrypi ~ $
 ```
 
 ## Buttons
