@@ -1,3 +1,5 @@
+![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/skyview-16-ePaper-vs-OLED.jpg)
+
 * [Disclaimer](https://github.com/lyusupov/SoftRF/wiki/SkyView-EZ#disclaimer)
 * [Bill of materials](https://github.com/lyusupov/SoftRF/wiki/SkyView-EZ#bill-of-materials)
 * [Quick start](https://github.com/lyusupov/SoftRF/wiki/SkyView-EZ#quick-start)
@@ -14,16 +16,6 @@
 **SkyView EZ** shows traffic information provided by a **FLARM NMEA** or **Garmin GDL90** data source device.<br>
 
 It is best suited to operate as **a companion device** for [SoftRF](https://github.com/lyusupov/SoftRF) hardware and it helps to visualize nearby traffic in a user friendly manner. It was also reported by builders that it operates with **SkyEcho** and **PilotAware** as well.
-
-<br>
-
-<!--
-<img src="https://github.com/lyusupov/SoftRF/raw/master/documents/images/skyview-1-t5s.jpg" height="466" width="300">
--->
-![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/skyview-16-ePaper-vs-OLED.jpg)
-
-<br>
-
 
 Data input is accepted over:
 - "classic" **serial interface** ;
