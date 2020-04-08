@@ -1,4 +1,6 @@
 
+![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/t-motion-22.jpg)
+
 * [Compatibility](https://github.com/lyusupov/SoftRF/wiki/Dongle-Edition#compatibility-1)
 * [Comparison with **Prime Mark II**](https://github.com/lyusupov/SoftRF/wiki/Dongle-Edition#comparison-with-prime-mark-ii)
 * [Use cases](https://github.com/lyusupov/SoftRF/wiki/Dongle-Edition#use-cases)
@@ -16,12 +18,6 @@
 * [Links](https://github.com/lyusupov/SoftRF/wiki/Dongle-Edition#additional-information-about-t-motion-board) 
 
 **Dongle Edition** is a variant of [SoftRF](https://github.com/lyusupov/SoftRF) DIY GA proximity awareness device been implemented in a small, lightweight "USB stick" form factor.
-
-<br>
-
-![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/t-motion-21.jpg)
-
-<br>
 
 It is supposed to require minimal skills from a builder to begin with and gives an opportunity to evaluate if the SoftRF technology is appropriate for your needs.<br>
 <br>
@@ -101,7 +97,7 @@ However, the **Dongle** is:
 
 **Aircraft**, **UAV** <sup>2</sup> , **balloon** or ground **vehicle** onboard location beacon:<br>
 
-![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/t-motion-22.jpg)
+![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/t-motion-21.jpg)
 
 Just plug the **Dongle** into:
 * USB power bank, or
