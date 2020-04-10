@@ -1,3 +1,7 @@
+* [Settings](https://github.com/lyusupov/SoftRF/wiki/Integration-with-RTL%E2%80%90SDR-based-ADS%E2%80%90B-receivers#webui-settings)
+* [Generic connection](https://github.com/lyusupov/SoftRF/wiki/Integration-with-RTL%E2%80%90SDR-based-ADS%E2%80%90B-receivers#generic-dump1090-connection)
+* [Stratux](https://github.com/lyusupov/SoftRF/wiki/Integration-with-RTL%E2%80%90SDR-based-ADS%E2%80%90B-receivers#stratux) ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/updated-icon.gif)
+
 # WebUI settings
 
 ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/dump1090_settings.jpg)
@@ -66,7 +70,11 @@ If not - bring up your own one:
 
 # Stratux
 
-Effective from Sep 12th 2018, Stratux has [initial support for SoftRF](https://github.com/cyoung/stratux/commit/d0b447dc7a6efb2ecf30e5ffb71c0d57d3d6f387) as a companion device.<br>
+**UPDATE**: Effective from January 2020, [Stratux "**Europe Edition**"](https://github.com/b3nn0/stratux/releases/tag/v1.6r1-eu013) has native support for **SoftRF** [Standalone](https://github.com/lyusupov/SoftRF/wiki/Standalone-Edition), [Prime Mark II](https://github.com/lyusupov/SoftRF/wiki/Prime-Edition-MkII) and [Dongle](https://github.com/lyusupov/SoftRF/wiki/Dongle-Edition) **Editions**. Default FLARM NMEA traffic data link is in use.
+
+<hr>
+
+Since Sep 12th of 2018, Stratux has [initial support for SoftRF](https://github.com/cyoung/stratux/commit/d0b447dc7a6efb2ecf30e5ffb71c0d57d3d6f387) as a companion device.<br>
 Make sure you are using [most recent build of Stratux software](http://updates.stratux.me/builds/). If not - please, update.
  
 1. Connect your SoftRF unit with an USB cable to your Stratux ADS-B receiver ;
