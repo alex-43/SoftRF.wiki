@@ -1,6 +1,11 @@
 Table of measured <sub>(at room temperature)</sub> values for carrier frequency deviation.<br>
 Positive numbers have no sign prefix. Negative numbers have 'minus' sign prefix.<br>
 
+Deviation in:<br>
+![](https://placehold.it/70x30/00FF00/000000?text=green) &nbsp; range is considered to be safe and typically needs no correction to be applied ;<br>
+![](https://placehold.it/70x30/FFFF00/000000?text=yellow) &nbsp; range may affect operation of **P3I** (PilotAware) radio protocol ;<br>
+![](https://placehold.it/70x30/FF0000/000000?text=red) &nbsp; mark indicates that frequency correction is recommended.
+
 <br>
 
 Make|Model|Version|Radio module|IC|Deviation (kHz)|YoM
