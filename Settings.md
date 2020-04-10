@@ -126,6 +126,18 @@ Enable or disable 'Stealth' mode. Applicable for: **Legacy**, **OGNTP** protocol
 
 Enable or disable a tracking permit for ground stations. Applicable for: **Legacy**, **FANET** protocols.
 
+### Radio CF correction <sup>9</sup>
+
+This option is for advanced users only. If you are not certain - make sure that this setting is equal to 0.
+
+Apply a correction of RF carrier frequency. This is a method to compensate deviation of the frequency due to production faults, extreme temperatures and crystal resonator ageing.
+
+Represented in kHz. Range: from -30 up to 30.
+
+Most likely that you don't need to change anything here. [This page](https://github.com/lyusupov/SoftRF/wiki/Frequency-deviation) contains measured frequency deviation of different radio modules been used.
+
+<sup>9</sup> - this setting is applicable for SX1276 radio only.
+
 <br>
 
 # Defaults
