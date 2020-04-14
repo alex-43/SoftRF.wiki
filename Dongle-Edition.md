@@ -298,7 +298,7 @@ If you are going to supply power to the board from a source other than certified
 
 ## Additional information about T-Motion board
 
-1. [LilyGO&#174; product info](http://www.lilygo.cn/prod_view.aspx?Id=1249)
+1. [LilyGO&#174; product info](http://www.lilygo.cn/prod_view.aspx?Id=1254)
 2. [LilyGO GitHub](https://github.com/Xinyuan-LilyGO/LilyGO-T-Motion)
 3. [Outdoor GNSS TTFF test video](https://drive.google.com/open?id=10u-KHQOnb3_quHc_Drc9wpnufucqOCK8)
 4. [AcSiP S7xG resources](https://github.com/lyusupov/POST_S76G/wiki/AcSiP-S7xG-resources)
