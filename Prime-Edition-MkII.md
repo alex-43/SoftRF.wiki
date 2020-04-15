@@ -141,11 +141,12 @@ STL files of 3D printable enclosure are available. For details, please, read [th
 
 ## Additional information about T-Beam board
 
-1. [Schematics](https://github.com/Xinyuan-LilyGO/TTGO-T-Beam/raw/master/schematic/T_BeamV1.0.pdf) ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/updated-icon.gif)
-2. [TTGO's GitHub](https://github.com/LilyGO/TTGO-T-Beam)
-3. [TTN Forum thread](https://www.thethingsnetwork.org/forum/t/big-esp32-sx127x-topic-part-2/11973)
-4. [Introduction video](https://youtu.be/w1Saxj4Ete4), made by Lily Zhong  
-5. [YouTube video review](https://www.youtube.com/watch?v=cjVwTf8iDFY), made by Andreas Spiess
+1. [LilyGO&#174; product info](http://www.lilygo.cn/prod_view.aspx?Id=1265)
+2. [Schematics](https://github.com/Xinyuan-LilyGO/TTGO-T-Beam/raw/master/schematic/T_BeamV1.0.pdf) ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/updated-icon.gif)
+3. [TTGO's GitHub](https://github.com/LilyGO/TTGO-T-Beam)
+4. [TTN Forum thread](https://www.thethingsnetwork.org/forum/t/big-esp32-sx127x-topic-part-2/11973)
+5. [Introduction video](https://youtu.be/w1Saxj4Ete4), made by Lily Zhong  
+6. [YouTube video review](https://www.youtube.com/watch?v=cjVwTf8iDFY), made by Andreas Spiess
 
 ## T-Beam V10
 
