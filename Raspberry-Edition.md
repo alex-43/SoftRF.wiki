@@ -174,6 +174,8 @@ Default settings activity:
 - SoftRF sends the traffic reports in FLARM-compatible NMEA format over standard output stream.
 
 ```
+pi@raspberrypi $ cat /etc/timezone
+Etc/UTC
 pi@raspberrypi $ stty -F /dev/ttyAMA0 9600 raw
 pi@raspberrypi $ cat /dev/ttyAMA0 | sudo ./SoftRF
 SX1276 RFIC is detected.
@@ -189,6 +191,8 @@ $PFLAU,1,1,2,1,3,-30,2,0,0*4E
 ### Example 2. Change settings onto P3I radio protocol. 
 
 ```
+pi@raspberrypi $ cat /etc/timezone
+Etc/UTC
 pi@raspberrypi $ stty -F /dev/ttyAMA0 9600 raw
 pi@raspberrypi $ { echo "{class:SOFTRF,protocol:P3I,band:UK}" ; cat /dev/ttyAMA0 ; } | sudo ./SoftRF
 SX1276 RFIC is detected.
@@ -208,6 +212,8 @@ Listen on TCP port 10110 for incoming connections.<br>
 When a client is connected - NMEA data stream is transferred to the client's application. 
 
 ```
+pi@raspberrypi $ cat /etc/timezone
+Etc/UTC
 pi@raspberrypi $ stty -F /dev/ttyAMA0 9600 raw
 pi@raspberrypi $ cat /dev/ttyAMA0 | sudo ./SoftRF | netcat -l 10110 -k
 
@@ -218,6 +224,8 @@ pi@raspberrypi $ cat /dev/ttyAMA0 | sudo ./SoftRF | netcat -l 10110 -k
 Default settings.
 
 ```
+pi@raspberrypi $ cat /etc/timezone
+Etc/UTC
 pi@raspberrypi $ stty -F /dev/ttyAMA0 9600 raw
 pi@raspberrypi $ cat /dev/ttyAMA0 | sudo ./SoftRF
 SX1276 RFIC is detected.
@@ -252,6 +260,8 @@ One time transfer is shown in the example. To keep the traffic picture up to dat
 "Normal" operation mode. Default settings. <br>
 
 ```
+pi@raspberrypi $ cat /etc/timezone
+Etc/UTC
 pi@raspberrypi $ stty -F /dev/ttyAMA0 9600 raw
 pi@raspberrypi $ cat /dev/ttyAMA0 | sudo ./SoftRF
 SX1276 RFIC is detected.
@@ -275,6 +285,8 @@ pi@raspberrypi $
 "Relay" operating mode.<sup>5</sup>&nbsp; Rest of settings are default.
 
 ```
+pi@raspberrypi $ cat /etc/timezone
+Etc/UTC
 pi@raspberrypi $ stty -F /dev/ttyAMA0 9600 raw
 pi@raspberrypi $ { echo "{class:SOFTRF,mode:RELAY}" ; cat /dev/ttyAMA0 ; } | sudo ./SoftRF
 SX1276 RFIC is detected.
