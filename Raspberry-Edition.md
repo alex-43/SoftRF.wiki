@@ -168,6 +168,8 @@ EFB software: **XCSoar**.
 "Normal" operation mode.<br>
 Default settings activity:
 - OGNTP radio protocol is in use ;
+- Raspberry Pi system timezone is "Zulu" (UTC) and date&time are in sync with real world ones ;
+- GNSS source produces \<CR>\<LF> terminated NMEA sentences ;
 - SoftRF takes NMEA GNSS sentences from standard input ;
 - it transmits own position report beacon into the RF air within certain time interval ;
 - it receives beacons from air traffic around and qualifies them as alerts ;
