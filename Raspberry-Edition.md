@@ -176,6 +176,9 @@ Default settings activity:
 ```
 pi@raspberrypi $ cat /etc/timezone
 Etc/UTC
+pi@raspberrypi $ date ; ntptime | grep 2020
+Mon Apr 27 05:27:34 UTC 2020
+  time e250ebc6.f3abfb9c  Mon, Apr 27 2020  5:27:34.951, (.951843992),
 pi@raspberrypi $ stty -F /dev/ttyAMA0 9600 raw
 pi@raspberrypi $ cat /dev/ttyAMA0 | sudo ./SoftRF
 SX1276 RFIC is detected.
