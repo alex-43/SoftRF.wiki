@@ -238,7 +238,7 @@ When a wireless connection to your smartphone or tablet is required (and use of 
 
 Number|Part|Qty|Picture|Source
 ---|---|---|---|--- 
-1|868 MHz SMA dipole antenna <sup>5</sup>|1|![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/bom/ant_868_1.jpg)|[AliExpress](https://www.aliexpress.com/item/32811191641.html)
+1|868 MHz SMA dipole antenna&nbsp;<sup>5</sup>|1|![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/bom/ant_868_1.jpg)|[AliExpress](https://www.aliexpress.com/item/32811191641.html)
 2|USB Extension Cable|1|![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/bom/usb-ext.jpg)|[AliExpress](http://s.click.aliexpress.com/e/Mj2bmXHe)
 3|Bluetooth<br>HC-05|1|<img src="https://github.com/lyusupov/SoftRF/blob/master/documents/images/bom/hc05.jpg" width="300">|[AliExpress](https://www.aliexpress.com/item/-/32995406065.html)
 4|micro-USB or Type-C OTG adapter|1|![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/bom/musb-typec.jpg)|[AliExpress](http://s.click.aliexpress.com/e/B3mumMaM)<br>
