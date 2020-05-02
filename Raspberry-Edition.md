@@ -102,7 +102,7 @@ Number|Part|Qty|Picture|Source
 #### Variant 2. Advanced.
 
 [SoftRF LoRa module](https://github.com/lyusupov/SoftRF/wiki/SoftRF-LoRa-module) or other SX1276 breakout board.<br>
-If you want to make a relay (from one of RF protocols into other) - you will need two of these modules. <sup>4</sup><br>
+If you want to make a relay (from one of RF protocols into other) - you will need two of these modules.&nbsp;<sup>4</sup><br>
 
 <sup>4</sup> - due to [libBCM2835](https://www.airspayce.com/mikem/bcm2835/) h/w resource locking, two modules may not currently work on one board at the same time.<br>
 
