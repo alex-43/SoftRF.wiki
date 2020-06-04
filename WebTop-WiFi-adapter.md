@@ -31,6 +31,17 @@ If you have issues with bringing up your new "Serial WiFi" adapter or just not h
 
 ## Bill of materials
 
+### Required
+
 Number|Part|Qty|Picture|Source
 ---|---|---|---|--- 
 1|Serial WiFi v1.0|1|<img src="https://github.com/lyusupov/SoftRF/raw/master/documents/images/WebTop-4.jpg">|[AliExpress 1](http://s.click.aliexpress.com/e/_eO1s3z)&nbsp;[2](http://s.click.aliexpress.com/e/_etRHZz)&nbsp;[3](http://www.aliexpress.com/item/32420325023.html)&nbsp;[4](http://s.click.aliexpress.com/e/_eKB0Wb)&nbsp;[5](http://s.click.aliexpress.com/e/_eMF2bd)
+
+### Recommended
+
+In order to install the SoftRF **WebTop** firmware into the "Serial WiFi adapter" at first time - you will need to utilize a USB to serial converter. 
+
+Number|Part|Qty|Picture|Source
+---|---|---|---|--- 
+2|40 pcs. female DuPont jumper wires|1|![](https://github.com/lyusupov/SoftRF/blob/master/documents/images/bom/40DuPont.jpg)|[AliExpress](http://s.click.aliexpress.com/e/_eNSalD)
+3|CP2102 USB 2.0 to TTL UART serial converter|1|![](https://github.com/lyusupov/SoftRF/blob/master/documents/images/bom/cp2102.jpg)|[AliExpress](http://s.click.aliexpress.com/e/_etzIe7)  
