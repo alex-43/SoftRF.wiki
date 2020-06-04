@@ -50,12 +50,33 @@ Number|Part|Qty|Picture|Source
 
 Use [these instructions](https://github.com/lyusupov/SoftRF/wiki/Dongle-Edition.-Quick-start) to start operating with your delivered **WebTop** Wi-Fi adapter.
 
+## Wiring
+
+### Dongle Edition
+
+![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/WebTop-6.jpg)
+
 ## Web interface
 
 ### Status
 
+1. Connect your Tablet/Cellphone to SoftRF Wi-Fi Access Point.<br> 
+**SSID**: SoftRF-XXXXXX<br>
+**Key**: 12345678<br>
+
+2. Open up a browser then proceed to this URL: _http://192.168.1.1_ 
+
+3. A page like this should come up:<br>
+
+
 ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/WebTop-1.jpg)
 
+<br>
+
 ### Settings
+
+Tap on the _Settings_ button to proceed to settings menu.<br>
+
+Settings description is located [there](https://github.com/lyusupov/SoftRF/wiki/Settings).<br>
 
 ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/WebTop-2.jpg)
