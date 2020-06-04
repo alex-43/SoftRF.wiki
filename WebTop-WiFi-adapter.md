@@ -1,0 +1,36 @@
+**SoftRF WebTop** is an extremely low budget (**less than 5 USD**) Wi-Fi Wireless Access Point add-on, which is applicable for almost every of wired SoftRF Editions, such as:<br>
+* **Uni** <sub>(coming soon)</sub>, 
+* [**Dongle**](https://github.com/lyusupov/SoftRF/wiki/Dongle-Edition),
+* [**Retro**](https://github.com/lyusupov/SoftRF/wiki/Retro-Edition),
+* and, possibly, [**Raspberry**](https://github.com/lyusupov/SoftRF/wiki/Raspberry-Edition). <sup>1</sup>
+
+<sup>1</sup> - unlike other Editions, [**Raspberry**](https://github.com/lyusupov/SoftRF/wiki/Raspberry-Edition) one does not have support of NMEA remote control feature at this time.
+
+The **WebTop** provides a Web interface and transport to:
+* monitor status of connected SoftRF device , and
+* change settings , and
+* deliver own position and air traffic data from the SoftRF device to a smartphone/tablet connected by Wi-Fi.
+
+The **WebTop** is based upon a third-party's hardware - "Serial WiFi" adapter, which is available for purchase from numerous online webstores:
+
+![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/WebTop-3.jpg)|![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/WebTop-4.jpg)
+:---:|:---:
+
+## Disclaimer
+
+In general a lot of Chinese DIY electronics manufacturers are known to behave this way:
+- sometimes they may not apply necessary **Q.C.** before releasing of a product from factory ;
+- they may arbitrary change schematics and electronic components from one batch to the next one ;
+- they may terminate manufacturing of a board just few month after initial production. 
+ 
+Because of that, author of SoftRF:
+- will reject any hardware related claims associated with "Serial WiFi" adapter. Ask for support from seller or manufacturer ;
+- reserves the right to suspend or terminate support of "Serial WiFi" adapter in the firmware at any time.
+
+If you have issues with bringing up your new "Serial WiFi" adapter or just not happy with the board - be prepared to execute your Purchase Protection plan.
+
+## Bill of materials
+
+Number|Part|Qty|Picture|Source
+---|---|---|---|--- 
+1|Serial WiFi v1.0|1|<img src="https://github.com/lyusupov/SoftRF/raw/master/documents/images/WebTop-4.jpg">|[AliExpress 1](http://s.click.aliexpress.com/e/_eO1s3z)&nbsp;[2](http://s.click.aliexpress.com/e/_etRHZz)&nbsp;[3](http://www.aliexpress.com/item/32420325023.html)&nbsp;[4](http://s.click.aliexpress.com/e/_eKB0Wb)&nbsp;[5](http://s.click.aliexpress.com/e/_eMF2bd)
