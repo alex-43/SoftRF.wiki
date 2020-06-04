@@ -234,14 +234,17 @@ Number|Part|Qty|Picture|Source
 ### Optional
 
 Depending on your Dongle installation location, you may need to use a USB extension cable and/or alternative RF antenna to get better satellites reception and/or "line of sight" radio signal propagation.<br>
-When a wireless connection to your smartphone or tablet is required (and use of [Prime Mk II](https://github.com/lyusupov/SoftRF/wiki/Prime-Edition-MkII) is not applicable ) - Bluetooth HC-05 module could serve you for this particular purpose.<br>
+When a wireless connection to your smartphone or tablet is required (while use of [Prime Mk II](https://github.com/lyusupov/SoftRF/wiki/Prime-Edition-MkII) is not applicable) - there are few options to choose from :
+* [SoftRF **WebTop**](https://github.com/lyusupov/SoftRF/wiki/WebTop-WiFi-adapter) Wi-Fi to serial adapter ; 
+* HC-05 Bluetooth SPP module.
 
 Number|Part|Qty|Picture|Source
 ---|---|---|---|--- 
 1|868 MHz SMA dipole antenna&nbsp;<sup>5</sup>|1|![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/bom/ant_868_1.jpg)|[AliExpress](https://www.aliexpress.com/item/32811191641.html)
 2|USB Extension Cable|1|![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/bom/usb-ext.jpg)|[AliExpress](http://s.click.aliexpress.com/e/Mj2bmXHe)
-3|Bluetooth<br>HC-05|1|<img src="https://github.com/lyusupov/SoftRF/blob/master/documents/images/bom/hc05.jpg" width="300">|[AliExpress](https://www.aliexpress.com/item/-/32995406065.html)
-4|micro-USB or Type-C OTG adapter|1|![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/bom/musb-typec.jpg)|[AliExpress](http://s.click.aliexpress.com/e/B3mumMaM)<br>
+3|Serial WiFi v1.0|1|<img src="https://github.com/lyusupov/SoftRF/raw/master/documents/images/WebTop-4.jpg">|[AliExpress 1](http://s.click.aliexpress.com/e/_eO1s3z)&nbsp;[2](http://s.click.aliexpress.com/e/_etRHZz)&nbsp;[3](http://www.aliexpress.com/item/32420325023.html)&nbsp;[4](http://s.click.aliexpress.com/e/_eKB0Wb)&nbsp;[5](http://s.click.aliexpress.com/e/_eMF2bd)
+4|Bluetooth<br>HC-05|1|<img src="https://github.com/lyusupov/SoftRF/blob/master/documents/images/bom/hc05.jpg" width="300">|[AliExpress](https://www.aliexpress.com/item/-/32995406065.html)
+5|micro-USB or Type-C OTG adapter|1|![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/bom/musb-typec.jpg)|[AliExpress](http://s.click.aliexpress.com/e/B3mumMaM)<br>
 
 <sup>5</sup> - **868 MHz** variant is applicable for these world regions: **EU**, **RU**, **NZ**, **SA**, **IN** ;<br>
 &nbsp;&nbsp;&nbsp;&nbsp; **915 MHz** - **US**, **CA**, **AU** ;<br>
@@ -279,8 +282,14 @@ However, it is recommended to consider more solid and much better looking plasti
 STL files of this 3D printable enclosure are available. For details, please, read [that page](https://github.com/lyusupov/SoftRF/tree/master/case/Dongle).
 
 ## Optional equipment
+1. **SoftRF** [**WebTop**](https://github.com/lyusupov/SoftRF/wiki/WebTop-WiFi-adapter) Wi-Fi adapter
 
-[**SkyView EZ**](https://github.com/lyusupov/SoftRF/wiki/SkyView-EZ) and [**SkyView Pi**](https://github.com/lyusupov/SoftRF/wiki/SkyView-Pi) are DIY companion devices for **SoftRF Dongle Edition**.
+<img src="https://github.com/lyusupov/SoftRF/raw/master/documents/images/WebTop-6.jpg" height="322" width="350">
+
+<br>
+<br>
+
+2. [**SkyView EZ**](https://github.com/lyusupov/SoftRF/wiki/SkyView-EZ) and [**SkyView Pi**](https://github.com/lyusupov/SoftRF/wiki/SkyView-Pi) are DIY companion devices for **SoftRF Dongle Edition**.
 
 <br>
 
