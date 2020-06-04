@@ -1,3 +1,13 @@
+* [Disclaimer](https://github.com/lyusupov/SoftRF/wiki/WebTop-WiFi-adapter#disclaimer)
+* [Bill of materials](https://github.com/lyusupov/SoftRF/wiki/WebTop-WiFi-adapter#bill-of-materials)
+* [Quick start](https://github.com/lyusupov/SoftRF/wiki/WebTop-WiFi-adapter#quick-start)
+* [Wiring](https://github.com/lyusupov/SoftRF/wiki/WebTop-WiFi-adapter#wiring)
+* [Web interface](https://github.com/lyusupov/SoftRF/wiki/WebTop-WiFi-adapter#web-interface)
+
+
+![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/WebTop-3.jpg)
+
+
 **SoftRF WebTop** is an extremely low budget (**less than 5 USD**) Wi-Fi Wireless Access Point add-on, which is applicable for almost every of wired SoftRF Editions, such as:<br>
 * **Uni** <sub>(coming soon)</sub>, 
 * [**Dongle**](https://github.com/lyusupov/SoftRF/wiki/Dongle-Edition),
@@ -11,10 +21,10 @@ The **WebTop** provides a Web interface and transport to:
 * change settings , and
 * deliver own position and air traffic data from the SoftRF device to a smartphone/tablet connected by Wi-Fi.
 
-The **WebTop** is based upon a third-party's hardware - "Serial WiFi" adapter, which is available for purchase from numerous online webstores:
+The **WebTop** is based upon a third-party's hardware - ["Serial WiFi" adapter](https://github.com/lyusupov/SoftRF/wiki/WebTop-WiFi-adapter#bill-of-materials), which is available for purchase from numerous online webstores:
 
-![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/WebTop-3.jpg)|![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/WebTop-4.jpg)
-:---:|:---:
+![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/WebTop-4.jpg)
+
 
 ## Disclaimer
 
@@ -48,7 +58,7 @@ Number|Part|Qty|Picture|Source
 
 ## Quick start
 
-Use [these instructions](https://github.com/lyusupov/SoftRF/wiki/Dongle-Edition.-Quick-start) to start operating with your delivered **WebTop** Wi-Fi adapter.
+Use [these instructions](https://github.com/lyusupov/SoftRF/wiki/WebTop.-Quick-Start) to start operating with your delivered **WebTop** Wi-Fi adapter.
 
 ## Wiring
 
