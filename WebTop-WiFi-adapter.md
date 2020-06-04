@@ -44,4 +44,18 @@ In order to install the SoftRF **WebTop** firmware into the "Serial WiFi adapter
 Number|Part|Qty|Picture|Source
 ---|---|---|---|--- 
 2|40 pcs. female DuPont jumper wires|1|![](https://github.com/lyusupov/SoftRF/blob/master/documents/images/bom/40DuPont.jpg)|[AliExpress](http://s.click.aliexpress.com/e/_eNSalD)
-3|CP2102 USB 2.0 to TTL UART serial converter|1|![](https://github.com/lyusupov/SoftRF/blob/master/documents/images/bom/cp2102.jpg)|[AliExpress](http://s.click.aliexpress.com/e/_etzIe7)  
+3|CP2102 USB 2.0 to TTL UART serial converter|1|![](https://github.com/lyusupov/SoftRF/blob/master/documents/images/bom/cp2102.jpg)|[AliExpress](http://s.click.aliexpress.com/e/_etzIe7)
+
+## Quick start
+
+Use [these instructions](https://github.com/lyusupov/SoftRF/wiki/Dongle-Edition.-Quick-start) to start operating with your delivered **WebTop** Wi-Fi adapter.
+
+## Web interface
+
+### Status
+
+![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/WebTop-1.jpg)
+
+### Settings
+
+![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/WebTop-2.jpg)
