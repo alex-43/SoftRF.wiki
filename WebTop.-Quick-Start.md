@@ -18,23 +18,25 @@
 
 ![](https://raw.githubusercontent.com/lyusupov/SoftRF/master/documents/images/WebTop-6.jpg)
 
-7. Supply power to the **Dongle** over USB connector ;
+7. Use [**Dongle** settings](https://github.com/lyusupov/SoftRF/wiki/Dongle-settings) instructions to switch **NMEA Output** option from **USB** onto **Serial** ;
 
-8. Move your **Dongle** into an area of good GPS/GLONASS reception, turn on and leave nearby ;
+8. Supply power to the **Dongle** over USB connector ;
 
-9. Connect your Tablet/Cellphone to SoftRF Wi-Fi Access Point.<br> 
+9. Move your **Dongle** into an area of good GPS/GLONASS reception, turn on and leave nearby ;
+
+10. Connect your Tablet/Cellphone to SoftRF Wi-Fi Access Point.<br> 
 **SSID**: SoftRF-XXXXXX<br>
 **Key**: 12345678<br>
 
-10. Open up a browser then proceed to this URL: _http://192.168.1.1_ 
+11. Open up a browser then proceed to this URL: _http://192.168.1.1_ 
 
-11. A page like this should come up:<br>
+12. A page like this should come up:<br>
 
 ![](https://raw.githubusercontent.com/lyusupov/SoftRF/master/documents/images/WebTop-1.jpg)
 
 <br>
 
-12. Open up **Settings** menu. Select **NMEA** **UDP** option. Press **Save and restart** button.
+13. Open up **Settings** menu. Select **NMEA** **UDP** option. Press **Save and restart** button.
 
 <br>
 <br>
@@ -44,12 +46,12 @@
 <br>
 <br>
 
-13. Disconnect from SoftRF AP and connect to internet.<br>
+14. Disconnect from SoftRF AP and connect to internet.<br>
 Install [XCSoar app](https://play.google.com/store/apps/details?id=org.xcsoar) from Google Play.<br>
 Re-connect to SoftRF AP.<br>
 
 
-14. Open the **XCSoar** app in **Fly** mode. Double tap the screen then select **Config**:
+15. Open the **XCSoar** app in **Fly** mode. Double tap the screen then select **Config**:
 
 <br>
 <br>
@@ -60,7 +62,7 @@ Re-connect to SoftRF AP.<br>
 <br>
 <br>
 
-15. Select **Devices**:
+16. Select **Devices**:
 
 <br>
 <br>
@@ -71,7 +73,7 @@ Re-connect to SoftRF AP.<br>
 <br>
 <br>
 
-16. Push **Edit** button then configure the device as follows:
+17. Push **Edit** button then configure the device as follows:
 
 <br>
 <br>
@@ -88,7 +90,7 @@ Re-connect to SoftRF AP.<br>
 <br>
 <br>
 
-17. Push **Monitor** button and see if your tablet/phone is receiving NMEA data from your **Prime Edition Mark II**:
+18. Push **Monitor** button and see if your tablet/phone is receiving NMEA data from your **Prime Edition Mark II**:
 
 <br>
 <br>
@@ -99,7 +101,7 @@ Re-connect to SoftRF AP.<br>
 <br>
 
 
-18. Return all the way back to **XCSoar** main screen:
+19. Return all the way back to **XCSoar** main screen:
 
 <br>
 <br>
@@ -110,7 +112,7 @@ Re-connect to SoftRF AP.<br>
 <br>
 
 
-19. Swipe three times to the left to reach **Radar View**. When any other traffic <sup>(**OGN Tracker** or another **Prime MkII**)</sup> is around - you should see it on this screen:
+20. Swipe three times to the left to reach **Radar View**. When any other traffic <sup>(**OGN Tracker** or another **Prime MkII**)</sup> is around - you should see it on this screen:
 
 
 <br>
