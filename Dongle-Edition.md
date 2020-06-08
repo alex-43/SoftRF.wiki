@@ -90,6 +90,7 @@ However, the **Dongle** is:
 * **does not contain flammable materials**
 * less expensive
 * a bit easier to start with
+* can (optionally) do Wi-Fi and WebUI with assistance of [**WebTop** adapter](https://github.com/lyusupov/SoftRF/wiki/WebTop-WiFi-adapter)
 
 ## Use cases
 
