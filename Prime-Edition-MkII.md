@@ -9,7 +9,7 @@
 * [Enclosure](https://github.com/lyusupov/SoftRF/wiki/Prime-Edition-MkII#enclosure)
 * [Optional equipment](https://github.com/lyusupov/SoftRF/wiki/Prime-Edition-MkII#optional-equipment)
 * [Links](https://github.com/lyusupov/SoftRF/wiki/Prime-Edition-MkII#additional-information-about-t-beam-board) ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/updated-icon.gif)
-* [What's new in rev. 10 of TTGO T-Beam](https://github.com/lyusupov/SoftRF/wiki/Prime-Edition-MkII#t-beam-v10) ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/new-icon.jpg)
+* [What's new in rev. 10 (and 11) of TTGO T-Beam](https://github.com/lyusupov/SoftRF/wiki/Prime-Edition-MkII#t-beam-v10-v11) ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/new-icon.jpg)
 
 **Prime Edition Mark II** is a successor of original SoftRF [**Prime Edition**](https://github.com/lyusupov/SoftRF/wiki/Prime-Edition).
 
@@ -91,7 +91,7 @@ If you have issues with bringing up your new T-Beam or just not happy with the b
 
 Number|Part|Qty|Picture|Source
 ---|---|---|---|--- 
-1|TTGO T-Beam <sup>1</sup>|1|<img src="https://github.com/lyusupov/SoftRF/raw/master/documents/images/TTGO_TBeam_1.jpg" height="300" width="300">|V10: ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/new-icon.jpg)<br>[AliExpress 1](http://s.click.aliexpress.com/e/clSbLKmc)&nbsp;[2](https://www.aliexpress.com/store/product/TTGO-T-Beam-ESP32-Wi-Fi-Bluetooth-ESP-32-gps-NEO/2090076_32875743018.html)<!-- https://www.aliexpress.com/item/-/32873069780.html -->&nbsp;[3](http://s.click.aliexpress.com/e/cdQXzJuG)<!--https://www.aliexpress.com/item/-/32873105485.html-->&nbsp;[4](https://www.aliexpress.com/item/-/32908720374.html)<!-- &nbsp;[4](https://www.aliexpress.com/item/-/32889583204.html)-->&nbsp;[5](http://s.click.aliexpress.com/e/gFsSXKg)<!--https://www.aliexpress.com/store/product/TTGO-T-Beam-868-915-ESP32-Wi-Fi-Bluetooth/1983387_32895091799.html --><br>[Banggood](https://www.banggood.com/custlink/vvvGPtjyrJ)<br>[Ebay](https://www.ebay.com/itm/TTGO-T-Beam-ESP32-Wireless-Bluetooth-WiFi-Module-ESP-32-GPS-NEO-6M-SMA-LORA-32-/153024103073)<br>[Amazon US](https://www.amazon.com/T-Beam-wireless-Bluetooth-Module-Battery/dp/B07DGF3S22)<br>[Amazon CA](https://www.amazon.ca/dp/B07DGF3S22)<br>[Alibaba](https://www.alibaba.com/product-detail/TTGO-T-Beam-ESP32-LORA-32_60761266366.html?spm=a2747.manage.list.89.58e971d2Rm1zbW)<br><br>V07:<br>[AliExpress 1](http://s.click.aliexpress.com/e/EKQW70xe)<br> 
+1|TTGO T-Beam <sup>1</sup>|1|<img src="https://github.com/lyusupov/SoftRF/raw/master/documents/images/TTGO_TBeam_1.jpg" height="300" width="300">|V10: ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/hot_icon.jpg)<br>[AliExpress 1](http://s.click.aliexpress.com/e/clSbLKmc)&nbsp;[2](https://www.aliexpress.com/store/product/TTGO-T-Beam-ESP32-Wi-Fi-Bluetooth-ESP-32-gps-NEO/2090076_32875743018.html)<!-- https://www.aliexpress.com/item/-/32873069780.html -->&nbsp;[3](http://s.click.aliexpress.com/e/cdQXzJuG)<!--https://www.aliexpress.com/item/-/32873105485.html-->&nbsp;[4](https://www.aliexpress.com/item/-/32908720374.html)<!-- &nbsp;[4](https://www.aliexpress.com/item/-/32889583204.html)-->&nbsp;[5](http://s.click.aliexpress.com/e/gFsSXKg)<!--https://www.aliexpress.com/store/product/TTGO-T-Beam-868-915-ESP32-Wi-Fi-Bluetooth/1983387_32895091799.html --><br>[Banggood](https://www.banggood.com/custlink/vvvGPtjyrJ)<br>[Ebay](https://www.ebay.com/itm/TTGO-T-Beam-ESP32-Wireless-Bluetooth-WiFi-Module-ESP-32-GPS-NEO-6M-SMA-LORA-32-/153024103073)<br>[Amazon US](https://www.amazon.com/T-Beam-wireless-Bluetooth-Module-Battery/dp/B07DGF3S22)<br>[Amazon CA](https://www.amazon.ca/dp/B07DGF3S22)<br>[Alibaba](https://www.alibaba.com/product-detail/TTGO-T-Beam-ESP32-LORA-32_60761266366.html?spm=a2747.manage.list.89.58e971d2Rm1zbW)<br><br>V11: ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/new-icon.jpg)<br>[AliExpress](https://www.aliexpress.com/item/32875743018.html)<br><br>V07:<br>[AliExpress](http://s.click.aliexpress.com/e/EKQW70xe)<br> 
 2|Antenna <br>868 MHz <sup>1</sup>|1|![](https://github.com/lyusupov/SoftRF/blob/master/documents/images/bom/ant1.jpg)|[EBay](http://www.ebay.com/itm/868mhz-antenna-868-mhz-WHIP-ANTENNA-Ham-Radio-long-range-transceiver-RF-Solution-/262595176897)<br>[AliExpress 1](https://www.aliexpress.com/item/868MHz-whip-wireless-antenna-RF-Solution-antenna-SMA-Male-1pcs/32811207766.html)&nbsp;[2](https://www.aliexpress.com/item/Antenna-868-Mhz-3dbi-Rubber-antenna-with-SMA-Plug-straight-connector/1553321879.html)  
 3| Samsung 18650 Li-Ion battery|1|![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/bom/samsung-18650.jpg)|Local  
 
@@ -142,15 +142,16 @@ STL files of 3D printable enclosure are available. For details, please, read [th
 ## Additional information about T-Beam board
 
 1. [LilyGO&#174; product info](http://www.lilygo.cn/prod_view.aspx?Id=1265)
-2. [Schematics](https://github.com/Xinyuan-LilyGO/TTGO-T-Beam/raw/master/schematic/T_BeamV1.0.pdf) ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/updated-icon.gif)
+2. Schematics: [V07](https://github.com/Xinyuan-LilyGO/LilyGO-T-Beam/blob/master/schematic/LilyGo_TBeam_V0.7.pdf)&nbsp;,&nbsp;[V10](https://github.com/Xinyuan-LilyGO/LilyGO-T-Beam/blob/master/schematic/LilyGo_TBeam_V1.0.pdf)&nbsp;,&nbsp;[V11](https://github.com/Xinyuan-LilyGO/LilyGO-T-Beam/blob/master/schematic/LilyGo_TBeam_V1.1.pdf) ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/updated-icon.gif)
 3. [TTGO's GitHub](https://github.com/LilyGO/TTGO-T-Beam)
 4. [TTN Forum thread](https://www.thethingsnetwork.org/forum/t/big-esp32-sx127x-topic-part-2/11973)
 5. [Introduction video](https://youtu.be/w1Saxj4Ete4), made by Lily Zhong  
 6. [YouTube video review](https://www.youtube.com/watch?v=cjVwTf8iDFY), made by Andreas Spiess
 
-## T-Beam V10
+## T-Beam V10-V11
 
 Effective from August of year 2019 the **LilyGO** manufacturer has started to ship revision V10 (a.k.a. T22_V1.0 20190612) of the **T-Beam** board. <!-- Same as before, it comes with SoftRF firmware 1.0-RC6+ been pre-installed **by default**. --><br>
+Effective from May of year 2020 the **LilyGO** manufacturer has started to ship revision V11 (a.k.a. T22_V1.1 20191212) of the **T-Beam** board.<br>
 
 LilyGO engineers have made some major and minor improvements over previous revisions of the board, such as:
 - AXP192 PMU is now in use ;
@@ -192,4 +193,4 @@ When unit is **On**:<br>
 - press and keep holding power button for 3-5 seconds to put the unit in **Sleep mode**, or
 - press and keep holding the button for 6+ seconds to put the unit in complete **Power Off** state.
 
-<sup>2</sup> - valid for V08-V10 T-Beam hardware with [SoftRF RC7](https://github.com/lyusupov/SoftRF/releases/tag/1.0-rc7) (or RC6+) firmware revision(s) only
+<sup>2</sup> - valid for V08-V11 T-Beam hardware with [SoftRF RC7](https://github.com/lyusupov/SoftRF/releases/tag/1.0-rc7) (or RC6+) firmware revision(s) only
