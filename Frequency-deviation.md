@@ -10,20 +10,23 @@ Deviation in:<br>
 
 Make|Model|Version|Radio module|IC|Deviation (kHz)|YoM
 ---|---|---|---|---|---|---
-&nbsp;|&nbsp;|&nbsp;|Noname RF905G|NRF905|![](https://placehold.it/100x50/FF0000/000000?text=29)|2016 
-&nbsp;|&nbsp;|&nbsp;|Noname RF905G|NRF905|![](https://placehold.it/100x50/FF0000/000000?text=34)|2016
+SoftRF|[Prime](https://github.com/lyusupov/SoftRF/wiki/Prime-Edition)|&nbsp;|Noname RF905G|NRF905|![](https://placehold.it/100x50/FF0000/000000?text=29)|2016 
+SoftRF|[Prime](https://github.com/lyusupov/SoftRF/wiki/Prime-Edition)|&nbsp;|Noname RF905G|NRF905|![](https://placehold.it/100x50/FF0000/000000?text=34)|2016
 &nbsp;|&nbsp;|&nbsp;|&nbsp;|&nbsp;|&nbsp;|&nbsp;
-&nbsp;|&nbsp;|&nbsp;|HopeRF RFM95W|SX1276|![](https://placehold.it/100x50/00FF00/000000?text=-+3)|2017
-&nbsp;|&nbsp;|&nbsp;|HopeRF RFM95W|SX1276|![](https://placehold.it/100x50/00FF00/000000?text=0+)|2017
-&nbsp;|&nbsp;|&nbsp;|HopeRF RFM95W|SX1276|![](https://placehold.it/100x50/00FF00/000000?text=-+2)|2017
+SoftRF|[LoRa](https://github.com/lyusupov/SoftRF/wiki/SoftRF-LoRa-module)|&nbsp;|HopeRF RFM95W|SX1276|![](https://placehold.it/100x50/00FF00/000000?text=-+3)|2017
+SoftRF|[LoRa](https://github.com/lyusupov/SoftRF/wiki/SoftRF-LoRa-module)|&nbsp;|HopeRF RFM95W|SX1276|![](https://placehold.it/100x50/00FF00/000000?text=0+)|2017
+SoftRF|[LoRa](https://github.com/lyusupov/SoftRF/wiki/SoftRF-LoRa-module)|&nbsp;|HopeRF RFM95W|SX1276|![](https://placehold.it/100x50/00FF00/000000?text=-+2)|2017
 &nbsp;|&nbsp;|&nbsp;|&nbsp;|&nbsp;|&nbsp;|&nbsp;
 TTGO|LORA32|V2.0|HPDTek HPD13A|SX1276|![](https://placehold.it/100x50/FFFF00/000000?text=-+11)|2018
+TTGO|LORA32|V2.1.6|HPDTek HPD16A|SX1262|![](https://placehold.it/100x50/00FF00/000000?text=0+)|2020
 &nbsp;|&nbsp;|&nbsp;|&nbsp;|&nbsp;|&nbsp;|&nbsp;
 TTGO|T-BEAM|V0.6|HPDTek HPD13A|SX1276|![](https://placehold.it/100x50/00FF00/000000?text=-+2)|2018
 TTGO|T-BEAM|V0.8|HPDTek HPD13A|SX1276|![](https://placehold.it/100x50/00FF00/000000?text=-+3)|2019
 TTGO|T-BEAM|V0.8|HPDTek HPD13A|SX1276|![](https://placehold.it/100x50/00FF00/000000?text=-+4)|2019
+TTGO|T-BEAM|V1.1|HPDTek HPD16A|SX1262|![](https://placehold.it/100x50/00FF00/000000?text=0+)|2020
+TTGO|T-BEAM|V1.1|HPDTek HPD16A|SX1262|![](https://placehold.it/100x50/00FF00/000000?text=0+)|2020
 &nbsp;|&nbsp;|&nbsp;|&nbsp;|&nbsp;|&nbsp;|&nbsp;
 TTGO|T-MOTION|&nbsp;|AcSiP S76G|SX1276|![](https://placehold.it/100x50/00FF00/000000?text=-+1)|2019
 TTGO|T-MOTION|&nbsp;|AcSiP S76G|SX1276|![](https://placehold.it/100x50/00FF00/000000?text=0+)|2019
 &nbsp;|&nbsp;|&nbsp;|&nbsp;|&nbsp;|&nbsp;|&nbsp;
-&nbsp;|&nbsp;|&nbsp;|Ebyte E22-900M22S|SX1262|![](https://placehold.it/100x50/00FF00/000000?text=0+)|2018
+SoftRF|[LoRa](https://github.com/lyusupov/SoftRF/wiki/SoftRF-LoRa-module)|&nbsp;|Ebyte E22-900M22S|SX1262|![](https://placehold.it/100x50/00FF00/000000?text=0+)|2018
