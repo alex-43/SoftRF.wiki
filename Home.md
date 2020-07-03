@@ -53,6 +53,7 @@ Welcome to the SoftRF wiki!
         * [Source](https://github.com/lyusupov/SoftRF/tree/master/software/firmware/source)
 * Extras
     * [Long range (LoRa) RF module](https://github.com/lyusupov/SoftRF/wiki/SoftRF-LoRa-module)
+        * [Frequency deviation](https://github.com/lyusupov/SoftRF/wiki/Frequency-deviation) ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/new-icon.jpg)
     * [UAT (ADS-B 978 MHz) module](https://github.com/lyusupov/UAT-test-signal#variant-2-advanced)
     * Protocols
         * [UAT](https://github.com/lyusupov/SoftRF/tree/master/software/firmware/source/UATbridge)
