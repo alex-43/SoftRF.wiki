@@ -34,7 +34,7 @@
 <br>
 <br>
 
-7. Touch "**Update**" button and **wait 1 minute**. **WARNING! There is no progress indicator!**
+7. Touch "**Update**" button ;
 
 <br>
 <br>
@@ -44,7 +44,17 @@
 <br>
 <br>
 
-8. Re-connect to the SoftRF Wi-Fi Access Point and inspect firmware version ID ;
+8. Wait until progress indicator reaches 100%. Then wait 5-10 seconds more. When update is completed - the SoftRF device does typically reboot automatically ;
+
+<br>
+<br>
+  
+![](https://raw.githubusercontent.com/lyusupov/SoftRF/master/documents/images/webupdate-10.jpg)
+
+<br>
+<br>
+
+9. Re-connect to the SoftRF Wi-Fi Access Point and inspect firmware version ID ;
 
 <br>
 <br>
@@ -54,9 +64,9 @@
 <br>
 <br>
 
-9. [Restore](https://github.com/lyusupov/SoftRF/wiki/Settings#backup-and-restore) your settings if necessary ;
+10. [Restore](https://github.com/lyusupov/SoftRF/wiki/Settings#backup-and-restore) your settings if necessary ;
 
-10. If you have not succeed with this firmware update method - proceed to [
+11. If you have not succeed with this firmware update method - proceed to [
 first-time firmware installation procedure](https://github.com/lyusupov/SoftRF/tree/master/software/firmware/binaries#nodemcu). 
 
 # ESP32
@@ -93,7 +103,7 @@ first-time firmware installation procedure](https://github.com/lyusupov/SoftRF/t
 <br>
 <br>
 
-8. Touch "**Update**" button and **wait 2-3 minutes**. **WARNING! There is no progress indicator!**
+8. Touch "**Update**" button ;
 
 <br>
 <br>
@@ -103,7 +113,21 @@ first-time firmware installation procedure](https://github.com/lyusupov/SoftRF/t
 <br>
 <br>
 
-9. Re-connect to the SoftRF Wi-Fi Access Point and inspect firmware version ID ;
+9. Wait until progress indicator reaches 100%, then wait more...
+
+**ATTENTION!** On ESP32 platform the update progress indicator shows file transfer completion only. So be patient and wait 25-30 seconds more, otherwise you will likely get a dead device. 
+
+When update is completed - the SoftRF device does typically reboot automatically.
+
+<br>
+<br>
+  
+![](https://raw.githubusercontent.com/lyusupov/SoftRF/master/documents/images/webupdate-9.jpg)
+
+<br>
+<br>
+
+10. Re-connect to the SoftRF Wi-Fi Access Point and inspect firmware version ID ;
 
 <br>
 <br>
@@ -113,7 +137,7 @@ first-time firmware installation procedure](https://github.com/lyusupov/SoftRF/t
 <br>
 <br>
 
-10. [Restore](https://github.com/lyusupov/SoftRF/wiki/Settings#backup-and-restore) your settings if necessary ;
+11. [Restore](https://github.com/lyusupov/SoftRF/wiki/Settings#backup-and-restore) your settings if necessary ;
 
-11. If you have not succeed with this firmware update method - proceed to [
+12. If you have not succeed with this firmware update method - proceed to [
 first-time firmware installation procedure](https://github.com/lyusupov/SoftRF/tree/master/software/firmware/binaries#esp32). 
