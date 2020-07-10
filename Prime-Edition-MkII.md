@@ -167,6 +167,10 @@ Location of micro-USB connector and buttons is also a little bit different:<br>
 
 ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/Prime2_T22_V10_2.jpg) 
 
+Differences of exterior between revisions 10 and 11 of the T-Beam board are self-explained on this picture:<br>
+
+![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/Prime2_T22_V11_1.jpg) 
+
 <br>
 
 <!--
@@ -193,4 +197,4 @@ When unit is **On**:<br>
 - press and keep holding power button for 3-5 seconds to put the unit in **Sleep mode**, or
 - press and keep holding the button for 6+ seconds to put the unit in complete **Power Off** state.
 
-<sup>2</sup> - valid for V08-V11 T-Beam hardware with [SoftRF RC7](https://github.com/lyusupov/SoftRF/releases/tag/1.0-rc7) (or RC6+) firmware revision(s) only
+<sup>2</sup> - valid for V08-V11 T-Beam hardware with [SoftRF RC8](https://github.com/lyusupov/SoftRF/releases/tag/1.0-rc8) and [RC7](https://github.com/lyusupov/SoftRF/releases/tag/1.0-rc7) firmware revisions only
