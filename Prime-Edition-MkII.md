@@ -22,7 +22,7 @@
 
 It is supposed to require minimal skills from a builder to begin with and gives an opportunity to evaluate if the SoftRF technology is appropriate for your needs.<br>
 <br>
-**Prime Edition Mark II** is based on third-party's hardware - [**TTGO T-Beam**](http://s.click.aliexpress.com/e/clSbLKmc) board, which is available for direct purchase from manufacturer at more or less reasonable price (30+ USD).
+**Prime Edition Mark II** is based on third-party's hardware - [**TTGO T-Beam**](https://github.com/lyusupov/SoftRF/wiki/Prime-Edition-MkII#bill-of-materials) board, which is available for direct purchase from manufacturer at more or less reasonable price (30+ USD).
 
 <p><img src="https://github.com/lyusupov/SoftRF/raw/master/documents/images/TTGO_TBeam_1.jpg" height="350" width="350"><img src="https://github.com/lyusupov/SoftRF/raw/master/documents/images/TTGO-TBeam_2.jpg" height="350" width="350"></p>
 
