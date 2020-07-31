@@ -159,6 +159,14 @@ LilyGO engineers have made some major and minor improvements over previous revis
  
 They've applied some hardware bug fixes as well. To name a few: [#3](https://github.com/LilyGO/TTGO-T-Beam/issues/3) , [#8](https://github.com/LilyGO/TTGO-T-Beam/issues/8) .
 
+Revision V11 (a.k.a. T22_V1.1 20191212) of T-Beam board is available in two variants of sub-1GHz radio modules:
+- HPDTek HPD13/4A - it uses Semtech SX12**76/8** IC, or
+- HPDTek HPD16A - with Semtech SX12**62** IC. <sup>2</sup>
+
+<sup>2</sup> - SX12**62** is the most recent sub-1GHz radio IC from Semtech Corp. 
+
+Both of radio modules are supported by current revision [1.0-RC8](https://github.com/lyusupov/SoftRF/releases/tag/1.0-rc8) of **SoftRF** firmware for ESP32 platform.
+
 The board's PCB layout has been changed. RF antenna connector is now off-center:<br>
 
 ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/Prime2_T22_V10_1.jpg)
@@ -188,7 +196,7 @@ Contact to your seller and/or manually install most recent (1.0-**RC7**) firmwar
 
 -->
 
-### Power button function <sup>2</sup>
+### Power button function <sup>3</sup>
 
 When unit is **Off**:<br>
  - press and release power button to turn the unit **On**.
@@ -197,4 +205,4 @@ When unit is **On**:<br>
 - press and keep holding power button for 3-5 seconds to put the unit in **Sleep mode**, or
 - press and keep holding the button for 6+ seconds to put the unit in complete **Power Off** state.
 
-<sup>2</sup> - valid for V08-V11 T-Beam hardware with [SoftRF RC8](https://github.com/lyusupov/SoftRF/releases/tag/1.0-rc8) and [RC7](https://github.com/lyusupov/SoftRF/releases/tag/1.0-rc7) firmware revisions only
+<sup>3</sup> - valid for V08-V11 T-Beam hardware with [SoftRF RC8](https://github.com/lyusupov/SoftRF/releases/tag/1.0-rc8) and [RC7](https://github.com/lyusupov/SoftRF/releases/tag/1.0-rc7) firmware revisions only
