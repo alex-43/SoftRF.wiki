@@ -34,7 +34,7 @@ and has a good fit together with 'stock' rubber cover:
 
 This GNSS module is based upon an MTK chipset.
 
-<p><img src="https://github.com/lyusupov/SoftRF/raw/master/documents/images/Uni-gnss-7.jpg" height="278" width="400">&nbsp;&nbsp;&nbsp;<img src="https://github.com/lyusupov/SoftRF/raw/master/documents/images/Uni-gnss-6.jpg" height="278" width="381"></p>
+<p><img src="https://github.com/lyusupov/SoftRF/raw/master/documents/images/Uni-gnss-7.jpg" height="264" width="380">&nbsp;&nbsp;&nbsp;<img src="https://github.com/lyusupov/SoftRF/raw/master/documents/images/Uni-gnss-6.jpg" height="264" width="362"></p>
 
 It needs jumper wires to connect the module to **SensorTag**:
 
