@@ -1,3 +1,6 @@
+* [Initial installation](https://github.com/lyusupov/SoftRF/wiki/Uni-Edition.-Firmware-maintenance-procedures#initial-installation)
+* [Revert back to factory firmware](https://github.com/lyusupov/SoftRF/wiki/Uni-Edition.-Firmware-maintenance-procedures#revert-back-to-factory-firmware)
+* [Update](https://github.com/lyusupov/SoftRF/wiki/Uni-Edition.-Firmware-maintenance-procedures#update)
 
 # Initial installation
 
@@ -117,6 +120,6 @@
 
 # Update
 
-1. At first, revert the **Sensortag** to the factory state by following these instructions
+1. At first, revert the **Sensortag** to the factory state by following [these instructions](https://github.com/lyusupov/SoftRF/wiki/Uni-Edition.-Firmware-maintenance-procedures#revert-back-to-factory-firmware)
 
-2. Then install new firmware by following these instructions
+2. Then install new firmware by following [these instructions](https://github.com/lyusupov/SoftRF/wiki/Uni-Edition.-Firmware-maintenance-procedures#initial-installation)
