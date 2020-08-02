@@ -40,7 +40,7 @@ Ti Sensortag comes with nice platic case and rubber-like dust cover :
 <br>
 <br>
 
-However, if you need more space for your external hardware option - please, consider to use my 3D design of 'Sleeve' extension for the SensorTag enclosure :
+However, if you need more space for your external hardware options - please, consider to use 3D design of 'Sleeve' extension for the SensorTag enclosure :
 
 <img src="https://github.com/lyusupov/SoftRF/raw/master/documents/images/Uni-3.jpg" height="387" width="300">
 
