@@ -1,0 +1,58 @@
+<img src="https://github.com/lyusupov/SoftRF/raw/master/documents/images/Uni-3.jpg" height="516" width="340">
+
+## Compatibility <sup>1</sup>
+Type|Protocol|FLARM|OGN tracker|PilotAware|Skytraxx|SoftRF
+---|---|---|---|---|---|---
+Radio|<p align="center">UAT&nbsp;978</p>|||||<p align="center">![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/check-mark_yellow_32.png)<sup>2</sup></p>
+&nbsp;|FLARM AIR V6|<p align="center">![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/check-mark_32.png)</p>|||<p align="center">![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/check-mark_yellow_32.png)</p>|<p align="center">![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/check-mark_32.png)</p>
+&nbsp;|<p align="center">OGNTP</p>||<p align="center">![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/check-mark_32.png)</p>|||<p align="center">![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/check-mark_32.png)</p>
+&nbsp;|<p align="center">P3I</p>|||<p align="center">![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/check-mark_32.png)</p>||<p align="center">![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/check-mark_32.png)</p>
+&nbsp;|<p align="center">FANET+</p>||||<p align="center">![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/check-mark_32.png)</p>|<p align="center">![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/check-mark_32.png) <sup>3</sup></p>
+Data|FLARM NMEA|<p align="center">![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/check-mark_32.png)</p>|<p align="center">![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/check-mark_32.png)</p>|<p align="center">![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/check-mark_32.png)</p>||<p align="center">![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/check-mark_32.png)</p>
+&nbsp;|Garmin GDL90|||<p align="center">![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/check-mark_32.png)</p>||<p align="center">![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/check-mark_32.png)</p>
+&nbsp;|<p align="center">MAVLINK</p>|<p align="center">![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/check-mark_32.png)</p>|<p align="center">![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/check-mark_32.png)</p>|||<p align="center">![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/check-mark_32.png)</p>
+&nbsp;|<p align="center">Dump1090 &nbsp;</p>|||||<p align="center">![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/check-mark_32.png)</p>
+
+<sup>1</sup> - it is necessary for a reader to distinguish the difference between statement "**compatible**"
+and statement "**fully compatible**".<br>
+&nbsp;&nbsp;&nbsp;&nbsp; SoftRF implements only a reasonable minimum of the protocols specs.
+No "bells and whistles" so far ;<br>
+<sup>2</sup> - **reception** of traffic 'downlink' frames only ;<br> 
+<sup>3</sup> - valid for **Uni Edition** with optional [SoftRF LoRa](https://github.com/lyusupov/SoftRF/wiki/SoftRF-LoRa-module) module.<br>
+
+## Disclaimer
+
+SoftRF firmware for Uni Edition is distributed in the hope that it will be useful, but WITHOUT ANY WARRANTY; without even the implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  
+
+Author of SoftRF firmware:
+- will reject any hardware related claims associated with Ti SensorTag development kit. Ask for support from seller or manufacturer ;
+- reserves the right to suspend or terminate support of Ti SensorTag in the firmware at any time.
+
+For the time being ( July '20 ) there were **no** critical hardware issues reported for current version of the SensorTag kit. However things my change over the time...<br>
+If you have issues with bringing up your new Ti SensorTag or just not happy with the board - be prepared to execute your Purchase Protection plan.
+
+## Enclosure
+
+Ti Sensortag comes with nice platic case and rubber-like dust cover :
+
+<img src="https://github.com/lyusupov/SoftRF/raw/master/documents/images/Uni-gnss-4.jpg" height="239" width="300">
+
+<br>
+<br>
+
+However, if you need more space for your external hardware option - please, consider to use my 3D design of 'Sleeve' extension for the SensorTag enclosure :
+
+<img src="https://github.com/lyusupov/SoftRF/raw/master/documents/images/Uni-3.jpg" height="387" width="300">
+
+<br>
+<br>
+
+STL files of this enclosure are available. For details, please, read [this page](https://github.com/lyusupov/SoftRF/tree/master/case/Uni).
+
+## Optional equipment
+
+[**SkyView EZ**](https://github.com/lyusupov/SoftRF/wiki/SkyView-EZ) is a DIY companion device for **SoftRF Uni Edition**.
+
+<p><img src="https://github.com/lyusupov/SoftRF/raw/master/documents/images/Uni-skyview.jpg" height="296" width="344">&nbsp;&nbsp;&nbsp;<img src="https://github.com/lyusupov/SoftRF/raw/master/documents/images/skyview-29-holder.jpg" height="296" width="243"></p>
+
+<br>
