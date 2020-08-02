@@ -33,7 +33,7 @@ If you have issues with bringing up your new Ti SensorTag or just not happy with
 
 ## Enclosure
 
-Ti Sensortag comes with nice platic case and rubber-like dust cover :
+Ti Sensortag comes with nice molded plastic case and rubber-like dust cover :
 
 <img src="https://github.com/lyusupov/SoftRF/raw/master/documents/images/Uni-gnss-4.jpg" height="239" width="300">
 
