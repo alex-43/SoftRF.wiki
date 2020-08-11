@@ -31,13 +31,17 @@ Author of SoftRF firmware:
 For the time being ( July '20 ) there were **no** critical hardware issues reported for current version of the SensorTag kit. However things my change over the time...<br>
 If you have issues with bringing up your new Ti SensorTag or just not happy with the board - be prepared to execute your Purchase Protection plan.
 
+## Firmware
+
+SoftRF firmware installation steps and revert to factory firmware procedure are explained [there](https://github.com/lyusupov/SoftRF/wiki/Uni-Edition.-Firmware-maintenance-procedures). 
+
 ## Antenna
 
 Sensortag's 'stock' antenna is definitely NOT the best one for 868-915 MHz band:
 
 ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/Uni-ant.jpg)
 
-It is Ok to begin with but it makes sense to further transit into a better one.<br>
+It is Ok to begin with but it makes sense to further transit onto a better one.<br>
 Depending on your geo location and protocol preference you may think about to use a dedicated 868, 915 or 978 MHz antenna from a 
 trustworthy source.
 
