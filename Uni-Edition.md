@@ -34,11 +34,17 @@ No "bells and whistles" so far ;<br>
 SoftRF firmware for Uni Edition is distributed in the hope that it will be useful, but WITHOUT ANY WARRANTY; without even the implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  
 
 Author of SoftRF firmware:
-- will reject any hardware related claims associated with Ti SensorTag development kit. Ask for support from seller or manufacturer ;
-- reserves the right to suspend or terminate support of Ti SensorTag in the firmware at any time.
+- will reject any hardware related claims associated with TI SensorTag development kit. Ask for support from seller or manufacturer ;
+- reserves the right to suspend or terminate support of TI SensorTag in the firmware at any time.
 
 For the time being ( July '20 ) there were **no** critical hardware issues reported for current version of the SensorTag kit. However things my change over the time...<br>
-If you have issues with bringing up your new Ti SensorTag or just not happy with the board - be prepared to execute your Purchase Protection plan.
+If you have issues with bringing up your new TI SensorTag or just not happy with the board - be prepared to execute your Purchase Protection plan.
+
+## Bill of materials
+
+Number|Part|Qty|Picture|Source
+---|---|---|---|--- 
+1|TI SensorTag LPSTK-CC1352R|1|<img src="https://github.com/lyusupov/SoftRF/raw/master/documents/images/bom/LPSTK-CC1352R.png" height="218" width="300">|[TI Store](https://www.ti.com/store/ti/en/p/product/?p=LPSTK-CC1352R)<br> 
 
 ## Firmware
 
@@ -56,7 +62,7 @@ trustworthy source.
 
 ## Enclosure
 
-Ti Sensortag comes with nice molded plastic case and rubber-like dust cover :
+TI Sensortag comes with nice molded plastic case and rubber-like dust cover :
 
 <img src="https://github.com/lyusupov/SoftRF/raw/master/documents/images/Uni-gnss-4.jpg" height="239" width="300">
 
