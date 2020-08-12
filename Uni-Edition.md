@@ -114,6 +114,24 @@ Number|Part|Qty|Picture|Source
 &nbsp;&nbsp;&nbsp;&nbsp; **915 MHz** - **US**, **CA**, **AU** ;<br>
 &nbsp;&nbsp;&nbsp;&nbsp; **433 MHz** - **CN** .<br>
 
+## Wiring
+
+### Receiver
+
+This use case needs no changes to be applied to the SensorTag's PCB.
+
+### Bridge
+
+It is recommended to solder a wire between pins **21** and **1** of SensorTag's pin header in order to supply 3.3 Volts power to a GNSS module.
+
+### Solo  
+
+Solder additional _power supply_ and _ground_ wires in accordance with this illustration:
+
+![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/Uni-wires-1.jpg)
+
+<br>
+
 ## Firmware
 
 Depending on your [use case](https://github.com/lyusupov/SoftRF/wiki/Uni-Edition#use-cases), you need to choose first one file from _**Receiver**_, _**Bridge**_ or _**Solo**_ SoftRF [firmware binaries](https://github.com/lyusupov/SoftRF/tree/master/software/firmware/binaries/CC13XX/CC1352).
