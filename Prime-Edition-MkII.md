@@ -163,6 +163,8 @@ Revision V11 (a.k.a. T22_V1.1 20191212) of T-Beam board is available in two vari
 - HPDTek HPD13/4A - it uses Semtech SX12**76/8** IC, or
 - HPDTek HPD16A - with Semtech SX12**62** IC. <sup>2</sup>
 
+![](https://raw.githubusercontent.com/lyusupov/SoftRF/master/documents/images/T-SX-1262.jpg)
+
 <sup>2</sup> - SX12**62** is the most recent sub-1GHz radio IC from Semtech Corp. 
 
 Both of radio modules are supported by current revision [1.0-RC8](https://github.com/lyusupov/SoftRF/releases/tag/1.0-rc8) of **SoftRF** firmware for ESP32 platform.
