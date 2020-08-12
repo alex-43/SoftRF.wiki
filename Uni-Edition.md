@@ -1,5 +1,14 @@
 <img src="https://github.com/lyusupov/SoftRF/raw/master/documents/images/Uni-3.jpg" height="516" width="340">
 
+<br>
+<br>
+
+It is supposed to require limited skills from a builder to begin with and gives an opportunity to evaluate if the **SoftRF** technology is appropriate for your needs.<br>
+<br>
+**Uni Edition** is based on third-party's hardware - [**TI SensorTag LPSTK-CC1352R**](https://github.com/lyusupov/SoftRF/wiki/Uni-Edition#bill-of-materials) board, which is available for direct purchase from manufacturer at more or less reasonable price - 30 USD (plus shipping).
+
+![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/bom/LPSTK-CC1352R.png)
+
 ## Compatibility <sup>1</sup>
 Type|Protocol|FLARM|OGN tracker|PilotAware|Skytraxx|SoftRF
 ---|---|---|---|---|---|---
