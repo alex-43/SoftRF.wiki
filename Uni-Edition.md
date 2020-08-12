@@ -29,6 +29,20 @@ No "bells and whistles" so far ;<br>
 <sup>2</sup> - **reception** of traffic 'downlink' frames only ;<br> 
 <sup>3</sup> - valid for **Uni Edition** with optional [SoftRF LoRa](https://github.com/lyusupov/SoftRF/wiki/SoftRF-LoRa-module) module.<br>
 
+## Use cases
+
+### Receiver
+
+TBD
+
+### Bridge
+
+TBD
+
+### Solo
+
+TBD
+
 ## Disclaimer
 
 SoftRF firmware for Uni Edition is distributed in the hope that it will be useful, but WITHOUT ANY WARRANTY; without even the implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  
@@ -48,7 +62,18 @@ Number|Part|Qty|Picture|Source
 
 ## Firmware
 
-SoftRF firmware installation steps and revert to factory firmware procedure are explained [there](https://github.com/lyusupov/SoftRF/wiki/Uni-Edition.-Firmware-maintenance-procedures). 
+Depending on your [use case](https://github.com/lyusupov/SoftRF/wiki/Uni-Edition#use-cases), you need to choose first one file from _**Receiver**_, _**Bridge**_ or _**Solo**_ SoftRF [firmware binaries](https://github.com/lyusupov/SoftRF/tree/master/software/firmware/binaries/CC13XX/CC1352).
+
+**SoftRF** firmware installation and update is performed by **Bluetooth Low Energy "over-air-download"** (OAD) method from a smartphone/tablet with **Simplelink SensorTag** (Android) or **TI SensorTag** (iOS) application.
+
+<br>
+
+<img src="https://github.com/lyusupov/SoftRF/raw/master/documents/images/Uni-fw-2.jpg" height="355" width="200">
+
+<br>
+<br>
+
+For details, please, read [this page](https://github.com/lyusupov/SoftRF/wiki/Uni-Edition.-Firmware-maintenance-procedures). 
 
 ## Antenna
 
