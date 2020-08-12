@@ -33,7 +33,15 @@ No "bells and whistles" so far ;<br>
 
 ### Receiver
 
-TBD
+**UAT Receiver** makes reception of UAT signals, then transmits serial data frames over UART @ 2 Mbps.<br>
+This data rate and format of the frames were choosen to be compatible with [Stratux UATRadio, Low Power v3](https://www.amazon.com/dp/B07JNSHCLQ/).
+
+<img src="https://github.com/lyusupov/SoftRF/raw/master/documents/images/UATbridge_Stratux.JPG" height="178" width="400">
+
+<br>
+<br>
+
+**Receiver** function is better explained on a separate page.
 
 ### Bridge
 
@@ -46,7 +54,7 @@ the aircraft, equipped with the **UAT Bridge**. Other aircrafts nearby, such as 
 For the benefit of most of pilots, **receiving device is not necessarily has to be one of [SoftRF](https://github.com/lyusupov/SoftRF) units**.<br>
 Other make and models, such as OGN Tracker, PilotAware, FLARM (or, optionally, SkyTraxx) should also suffice.<br> 
 
-Bridge mode is better explained on a separate page.
+**Bridge** function is better explained on a separate page.
 
 ### Solo
 
@@ -55,7 +63,7 @@ TBD
 ## Known limitations
 
 1. reception of UAT signals is currently limited to "downlink" (air-to-air) packets only. So, realtime weather and other "bells and whistles" of the UAT protocol are not available ;
-2. "Stock" TI SensorTag has built-in passive HF filter to meet FCC compliance. Because of that, sensitivity @ 978 MHz is reduced.
+2. "Stock" TI SensorTag has built-in passive HF filter to meet FCC compliance. Because of that, sensitivity @ 978 MHz is a bit reduced.
 
 ## Disclaimer
 
