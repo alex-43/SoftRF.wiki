@@ -37,11 +37,25 @@ TBD
 
 ### Bridge
 
-TBD
+Purpose of the **UAT bridge** is to receive ADS-B traffic information on UAT (978 MHz) aviation frequency,<br>
+then to re-broadcast the data using one of supported RF ISM band protocols.<br>
+
+Traffic information is re-broadcasted at very low power setting, so reception coverage is limited to a close vicinity of
+the aircraft, equipped with the **UAT Bridge**. Other aircrafts nearby, such as gliders on the grid, have a chance to receive the information as well.<br>  
+
+For the benefit of most of pilots, **receiving device is not necessarily has to be one of [SoftRF](https://github.com/lyusupov/SoftRF) units**.<br>
+Other make and models, such as OGN Tracker, PilotAware, FLARM (or, optionally, SkyTraxx) should also suffice.<br> 
+
+Bridge mode is better explained on a separate page.
 
 ### Solo
 
 TBD
+
+## Known limitations
+
+1. reception of UAT signals is currently limited to "downlink" (air-to-air) packets only. So, realtime weather and other "bells and whistles" of the UAT protocol are not available ;
+2. "Stock" TI SensorTag has built-in passive HF filter to meet FCC compliance. Because of that, sensitivity @ 978 MHz is reduced.
 
 ## Disclaimer
 
