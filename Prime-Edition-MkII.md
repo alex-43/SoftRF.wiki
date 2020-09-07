@@ -96,7 +96,7 @@ Number|Part|Qty|Picture|Source
 3| Samsung 18650 Li-Ion battery|1|![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/bom/samsung-18650.jpg)|Local  
 
 <sup>1</sup> - **868 MHz** variant is applicable for these world regions: **EU**, **RU**, **NZ**, **SA**, **IN** ;<br>
-&nbsp;&nbsp;&nbsp;&nbsp; **915 MHz** - **US**, **CA**, **AU** ;<br>
+&nbsp;&nbsp;&nbsp;&nbsp; **915 MHz** - **US**, **CA**, **AU**, **IL**, **KR** ;<br>
 &nbsp;&nbsp;&nbsp;&nbsp; **433 MHz** - **CN** .<br>
 <br>
 
