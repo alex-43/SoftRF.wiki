@@ -226,7 +226,7 @@ Recommended connection method is: **Wi-Fi UDP**<br>
 ## Storage
 
 Be aware that TTGO T5S board draws about 1-2 mA of battery current in **Sleep** mode.<br>
-Thus, recommended 1400 mAh battery will last about 30 days until it gets fully discharged. So, during 'high season', do battery charging process no later than this period will expire.<br>
+Thus, recommended 1400 mAh battery will last about 30 days until it gets fully discharged. During 'high season', do battery recharging process no later than this period will expire.<br>
 When you are not going to use **SkyView EZ** for a long term - disconnect the battery from TTGO T5S board in advance.
 
 ## Additional information about TTGO T5S board
