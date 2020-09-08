@@ -9,6 +9,7 @@
 * [Speaker](https://github.com/lyusupov/SoftRF/wiki/SkyView-EZ#speaker)
 * [Serial connection wiring](https://github.com/lyusupov/SoftRF/wiki/SkyView-EZ#serial-connection-wiring)
 * [Enclosure](https://github.com/lyusupov/SoftRF/wiki/SkyView-EZ#enclosure)
+* [Two seater](https://github.com/lyusupov/SoftRF/wiki/SkyView-EZ#two-seater)
 * [Links](https://github.com/lyusupov/SoftRF/wiki/Prime-EZ#additional-information-about-t5s-board)
 
 <br>
@@ -209,6 +210,18 @@ STL files of 3D printable enclosure are available. For details, please, read [th
 
 <p><img src="https://github.com/lyusupov/SoftRF/raw/master/documents/images/skyview-22-enclosure.jpg" height="230" width="332">&nbsp;<img src="https://github.com/lyusupov/SoftRF/raw/master/documents/images/skyview-25.jpg" height="230" width="170">&nbsp;<img src="https://github.com/lyusupov/SoftRF/raw/master/documents/images/skyview-24.jpg" height="230" width="167"></p>
 <p><img src="https://github.com/lyusupov/SoftRF/raw/master/documents/images/skyview-28.jpg" height="484" width="680"></p>
+
+<br>
+
+## Two seater
+
+Multiple of **SkyView EZ** units can be connected to one **SoftRF** device.<br>
+
+ ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/skyview-41-2seater.jpg)
+
+This use case makes sense for a two seat glider.<br>
+Recommended connection method is: **Wi-Fi UDP**<br>
+
 
 <br>
 
