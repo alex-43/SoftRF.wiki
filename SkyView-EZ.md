@@ -10,6 +10,7 @@
 * [Serial connection wiring](https://github.com/lyusupov/SoftRF/wiki/SkyView-EZ#serial-connection-wiring)
 * [Enclosure](https://github.com/lyusupov/SoftRF/wiki/SkyView-EZ#enclosure)
 * [Two seater](https://github.com/lyusupov/SoftRF/wiki/SkyView-EZ#two-seater)
+* [Storage](https://github.com/lyusupov/SoftRF/wiki/SkyView-EZ#storage)
 * [Links](https://github.com/lyusupov/SoftRF/wiki/Prime-EZ#additional-information-about-t5s-board)
 
 <br>
@@ -222,8 +223,11 @@ Multiple of **SkyView EZ** units can be connected to one **SoftRF** device.<br>
 This use case makes sense for a two seat glider.<br>
 Recommended connection method is: **Wi-Fi UDP**<br>
 
+## Storage
 
-<br>
+Be aware that TTGO T5S board draws about 1-2 mA of battery current in **Sleep** mode.<br>
+Thus, recommended 1400 mAh battery will last about 30 days until it gets fully discharged. So, during 'high season', do battery charging process no later than this period will expire.<br>
+When you are not going to use **SkyView EZ** for a long term - disconnect the battery from TTGO T5S board in advance.
 
 ## Additional information about TTGO T5S board
 1. [LilyGO&#174; product info](http://www.lilygo.cn/prod_view.aspx?Id=1148)
