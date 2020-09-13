@@ -7,6 +7,7 @@
 * [Quick start](https://github.com/lyusupov/SoftRF/wiki/Prime-Edition-MkII#quick-start)
 * [Settings](https://github.com/lyusupov/SoftRF/wiki/Prime-Edition-MkII#settings)
 * [Enclosure](https://github.com/lyusupov/SoftRF/wiki/Prime-Edition-MkII#enclosure)
+* [Battery life](https://github.com/lyusupov/SoftRF/wiki/Prime-Edition-MkII#battery-life)
 * [Optional equipment](https://github.com/lyusupov/SoftRF/wiki/Prime-Edition-MkII#optional-equipment)
 * [Links](https://github.com/lyusupov/SoftRF/wiki/Prime-Edition-MkII#additional-information-about-t-beam-board) ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/updated-icon.gif)
 * [What's new in rev. 10 (and 11) of TTGO T-Beam](https://github.com/lyusupov/SoftRF/wiki/Prime-Edition-MkII#t-beam-v10-v11) ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/new-icon.jpg)
@@ -118,6 +119,18 @@ STL files of 3D printable enclosure are available. For details, please, read [th
 
 <br>
 <br>
+
+## Battery life
+
+Current consumption from 3.7 Volts battery:
+
+T-Beam variant|V02-V07|V08-V11
+---|---|--- 
+Active mode|160-180 mA|160-180 mA
+Stand by|N/A|2-3 mA 
+Power off|0|90-100 uA 
+
+Operating time from a full charge depends on your actual battery capacity.
 
 ## Optional equipment
 
