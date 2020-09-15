@@ -3,9 +3,12 @@
 <br>
 <br>
 
-It is supposed to require limited skills from a builder to begin with and gives an opportunity to evaluate if the **SoftRF** technology is appropriate for your needs.<br>
-<br>
-**Uni Edition** is based on third-party's hardware - [**TI SensorTag LPSTK-CC1352R**](https://github.com/lyusupov/SoftRF/wiki/Uni-Edition#bill-of-materials) board, which is available for direct purchase from manufacturer at more or less reasonable price - 30 USD (plus shipping).
+**Uni Edition** has taken it's name as an abbreviation of "_**Uni**versal Access Transceiver_" (UAT), which is one of **ADS-B** standards that operates at 978 MHz aviation radio band. Despite "transceiver" word being used in previous sentence, this particular **SoftRF** device does NOT transmit anything on the 978 MHz band (_dedicated for certified aviation equipment_). Only receiving capabilities of the device are in use.
+
+**ATTENTION** ! **Purpose of this SoftRF Edition is NOT for new users!** Instead, [Prime Mk II](https://github.com/lyusupov/SoftRF/wiki/Prime-Edition-MkII) or [Dongle](https://github.com/lyusupov/SoftRF/wiki/Dongle-Edition) Editions are recommended for you to start with.<br>
+**Uni Edition** is for those of **current** SoftRF users who already familiar with other devices but would like to evaluate if unique UAT ADS-B reception feature works appropriately for his or her needs.<br>
+
+**Uni Edition** is based on third-party's hardware - [**TI SensorTag LPSTK-CC1352R**](https://github.com/lyusupov/SoftRF/wiki/Uni-Edition#bill-of-materials) board, which is available for direct purchase from manufacturer at more or less reasonable price - 30 USD (_plus shipping_).
 
 ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/bom/LPSTK-CC1352R.png)
 
