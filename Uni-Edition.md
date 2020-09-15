@@ -46,6 +46,18 @@ However, there are few features missing, such as :
 - no built-in Wi-Fi nor 'classic' Bluetooth ;
 - unable to operate with FANET protocol _(it uses LoRa modulation)_ 'out-of-the-box' . 
 
+## Certificates
+
+**TI SenSorTag** has the following certificates of compliance :
+
+* (US) FCC ID : [Z64-LPSTKCC1352R](https://fccid.io/Z64-LPSTKCC1352R)
+* (Canada) IC  ID : 451I-LPSTKCC1352R 
+* (EU) CE [Declaration of Conformity](https://www.ti.com/lit/pdf/sszqnf9)
+
+It means that this device is approved by corresponding agencies for:
+- land use and
+- with genuine factory firmware only.
+
 ## Use cases
 
 ### Receiver
