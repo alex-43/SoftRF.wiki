@@ -3,12 +3,12 @@
 <br>
 <br>
 
-**Uni Edition** has taken it's name as an abbreviation of "_**Uni**versal Access Transceiver_" (UAT), which is one of **ADS-B** standards that operates at 978 MHz aviation radio band. Despite "transceiver" word being used in previous sentence, this particular **SoftRF** device does NOT transmit anything on the 978 MHz band (_dedicated for certified aviation equipment_). Only receiving capabilities of the device are in use.
+**Uni Edition** has taken it's name as an abbreviation of "_**Uni**versal Access Transceiver_" (UAT), which is one of **ADS-B** standards that operates at 978 MHz aviation radio band. Despite "transceiver" word being used in previous sentence, this particular **SoftRF** device does NOT transmit anything on the 978 MHz band _(dedicated for certified aviation equipment)_. Only receiving capabilities of the device are in use.
 
 **ATTENTION** ! **Purpose of this SoftRF Edition is NOT for new users!** Instead, [Prime Mk II](https://github.com/lyusupov/SoftRF/wiki/Prime-Edition-MkII) or [Dongle](https://github.com/lyusupov/SoftRF/wiki/Dongle-Edition) Editions are recommended for you to start with.<br>
 **Uni Edition** is for those of **current** SoftRF users who already familiar with other devices but would like to evaluate if unique UAT ADS-B reception feature works appropriately for his or her needs.<br>
 
-**Uni Edition** is based on third-party's hardware - [**TI SensorTag LPSTK-CC1352R**](https://github.com/lyusupov/SoftRF/wiki/Uni-Edition#bill-of-materials) board, which is available for direct purchase from manufacturer at more or less reasonable price - 30 USD (_plus shipping_).
+**Uni Edition** is based on third-party's hardware - [**TI SensorTag LPSTK-CC1352R**](https://github.com/lyusupov/SoftRF/wiki/Uni-Edition#bill-of-materials) development kit, which is available for direct purchase from manufacturer at more or less reasonable price - 30 USD _(plus shipping)_.
 
 ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/bom/LPSTK-CC1352R.png)
 
@@ -31,6 +31,20 @@ and statement "**fully compatible**".<br>
 No "bells and whistles" so far ;<br>
 <sup>2</sup> - **reception** of traffic 'downlink' frames only ;<br> 
 <sup>3</sup> - valid for **Uni Edition** with optional [SoftRF LoRa](https://github.com/lyusupov/SoftRF/wiki/SoftRF-LoRa-module) module.<br>
+
+## Comparison with [Prime Mark II](https://github.com/lyusupov/SoftRF/wiki/Prime-Edition-MkII)
+
+These are key features to distinguish **Uni** from other **SoftRF** Editions :
+- UAT (ADS-B 978 MHz) reception and decoding is it's built-in functionality ;
+- **TI Sensortag** is **FCC**, **CE** and **IC** certified equipment ;
+- it is manufactured and distributed by world famous **Texas Instruments** brand ;
+- **LPSTK-CC1352R** is a retail product that comes with a nice, factory made enclosure ;
+- it is designed to be powered by hazard-free AAA battery cells .
+
+However, there are few features missing, such as :
+- it does not have a built-in GNSS receiver ;
+- no built-in Wi-Fi nor 'classic' Bluetooth ;
+- unable to operate with FANET protocol _(it uses LoRa modulation)_ 'out-of-the-box' . 
 
 ## Use cases
 
