@@ -17,7 +17,7 @@ Welcome to the SoftRF wiki!
     * [Assembly](https://github.com/lyusupov/SoftRF/tree/master/hardware)
     * [Enclosure](https://github.com/lyusupov/SoftRF/tree/master/case/v4)
     * [ESP32 adapter](https://github.com/lyusupov/ESP32-NODEMCU-ADAPTER)
-* [Dongle Edition](https://github.com/lyusupov/SoftRF/wiki/Dongle-Edition) ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/new-icon.jpg)
+* [Dongle Edition](https://github.com/lyusupov/SoftRF/wiki/Dongle-Edition) ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/hot_icon.jpg)
     * [Firmware installation](https://github.com/lyusupov/SoftRF/wiki/AcSiP-S7xG-flashing-instructions)
     * [Quick start](https://github.com/lyusupov/SoftRF/wiki/Dongle-Edition.-Quick-start)
     * [Settings](https://github.com/lyusupov/SoftRF/wiki/Dongle-settings)
@@ -26,7 +26,7 @@ Welcome to the SoftRF wiki!
     * [Bill of materials](https://github.com/lyusupov/SoftRF/wiki/UAV-BOM)
     * [Wiring and pin-out](https://github.com/lyusupov/ESP32-NODEMCU-ADAPTER)
     * [Enclosure](https://github.com/lyusupov/SoftRF/tree/master/case/UAV)
-* [Raspberry Edition](https://github.com/lyusupov/SoftRF/wiki/Raspberry-Edition) ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/hot_icon.jpg)
+* [Raspberry Edition](https://github.com/lyusupov/SoftRF/wiki/Raspberry-Edition)
 * [Retro Edition](https://github.com/lyusupov/SoftRF/wiki/Retro-Edition)
 
 * SkyView
@@ -34,7 +34,7 @@ Welcome to the SoftRF wiki!
         * [Quick start](https://github.com/lyusupov/SoftRF/wiki/SkyView.-Quick-start)
         * [Settings](https://github.com/lyusupov/SoftRF/wiki/SkyView-settings)
         * [Enclosure](https://github.com/lyusupov/SoftRF/tree/master/case/SkyView)
-        * [Dual boot](https://github.com/lyusupov/SoftRF/wiki/SkyView.-Dual-boot) ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/new-icon.jpg)
+        * [Dual boot](https://github.com/lyusupov/SoftRF/wiki/SkyView.-Dual-boot)
     * [Pi](https://github.com/lyusupov/SoftRF/wiki/SkyView-Pi) ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/new-icon.jpg)
 
 * [WebTop](https://github.com/lyusupov/SoftRF/wiki/WebTop-WiFi-adapter) ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/new-icon.jpg)
