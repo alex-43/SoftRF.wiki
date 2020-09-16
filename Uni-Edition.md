@@ -24,6 +24,7 @@
 * [Firmware](https://github.com/lyusupov/SoftRF/wiki/Uni-Edition#firmware)
 * [Antenna](https://github.com/lyusupov/SoftRF/wiki/Uni-Edition#antenna)
 * [Enclosure](https://github.com/lyusupov/SoftRF/wiki/Uni-Edition#enclosure)
+* [Battery life](https://github.com/lyusupov/SoftRF/wiki/Uni-Edition#battery-life)
 * [Optional equipment](https://github.com/lyusupov/SoftRF/wiki/Uni-Edition#optional-equipment)
 
 <br>
@@ -253,6 +254,17 @@ However, if you need more space for your external hardware options - please, con
 <br>
 
 STL files of this enclosure are available. For details, please, read [this page](https://github.com/lyusupov/SoftRF/tree/master/case/Uni).
+
+## Battery life
+
+Major power consuming component of the **Uni Edition** is a GNSS module being used.<br>
+Below are measurements have been taken with ublox 8 based [GG-1802 GNSS module](https://github.com/lyusupov/SoftRF/wiki/Uni-Edition.-GNSS-module#gg-1802) :
+
+GNSS|Not connected|Acquisition Mode|Power Save Mode
+---|---|---|--- 
+Current|<p align="center">10-15 mA</p>|<p align="center">50-60 mA</p>|<p align="center">25-35 mA</p>
+
+Operating time from a full charge depends on your actual battery capacity.
 
 ## Optional equipment
 
