@@ -16,6 +16,7 @@
 * [Bill of materials](https://github.com/lyusupov/SoftRF/wiki/Uni-Edition#bill-of-materials)
     * [Required](https://github.com/lyusupov/SoftRF/wiki/Uni-Edition#required)
     * [GNSS](https://github.com/lyusupov/SoftRF/wiki/Uni-Edition#gnss)
+    * [Battery](https://github.com/lyusupov/SoftRF/wiki/Uni-Edition#battery)
     * [Recommended](https://github.com/lyusupov/SoftRF/wiki/Uni-Edition#recommended)
 * [Wiring](https://github.com/lyusupov/SoftRF/wiki/Uni-Edition#wiring)
     * [Receiver](https://github.com/lyusupov/SoftRF/wiki/Uni-Edition#receiver-1)
@@ -175,6 +176,17 @@ Number|Part|Qty|Picture|Source
 
 This GNSS module is one of the most basic ones that is known to work good enough.<br>
 However, you may consider to read [this guide](https://github.com/lyusupov/SoftRF/wiki/Uni-Edition.-GNSS-module) while looking for an alternative.
+
+<br>
+
+## Battery
+
+**AAA Ni-Zn** (1.6 Volts) is the only battery type applicable for **Uni Edition**.<br>
+It is recommended to purchase an appropriate **Ni-Zn charger** as well.<br>
+
+Number|Part|Qty|Picture|Source
+---|---|---|---|---
+1|AAA Ni-Zn battery cell|4|<img src="https://github.com/lyusupov/SoftRF/raw/master/documents/images/bom/Ni-Zn.jpg" height="189" width="317">|[AliExpress](https://s.click.aliexpress.com/e/_dUKqEoT)
 
 <br>
 
