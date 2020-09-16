@@ -3,6 +3,30 @@
 <br>
 <br>
 
+* [Compatibility](https://github.com/lyusupov/SoftRF/wiki/Uni-Edition#compatibility-1)
+* [Comparison with **Prime Mark II**](https://github.com/lyusupov/SoftRF/wiki/Uni-Edition#comparison-with-prime-mark-ii)
+* [Certificates](https://github.com/lyusupov/SoftRF/wiki/Uni-Edition#certificates)
+* [Use cases](https://github.com/lyusupov/SoftRF/wiki/Uni-Edition#use-cases)
+    * [Receiver](https://github.com/lyusupov/SoftRF/wiki/Uni-Edition#receiver)
+    * [Bridge](https://github.com/lyusupov/SoftRF/wiki/Uni-Edition#bridge)
+    * [Solo](https://github.com/lyusupov/SoftRF/wiki/Uni-Edition#solo)
+* [Hardware dependencies](https://github.com/lyusupov/SoftRF/wiki/Uni-Edition#hardware-dependencies)
+* [Known limitations](https://github.com/lyusupov/SoftRF/wiki/Uni-Edition#known-limitations)
+* [Disclaimer](https://github.com/lyusupov/SoftRF/wiki/Uni-Edition#disclaimer)
+* [Bill of materials](https://github.com/lyusupov/SoftRF/wiki/Uni-Edition#bill-of-materials)
+    * [Required](https://github.com/lyusupov/SoftRF/wiki/Uni-Edition#required)
+    * [Recommended](https://github.com/lyusupov/SoftRF/wiki/Uni-Edition#recommended)
+* [Wiring](https://github.com/lyusupov/SoftRF/wiki/Uni-Edition#wiring)
+    * [Receiver](https://github.com/lyusupov/SoftRF/wiki/Uni-Edition#receiver-1)
+    * [Bridge](https://github.com/lyusupov/SoftRF/wiki/Uni-Edition#bridge-1)
+    * [Solo](https://github.com/lyusupov/SoftRF/wiki/Uni-Edition#solo-1)
+* [Firmware](https://github.com/lyusupov/SoftRF/wiki/Uni-Edition#firmware)
+* [Antenna](https://github.com/lyusupov/SoftRF/wiki/Uni-Edition#antenna)
+* [Enclosure](https://github.com/lyusupov/SoftRF/wiki/Uni-Edition#enclosure)
+* [Optional equipment](https://github.com/lyusupov/SoftRF/wiki/Uni-Edition#optional-equipment)
+
+<br>
+
 **Uni Edition** has taken it's name as an abbreviation of "_**Uni**versal Access Transceiver_" (UAT), which is one of **ADS-B** standards that operates at 978 MHz aviation radio band. Despite "transceiver" word being used in previous sentence, this particular **SoftRF** device does NOT transmit anything on the 978 MHz band _(dedicated for certified aviation equipment)_. Only receiving capabilities of the device are in use.
 
 **ATTENTION** ! **Purpose of this SoftRF Edition is NOT for new users!** Instead, [Prime Mk II](https://github.com/lyusupov/SoftRF/wiki/Prime-Edition-MkII) or [Dongle](https://github.com/lyusupov/SoftRF/wiki/Dongle-Edition) Editions are recommended for you to start with.<br>
@@ -71,7 +95,7 @@ This data rate and format of the frames were choosen to be compatible with [Stra
 <br>
 <br>
 
-**Receiver** function is better explained on a separate page.
+**Receiver** function is better explained on a [separate page](https://github.com/lyusupov/SoftRF/wiki/Uni-Edition.-Receiver).
 
 ### Bridge
 
@@ -88,7 +112,7 @@ Other make and models, such as OGN Tracker, PilotAware, FLARM (or, optionally, S
 
 ### Solo
 
-We assume you are already familiar with [Dongle](https://github.com/lyusupov/SoftRF/wiki/Dongle-Edition) and [Prime Mk II](https://github.com/lyusupov/SoftRF/wiki/Prime-Edition-MkII) Editions.<br>
+We assume that you are already familiar with [Dongle](https://github.com/lyusupov/SoftRF/wiki/Dongle-Edition) and [Prime Mk II](https://github.com/lyusupov/SoftRF/wiki/Prime-Edition-MkII) Editions.<br>
 In **Solo** use case the **Uni** is operating exactly the same way as other Editions do:
 
 Radio|UAT|Air V6|OGNTP|P3I|FANET+
@@ -180,7 +204,7 @@ Solder additional _power supply_ and _ground_ wires in accordance with this illu
 
 ## Firmware
 
-Depending on your [use case](https://github.com/lyusupov/SoftRF/wiki/Uni-Edition#use-cases), you need to choose first one file from _**Receiver**_, _**Bridge**_ or _**Solo**_ SoftRF [firmware binaries](https://github.com/lyusupov/SoftRF/tree/master/software/firmware/binaries/CC13XX/CC1352).
+Depending on your [use case](https://github.com/lyusupov/SoftRF/wiki/Uni-Edition#use-cases), you need to choose an appropriate file from _**Receiver**_, _**Bridge**_ or _**Solo**_ SoftRF [firmware binaries](https://github.com/lyusupov/SoftRF/tree/master/software/firmware/binaries/CC13XX/CC1352).
 
 **SoftRF** firmware installation and update is performed by **Bluetooth Low Energy "over-air-download"** (OAD) method from a smartphone/tablet with **Simplelink SensorTag** (Android) or **TI SensorTag** (iOS) application.
 
