@@ -32,7 +32,7 @@
 **ATTENTION** ! **Purpose of this SoftRF Edition is NOT for new users!** Instead, [Prime Mk II](https://github.com/lyusupov/SoftRF/wiki/Prime-Edition-MkII) or [Dongle](https://github.com/lyusupov/SoftRF/wiki/Dongle-Edition) Editions are recommended for you to start with.<br>
 **Uni Edition** is for those of **current** SoftRF users who already familiar with other devices and ready to spend own time and efforts to evaluate if unique UAT ADS-B reception feature works appropriately for his or her needs.<br>
 
-**Uni Edition** is based on third-party's hardware - [**TI SensorTag LPSTK-CC1352R**](https://github.com/lyusupov/SoftRF/wiki/Uni-Edition#bill-of-materials) development kit, which is available for direct purchase from manufacturer at more or less reasonable price - 30 USD _(plus shipping)_.
+**Uni Edition** is based on third-party's hardware - [**TI SensorTag LPSTK-CC1352R**](https://github.com/lyusupov/SoftRF/wiki/Uni-Edition#bill-of-materials) development kit, which is available for direct purchase from manufacturer at more or less reasonable price - 30 USD <sub>_(plus shipping)_</sub>.
 
 ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/bom/LPSTK-CC1352R.png)
 
@@ -135,7 +135,7 @@ Bridge|Required&nbsp;<sup>5</sup>|Highly recommended&nbsp;<sup>6</sup>| Recommen
 Solo|Required&nbsp;<sup>5</sup>|**Required**| Recommended | Recommended | Recommended
 
 <sup>5</sup> - 'USB to Serial adapter' is in use by **Bridge** and **Solo** variants for the purpose of troubleshooting and settings change only ;<br>
-<sup>6</sup> - bridging of UAT traffic into 'legacy' radio protocol needs accurate timing and true own position data to operate properly. It will NOT function in 'legacy' option without a GNSS source. OGNTP, P3I and (optional) FANET bridging should be fine without GNSS.
+<sup>6</sup> - bridging of UAT traffic into "Air V6" radio protocol needs accurate timing and true own position data to operate properly. It will NOT function in '"Air V6" option without a GNSS source. OGNTP, P3I and (optional) FANET bridging should be fine (in **EU** region) without GNSS.
 
 <br>
 
