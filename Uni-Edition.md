@@ -73,7 +73,7 @@ However, there are few features missing, such as :
 
 ## Certificates
 
-**TI SenSorTag** has the following certificates of compliance :
+**TI SensorTag** has the following certificates of compliance :
 
 * (US) FCC ID : [Z64-LPSTKCC1352R](https://fccid.io/Z64-LPSTKCC1352R)
 * (Canada) IC  ID : 451I-LPSTKCC1352R 
@@ -102,13 +102,7 @@ This data rate and format of the frames were choosen to be compatible with [Stra
 Purpose of the **UAT bridge** is to receive ADS-B traffic information on UAT (978 MHz) aviation frequency,<br>
 then to re-broadcast the data using one of supported RF ISM band protocols.<br>
 
-Traffic information is re-broadcasted at very low power setting, so reception coverage is limited to a close vicinity of
-the aircraft, equipped with the **UAT Bridge**. Other aircrafts nearby, such as gliders on the grid, have a chance to receive the information as well.<br>  
-
-For the benefit of most of pilots, **receiving device is not necessarily has to be one of [SoftRF](https://github.com/lyusupov/SoftRF) units**.<br>
-Other make and models, such as OGN Tracker, PilotAware, FLARM (or, optionally, SkyTraxx) should also suffice.<br> 
-
-**Bridge** function is better explained on a separate page.
+**Bridge** function is better explained on a [separate page](https://github.com/lyusupov/SoftRF/wiki/Uni-Edition.-Bridge).
 
 ### Solo
 
@@ -121,6 +115,8 @@ Receive|<p align="center">![](https://github.com/lyusupov/SoftRF/raw/master/docu
 Transmit|<p align="center">&nbsp;</p>|<p align="center">![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/check-mark_32.png)</p>|<p align="center">![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/check-mark_32.png)</p>|<p align="center">![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/check-mark_32.png)</p>|<p align="center">![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/check-mark_yellow_32.png)&nbsp;<sup>4</sup></p>
 
 <sup>4</sup> - valid for **Uni Edition** with optional [SoftRF LoRa](https://github.com/lyusupov/SoftRF/wiki/SoftRF-LoRa-module) module.<br>
+
+<br>
 
 Data|Stratux|NMEA|GDL90|Dump1090
 ---|---|---|---|---
