@@ -78,9 +78,9 @@ However, there are few features missing, such as :
 
 **TI SensorTag** has the following certificates of compliance :
 
+* (EU) CE [Declaration of Conformity](https://www.ti.com/lit/pdf/sszqnf9)
 * (US) FCC ID : [Z64-LPSTKCC1352R](https://fccid.io/Z64-LPSTKCC1352R)
 * (Canada) IC  ID : 451I-LPSTKCC1352R 
-* (EU) CE [Declaration of Conformity](https://www.ti.com/lit/pdf/sszqnf9)
 
 It means that this device is approved by corresponding agencies for:
 - land use and
@@ -139,9 +139,6 @@ Solo|Required&nbsp;<sup>5</sup>|**Required**| Recommended | Recommended | Recomm
 
 <sup>5</sup> - 'USB to Serial adapter' is in use by **Bridge** and **Solo** variants for the purpose of troubleshooting and settings change only ;<br>
 <sup>6</sup> - bridging of UAT traffic into "Air V6" radio protocol needs accurate timing and true own position data to operate properly. It will NOT function in '"Air V6" option without a GNSS source. OGNTP, P3I and (optional) FANET bridging should be fine (in **EU** region) without GNSS.
-
-<br>
-
 
 ## Known limitations
 
