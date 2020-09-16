@@ -6,7 +6,7 @@
 **Uni Edition** has taken it's name as an abbreviation of "_**Uni**versal Access Transceiver_" (UAT), which is one of **ADS-B** standards that operates at 978 MHz aviation radio band. Despite "transceiver" word being used in previous sentence, this particular **SoftRF** device does NOT transmit anything on the 978 MHz band _(dedicated for certified aviation equipment)_. Only receiving capabilities of the device are in use.
 
 **ATTENTION** ! **Purpose of this SoftRF Edition is NOT for new users!** Instead, [Prime Mk II](https://github.com/lyusupov/SoftRF/wiki/Prime-Edition-MkII) or [Dongle](https://github.com/lyusupov/SoftRF/wiki/Dongle-Edition) Editions are recommended for you to start with.<br>
-**Uni Edition** is for those of **current** SoftRF users who already familiar with other devices but would like to evaluate if unique UAT ADS-B reception feature works appropriately for his or her needs.<br>
+**Uni Edition** is for those of **current** SoftRF users who already familiar with other devices and ready to spend own time and efforts to evaluate if unique UAT ADS-B reception feature works appropriately for his or her needs.<br>
 
 **Uni Edition** is based on third-party's hardware - [**TI SensorTag LPSTK-CC1352R**](https://github.com/lyusupov/SoftRF/wiki/Uni-Edition#bill-of-materials) development kit, which is available for direct purchase from manufacturer at more or less reasonable price - 30 USD _(plus shipping)_.
 
@@ -39,7 +39,8 @@ These are key features to distinguish **Uni** from other **SoftRF** Editions :
 - **TI Sensortag** is **FCC**, **CE** and **IC** certified equipment ;
 - it is manufactured and distributed by world famous **Texas Instruments** brand ;
 - **LPSTK-CC1352R** is a retail product that comes with a nice, factory made enclosure ;
-- it is designed to be powered by hazard-free AAA battery cells .
+- it is designed to be powered by hazard-free AAA battery cells ;
+- easy to install or revert device firmware by means of Bluetooth LE OAD smartphone app.
 
 However, there are few features missing, such as :
 - it does not have a built-in GNSS receiver ;
