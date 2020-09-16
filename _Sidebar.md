@@ -6,8 +6,8 @@ Hardware
 * [UAV](https://github.com/lyusupov/SoftRF/wiki/UAV-Edition)
 * [LoRa module](https://github.com/lyusupov/SoftRF/wiki/SoftRF-LoRa-module)
 * [Prime MkII](https://github.com/lyusupov/SoftRF/wiki/Prime-Edition-MkII)  ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/hot_icon.jpg)
-* [Raspberry](https://github.com/lyusupov/SoftRF/wiki/Raspberry-Edition) ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/hot_icon.jpg)
-* [Dongle](https://github.com/lyusupov/SoftRF/wiki/Dongle-Edition) ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/new-icon.jpg)
+* [Raspberry](https://github.com/lyusupov/SoftRF/wiki/Raspberry-Edition)
+* [Dongle](https://github.com/lyusupov/SoftRF/wiki/Dongle-Edition) ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/hot_icon.jpg)
 * [Uni](https://github.com/lyusupov/SoftRF/wiki/Uni-Edition) ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/new-icon.jpg)
 * [Retro](https://github.com/lyusupov/SoftRF/wiki/Retro-Edition)
 
