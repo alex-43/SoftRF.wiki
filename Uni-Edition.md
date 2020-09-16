@@ -21,6 +21,7 @@
     * [Receiver](https://github.com/lyusupov/SoftRF/wiki/Uni-Edition#receiver-1)
     * [Bridge](https://github.com/lyusupov/SoftRF/wiki/Uni-Edition#bridge-1)
     * [Solo](https://github.com/lyusupov/SoftRF/wiki/Uni-Edition#solo-1)
+* [Periphery connections](https://github.com/lyusupov/SoftRF/wiki/Uni-Edition#periphery-connections)
 * [Firmware](https://github.com/lyusupov/SoftRF/wiki/Uni-Edition#firmware)
 * [Antenna](https://github.com/lyusupov/SoftRF/wiki/Uni-Edition#antenna)
 * [Enclosure](https://github.com/lyusupov/SoftRF/wiki/Uni-Edition#enclosure)
@@ -211,6 +212,18 @@ Solder additional _power supply_ and _ground_ wires in accordance with this illu
 ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/Uni-wires-1.jpg)
 
 <br>
+
+## Periphery connections
+
+Type|Thumbnail|Details
+---|---|---
+Serial|<img src="https://github.com/lyusupov/SoftRF/raw/master/documents/images/Uni-serial.jpg" height="80" width="200">|[Full picture](https://github.com/lyusupov/SoftRF/raw/master/documents/images/Uni-serial.jpg)
+USB|<img src="https://github.com/lyusupov/SoftRF/raw/master/documents/images/Uni-cp2102.jpg" height="247" width="200">|[Full picture](https://github.com/lyusupov/SoftRF/raw/master/documents/images/Uni-cp2102.jpg)
+Bluetooth|<img src="https://github.com/lyusupov/SoftRF/raw/master/documents/images/Uni-bluetooth-1.jpg" height="260" width="200">|[Full picture](https://github.com/lyusupov/SoftRF/raw/master/documents/images/Uni-bluetooth-1.jpg)
+I<sup>2</sup>C|<img src="https://github.com/lyusupov/SoftRF/raw/master/documents/images/Uni-i2c.jpg" height="127" width="200">|[Full picture](https://github.com/lyusupov/SoftRF/raw/master/documents/images/Uni-i2c.jpg)
+OLED|<img src="https://github.com/lyusupov/SoftRF/raw/master/documents/images/Uni-OLED-1.jpg" height="175" width="200">|[Full picture](https://github.com/lyusupov/SoftRF/raw/master/documents/images/Uni-OLED-1.jpg)
+Sensor|<img src="https://github.com/lyusupov/SoftRF/raw/master/documents/images/Uni-baro.jpg" height="151" width="200">|[Full picture](https://github.com/lyusupov/SoftRF/raw/master/documents/images/Uni-baro.jpg)
+
 
 ## Firmware
 
