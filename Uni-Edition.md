@@ -6,6 +6,7 @@
 * [Compatibility](https://github.com/lyusupov/SoftRF/wiki/Uni-Edition#compatibility-1)
 * [Comparison with **Prime Mark II**](https://github.com/lyusupov/SoftRF/wiki/Uni-Edition#comparison-with-prime-mark-ii)
 * [Certificates](https://github.com/lyusupov/SoftRF/wiki/Uni-Edition#certificates)
+* [ADS-B Out remark](https://github.com/lyusupov/SoftRF/wiki/Uni-Edition#ads-b-out-remark)
 * [Use cases](https://github.com/lyusupov/SoftRF/wiki/Uni-Edition#use-cases)
     * [Receiver](https://github.com/lyusupov/SoftRF/wiki/Uni-Edition#receiver)
     * [Bridge](https://github.com/lyusupov/SoftRF/wiki/Uni-Edition#bridge)
@@ -86,6 +87,18 @@ However, there are few features missing, such as :
 It means that this device is approved by corresponding agencies for:
 - land use and
 - with genuine factory firmware only.
+
+## ADS-B Out remark
+
+No doubts that an amateur-built non-certified low-cost ADS-B transponder is possible.<br>
+It was shown to public by our own "proof-of-concept" study for :
+- 1090 ES (["ADSB-Out" GitHub project](https://github.com/lyusupov/ADSB-Out)) in 2017, and
+- 978 UAT (["UAT-test-signal" GitHub project](https://github.com/lyusupov/UAT-test-signal)) in 2018 .
+
+However, as a certified and instrument rated pilot with 18+ years of experience, in no way I will give a tool for every looser in the world, all he/she can afford is to spend 30 USD for the TI SensorTag, to abuse the ADS-B technology and compromise my own flight safety and flight safety of every other air law abiding pilot.
+
+SoftRF firmware does intentionally excludes every possibilities to transmit anything on 978 MHz radio frequency.<br>
+Any attempt to contribute the transmit feature into SoftRF from aside will be blocked at very early stage. 
 
 ## Use cases
 
