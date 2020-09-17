@@ -97,7 +97,7 @@ It was shown to public by our own "proof-of-concept" study for :
 
 However, as a certified and instrument rated pilot with 18+ years of experience, in no way I will give a tool for every looser in the world, all he/she can afford is to spend 30 USD for the TI SensorTag, to abuse the ADS-B technology and compromise my own flight safety and flight safety of every other air law abiding pilot.
 
-SoftRF firmware does intentionally excludes every possibilities to transmit anything on 978 MHz radio frequency.<br>
+SoftRF firmware does intentionally exclude every possibilities to transmit anything on 978 MHz radio frequency.<br>
 Any attempt to contribute the transmit feature into SoftRF from aside will be blocked at very early stage. 
 
 ## Use cases
