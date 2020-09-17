@@ -282,9 +282,9 @@ STL files of this enclosure are available. For details, please, read [this page]
 Major power consuming component of the **Uni Edition** is a GNSS module being used.<br>
 Below are measurements have been taken with ublox 8 based [GG-1802 GNSS module](https://github.com/lyusupov/SoftRF/wiki/Uni-Edition.-GNSS-module#gg-1802) :
 
-GNSS|Not connected|Acquisition Mode|Power Save Mode
+GNSS|Not connected|Acquisition Mode|[Power Save Mode](https://github.com/lyusupov/SoftRF/wiki/Settings#power-save)
 ---|---|---|--- 
-Current|<p align="center">10-15 mA</p>|<p align="center">50-60 mA</p>|<p align="center">25-35 mA</p>
+Avg. current|<p align="center">10-15 mA</p>|<p align="center">50-60 mA</p>|<p align="center">25-35 mA</p>
 
 Operating time from a full charge depends on your actual battery capacity.
 
