@@ -118,7 +118,10 @@ Applicable for Standalone Edition only.
 ### Power save
 
 &nbsp;&nbsp;&nbsp;&nbsp; **Disabled** &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; - do not use any of power saving methods ;<br>
-&nbsp;&nbsp;&nbsp;&nbsp; **WiFi OFF (10 min.)** - turn SoftRF Wi-Fi AP off in 10 minutes after last client has closed it's connection .<br>
+&nbsp;&nbsp;&nbsp;&nbsp; **WiFi OFF (10 min.)** - turn SoftRF Wi-Fi AP off in 10 minutes after last client has closed it's connection ;<br>
+&nbsp;&nbsp;&nbsp;&nbsp; **GNSS** &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; - use GNSS power save method when able . <sup>9</sup><br>
+
+<sup>9</sup> - this setting is currently applicable for [**Uni Edition**](https://github.com/lyusupov/SoftRF/wiki/Uni-Edition) only.
 
 ### Stealth
 
@@ -128,7 +131,7 @@ Enable or disable 'Stealth' mode. Applicable for: **Legacy**, **OGNTP** protocol
 
 Enable or disable a tracking permit for ground stations. Applicable for: **Legacy**, **FANET** protocols.
 
-### Radio CF correction <sup>9</sup>
+### Radio CF correction <sup>10</sup>
 
 This option is for advanced users only. If you are not certain - make sure that this setting is equal to 0.
 
@@ -138,7 +141,7 @@ Represented in kHz. Range: from -30 up to 30.
 
 Most likely that you don't need to change anything here. [This page](https://github.com/lyusupov/SoftRF/wiki/Frequency-deviation) contains measured frequency deviation of different radio modules been used.
 
-<sup>9</sup> - this setting is applicable for SX1276 radio only.
+<sup>10</sup> - this setting is applicable for SX1276 radio only.
 
 <br>
 
