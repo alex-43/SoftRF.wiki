@@ -9,9 +9,9 @@
 
 
 **SoftRF WebTop** is an extremely low budget (**less than 5 USD**) Wi-Fi Wireless Access Point add-on, which is applicable for almost every of wired SoftRF Editions, such as:<br>
-* **Uni** <sub>(coming soon)</sub>, 
-* [**Dongle**](https://github.com/lyusupov/SoftRF/wiki/Dongle-Edition),
-* [**Retro**](https://github.com/lyusupov/SoftRF/wiki/Retro-Edition),
+* [**Uni**](https://github.com/lyusupov/SoftRF/wiki/Uni-Edition) , 
+* [**Dongle**](https://github.com/lyusupov/SoftRF/wiki/Dongle-Edition) ,
+* [**Retro**](https://github.com/lyusupov/SoftRF/wiki/Retro-Edition) ,
 * and, possibly, [**Raspberry**](https://github.com/lyusupov/SoftRF/wiki/Raspberry-Edition). <sup>1</sup>
 
 <sup>1</sup> - unlike other Editions, [**Raspberry**](https://github.com/lyusupov/SoftRF/wiki/Raspberry-Edition) one does not have support of NMEA remote control feature at this time.
