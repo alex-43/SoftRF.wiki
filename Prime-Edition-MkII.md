@@ -140,9 +140,14 @@ Operating time from a full charge depends on your actual battery capacity.
 
 <br>
 
-[**Dongle Edition**](https://github.com/lyusupov/SoftRF/wiki/Dongle-Edition) ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/new-icon.jpg)
+[**Dongle Edition**](https://github.com/lyusupov/SoftRF/wiki/Dongle-Edition) ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/hot_icon.jpg)
 
 <p><img src="https://github.com/lyusupov/SoftRF/raw/master/documents/images/t-motion-22.jpg" width="303" height="160">&nbsp;<img src="https://github.com/lyusupov/SoftRF/raw/master/documents/images/t-motion-21.jpg" width="340" height="160"></p>
+
+<br>
+
+[**Uni Edition**](https://github.com/lyusupov/SoftRF/wiki/Uni-Edition) ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/new-icon.jpg)
+<p><img src="https://github.com/lyusupov/SoftRF/raw/master/documents/images/bom/LPSTK-CC1352R.png" width="275" height="200">&nbsp;<img src="https://github.com/lyusupov/SoftRF/raw/master/documents/images/Uni-3.jpg" width="154" height="200"></p>
 
 <br>
 
