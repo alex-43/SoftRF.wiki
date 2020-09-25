@@ -7,7 +7,7 @@
 ### Protocol <sup>1</sup>
 
 &nbsp;&nbsp;&nbsp;&nbsp; **Legacy** <sup>2</sup> - [Air V6](https://pastebin.com/YK2f8bfm) ;<br>
-&nbsp;&nbsp;&nbsp;&nbsp; **OGNTP** &nbsp; - [**OGN T**racking **P**rotocol](http://wiki.glidernet.org/ogn-tracking-protocol) ;<br>
+&nbsp;&nbsp;&nbsp;&nbsp; **OGNTP** &nbsp; - [OGN Tracking Protocol](http://wiki.glidernet.org/ogn-tracking-protocol) ;<br>
 &nbsp;&nbsp;&nbsp;&nbsp; **P3I** &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; - [PilotAware](http://www.pilotaware.com/wp-content/uploads/2017/03/Protocol.pdf) ;<br>
 &nbsp;&nbsp;&nbsp;&nbsp; **FANET** <sup>3</sup>&nbsp; - [Skytraxx](https://raw.githubusercontent.com/3s1d/fanet-stm32/master/Src/fanet/radio/protocol.txt) ;<br>
 &nbsp;&nbsp;&nbsp;&nbsp; **UAT** <sup>4</sup> &nbsp;&nbsp;&nbsp;&nbsp; - [ADS-B @ 978 MHz](https://en.wikipedia.org/wiki/Automatic_dependent_surveillance_%E2%80%93_broadcast#Universal_Access_Transceiver_(UAT)).<br>
