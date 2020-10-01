@@ -2,7 +2,7 @@
 **ATTENTION** !
 
 **Purpose of this SoftRF Edition is NOT for new users!** Instead, [Prime Mk II](https://github.com/lyusupov/SoftRF/wiki/Prime-Edition-MkII) or [Dongle](https://github.com/lyusupov/SoftRF/wiki/Dongle-Edition) Editions are recommended for you to start with.<br>
-It has also little sense for current users of ESP-, RPi- or S76G- based Editions to consider this platform as any kind of an alternative.
+It has also little sense for current users of ESP-, RPi-, S76G-, CC13-, ASR65- or nRF52- based Editions to consider this device as any kind of an alternative.
 
 * [Purpose](https://github.com/lyusupov/SoftRF/wiki/Retro-Edition#purpose)
 * [Benefits](https://github.com/lyusupov/SoftRF/wiki/Retro-Edition#benefits)
@@ -15,7 +15,7 @@ It has also little sense for current users of ESP-, RPi- or S76G- based Editions
 ## Purpose
 
 1) **Primary focus** for this port of SoftRF onto STM32 platform - is to develop the firmware for recent AcSIP's S76G single chip LoRa tracking solution ;
-2) **Secondary purpose** of this port - is to retrofit rapidly ageing [STM32 OGN tracker](http://wiki.glidernet.org/stm32-ogn-tracker)'s hardware and firmware (it has not been updated for more than a year). **This gives a chance for current users of STM32 OGN trackers** worldwide to extend service life of this hardware a little bit, then gradually transit onto leading edge SoftRF hardware solutions.
+2) **Secondary purpose** of this port - is to retrofit rapidly ageing [STM32 OGN tracker](http://wiki.glidernet.org/stm32-ogn-tracker)'s hardware and firmware (it has not been updated for more than **two years**). **This gives a chance for current users of STM32 OGN trackers** worldwide to extend service life of this hardware a little bit, then gradually transit onto leading edge SoftRF hardware solutions.
 
 ## Benefits
 
@@ -153,6 +153,7 @@ There will be no any hardware mods necessary in this case. After the update, the
 3) Want the same plus Wi-Fi and extra features ? Move toward:
 * **SoftRF** [Prime Edition MkII](https://github.com/lyusupov/SoftRF/wiki/Prime-Edition-MkII) ,
 * [Dongle Edition](https://github.com/lyusupov/SoftRF/wiki/Dongle-Edition) ,
+* [Uni Edition](https://github.com/lyusupov/SoftRF/wiki/Uni-Edition) ,
 * [Standalone Edition](https://github.com/lyusupov/SoftRF/wiki/Standalone-Edition) or
 * [Raspberry Edition](https://github.com/lyusupov/SoftRF/wiki/Raspberry-Edition).  
  
