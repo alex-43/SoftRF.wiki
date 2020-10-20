@@ -58,7 +58,7 @@ Data|FLARM NMEA|<p align="center">![](https://github.com/lyusupov/SoftRF/raw/mas
 and statement "**fully compatible**".<br>
 &nbsp;&nbsp;&nbsp;&nbsp; SoftRF implements only a reasonable minimum of the protocols specs.
 No "bells and whistles" so far ;<br>
-<sup>2</sup> - **reception** of traffic 'downlink' frames only ;<br> 
+<sup>2</sup> - [**reception**](https://github.com/lyusupov/SoftRF/wiki/Uni-Edition#ads-b-out-remark) of traffic 'downlink' frames only ;<br> 
 <sup>3</sup> - valid for **Uni Edition** with optional [SoftRF LoRa](https://github.com/lyusupov/SoftRF/wiki/SoftRF-LoRa-module) module.<br>
 
 ## Comparison with [Prime Mark II](https://github.com/lyusupov/SoftRF/wiki/Prime-Edition-MkII)
