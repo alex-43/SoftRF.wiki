@@ -28,13 +28,14 @@ Output||||
 Procedure of settings change is [similar to that the **Dongle** has](https://github.com/lyusupov/SoftRF/wiki/Dongle-settings).<br>
 Settings description is located [here](https://github.com/lyusupov/SoftRF/wiki/Settings).
 
-Be aware, that in **Bridge** use case only two options have make sense, such as:
-- Protocol
+Be aware, that within the **Bridge** use case - there are only two options that make sense, such as:
+- Protocol, and
 - Region
 
 other settings will be ignored.
 
-Default settings are: **EU** and **OGNTP**. With this settings the **TI SensorTag** is able to bridge UAT traffic into OGNTP 'out-of-the-box' - no extra hardware is required.
+Default settings are: **EU** and **OGNTP**.
+While using these default settings the **TI SensorTag** is able to bridge UAT traffic into OGNTP 'out-of-the-box' - no extra hardware is required.
 
 **WARNING** : UAT ADS-B protocol is typically reporting air traffic relative to **barometric altitude** while "Air V6", OGNTP, P3I and FANET protocols are using **GNSS altitude** for traffic resolution. Thus, pilots should be aware that actual UAT traffic can be higher or lower than reported.
 
