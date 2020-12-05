@@ -240,6 +240,12 @@ When you are not going to use **SkyView EZ** for a long term - disconnect the ba
 <br>
 <br>
 
-5. [CALE.es](https://cale.es/) - e-Paper screen content organizer
+5. [Weather Display](https://github.com/G6EJD/ESP32-e-Paper-Weather-Display)
+<img src="https://github.com/G6EJD/ESP32-e-Paper-Weather-Display/raw/master/Waveshare_2_7.jpg" height="273" width="400">
+
+<br>
+<br>
+
+6. [CALE.es](https://cale.es/) - e-Paper screen content organizer
 
 <img src="https://user-images.githubusercontent.com/5849637/76404991-8376c800-6398-11ea-8d49-8a4d4f7b046b.png" height="250" width="400">
