@@ -1,7 +1,7 @@
 ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/Mini-7.jpg)
 
 * [Compatibility](https://github.com/lyusupov/SoftRF/wiki/Mini-Edition#compatibility-1)
-
+* [Comparison with Dongle Edition](https://github.com/lyusupov/SoftRF/wiki/Mini-Edition#comparison-with-dongle-edition)
 
 **Mini Edition** is a variant of [SoftRF](https://github.com/lyusupov/SoftRF) DIY GA proximity awareness device been implemented in a small, lightweight board form factor.
 
@@ -42,3 +42,32 @@ Data|FLARM NMEA|<p align="center">![](https://github.com/lyusupov/SoftRF/raw/mas
 and statement "**fully compatible**".<br>
 &nbsp;&nbsp;&nbsp;&nbsp; SoftRF implements only a reasonable minimum of the protocols specs.
 No "bells and whistles" so far.
+
+## Comparison with [Dongle Edition](https://github.com/lyusupov/SoftRF/wiki/Dongle-Edition)
+
+This is a picture of the **Mini** and **Dongle**, side by side:
+
+<br>
+
+![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/Mini-8.jpg)
+
+<br>
+
+"Pros" of the **Dongle** are:
+* it typically comes with SoftRF firmware been factory pre-installed,
+* has Type-A plug for direct connection into a PC, Mini-PC or tablet's USB slot and
+* built-in SMA RF antenna connector
+
+<br>
+
+However, the **Mini**:
+* is certified to meet FCC and CE requirements,
+* has mini-USB connector for power or/and data transfer and
+* built-in 0.96" 128x64 I<sup>2</sup>C OLED display and
+* user-defined push button and
+* external Li-Po battery connector and charging circuit
+
+## Use cases
+
+TBD
+
