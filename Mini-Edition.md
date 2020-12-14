@@ -11,6 +11,7 @@
 * [Bill of materials](https://github.com/lyusupov/SoftRF/wiki/Mini-Edition#bill-of-materials)
     * [Required](https://github.com/lyusupov/SoftRF/wiki/Mini-Edition#required)
     * [Recommended](https://github.com/lyusupov/SoftRF/wiki/Mini-Edition#recommended)
+    * [Optional](https://github.com/lyusupov/SoftRF/wiki/Mini-Edition#optional)
 * [Settings](https://github.com/lyusupov/SoftRF/wiki/Mini-Edition#settings)
 * [Enclosure](https://github.com/lyusupov/SoftRF/wiki/Mini-Edition#enclosure)
 
@@ -123,6 +124,15 @@ Number|Part|Qty|Picture|Source
 ---|---|---|---|---
 1|602248 560mAh Li-Po Battery JST 1.25mm 2pin|1|![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/bom/JST125-602248.jpg)|[AliExpress](https://s.click.aliexpress.com/e/_AcmEAN)<br>
 2|SMA Female uFL adapter|1|![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/bom/SMA-IPEX.jpg)|[AliExpress](https://s.click.aliexpress.com/e/_AZ3TLT)<br>
+
+### Optional
+
+Number|Part|Qty|Picture|Source
+---|---|---|---|--- 
+1|Bosch BMP280<br>pressure<br>sensor|1|![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/bom/bmp-280.jpg)|[AliExpress](http://s.click.aliexpress.com/e/Ole590MC)<br>
+2|HM-10<br>Bluetooth&nbsp;LE<br>module|1|![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/bom/hm10.jpg)|TBD
+
+<br>
 
 ## Settings
 
