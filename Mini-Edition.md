@@ -92,7 +92,33 @@ However, the **Mini**:
 
 ## Use cases
 
-TBD
+### Embedded component
+
+The **Mini** is a drop-in replacement for a wired GPS module that is typically used by e-Readers adapted for aviation purpose, such as Rakuten **Kobo**. 
+
+![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/Mini-11.jpg)
+
+<br>
+
+This is an illustration on how to wire a **Kobo Mini** with the Heltec CubeCell-GPS , e-Reader side: 
+
+<br>
+
+<img src="https://github.com/lyusupov/SoftRF/raw/master/documents/images/Mini-9.jpg" height="435" width="600">
+
+<br>
+<br>
+
+From the **CubeCell** side:
+
+<img src="https://github.com/lyusupov/SoftRF/raw/master/documents/images/Mini-10.jpg" height="412" width="600">
+
+<br>
+
+For serial port pins mapping of other **Kobo** e-Reader variants, please, read with this [Get High, Stay High](http://gethighstayhigh.co.uk/kobo-self-build/) web page.
+
+### Autonomous unit
+
 
 ## Disclaimer
 
