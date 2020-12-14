@@ -22,7 +22,7 @@
 
 It is supposed to require minimal skills from a builder to begin with and gives an opportunity to evaluate if the SoftRF technology is appropriate for your needs.<br>
 <br>
-The **Mini** is based upon a partner's hardware - [**Heltec Cubecell-GPS**](https://github.com/lyusupov/SoftRF/wiki/Mini-Edition#required) board, which is available for direct purchase from manufacturer at more or less reasonable price (20+ USD).<br>
+The **Mini** is based upon third-party's hardware - [**Heltec Cubecell-GPS**](https://github.com/lyusupov/SoftRF/wiki/Mini-Edition#required) board, which is available for direct purchase from manufacturer at more or less reasonable price (20+ USD).<br>
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="https://github.com/lyusupov/SoftRF/blob/master/documents/images/bom/CubeCell-GPS.jpg" width="400" height="208">
 
@@ -33,12 +33,12 @@ The **Mini** is based upon a partner's hardware - [**Heltec Cubecell-GPS**](http
 * low power ,
 * lightweight
 
-\- LoRaWAN GNSS assets tracker's board.<br>
+\- LoRaWAN GNSS assets tracker board.<br>
 <br>
 The **Cubecell-GPS** is an example of cutting edge technology. It contains:
 * Cypress PSoC4100S Low Power MCU ;
 * Semtech SX1262 Long Range Low Power RF Transceiver ;
-* Air530 (GK9501 based) Low Power GNSS (GPS/GLONASS/Beidou) Receiver module ;
+* Air530 (GK9501 based) Low Power GNSS (GPS/GLONASS/BD) Receiver module ;
 * 0.96" 128x64 I<sup>2</sup>C OLED display
 
 ## Compatibility <sup>1</sup>
@@ -78,10 +78,10 @@ This is a picture of the **Mini** and **Dongle**, side by side:
 
 However, the **Mini**:
 * is certified _(by Heltec)_ to meet FCC and CE requirements,
-* has mini-USB connector for power or/and data transfer and
-* built-in 0.96" 128x64 I<sup>2</sup>C OLED display and
-* user-defined push button and
-* external Li-Po battery connector and charging circuit
+* has micro-USB connector to supply power or/and data transfer, and
+* built-in 0.96" 128x64 I<sup>2</sup>C OLED display, and
+* push button with software defined function, and
+* external Li-Po battery charging circuit
 
 ## Certificates
 
@@ -115,7 +115,7 @@ Number|Part|Qty|Picture|Source
 
 
 <sup>2</sup> - **868 MHz** variant is applicable for these world regions: **EU**, **RU**, **NZ**, **SA**, **IN** ;<br>
-&nbsp;&nbsp;&nbsp;&nbsp; **915 MHz** - **US**, **CA**, **AU** ;<br>
+&nbsp;&nbsp;&nbsp;&nbsp; **915 MHz** - **US**, **CA**, **AU**, **KR**, **IL** ;<br>
 &nbsp;&nbsp;&nbsp;&nbsp; **433 MHz** - **CN** .<br>
 <br>
 
@@ -123,15 +123,19 @@ Number|Part|Qty|Picture|Source
 
 Number|Part|Qty|Picture|Source
 ---|---|---|---|---
-1|602248 560mAh Li-Po Battery JST 1.25mm 2pin|1|![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/bom/JST125-602248.jpg)|[AliExpress](https://s.click.aliexpress.com/e/_AcmEAN)<br>
-2|SMA Female uFL adapter|1|![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/bom/SMA-IPEX.jpg)|[AliExpress](https://s.click.aliexpress.com/e/_AZ3TLT)<br>
+1|SMA female to uFL adapter|1|![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/bom/SMA-IPEX.jpg)|[AliExpress](https://s.click.aliexpress.com/e/_AZ3TLT)<br>
+
+<br>
+
+The following parts are optional and could make sense for **Autonoumous device** use case.
 
 ### Optional
 
 Number|Part|Qty|Picture|Source
 ---|---|---|---|--- 
-1|Bosch BMP280 pressure sensor|1|![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/bom/bmp-280.jpg)|[AliExpress](http://s.click.aliexpress.com/e/Ole590MC)<br>
-2|HM-10 Bluetooth&nbsp;LE module|1|![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/bom/hm10.jpg)|TBD
+1|602248 560mAh Li-Po battery with JST 1.25mm 2pin connector|1|![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/bom/JST125-602248.jpg)|[AliExpress](https://s.click.aliexpress.com/e/_AcmEAN)<br>
+2|Bosch BMP280 pressure sensor|1|![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/bom/bmp-280.jpg)|[AliExpress](http://s.click.aliexpress.com/e/Ole590MC)<br>
+3|HM-10 Bluetooth&nbsp;LE module|1|![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/bom/hm10.jpg)|TBD
 
 <br>
 
