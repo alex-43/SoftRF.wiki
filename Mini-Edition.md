@@ -1,7 +1,19 @@
 ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/Mini-7.jpg)
 
+<br>
+<br>
+
 * [Compatibility](https://github.com/lyusupov/SoftRF/wiki/Mini-Edition#compatibility-1)
 * [Comparison with Dongle Edition](https://github.com/lyusupov/SoftRF/wiki/Mini-Edition#comparison-with-dongle-edition)
+* [Certificates](https://github.com/lyusupov/SoftRF/wiki/Mini-Edition#certificates)
+* [Use cases](https://github.com/lyusupov/SoftRF/wiki/Mini-Edition#use-cases)
+* [Disclaimer](https://github.com/lyusupov/SoftRF/wiki/Mini-Edition#disclaimer)
+* [Bill of materials](https://github.com/lyusupov/SoftRF/wiki/Mini-Edition#bill-of-materials)
+    * [Required](https://github.com/lyusupov/SoftRF/wiki/Mini-Edition#required)
+    * [Recommended](https://github.com/lyusupov/SoftRF/wiki/Mini-Edition#recommended)
+* [Enclosure](https://github.com/lyusupov/SoftRF/wiki/Mini-Edition#enclosure)
+
+<br>
 
 **Mini Edition** is a variant of [SoftRF](https://github.com/lyusupov/SoftRF) DIY GA proximity awareness device been implemented in a small, lightweight board form factor.
 
@@ -49,8 +61,9 @@ This is a picture of the **Mini** and **Dongle**, side by side:
 
 <br>
 
-![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/Mini-8.jpg)
+<img src="https://github.com/lyusupov/SoftRF/raw/master/documents/images/Mini-8.jpg" height="480" width="500">
 
+<br>
 <br>
 
 "Pros" of the **Dongle** are:
@@ -61,13 +74,54 @@ This is a picture of the **Mini** and **Dongle**, side by side:
 <br>
 
 However, the **Mini**:
-* is certified to meet FCC and CE requirements,
+* is certified _(by Heltec)_ to meet FCC and CE requirements,
 * has mini-USB connector for power or/and data transfer and
 * built-in 0.96" 128x64 I<sup>2</sup>C OLED display and
 * user-defined push button and
 * external Li-Po battery connector and charging circuit
 
+## Certificates
+
+**Heltec CubeCell-GPS** (HTCC-AB02S) has the following certificates :
+
+* (EU) CE [Certificate of compliance](https://resource.heltec.cn/download/CubeCell/E028.190.912.006.HAT_EMC_Certificate-EN.pdf)
+* (US) FCC [Verification of conformity](https://resource.heltec.cn/download/CubeCell/E028.190.912.008.HAT_FCC_Certificate.pdf)
+
 ## Use cases
 
 TBD
 
+## Disclaimer
+
+SoftRF firmware for Mini Edition is distributed in the hope that it will be useful, but WITHOUT ANY WARRANTY; without even the implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  
+
+Author of SoftRF firmware:
+- will reject any hardware related claims associated with Heltec CubeCell-GPS development kit. Ask for support from seller or manufacturer ;
+- reserves the right to suspend or terminate support of Heltec CubeCell-GPS in the firmware at any time.
+
+For the time being ( December '20 ) there were **no** critical hardware issues reported for current version of the CubeCell-GPS kit. However things my change over the time...<br>
+If you have issues with bringing up your new Heltec CubeCell-GPS or just not happy with the board - be prepared to execute your Purchase Protection plan.
+
+## Bill of materials
+
+### Required
+
+Number|Part|Qty|Picture|Source
+---|---|---|---|--- 
+
+<br>
+
+### Recommended
+
+Number|Part|Qty|Picture|Source
+---|---|---|---|---
+
+## Enclosure
+
+
+<img src="https://github.com/lyusupov/SoftRF/raw/master/documents/images/Mini-4.jpg" height="356" width="500">
+
+<br>
+<br>
+
+STL files of this enclosure are available. For details, please, read [this page](https://github.com/lyusupov/SoftRF/tree/master/case/Mini).
