@@ -154,6 +154,7 @@ There will be no any hardware mods necessary in this case. After the update, the
 * **SoftRF** [Prime Edition MkII](https://github.com/lyusupov/SoftRF/wiki/Prime-Edition-MkII) ,
 * [Dongle Edition](https://github.com/lyusupov/SoftRF/wiki/Dongle-Edition) ,
 * [Uni Edition](https://github.com/lyusupov/SoftRF/wiki/Uni-Edition) ,
+* [Mini Edition](https://github.com/lyusupov/SoftRF/wiki/Mini-Edition) ,
 * [Standalone Edition](https://github.com/lyusupov/SoftRF/wiki/Standalone-Edition) or
 * [Raspberry Edition](https://github.com/lyusupov/SoftRF/wiki/Raspberry-Edition).  
  
