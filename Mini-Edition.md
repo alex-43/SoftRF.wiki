@@ -7,6 +7,8 @@
 * [Comparison with Dongle Edition](https://github.com/lyusupov/SoftRF/wiki/Mini-Edition#comparison-with-dongle-edition)
 * [Certificates](https://github.com/lyusupov/SoftRF/wiki/Mini-Edition#certificates)
 * [Use cases](https://github.com/lyusupov/SoftRF/wiki/Mini-Edition#use-cases)
+    * [Embedded component](https://github.com/lyusupov/SoftRF/wiki/Mini-Edition#embedded-component)
+    * [Autonomous unit](https://github.com/lyusupov/SoftRF/wiki/Mini-Edition#autonomous-unit)
 * [Disclaimer](https://github.com/lyusupov/SoftRF/wiki/Mini-Edition#disclaimer)
 * [Bill of materials](https://github.com/lyusupov/SoftRF/wiki/Mini-Edition#bill-of-materials)
     * [Required](https://github.com/lyusupov/SoftRF/wiki/Mini-Edition#required)
