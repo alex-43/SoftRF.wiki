@@ -117,8 +117,37 @@ From the **CubeCell** side:
 
 For serial port pins mapping of other **Kobo** e-Reader variants, please, read with this [Get High, Stay High](http://gethighstayhigh.co.uk/kobo-self-build/) web page.
 
+<br>
+
 ### Autonomous unit
 
+The **Mini** is also good to operate as a standalone, battery powered device - similar to most of other SoftRF Editions do.
+
+<br>
+
+![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/Mini-3.jpg)
+
+<br>
+
+The **CubeCell** board comes without any of wireless interfaces been built-in. There are also none of air pressure sensors available.
+
+You may consider to solder then connect a 'daughterboard' that will compensate these valuable components missing.
+
+<br>
+
+<img src="https://github.com/lyusupov/SoftRF/raw/master/documents/images/Mini-6.jpg" height="436" width="600">
+
+<br>
+<br>
+
+The BLE + Baro daughter board is attached to the back of the **Mini** unit.
+
+<br>
+
+<img src="https://github.com/lyusupov/SoftRF/raw/master/documents/images/Mini-5.jpg" height="355" width="600">
+
+<br>
+<br>
 
 ## Disclaimer
 
