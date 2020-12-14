@@ -129,8 +129,8 @@ Number|Part|Qty|Picture|Source
 
 Number|Part|Qty|Picture|Source
 ---|---|---|---|--- 
-1|Bosch BMP280<br>pressure<br>sensor|1|![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/bom/bmp-280.jpg)|[AliExpress](http://s.click.aliexpress.com/e/Ole590MC)<br>
-2|HM-10<br>Bluetooth&nbsp;LE<br>module|1|![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/bom/hm10.jpg)|TBD
+1|Bosch BMP280 pressure sensor|1|![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/bom/bmp-280.jpg)|[AliExpress](http://s.click.aliexpress.com/e/Ole590MC)<br>
+2|HM-10 Bluetooth&nbsp;LE module|1|![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/bom/hm10.jpg)|TBD
 
 <br>
 
