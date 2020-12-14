@@ -14,13 +14,13 @@ Hardware
 
 **SkyView**
 * [EZ](https://github.com/lyusupov/SoftRF/wiki/SkyView-EZ) ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/hot_icon.jpg)
-* [Pi](https://github.com/lyusupov/SoftRF/wiki/SkyView-Pi) ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/new-icon.jpg)
+* [Pi](https://github.com/lyusupov/SoftRF/wiki/SkyView-Pi)
 
 **Flight Recorder**
 * [Watch](https://github.com/lyusupov/SoftRF/wiki/Flight-Recorder)
 
 **Adapters**
-* [WebTop](https://github.com/lyusupov/SoftRF/wiki/WebTop-WiFi-adapter) ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/new-icon.jpg)
+* [WebTop](https://github.com/lyusupov/SoftRF/wiki/WebTop-WiFi-adapter)
 
 Software
 ---
