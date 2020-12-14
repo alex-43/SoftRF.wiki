@@ -14,6 +14,7 @@
     * [Optional](https://github.com/lyusupov/SoftRF/wiki/Mini-Edition#optional)
 * [Settings](https://github.com/lyusupov/SoftRF/wiki/Mini-Edition#settings)
 * [Enclosure](https://github.com/lyusupov/SoftRF/wiki/Mini-Edition#enclosure)
+* [Links](https://github.com/lyusupov/SoftRF/wiki/Mini-Edition#additional-information-about-cubecell-gps-board) 
 
 <br>
 
@@ -155,3 +156,9 @@ However, there is a SoftRF custom 3D design applicable for **Autonomous device**
 <br>
 
 STL files of this enclosure are available. For details, please, read [this page](https://github.com/lyusupov/SoftRF/tree/master/case/Mini).
+
+## Additional information about CubeCell-GPS board
+
+1. [Heltec product info](https://heltec.org/product/htcc-ab02s/)
+2. [Heltec ASR650x Arduino DE on GitHub](https://github.com/HelTecAutomation/ASR650x-Arduino)
+3. [Schematics](https://resource.heltec.cn/download/CubeCell/HTCC-AB02S/HTCC-AB02S_SchematicDiagram.pdf)
