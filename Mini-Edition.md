@@ -11,6 +11,7 @@
 * [Bill of materials](https://github.com/lyusupov/SoftRF/wiki/Mini-Edition#bill-of-materials)
     * [Required](https://github.com/lyusupov/SoftRF/wiki/Mini-Edition#required)
     * [Recommended](https://github.com/lyusupov/SoftRF/wiki/Mini-Edition#recommended)
+* [Settings](https://github.com/lyusupov/SoftRF/wiki/Mini-Edition#settings)
 * [Enclosure](https://github.com/lyusupov/SoftRF/wiki/Mini-Edition#enclosure)
 
 <br>
@@ -108,16 +109,35 @@ If you have issues with bringing up your new Heltec CubeCell-GPS or just not hap
 
 Number|Part|Qty|Picture|Source
 ---|---|---|---|--- 
+1|Heltec<br>CubeCell-GPS<sup>2</sup>|1|![](https://github.com/lyusupov/SoftRF/blob/master/documents/images/bom/CubeCell-GPS.jpg)|[AliExpress 1](https://s.click.aliexpress.com/e/_AaoUDH)&nbsp;[2](https://s.click.aliexpress.com/e/_ABa6kv)&nbsp;[3](https://www.aliexpress.com/item/4001112191614.html)<br> 
 
+
+<sup>2</sup> - **868 MHz** variant is applicable for these world regions: **EU**, **RU**, **NZ**, **SA**, **IN** ;<br>
+&nbsp;&nbsp;&nbsp;&nbsp; **915 MHz** - **US**, **CA**, **AU** ;<br>
+&nbsp;&nbsp;&nbsp;&nbsp; **433 MHz** - **CN** .<br>
 <br>
 
 ### Recommended
 
 Number|Part|Qty|Picture|Source
 ---|---|---|---|---
+1|602248 560mAh Li-Po Battery JST 1.25mm 2pin|1|![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/bom/JST125-602248.jpg)|[AliExpress](https://s.click.aliexpress.com/e/_AcmEAN)<br>
+2|SMA Female uFL adapter|1|![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/bom/SMA-IPEX.jpg)|[AliExpress](https://s.click.aliexpress.com/e/_AZ3TLT)<br>
+
+## Settings
+
+Procedure of settings change is very similar to that the [Dongle Edition has](https://github.com/lyusupov/SoftRF/wiki/Dongle-settings).<br>
+Settings description is located [there](https://github.com/lyusupov/SoftRF/wiki/Settings).
+
+If you are an application developer and you think about to add the **Mini** configuration menu into your software, please, use:
+* [C/C++ header file](https://github.com/lyusupov/SoftRF/blob/master/software/app/interface/SoftRF.h) and
+* [example of usage](https://github.com/lyusupov/SoftRF/blob/master/software/firmware/source/SkyWatch/NMEAHelper.cpp#L467) (in **SkyWatch**)
 
 ## Enclosure
 
+Decision was not to create a unique 3D design of enclosure for **Embedded** use case because there are plenty of **Kobo** cases available on the [Thingiverse](https://www.thingiverse.com/) portal. Just use [Kobo + case](https://www.thingiverse.com/search?q=kobo+case&type=things&sort=relevant) keywords for your search requests.
+
+However, there is a SoftRF custom 3D design applicable for **Autonomous device** use case:  
 
 <img src="https://github.com/lyusupov/SoftRF/raw/master/documents/images/Mini-4.jpg" height="356" width="500">
 
