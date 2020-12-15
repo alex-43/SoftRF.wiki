@@ -20,6 +20,7 @@
 * [Buttons](https://github.com/lyusupov/SoftRF/wiki/Mini-Edition#buttons)
 * [LEDs](https://github.com/lyusupov/SoftRF/wiki/Mini-Edition#leds)
 * [Battery life](https://github.com/lyusupov/SoftRF/wiki/Mini-Edition#battery-life)
+* [Optional equipment](https://github.com/lyusupov/SoftRF/wiki/Mini-Edition#optional-equipment)
 * [Links](https://github.com/lyusupov/SoftRF/wiki/Mini-Edition#additional-information-about-cubecell-gps-board) 
 
 <br>
@@ -265,6 +266,14 @@ Active|<p align="center">60 mA</p>
 Sleep|<p align="center">0.7 mA</p> 
 
 Operating time from a full charge depends on your actual battery capacity.
+
+## Optional equipment
+
+[**SkyView EZ**](https://github.com/lyusupov/SoftRF/wiki/SkyView-EZ) is a DIY companion device for **Mini Edition**.
+
+<p><img src="https://github.com/lyusupov/SoftRF/raw/master/documents/images/Mini-16.jpg" height="296" width="349">&nbsp;&nbsp;&nbsp;<img src="https://github.com/lyusupov/SoftRF/raw/master/documents/images/skyview-29-holder.jpg" height="296" width="243"></p>
+
+<br>
 
 ## Additional information about CubeCell-GPS board
 
