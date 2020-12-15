@@ -14,8 +14,12 @@
     * [Required](https://github.com/lyusupov/SoftRF/wiki/Mini-Edition#required)
     * [Recommended](https://github.com/lyusupov/SoftRF/wiki/Mini-Edition#recommended)
     * [Optional](https://github.com/lyusupov/SoftRF/wiki/Mini-Edition#optional)
+* [Quick start](https://github.com/lyusupov/SoftRF/wiki/Mini-Edition#quick-start)
 * [Settings](https://github.com/lyusupov/SoftRF/wiki/Mini-Edition#settings)
 * [Enclosure](https://github.com/lyusupov/SoftRF/wiki/Mini-Edition#enclosure)
+* [Buttons](https://github.com/lyusupov/SoftRF/wiki/Mini-Edition#buttons)
+* [LEDs](https://github.com/lyusupov/SoftRF/wiki/Mini-Edition#leds)
+* [Battery life](https://github.com/lyusupov/SoftRF/wiki/Mini-Edition#battery-life)
 * [Links](https://github.com/lyusupov/SoftRF/wiki/Mini-Edition#additional-information-about-cubecell-gps-board) 
 
 <br>
@@ -151,6 +155,15 @@ The BLE + Baro daughter board is attached to the back of the **Mini** unit.
 <br>
 <br>
 
+An example of proper XCSoar 'Device settings' assignment:
+
+<br>
+
+<img src="https://github.com/lyusupov/SoftRF/raw/master/documents/images/Mini-14.jpg" height="528" width="600">
+
+<br>
+<br>
+
 ## Disclaimer
 
 SoftRF firmware for Mini Edition is distributed in the hope that it will be useful, but WITHOUT ANY WARRANTY; without even the implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  
@@ -196,6 +209,10 @@ Number|Part|Qty|Picture|Source
 
 <br>
 
+## Quick start
+
+Use [these instructions](https://github.com/lyusupov/SoftRF/wiki/Mini-Edition.-Quick-start) to start operating with your delivered **Mini** board.
+
 ## Settings
 
 Procedure of settings change is very similar to that the [Dongle Edition has](https://github.com/lyusupov/SoftRF/wiki/Dongle-settings).<br>
@@ -217,6 +234,37 @@ However, there is a SoftRF custom 3D design applicable for **Autonomous device**
 <br>
 
 STL files of this enclosure are available. For details, please, read [this page](https://github.com/lyusupov/SoftRF/tree/master/case/Mini).
+
+## Buttons
+
+![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/Mini-12.jpg)
+
+### Mode button function
+
+When unit is **Off**:<br>
+- press and release mode button to turn the unit **On**.
+
+When unit is **On**:<br>
+- press and release mode button to scroll onto next OLED infopage, or
+- press and keep holding mode button for 2-3 seconds to turn the unit **Off**.
+
+## LEDs
+
+![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/Mini-13.jpg)
+
+Green LED is flashing when built-in GNSS module has proper satellites fix.<br>
+Orange LED indicates battery charging status and/or power supply over micro-USB port _(when battery is not connected)_.
+
+## Battery life
+
+Current consumption from 3.7 Volts battery:
+
+Mode|Average current
+---|--- 
+Active|<p align="center">60 mA</p>
+Sleep|<p align="center">0.7 mA</p> 
+
+Operating time from a full charge depends on your actual battery capacity.
 
 ## Additional information about CubeCell-GPS board
 
