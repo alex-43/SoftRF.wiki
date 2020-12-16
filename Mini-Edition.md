@@ -122,7 +122,9 @@ From the **CubeCell** side:
 
 <br>
 
-For serial port pins mapping of other **Kobo** e-Reader variants, please, read with this [Get High, Stay High](http://gethighstayhigh.co.uk/kobo-self-build/) web page.
+For serial port pins mapping of other **Kobo** e-Reader variants, please, read the [Get High, Stay High](http://gethighstayhigh.co.uk/kobo-self-build/) web page.
+
+**Connection settings**: 38400, 8, N, 1
 
 <br>
 
@@ -136,9 +138,8 @@ The **Mini** is also good to operate as a standalone, battery powered device - s
 
 <br>
 
-The **CubeCell** board comes without any of wireless interfaces been built-in. There are also none of air pressure sensors available.
-
-You may consider to solder then connect a 'daughterboard' that will compensate these valuable components missing.
+The bare **CubeCell** board comes without any of built-in wireless interfaces nor pressure sensors.
+If you think you need these extensions - you may consider to solder a 'daughterboard' that will provide these features missing.
 
 <br>
 
@@ -156,7 +157,9 @@ The BLE + Baro daughter board is attached to the back of the **Mini** unit.
 <br>
 <br>
 
-An example of proper XCSoar 'Device settings' assignment:
+Use the [HM-10 datasheet](ftp://imall.iteadstudio.com/Modules/IM130614001_Serial_Port_BLE_Module_Master_Slave_HM-10/DS_IM130614001_Serial_Port_BLE_Module_Master_Slave_HM-10.pdf) to become familiar with and configure the BLE module prior to first use with the SoftRF **Mini Edition**.  
+
+An example of proper XCSoar Device assignment:
 
 <br>
 
@@ -207,6 +210,7 @@ Number|Part|Qty|Picture|Source
 1|602248 560mAh Li-Po battery with JST 1.25mm 2pin connector|1|![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/bom/JST125-602248.jpg)|[AliExpress](https://s.click.aliexpress.com/e/_AcmEAN)<br>
 2|Bosch BMP280 pressure sensor|1|![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/bom/bmp-280.jpg)|[AliExpress](http://s.click.aliexpress.com/e/Ole590MC)<br>
 3|HM-10 Bluetooth&nbsp;LE module|1|![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/bom/hm10.jpg)|TBD
+4|SoftRF [**WebTop**](https://github.com/lyusupov/SoftRF/wiki/WebTop-WiFi-adapter)|1|<img src="https://github.com/lyusupov/SoftRF/raw/master/documents/images/WebTop-4.jpg">|[AliExpress 1](http://s.click.aliexpress.com/e/_eO1s3z)&nbsp;[2](http://s.click.aliexpress.com/e/_etRHZz)&nbsp;[3](http://www.aliexpress.com/item/32420325023.html)&nbsp;[4](http://s.click.aliexpress.com/e/_eKB0Wb)&nbsp;[5](http://s.click.aliexpress.com/e/_eMF2bd)
 
 <br>
 
