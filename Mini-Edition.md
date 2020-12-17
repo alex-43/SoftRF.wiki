@@ -92,6 +92,8 @@ However, the **Mini**:
 
 ## Certificates
 
+**Mini** is the second _( after [**Uni**](https://github.com/lyusupov/SoftRF/wiki/Uni-Edition) )_ SoftRF Edition that uses RF design approved by corresponding government agencies.
+
 **Heltec CubeCell-GPS** (HTCC-AB02S) has the following certificates :
 
 * (EU) CE [Certificate of compliance](https://resource.heltec.cn/download/CubeCell/E028.190.912.006.HAT_EMC_Certificate-EN.pdf)
