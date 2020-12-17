@@ -92,7 +92,7 @@ However, the **Mini**:
 
 ## Certificates
 
-**Mini** is the second _( after [**Uni**](https://github.com/lyusupov/SoftRF/wiki/Uni-Edition) )_ SoftRF Edition that uses RF design approved by corresponding government agencies.
+**Mini** is the second _( after [**Uni**](https://github.com/lyusupov/SoftRF/wiki/Uni-Edition) )_ SoftRF Edition that uses RF design approved by appropriate government agencies.
 
 **Heltec CubeCell-GPS** (HTCC-AB02S) has the following certificates :
 
