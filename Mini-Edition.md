@@ -140,7 +140,7 @@ The **Mini** is also good to operate as a standalone, battery powered device - s
 
 <br>
 
-The bare **CubeCell** board comes without any of built-in wireless interfaces nor pressure sensors.
+The bare **CubeCell** board comes without any of built-in 2.4 GHz wireless interfaces nor pressure sensors.
 If you think you need these extensions - you may consider to solder a 'daughterboard' that will provide these features missing.
 
 <br>
