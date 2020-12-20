@@ -259,7 +259,7 @@ When unit is **On**:<br>
 
 ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/Mini-13.jpg)
 
-Green LED is flashing when built-in GNSS module has proper satellites fix.<br>
+Green LED flashes when built-in GNSS module has proper satellites fix.<br>
 Orange LED indicates battery charging status and/or power supply over micro-USB port _(when battery is not connected)_.
 
 ## Battery life
