@@ -9,7 +9,7 @@ Almost every micro SD card from today's market should suffice.<br>
 
 <br>
 
-Make sure that the card is empty and had been formatted properly.
+Make sure that the card is empty and has been formatted properly.
 
 1. Create **Aircrafts** folder in root directory of your card ;
 
