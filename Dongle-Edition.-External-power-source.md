@@ -10,8 +10,9 @@ The **Dongle**'s operating range is:
 **Your power source should supply DC with little or no AC component** - a lot of HF noise over power lines will definitely ruin the **Dongle**'s GNSS and/or ISM RF receiver(s) performance.
 
 Electric current consumption is:
-* about 40-50 mA of active average
-* with short peaks of up to 180 mA when the board is transmitting over RF circuit 
+* about 40-45 mA of active average
+* with short peaks of up to 180 mA when the board is transmitting over RF circuit
+* 0.55 mA in 'deep sleep' state 
 
 The peak current value depends on S76G built-in RF component's (SX1276) transmit power setting, thus take in account
 * \+ 120mA @ +20dBm 
