@@ -127,8 +127,8 @@ Current consumption from 3.7 Volts battery:
 T-Beam variant|V02-V07|V08-V11
 ---|---|--- 
 Active mode|<p align="center">280-300 mA</p>|<p align="center">160-180 mA</p>
-Sleep|<p align="center">N/A</p>|<p align="center">2-3 mA</p> 
-Power off|<p align="center">0</p>|<p align="center">90-100 uA</p> 
+Sleep|<p align="center">N/A</p>|<p align="center">0.6-0.9 mA</p> 
+Power off|<p align="center">0</p>|<p align="center">50-90 uA</p> 
 
 Operating time from a full charge depends on your actual battery capacity.
 
