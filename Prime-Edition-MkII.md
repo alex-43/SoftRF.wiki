@@ -134,7 +134,7 @@ Operating time from a full charge depends on your actual battery capacity.
 
 ## Optional equipment
 
-[**SkyView EZ**](https://github.com/lyusupov/SoftRF/wiki/SkyView-EZ) is a DIY companion device for **SoftRF Prime Mark II**.
+[**SkyView EZ**](https://github.com/lyusupov/SoftRF/wiki/SkyView-EZ) ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/hot_icon.jpg) is a DIY companion device for **SoftRF Prime Mark II**.
 
 <p><img src="https://github.com/lyusupov/SoftRF/raw/master/documents/images/skyview-16-ePaper-vs-OLED.jpg" height="296" width="400">&nbsp;&nbsp;&nbsp;<img src="https://github.com/lyusupov/SoftRF/raw/master/documents/images/skyview-29-holder.jpg" height="296" width="243"></p>
 
