@@ -17,7 +17,7 @@
 
 **SkyView EZ** shows traffic information provided by a **FLARM NMEA** or **Garmin GDL90** data source device.<br>
 
-It is best suited to operate as **a companion device** for [SoftRF](https://github.com/lyusupov/SoftRF) hardware and it helps to visualize nearby traffic in a user friendly manner. It was also reported by builders that it operates with **SkyEcho** and **PilotAware** as well.
+It is best suited to operate as **a companion device** for [SoftRF](https://github.com/lyusupov/SoftRF) hardware and it helps to visualize nearby traffic in a user friendly manner. It was also reported by builders that it operates with **SkyEcho**, **Stratux** and **PilotAware** as well.
 
 Data input is accepted over:
 - "classic" **serial interface** ;
