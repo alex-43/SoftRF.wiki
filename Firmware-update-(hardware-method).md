@@ -15,6 +15,12 @@ Number|Part|Qty|Picture|Source
 
 # Connections
 
+**!!! ATTENTION !!!**
+
+* **At first, disconnect 18650 battery from the TTGO T-Beam device !**
+* You may also need (_or may not_) to press and hold **RESET button** through all the procedure steps below in order to prevent ESP32 from accessing the flash memory IC at the same time you do with your programming device
+
+<br>
 <br>
 
 ![](https://github.com/lyusupov/SoftRF/blob/master/documents/images/BFF-7.jpg)
@@ -27,7 +33,7 @@ Number|Part|Qty|Picture|Source
 
 1. Download and install [Ch341Programmer](https://www.google.com/search?q=Ch341Programmer) software
 
-2. Install CH341A device driver, then plug the programmer device into spare USB slot of your PC
+2. Install CH341A device driver, then plug the programming device into spare USB slot of your PC
 
 ![](https://github.com/lyusupov/SoftRF/blob/master/documents/images/BFF-6.jpg)
 
