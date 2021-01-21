@@ -35,7 +35,7 @@ Number|Part|Qty|Picture|Source
 
 ![](https://github.com/lyusupov/SoftRF/blob/master/documents/images/BFF-1.jpg)
 
-4. Read current flash memory conten. Backup it into a file
+4. Read current flash memory content. Backup it into a file
 
 ![](https://github.com/lyusupov/SoftRF/blob/master/documents/images/BFF-2.jpg)
 
