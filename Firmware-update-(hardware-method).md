@@ -25,7 +25,7 @@ Number|Part|Qty|Picture|Source
 
 # Procedure
 
-1. Download and install [CH341A Programmer](https://www.google.com/search?q=ch341a+programmer) software
+1. Download and install [Ch341Programmer](https://www.google.com/search?q=Ch341Programmer) software
 
 2. Install CH341A device driver, then plug the programmer device into spare USB slot of your PC
 
