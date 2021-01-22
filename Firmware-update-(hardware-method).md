@@ -38,6 +38,10 @@ Number|Part|Qty|Picture|Source
 
 <br>
 
+![](https://github.com/lyusupov/SoftRF/blob/master/documents/images/BFF-9.jpg)
+
+<br>
+
 # Procedure
 
 1. Download and install [Ch341Programmer](https://www.google.com/search?q=Ch341Programmer) software
