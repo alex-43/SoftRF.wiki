@@ -391,6 +391,8 @@ class|SOFTRF|mode|NORMAL
 &nbsp; | &nbsp; | |NZ
 &nbsp; | &nbsp; | |UK
 &nbsp; | &nbsp; | |IN
+&nbsp; | &nbsp; | |IL
+&nbsp; | &nbsp; | |KR
  | | | | |
 &nbsp; | &nbsp; |aircraft_type|GLIDER
 &nbsp; | &nbsp; | |TOWPLANE
