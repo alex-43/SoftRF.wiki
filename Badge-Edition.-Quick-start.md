@@ -1,5 +1,5 @@
-* [General operations]()
-* [Bluetooth LE]()
+* [General operations](https://github.com/lyusupov/SoftRF/wiki/Badge-Edition.-Quick-start#general-operations)
+* [Bluetooth LE](https://github.com/lyusupov/SoftRF/wiki/Badge-Edition.-Quick-start#bluetooth-le)
 
 ## General operations
 
