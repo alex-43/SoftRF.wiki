@@ -3,6 +3,7 @@
 * [Disclaimer](https://github.com/lyusupov/SoftRF/wiki/SkyView-EZ#disclaimer)
 * [Bill of materials](https://github.com/lyusupov/SoftRF/wiki/SkyView-EZ#bill-of-materials)
 * [Quick start](https://github.com/lyusupov/SoftRF/wiki/SkyView-EZ#quick-start)
+* [Firmware](https://github.com/lyusupov/SoftRF/wiki/SkyView-EZ#firmware)
 * [Settings](https://github.com/lyusupov/SoftRF/wiki/SkyView-EZ#settings)
 * [Buttons](https://github.com/lyusupov/SoftRF/wiki/SkyView-EZ#buttons)
 * [SD card](https://github.com/lyusupov/SoftRF/wiki/SkyView-EZ#sd-card)
@@ -136,6 +137,11 @@ Number|Part|Qty|Picture|Source
 ## Quick start
 
 Use [these instructions](https://github.com/lyusupov/SoftRF/wiki/SkyView.-Quick-start) to start operating with your delivered **SkyView EZ** board.
+
+## Firmware
+
+Firmware binaries for the **EZ** can be downloaded from [this location](https://github.com/lyusupov/SoftRF/tree/master/software/firmware/binaries/ESP32/SkyView).<br>
+Please, read [**Release Notes**](https://github.com/lyusupov/SoftRF/blob/master/software/firmware/binaries/ESP32/SkyView/README.md) ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/updated-icon.gif) to keep track of every new update.
 
 ## Settings
 
