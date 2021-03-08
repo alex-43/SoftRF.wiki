@@ -132,7 +132,7 @@ For serial port pins mapping of other **Kobo** e-Reader variants, please, read t
 
 ### Autonomous unit
 
-The **Mini** is also good to operate as a standalone, battery powered device - similar to most of other SoftRF Editions do.
+The **Mini** is also good to operate as a standalone, battery powered device - similar to most of other [**SoftRF Editions**](https://github.com/lyusupov/SoftRF#highlights) do.
 
 <br>
 
