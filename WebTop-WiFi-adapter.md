@@ -15,12 +15,12 @@
 * [**Retro**](https://github.com/lyusupov/SoftRF/wiki/Retro-Edition) ,
 * and, possibly, [**Raspberry**](https://github.com/lyusupov/SoftRF/wiki/Raspberry-Edition). <sup>1</sup>
 
-<sup>1</sup> - unlike other Editions, [**Raspberry**](https://github.com/lyusupov/SoftRF/wiki/Raspberry-Edition) one does not have support of NMEA remote control feature at this time.
+<sup>1</sup> - unlike other Editions, [**Raspberry**](https://github.com/lyusupov/SoftRF/wiki/Raspberry-Edition) one have no support of NMEA remote control feature at this time.
 
-The **WebTop** provides a Web interface and transport to:
+The **WebTop** provides a Web interface and data transport to:
 * monitor status of connected SoftRF device , and
 * change settings , and
-* deliver own position and air traffic data from the SoftRF device to a smartphone/tablet connected by Wi-Fi.
+* deliver own position and air traffic data from the SoftRF device to a smartphone/tablet by UDP over Wi-Fi.
 
 The **WebTop** is based upon a third-party's hardware - ["Serial WiFi" adapter](https://github.com/lyusupov/SoftRF/wiki/WebTop-WiFi-adapter#bill-of-materials), which is available for purchase from numerous online webstores:
 
