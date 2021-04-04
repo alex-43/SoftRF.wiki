@@ -118,11 +118,13 @@ This is an illustration on how to wire a **Kobo Mini** with the Heltec CubeCell-
 <br>
 <br>
 
-From the **CubeCell** side:
+From the **CubeCell** side: <sup>2</sup>
 
 <img src="https://github.com/lyusupov/SoftRF/raw/master/documents/images/Mini-10.jpg" height="412" width="600">
 
 <br>
+
+<sup>2</sup> - it is recommended to connect VDD with pin 7 of the CubeCell-GPS header _(as shown on the picture above)_. This is a signal for the SoftRF firmware to make it's low battery voltage monitor inactive.
 
 For serial port pins mapping of other **Kobo** e-Reader variants, please, read the [Get High, Stay High](http://gethighstayhigh.co.uk/kobo-self-build/) web page.
 
@@ -187,10 +189,10 @@ If you have issues with bringing up your new Heltec CubeCell-GPS or just not hap
 
 Number|Part|Qty|Picture|Source
 ---|---|---|---|--- 
-1|Heltec<br>CubeCell-GPS<sup>2</sup>|1|![](https://github.com/lyusupov/SoftRF/blob/master/documents/images/bom/CubeCell-GPS.jpg)|[AliExpress 1](https://s.click.aliexpress.com/e/_AaoUDH)&nbsp;[2](https://s.click.aliexpress.com/e/_ABa6kv)&nbsp;[3](https://www.aliexpress.com/item/4001112191614.html)<br> 
+1|Heltec<br>CubeCell-GPS<sup>3</sup>|1|![](https://github.com/lyusupov/SoftRF/blob/master/documents/images/bom/CubeCell-GPS.jpg)|[AliExpress 1](https://s.click.aliexpress.com/e/_AaoUDH)&nbsp;[2](https://s.click.aliexpress.com/e/_ABa6kv)&nbsp;[3](https://www.aliexpress.com/item/4001112191614.html)<br> 
 
 
-<sup>2</sup> - **868 MHz** variant is applicable for these world regions: **EU**, **RU**, **NZ**, **SA**, **IN** ;<br>
+<sup>3</sup> - **868 MHz** variant is applicable for these world regions: **EU**, **RU**, **NZ**, **SA**, **IN** ;<br>
 &nbsp;&nbsp;&nbsp;&nbsp; **915 MHz** - **US**, **CA**, **AU**, **KR**, **IL** ;<br>
 &nbsp;&nbsp;&nbsp;&nbsp; **433 MHz** - **CN** .<br>
 <br>
