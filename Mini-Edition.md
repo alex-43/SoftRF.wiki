@@ -189,7 +189,7 @@ If you have issues with bringing up your new Heltec CubeCell-GPS or just not hap
 
 Number|Part|Qty|Picture|Source
 ---|---|---|---|--- 
-1|Heltec<br>CubeCell-GPS<sup>3</sup>|1|![](https://github.com/lyusupov/SoftRF/blob/master/documents/images/bom/CubeCell-GPS.jpg)|[AliExpress 1](https://s.click.aliexpress.com/e/_AaoUDH)&nbsp;[2](https://s.click.aliexpress.com/e/_ABa6kv)&nbsp;[3](https://www.aliexpress.com/item/4001112191614.html)<br> 
+1|Heltec<br>CubeCell-GPS&nbsp;<sup>3</sup>|1|![](https://github.com/lyusupov/SoftRF/blob/master/documents/images/bom/CubeCell-GPS.jpg)|[AliExpress 1](https://s.click.aliexpress.com/e/_AaoUDH)&nbsp;[2](https://s.click.aliexpress.com/e/_ABa6kv)&nbsp;[3](https://www.aliexpress.com/item/4001112191614.html)<br> 
 
 
 <sup>3</sup> - **868 MHz** variant is applicable for these world regions: **EU**, **RU**, **NZ**, **SA**, **IN** ;<br>
