@@ -124,7 +124,7 @@ From the **CubeCell** side: <sup>2</sup>
 
 <br>
 
-<sup>2</sup> - it is recommended to connect VDD with pin 7 of the CubeCell-GPS header _(as shown on the picture above)_. This is a signal for the SoftRF firmware to make it's low battery voltage monitor inactive.
+<sup>2</sup> - it is recommended to connect VDD with pin 7 of the CubeCell-GPS header _(as shown on the picture above)_. This is a signal for the SoftRF firmware to make it's battery voltage monitor inactive.
 
 For serial port pins mapping of other **Kobo** e-Reader variants, please, read the [Get High, Stay High](http://gethighstayhigh.co.uk/kobo-self-build/) web page.
 
