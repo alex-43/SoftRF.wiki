@@ -2,7 +2,7 @@
 
 ## Example
 
-1) Two of SoftRF units are configured to operate with OGNTP and P3I protocols<br>
+1) **Two of SoftRF units** are configured to operate with OGNTP and P3I protocols<br>
 and deliver NMEA data over Bluetooth, as follows:
 
 <br>
