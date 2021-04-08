@@ -31,12 +31,12 @@
 
 5. Move your **Badge** into an area of good GPS/GLONASS reception and wait until it will pick satellites up.
 
-6. Use **Mode** button to switch between **Radar**, **Text** and **UTC Clock** screens
+6. Use **Mode** button to switch between **Radar**, **Text**, **Baro** and **UTC Clock** screens
 
 <br>
 
-![](https://raw.githubusercontent.com/lyusupov/SoftRF/master/documents/images/Badge-5.jpg)|![](https://raw.githubusercontent.com/lyusupov/SoftRF/master/documents/images/Badge-6.jpg)|![](https://raw.githubusercontent.com/lyusupov/SoftRF/master/documents/images/Badge-7.jpg)
-:---:|:---:|:---:
+![](https://raw.githubusercontent.com/lyusupov/SoftRF/master/documents/images/Badge-5.jpg)|![](https://raw.githubusercontent.com/lyusupov/SoftRF/master/documents/images/Badge-6.jpg)|![](https://raw.githubusercontent.com/lyusupov/SoftRF/master/documents/images/Badge-16.jpg)|![](https://raw.githubusercontent.com/lyusupov/SoftRF/master/documents/images/Badge-7.jpg)
+:---:|:---:|:---:|:---:
 
 <br>
 
