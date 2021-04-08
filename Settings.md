@@ -61,11 +61,13 @@ Your aircraft type.
 
 ### Volume
 
-Control for volume level of Standalone Edition's built-in speaker. Not implemented yet.
+Control for volume level of Standalone Edition's built-in speaker.
 
 &nbsp;&nbsp;&nbsp;&nbsp; **Loud** <br>
-&nbsp;&nbsp;&nbsp;&nbsp; **Low** <br>
+&nbsp;&nbsp;&nbsp;&nbsp; **Low** <sup>6</sup><br>
 &nbsp;&nbsp;&nbsp;&nbsp; **Off** <br>
+
+<sup>6</sup> - Low volume level is applicable for ESP32 platform only.
 
 ### LED ring direction
 
@@ -75,14 +77,14 @@ Applicable for Standalone Edition only.
 &nbsp;&nbsp;&nbsp;&nbsp; **North Up** - GNSS North is up ;<br>
 &nbsp;&nbsp;&nbsp;&nbsp; **Off** &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; - disable LED ring operation.<br>
 
-### Built-in Bluetooth <sup>6</sup>
+### Built-in Bluetooth <sup>7</sup>
 
 &nbsp;&nbsp;&nbsp;&nbsp; **Off** - disable built-in Bluetooth operation ;<br>
 &nbsp;&nbsp;&nbsp;&nbsp; **SPP** - operate the Bluetooth in Serial Port Profile mode ;<br>
-&nbsp;&nbsp;&nbsp;&nbsp; **LE** &nbsp;<sup>7</sup> - operate the Bluetooth in Low Energy "Serial port emulation" mode (compatible with HM-10 module, and with XCSoar software as well).<br>
+&nbsp;&nbsp;&nbsp;&nbsp; **LE** &nbsp;<sup>8</sup> - operate the Bluetooth in Low Energy "Serial port emulation" mode (compatible with HM-10 module, and with XCSoar software as well).<br>
 
-<sup>6</sup> - mode selection is available for SoftRF firmware running on ESP32 platform only.<br>
-<sup>7</sup> - LE mode may not work properly with iOS devices.
+<sup>7</sup> - mode selection is available for SoftRF firmware running on ESP32 platform only.<br>
+<sup>8</sup> - LE mode may not work properly with iOS devices.
 
 ### NMEA sentences
 
@@ -97,34 +99,34 @@ Applicable for Standalone Edition only.
 &nbsp;&nbsp;&nbsp;&nbsp; **Serial** &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; - deliver selected NMEA sentences over UART ;<br>
 &nbsp;&nbsp;&nbsp;&nbsp; **UDP** &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; - deliver selected NMEA sentences over Wi-Fi (UDP dest. port 10110) ;<br>
 &nbsp;&nbsp;&nbsp;&nbsp; **TCP** &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; - deliver selected NMEA sentences over Wi-Fi (TCP source port 2000) ;<br>
-&nbsp;&nbsp;&nbsp;&nbsp; **Bluetooth** - deliver selected NMEA sentences over [**built-in**](https://github.com/lyusupov/SoftRF/wiki/Settings#built-in-bluetooth-4) Bluetooth. <sup>8</sup><br>
+&nbsp;&nbsp;&nbsp;&nbsp; **Bluetooth** - deliver selected NMEA sentences over [**built-in**](https://github.com/lyusupov/SoftRF/wiki/Settings#built-in-bluetooth-4) Bluetooth. <sup>9</sup><br>
 
-<sup>8</sup> - Bluetooth output selection is applicable for SoftRF firmware running on ESP32 and nRF52 platforms only.
+<sup>9</sup> - Bluetooth output selection is applicable for SoftRF firmware running on ESP32 and nRF52 platforms only.
 
 ### GDL90
 
 &nbsp;&nbsp;&nbsp;&nbsp; **Off** &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; - do not deliver Garmin  GDL90 data ;<br>
 &nbsp;&nbsp;&nbsp;&nbsp; **Serial** &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; - deliver Garmin GDL90 data over UART ;<br>
 &nbsp;&nbsp;&nbsp;&nbsp; **UDP** &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; - deliver Garmin GDL90 data packets over Wi-Fi (UDP dest. port 4000) ;<br>
-&nbsp;&nbsp;&nbsp;&nbsp; **Bluetooth** - deliver Garmin  GDL90 data over [**built-in**](https://github.com/lyusupov/SoftRF/wiki/Settings#built-in-bluetooth-4) Bluetooth. <sup>9</sup><br>
+&nbsp;&nbsp;&nbsp;&nbsp; **Bluetooth** - deliver Garmin  GDL90 data over [**built-in**](https://github.com/lyusupov/SoftRF/wiki/Settings#built-in-bluetooth-4) Bluetooth. <sup>10</sup><br>
 
-<sup>9</sup> - Bluetooth output selection is applicable for SoftRF firmware running on ESP32 and nRF52 platforms only.
+<sup>10</sup> - Bluetooth output selection is applicable for SoftRF firmware running on ESP32 and nRF52 platforms only.
 
 ### Dump1090
 
 &nbsp;&nbsp;&nbsp;&nbsp; **Off** &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; - do not deliver Dump1090 sentences ;<br>
 &nbsp;&nbsp;&nbsp;&nbsp; **Serial** &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; - deliver Dump1090 sentences over UART ;<br>
-&nbsp;&nbsp;&nbsp;&nbsp; **Bluetooth** - deliver Dump1090 sentences over [**built-in**](https://github.com/lyusupov/SoftRF/wiki/Settings#built-in-bluetooth-4) Bluetooth. <sup>10</sup><br>
+&nbsp;&nbsp;&nbsp;&nbsp; **Bluetooth** - deliver Dump1090 sentences over [**built-in**](https://github.com/lyusupov/SoftRF/wiki/Settings#built-in-bluetooth-4) Bluetooth. <sup>11</sup><br>
 
-<sup>10</sup> - Bluetooth output selection is applicable for SoftRF firmware running on ESP32 and nRF52 platforms only.
+<sup>11</sup> - Bluetooth output selection is applicable for SoftRF firmware running on ESP32 and nRF52 platforms only.
 
 ### Power save
 
 &nbsp;&nbsp;&nbsp;&nbsp; **Disabled** &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; - do not use any of power saving methods ;<br>
 &nbsp;&nbsp;&nbsp;&nbsp; **WiFi OFF (10 min.)** - turn SoftRF Wi-Fi AP off in 10 minutes after last client has closed it's connection ;<br>
-&nbsp;&nbsp;&nbsp;&nbsp; **GNSS** &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; - use GNSS power save method when able . <sup>11</sup><br>
+&nbsp;&nbsp;&nbsp;&nbsp; **GNSS** &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; - use GNSS power save method when able . <sup>12</sup><br>
 
-<sup>11</sup> - this setting is currently applicable for [**Uni Edition**](https://github.com/lyusupov/SoftRF/wiki/Uni-Edition) only.
+<sup>12</sup> - this setting is currently applicable for [**Uni Edition**](https://github.com/lyusupov/SoftRF/wiki/Uni-Edition) only.
 
 ### Stealth
 
@@ -134,7 +136,7 @@ Enable or disable 'Stealth' mode. Applicable for: **Legacy**, **OGNTP** protocol
 
 Enable or disable a tracking permit for ground stations. Applicable for: **Legacy**, **FANET** protocols.
 
-### Radio CF correction <sup>12</sup>
+### Radio CF correction <sup>13</sup>
 
 This option is for advanced users only. If you are not certain - make sure that this setting is equal to 0.
 
@@ -144,7 +146,7 @@ Represented in kHz. Range: from -30 up to 30.
 
 Most likely that you don't need to change anything here. [This page](https://github.com/lyusupov/SoftRF/wiki/Frequency-deviation) contains measured frequency deviation of different radio modules been used.
 
-<sup>12</sup> - this setting is applicable for SX1276 radio only.
+<sup>13</sup> - this setting is applicable for SX1276 radio only.
 
 <br>
 
