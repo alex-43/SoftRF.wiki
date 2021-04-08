@@ -11,6 +11,31 @@
 * [Settings](https://github.com/lyusupov/SoftRF/wiki/Badge-Edition#settings)
 * [Enclosure](https://github.com/lyusupov/SoftRF/wiki/Badge-Edition#enclosure)
 
+**Badge Edition** is a variant of [SoftRF](https://github.com/lyusupov/SoftRF) DIY GA proximity awareness device been implemented in a small, lightweight board form factor.
+
+It is supposed to require minimal skills from a builder to begin with and gives an opportunity to evaluate if the SoftRF technology is appropriate for your needs.<br>
+<br>
+The **Badge** is based upon third-party's hardware - [**LilyGO&#174; T-Echo**](https://github.com/lyusupov/SoftRF/wiki/Badge-Edition#required) board, which is available for direct purchase from manufacturer at more or less reasonable price<!-- (20+ USD)-->.<br>
+
+<!-- &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="https://github.com/lyusupov/SoftRF/blob/master/documents/images/bom/CubeCell-GPS.jpg" width="400" height="208"> -->
+
+
+**T-Echo** is:
+* a multipurpose ,
+* DIY-friendly ,
+* low power ,
+* lightweight
+
+\- LoRaWAN GNSS assets tracker board.<br>
+<br>
+The **T-Echo** is an example of cutting edge technology. It contains:
+* Nordic nRF52840 Low Power MCU ;
+* Semtech SX1262 Long Range Low Power RF Transceiver ;
+* Quectel L76K Low Power GNSS (GPS/GLONASS/BD) Receiver module ;
+* GooDisplay® 1.54" SPI e-Paper display ;
+* Bosch BME280 I<sup>2</sup>C Humidity and Pressure Sensor ;
+* Macronix MX25R1635F 2 Mbytes QSPI flash memory IC
+
 ## Compatibility <sup>1</sup>
 Type|Protocol|FLARM|OGN tracker|PilotAware|Skytraxx|SoftRF
 ---|---|---|---|---|---|---
