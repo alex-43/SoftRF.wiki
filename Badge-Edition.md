@@ -30,7 +30,7 @@ No "bells and whistles" so far.
 
 ## Comparison with [Prime Edition MkII](https://github.com/lyusupov/SoftRF/wiki/Prime-Edition-MkII)
 
-![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/Badge-20.jpg)
+<img src="https://github.com/lyusupov/SoftRF/raw/master/documents/images/Badge-20.jpg" height="296" width="400">
 
 ## Disclaimer
 
