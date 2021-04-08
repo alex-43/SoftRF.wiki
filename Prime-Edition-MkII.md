@@ -122,7 +122,7 @@ STL files of 3D printable enclosure are available. For details, please, read [th
 
 ## Battery life
 
-Current consumption from 3.7 Volts battery:
+Current consumption from 3.7 Volt battery:
 
 T-Beam variant|V02-V07|V08-V11
 ---|---|--- 
