@@ -266,7 +266,7 @@ Orange LED indicates battery charging status and/or power supply over micro-USB 
 
 ## Battery life
 
-Current consumption from 3.7 Volts battery:
+Current consumption from 3.7 Volt battery:
 
 Mode|Average current
 ---|--- 
