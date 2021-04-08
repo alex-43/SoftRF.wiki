@@ -152,7 +152,7 @@ Most likely that you don't need to change anything here. [This page](https://git
 
 # Defaults
 
-Below is an illustration of default settings for SoftRF firmware rev. 1.0-RC7
+Below is an illustration of default settings for SoftRF firmware rev. 1.0-RC9
 
 <br>
 
