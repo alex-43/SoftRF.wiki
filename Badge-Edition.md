@@ -34,7 +34,7 @@ The **T-Echo** is an example of cutting edge technology. It contains:
 * Quectel L76K Low Power GNSS (GPS/GLONASS/BD) Receiver module ;
 * GooDisplay® 1.54" SPI e-Paper display ;
 * Bosch BME280 I<sup>2</sup>C Humidity and Pressure Sensor ;
-* Macronix MX25R1635F 2 Mbytes QSPI flash memory IC
+* Macronix MX25R1635F 2 Mbytes QSPI flash memory storage
 
 ## Compatibility <sup>1</sup>
 Type|Protocol|FLARM|OGN tracker|PilotAware|Skytraxx|SoftRF
@@ -62,11 +62,11 @@ No "bells and whistles" so far.
 SoftRF firmware for Badge Edition is distributed in the hope that it will be useful, but WITHOUT ANY WARRANTY; without even the implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  
 
 Author of SoftRF firmware:
-- will reject any hardware related claims associated with TTGO T-Echo board. Ask for support from seller or manufacturer ;
-- reserves the right to suspend or terminate support of TTGO T-Echo in the firmware at any time.
+- will reject any hardware related claims associated with LilyGO&#174; T-Echo board. Ask for support from seller or manufacturer ;
+- reserves the right to suspend or terminate support of LilyGO&#174; T-Echo in the firmware at any time.
 
 For the time being ( Apr'21 ) there were **no** critical hardware issues reported for current version of the T-Echo board. However things my change over the time...<br>
-If you have issues with bringing up your new TTGO T-Echo or just not happy with the board - be prepared to execute your Purchase Protection plan.
+If you have issues with bringing up your new LilyGO&#174; T-Echo or just not happy with the board - be prepared to execute your Purchase Protection plan.
 
 ## Bill of materials
 
