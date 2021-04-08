@@ -10,6 +10,7 @@
 * [Quick start](https://github.com/lyusupov/SoftRF/wiki/Badge-Edition#quick-start)
 * [Settings](https://github.com/lyusupov/SoftRF/wiki/Badge-Edition#settings)
 * [Enclosure](https://github.com/lyusupov/SoftRF/wiki/Badge-Edition#enclosure)
+* [Battery life](https://github.com/lyusupov/SoftRF/wiki/Badge-Edition#battery-life)
 
 **Badge Edition** is a variant of [SoftRF](https://github.com/lyusupov/SoftRF) DIY GA proximity awareness device been implemented in a small, lightweight board form factor.
 
@@ -105,3 +106,15 @@ STL files of 3D printable enclosure are available. For details, please, read [th
 
 <br>
 <br>
+
+## Battery life
+
+Current consumption from 3.7 Volts battery:
+
+Mode|Average current
+---|--- 
+Active<br>backlight OFF|<p align="center">50 mA</p>
+Active<br>backlight ON|<p align="center">65 mA</p>
+Sleep|<p align="center">0.5 mA</p> 
+
+Operating time from a full charge depends on your actual battery capacity.
