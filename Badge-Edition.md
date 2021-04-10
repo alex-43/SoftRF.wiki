@@ -12,6 +12,8 @@
 * [Quick start](https://github.com/lyusupov/SoftRF/wiki/Badge-Edition#quick-start)
 * [Settings](https://github.com/lyusupov/SoftRF/wiki/Badge-Edition#settings)
 * [Enclosure](https://github.com/lyusupov/SoftRF/wiki/Badge-Edition#enclosure)
+* [Buttons](https://github.com/lyusupov/SoftRF/wiki/Badge-Edition#buttons)
+* [LEDs](https://github.com/lyusupov/SoftRF/wiki/Badge-Edition#leds)
 * [Battery life](https://github.com/lyusupov/SoftRF/wiki/Badge-Edition#battery-life)
 
 **Badge Edition** is a variant of [SoftRF](https://github.com/lyusupov/SoftRF) DIY GA proximity awareness device been implemented in a small, lightweight board form factor.
@@ -79,7 +81,6 @@ Number|Part|Qty|Picture|Source
 ---|---|---|---|--- 
 1|LilyGO&#174;<br>T-Echo&nbsp;<sup>2</sup>|1|TBD|TBD<br> 
 
-
 <sup>2</sup> - **868 MHz** variant is applicable for these world regions: **EU**, **RU**, **NZ**, **SA**, **IN** ;<br>
 &nbsp;&nbsp;&nbsp;&nbsp; **915 MHz** - **US**, **CA**, **AU**, **KR**, **IL** ;<br>
 &nbsp;&nbsp;&nbsp;&nbsp; **433 MHz** - **CN** .<br>
@@ -90,10 +91,13 @@ Number|Part|Qty|Picture|Source
 Number|Part|Qty|Picture|Source
 ---|---|---|---|---
 1|803040 1000mAh Li-Po battery|1|![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/bom/lipo803040.jpg)|[AliExpress](https://s.click.aliexpress.com/e/_9vqJqC)<br>
-2|Antenna <br>868 MHz <sup>1</sup>|1|![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/bom/ant868.jpg)|[AliExpress](https://www.aliexpress.com/item/32879401562.html)
+2|Antenna <br>868 MHz <sup>3</sup>|1|![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/bom/ant_868_2.jpg)|[AliExpress](https://www.aliexpress.com/item/32879401562.html)
 3|SMA female to uFL adapter|1|![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/bom/SMA-IPEX.jpg)|[AliExpress](https://s.click.aliexpress.com/e/_AZ3TLT)<br>
 4|Double faced adhesive foam tape|1|![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/bom/foamtape.jpg)|[AliExpress](https://www.aliexpress.com/item/32963621683.html)<br> 
 
+<sup>3</sup> - **868 MHz** variant is applicable for these world regions: **EU**, **RU**, **NZ**, **SA**, **IN** ;<br>
+&nbsp;&nbsp;&nbsp;&nbsp; **915 MHz** - **US**, **CA**, **AU**, **KR**, **IL** ;<br>
+&nbsp;&nbsp;&nbsp;&nbsp; **433 MHz** - **CN** .<br>
 <br>
 
 ### Optional
@@ -101,9 +105,9 @@ Number|Part|Qty|Picture|Source
 Number|Part|Qty|Picture|Source
 ---|---|---|---|--- 
 1|868 MHz SMA dipole antenna&nbsp;<sup>5</sup>|1|![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/bom/ant_868_1.jpg)|[AliExpress](https://www.aliexpress.com/item/32811191641.html)
-2|Antenna <br>868 MHz <sup>1</sup>|1|![](https://github.com/lyusupov/SoftRF/blob/master/documents/images/bom/ant1.jpg)|[EBay](http://www.ebay.com/itm/868mhz-antenna-868-mhz-WHIP-ANTENNA-Ham-Radio-long-range-transceiver-RF-Solution-/262595176897)<br>[AliExpress 1](https://www.aliexpress.com/item/868MHz-whip-wireless-antenna-RF-Solution-antenna-SMA-Male-1pcs/32811207766.html)&nbsp;[2](https://www.aliexpress.com/item/Antenna-868-Mhz-3dbi-Rubber-antenna-with-SMA-Plug-straight-connector/1553321879.html)
+2|Antenna <br>868 MHz <sup>4</sup>|1|![](https://github.com/lyusupov/SoftRF/blob/master/documents/images/bom/ant1.jpg)|[EBay](http://www.ebay.com/itm/868mhz-antenna-868-mhz-WHIP-ANTENNA-Ham-Radio-long-range-transceiver-RF-Solution-/262595176897)<br>[AliExpress 1](https://www.aliexpress.com/item/868MHz-whip-wireless-antenna-RF-Solution-antenna-SMA-Male-1pcs/32811207766.html)&nbsp;[2](https://www.aliexpress.com/item/Antenna-868-Mhz-3dbi-Rubber-antenna-with-SMA-Plug-straight-connector/1553321879.html)
 
-<sup>5</sup> - **868 MHz** variant is applicable for these world regions: **EU**, **RU**, **NZ**, **SA**, **IN** ;<br>
+<sup>4</sup> - **868 MHz** variant is applicable for these world regions: **EU**, **RU**, **NZ**, **SA**, **IN** ;<br>
 &nbsp;&nbsp;&nbsp;&nbsp; **915 MHz** - **US**, **CA**, **AU**, **IL**, **KR** ;<br>
 &nbsp;&nbsp;&nbsp;&nbsp; **433 MHz** - **CN** .<br>
 <br>
@@ -131,6 +135,38 @@ STL files of 3D printable enclosure are available. For details, please, read [th
 
 <br>
 <br>
+
+## Buttons
+
+<img src="https://github.com/lyusupov/SoftRF/raw/master/documents/images/Badge-21.jpg" height="289" width="400">
+
+### Mode button function
+
+When unit is **Off**:<br>
+- press and release mode button to turn the unit **On**.
+
+When unit is **On**:<br>
+- press and release mode button to cycle between display view modes, or
+- press and release mode button 2 times to toggle display backlight On/Off, or
+- press and keep holding mode button for 2-3 seconds to turn the unit **Off**.
+
+### Touch button function
+
+- **Radar** view - cycle between zoom levels <br>
+- **Text** view &nbsp;&nbsp; - cycle between aircraft info pages <br>
+
+<br>
+
+## LEDs
+
+<img src="https://github.com/lyusupov/SoftRF/raw/master/documents/images/Badge-22.jpg" height="276" width="400">
+
+<br>
+<br>
+
+Red &nbsp;&nbsp;&nbsp; LED - indicates battery charging status and/or power supply over micro-USB port _(when battery is not connected)_ ;<br>
+Green LED - indicates unit power on status ;<br>
+Blue &nbsp;&nbsp; LED - indicates Bluetooth LE activity.<br>
 
 ## Battery life
 
