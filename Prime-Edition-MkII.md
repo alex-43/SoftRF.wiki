@@ -9,7 +9,7 @@
 * [Enclosure](https://github.com/lyusupov/SoftRF/wiki/Prime-Edition-MkII#enclosure)
 * [Battery life](https://github.com/lyusupov/SoftRF/wiki/Prime-Edition-MkII#battery-life)
 * [Optional equipment](https://github.com/lyusupov/SoftRF/wiki/Prime-Edition-MkII#optional-equipment)
-* [Links](https://github.com/lyusupov/SoftRF/wiki/Prime-Edition-MkII#additional-information-about-t-beam-board) ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/updated-icon.gif)
+* [Links](https://github.com/lyusupov/SoftRF/wiki/Prime-Edition-MkII#additional-information-on-t-beam-board) ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/updated-icon.gif)
 * [What's new in rev. 10 (and 11) of TTGO T-Beam](https://github.com/lyusupov/SoftRF/wiki/Prime-Edition-MkII#t-beam-v10-v11) ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/new-icon.jpg)
 
 **Prime Edition Mark II** is a successor of original SoftRF [**Prime Edition**](https://github.com/lyusupov/SoftRF/wiki/Prime-Edition).
