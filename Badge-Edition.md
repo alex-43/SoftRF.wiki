@@ -17,6 +17,7 @@
 * [Buttons](https://github.com/lyusupov/SoftRF/wiki/Badge-Edition#buttons)
 * [LEDs](https://github.com/lyusupov/SoftRF/wiki/Badge-Edition#leds)
 * [Battery life](https://github.com/lyusupov/SoftRF/wiki/Badge-Edition#battery-life)
+* [Links](https://github.com/lyusupov/SoftRF/wiki/Badge-Edition#additional-information-on-t-echo-board)
 
 **Badge Edition** is a variant of [SoftRF](https://github.com/lyusupov/SoftRF) DIY GA proximity awareness device been implemented in a small, lightweight board form factor.
 
@@ -205,3 +206,8 @@ Active<br>backlight ON|<p align="center">65 mA</p>
 Sleep|<p align="center">0.5 mA</p> 
 
 Operating time from a full charge depends on your actual battery capacity.
+
+## Additional information on T-Echo board
+
+1. [LilyGO&#174; website](http://www.lilygo.cn/) <!-- prod_view.aspx?Id=1265) -->
+
