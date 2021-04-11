@@ -21,7 +21,7 @@
 * [LEDs](https://github.com/lyusupov/SoftRF/wiki/Mini-Edition#leds)
 * [Battery life](https://github.com/lyusupov/SoftRF/wiki/Mini-Edition#battery-life)
 * [Optional equipment](https://github.com/lyusupov/SoftRF/wiki/Mini-Edition#optional-equipment)
-* [Links](https://github.com/lyusupov/SoftRF/wiki/Mini-Edition#additional-information-about-cubecell-gps-board) 
+* [Links](https://github.com/lyusupov/SoftRF/wiki/Mini-Edition#additional-information-on-cubecell-gps-board) 
 
 <br>
 
@@ -283,7 +283,7 @@ Operating time from a full charge depends on your actual battery capacity.
 
 <br>
 
-## Additional information about CubeCell-GPS board
+## Additional information on CubeCell-GPS board
 
 1. [Heltec product info](https://heltec.org/product/htcc-ab02s/)
 2. [Heltec ASR650x Arduino DE on GitHub](https://github.com/HelTecAutomation/ASR650x-Arduino)
