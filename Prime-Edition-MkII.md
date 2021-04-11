@@ -157,7 +157,7 @@ Operating time from a full charge depends on your actual battery capacity.
 
 <br>
 
-## Additional information about T-Beam board
+## Additional information on T-Beam board
 
 1. [LilyGO&#174; product info](http://www.lilygo.cn/prod_view.aspx?Id=1265)
 2. Schematics: [V07](https://github.com/Xinyuan-LilyGO/LilyGO-T-Beam/blob/master/schematic/LilyGo_TBeam_V0.7.pdf)&nbsp;,&nbsp;[V10](https://github.com/Xinyuan-LilyGO/LilyGO-T-Beam/blob/master/schematic/LilyGo_TBeam_V1.0.pdf)&nbsp;,&nbsp;[V11](https://github.com/Xinyuan-LilyGO/LilyGO-T-Beam/blob/master/schematic/LilyGo_TBeam_V1.1.pdf) ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/updated-icon.gif)
