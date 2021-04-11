@@ -4,8 +4,8 @@ It is recommended to use these pads/pins to connect an external power source:
 ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/t-motion-29.jpg)
 
 The **Dongle**'s operating range is:
-* supply voltage should not exceed **6 Volts**
-* supply voltage should not drop below **3.1 Volts**
+* supply voltage should not exceed **6 Volt**
+* supply voltage should not drop below **3.1 Volt**
 
 **Your power source should supply DC with little or no AC component** - a lot of HF noise over power lines will definitely ruin the **Dongle**'s GNSS and/or ISM RF receiver(s) performance.
 
@@ -21,7 +21,7 @@ The peak current value depends on S76G built-in RF component's (SX1276) transmit
 in addition to 'active average' value specified above.
 
 If you are supplying power from a battery source, you may consider to utilize onboard ADC circuit. SoftRF firmware is able to monitor supply voltage and will shut the device down if the voltage drops below a threshold level.<br>
-The threshold level value is **3.2 Volts**.<br>
+The threshold level value is **3.2 Volt**.<br>
 
 To activate the monitor you need to short **Vs** (5V) and **ADC** pads of the board's pin header:
 
