@@ -15,7 +15,7 @@
 * [Enclosure](https://github.com/lyusupov/SoftRF/wiki/Dongle-Edition#enclosure)
 * [Optional equipment](https://github.com/lyusupov/SoftRF/wiki/Dongle-Edition#optional-equipment)
 * [Alternative power source](https://github.com/lyusupov/SoftRF/wiki/Dongle-Edition#alternative-power-source)
-* [Links](https://github.com/lyusupov/SoftRF/wiki/Dongle-Edition#additional-information-about-t-motion-board) 
+* [Links](https://github.com/lyusupov/SoftRF/wiki/Dongle-Edition#additional-information-on-t-motion-board) 
 
 **Dongle Edition** is a variant of [SoftRF](https://github.com/lyusupov/SoftRF) DIY GA proximity awareness device been implemented in a small, lightweight "USB stick" form factor.
 
@@ -306,7 +306,7 @@ STL files of this 3D printable enclosure are available. For details, please, rea
 
 If you are going to supply power to the board from a source other than certified USB outlet - please, consider to become familiar with [this information](https://github.com/lyusupov/SoftRF/wiki/Dongle-Edition.-External-power-source) first.
 
-## Additional information about T-Motion board
+## Additional information on T-Motion board
 
 1. [LilyGO&#174; product info](http://www.lilygo.cn/prod_view.aspx?Id=1254)
 2. [LilyGO GitHub](https://github.com/Xinyuan-LilyGO/LilyGO-T-Motion)
