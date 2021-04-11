@@ -12,7 +12,7 @@
 * [Enclosure](https://github.com/lyusupov/SoftRF/wiki/SkyView-EZ#enclosure)
 * [Two seater](https://github.com/lyusupov/SoftRF/wiki/SkyView-EZ#two-seater)
 * [Battery life](https://github.com/lyusupov/SoftRF/wiki/SkyView-EZ#battery-life)
-* [Links](https://github.com/lyusupov/SoftRF/wiki/Prime-EZ#additional-information-about-t5s-board)
+* [Links](https://github.com/lyusupov/SoftRF/wiki/SkyView-EZ#additional-information-on-ttgo-t5s-board)
 
 <br>
 
@@ -248,7 +248,7 @@ Thus, recommended 1400 mAh battery will last about 30 days until it gets fully d
 When you are not going to use **SkyView EZ** for a long term - disconnect the battery from TTGO T5S board in advance.
 -->
 
-## Additional information about TTGO T5S board
+## Additional information on TTGO T5S board
 1. [LilyGO&#174; product info](http://www.lilygo.cn/prod_view.aspx?Id=1148)
 2. [TTGO's GitHub](https://github.com/LilyGO/TTGO-T5S-Epaper)
 3. Schematics: [V2.1](https://github.com/Xinyuan-LilyGO/T5-Ink-Screen-Series/blob/master/schematic/T5_V2.1.2.pdf) and [V2.8](https://github.com/Xinyuan-LilyGO/T5-Ink-Screen-Series/blob/master/schematic/T5_v2.8_27.pdf)
