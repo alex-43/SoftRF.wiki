@@ -204,9 +204,9 @@ Current consumption from 3.7 Volt battery:
 
 Mode|Average current
 ---|--- 
-Active<br>backlight OFF|<p align="center">50 mA</p>
-Active<br>backlight ON|<p align="center">65 mA</p>
-Sleep|<p align="center">0.5 mA</p> 
+Active<br>backlight OFF|<p align="center">42 mA</p>
+Active<br>backlight ON|<p align="center">55 mA</p>
+Sleep|<p align="center">0.15 mA</p> 
 
 Operating time from a full charge depends on your actual battery capacity.
 
