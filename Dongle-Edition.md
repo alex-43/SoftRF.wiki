@@ -349,3 +349,7 @@ Thus, there is no need to modify a firmware binary to run onto this new design.
 <br>
 
 ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/t-motion-48.jpg)
+
+<br>
+
+You may try to use [these links](https://github.com/lyusupov/SoftRF/wiki/Dongle-Edition#required) to find a store that sells this new **T-Motion** variant.
