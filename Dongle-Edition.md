@@ -16,6 +16,7 @@
 * [Optional equipment](https://github.com/lyusupov/SoftRF/wiki/Dongle-Edition#optional-equipment)
 * [Alternative power source](https://github.com/lyusupov/SoftRF/wiki/Dongle-Edition#alternative-power-source)
 * [Links](https://github.com/lyusupov/SoftRF/wiki/Dongle-Edition#additional-information-on-t-motion-board) 
+* [What's new in year 2021 variant of LilyGO&#174;&nbsp;&&nbsp;SoftRF T-Motion](https://github.com/lyusupov/SoftRF/wiki/Dongle-Edition#t-motion-of-year-2021) ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/new-icon.jpg)
 
 **Dongle Edition** is a variant of [SoftRF](https://github.com/lyusupov/SoftRF) DIY GA proximity awareness device been implemented in a small, lightweight "USB stick" form factor.
 
@@ -314,3 +315,37 @@ If you are going to supply power to the board from a source other than certified
 4. [Outdoor GNSS TTFF test video](https://drive.google.com/open?id=10u-KHQOnb3_quHc_Drc9wpnufucqOCK8)
 5. [AcSiP S7xG resources](https://github.com/lyusupov/POST_S76G/wiki/AcSiP-S7xG-resources)
 
+## T-Motion of year 2021
+
+Effective from May of year 2021 the **LilyGO** manufacturer has started to ship new revision (a.k.a. T97_V1.0 20210401) of the **T-Motion** board. 
+
+LilyGO engineers have made few minor improvements over previous revision of the board, such as:
+- RF shield ;
+- RESET button.
+
+![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/t-motion-46.jpg)
+
+<br>
+
+However, the new board is no longer 'breadboard friendly':
+
+<br>
+
+![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/t-motion-44.jpg)
+
+<br>
+
+This T-Motion variant comes with factory made enclosure:
+
+<br>
+
+![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/t-motion-47.jpg)
+
+<br>
+
+All the electric circuits under the shield and the pin headers mapping are the same as before.<br>
+Thus, there is no need to modify a firmware binary to run onto this new design.
+
+<br>
+
+![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/t-motion-48.jpg)
