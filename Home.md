@@ -29,7 +29,7 @@ Welcome to the SoftRF wiki!
     * [Firmware installation](https://github.com/lyusupov/SoftRF/tree/master/software/firmware/binaries#cubecell)
     * [Quick start](https://github.com/lyusupov/SoftRF/wiki/Mini-Edition.-Quick-start)
     * [Enclosure](https://github.com/lyusupov/SoftRF/tree/master/case/Mini)
-* [Dongle Edition](https://github.com/lyusupov/SoftRF/wiki/Dongle-Edition) ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/hot_icon.jpg)
+* [Dongle Edition](https://github.com/lyusupov/SoftRF/wiki/Dongle-Edition) ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/hot_icon.jpg) ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/updated-icon.gif)
     * [Firmware installation](https://github.com/lyusupov/SoftRF/wiki/AcSiP-S7xG-flashing-instructions)
     * [Quick start](https://github.com/lyusupov/SoftRF/wiki/Dongle-Edition.-Quick-start)
     * [Settings](https://github.com/lyusupov/SoftRF/wiki/Dongle-settings)
@@ -59,7 +59,7 @@ Welcome to the SoftRF wiki!
 * Software
     * Firmware
         * [Release information](https://github.com/lyusupov/SoftRF/releases) ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/updated-icon.gif)
-        * [Binary](https://github.com/lyusupov/SoftRF/tree/master/software/firmware/binaries)
+        * [Binary](https://github.com/lyusupov/SoftRF/tree/master/software/firmware/binaries) ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/updated-icon.gif)
         * [Settings](https://github.com/lyusupov/SoftRF/wiki/Settings) ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/updated-icon.gif)
         * [Update](https://github.com/lyusupov/SoftRF/wiki/Firmware-update-(Web-method))
         * [Source](https://github.com/lyusupov/SoftRF/tree/master/software/firmware/source)
