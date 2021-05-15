@@ -1,7 +1,7 @@
 
 * [Architecture](https://github.com/lyusupov/SoftRF/wiki/Raspberry-Edition#architecture)
 * [Hardware](https://github.com/lyusupov/SoftRF/wiki/Raspberry-Edition#hardware)
-* [Software](https://github.com/lyusupov/SoftRF/wiki/Raspberry-Edition#software)
+* [Software](Raspberry-Edition#software)
 * [Use cases](https://github.com/lyusupov/SoftRF/wiki/Raspberry-Edition#use-cases)
     * [Example 1](https://github.com/lyusupov/SoftRF/wiki/Raspberry-Edition#example-1-basic-operation) &nbsp; Basic operation. 
     * [Example 2](https://github.com/lyusupov/SoftRF/wiki/Raspberry-Edition#example-2-change-settings-onto-p3i-radio-protocol) &nbsp; Change settings onto P3I radio protocol.
@@ -139,8 +139,8 @@ Number|Part|Qty|Picture|Source
 To build SoftRF software from source code, please, follow [these instructions](https://github.com/lyusupov/SoftRF/tree/master/software/firmware/source#raspberry-pi).
 
 As a result of the build, two program binaries will become created:
-- **SoftRF** - the program code designed to work with Raspberry Pi's primary SPI bus (SPI 0);
-- **SoftRF-aux** - the same program but to run over auxiliary SPI bus (SPI 1).
+- **SoftRF** - the program code designed to work with Raspberry Pi's primary SPI bus (SPI 0), TCP input port is 30007;
+- **SoftRF-aux** - the same program but to run over auxiliary SPI bus (SPI 1), TCP input port is 30008.
 
 ## Use cases
 
