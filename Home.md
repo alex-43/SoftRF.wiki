@@ -38,7 +38,7 @@ Welcome to the SoftRF wiki!
     * [Bill of materials](https://github.com/lyusupov/SoftRF/wiki/UAV-BOM)
     * [Wiring and pin-out](https://github.com/lyusupov/ESP32-NODEMCU-ADAPTER)
     * [Enclosure](https://github.com/lyusupov/SoftRF/tree/master/case/UAV)
-* [Raspberry Edition](https://github.com/lyusupov/SoftRF/wiki/Raspberry-Edition)
+* [Raspberry Edition](Raspberry-Edition)
 * [Retro Edition](https://github.com/lyusupov/SoftRF/wiki/Retro-Edition)
 
 * SkyView
