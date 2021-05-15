@@ -1,0 +1,11 @@
+Wire Num.|NodeMCU pin|NRF905 module
+---|---|---
+1|D0|TXEN
+2|D2|PWR
+3|D4|CE
+4|D5|SCK
+5|D6|MISO
+6|D7|MOSI
+7|D8|CSN
+8|3V3|VCC
+9|GND|GND

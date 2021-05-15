@@ -1,0 +1,216 @@
+![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/Badge-18.jpg)
+
+<br>
+<br>
+
+* [Compatibility](https://github.com/lyusupov/SoftRF/wiki/Badge-Edition#compatibility-1)
+* [Display views](https://github.com/lyusupov/SoftRF/wiki/Badge-Edition#display-views)
+* [Comparison with Prime Edition MkII](https://github.com/lyusupov/SoftRF/wiki/Badge-Edition#comparison-with-prime-edition-mkii)
+* [Disclaimer](https://github.com/lyusupov/SoftRF/wiki/Badge-Edition#disclaimer)
+* [Bill of materials](https://github.com/lyusupov/SoftRF/wiki/Badge-Edition#bill-of-materials)
+    * [Required](https://github.com/lyusupov/SoftRF/wiki/Badge-Edition#required)
+    * [Recommended](https://github.com/lyusupov/SoftRF/wiki/Badge-Edition#recommended)
+    * [Optional](https://github.com/lyusupov/SoftRF/wiki/Badge-Edition#optional)
+* [Quick start](https://github.com/lyusupov/SoftRF/wiki/Badge-Edition#quick-start)
+* [Settings](https://github.com/lyusupov/SoftRF/wiki/Badge-Edition#settings)
+* [Enclosure](https://github.com/lyusupov/SoftRF/wiki/Badge-Edition#enclosure)
+* [Buttons](https://github.com/lyusupov/SoftRF/wiki/Badge-Edition#buttons)
+* [LEDs](https://github.com/lyusupov/SoftRF/wiki/Badge-Edition#leds)
+* [Battery life](https://github.com/lyusupov/SoftRF/wiki/Badge-Edition#battery-life)
+* [Links](https://github.com/lyusupov/SoftRF/wiki/Badge-Edition#additional-information-on-t-echo-board)
+
+**Badge Edition** is a variant of [SoftRF](https://github.com/lyusupov/SoftRF) DIY GA proximity awareness device been implemented in a small, lightweight board form factor.
+
+It is supposed to require minimal skills from a builder to begin with and gives an opportunity to evaluate if the SoftRF technology is appropriate for your needs.<br>
+<br>
+The **Badge** is based upon third-party's hardware - [**LilyGO&#174; T-Echo**](https://github.com/lyusupov/SoftRF/wiki/Badge-Edition#required) board, which is available for direct purchase from manufacturer at more or less reasonable price<!-- (20+ USD)-->.<br>
+
+<!-- &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="https://github.com/lyusupov/SoftRF/blob/master/documents/images/bom/CubeCell-GPS.jpg" width="400" height="208"> -->
+
+
+**T-Echo** is:
+* a multipurpose ,
+* DIY-friendly ,
+* low power ,
+* lightweight
+
+\- LoRaWAN GNSS assets tracker board.<br>
+<br>
+The **T-Echo** is an example of cutting edge technology. It contains:
+* Nordic nRF52840 Low Power MCU ;
+* Semtech SX1262 Long Range Low Power RF Transceiver ;
+* Quectel L76K Low Power GNSS (GPS/GLONASS/BD) Receiver module ;
+* GooDisplay® 1.54" SPI e-Paper display ;
+* Bosch BME280 I<sup>2</sup>C Humidity and Pressure Sensor ;
+* Macronix MX25R1635F 2 Mbytes QSPI flash memory storage
+
+## Compatibility <sup>1</sup>
+Type|Protocol|FLARM|OGN tracker|PilotAware|Skytraxx|SoftRF
+---|---|---|---|---|---|---
+Radio|FLARM AIR V6|<p align="center">![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/check-mark_32.png)</p>|||<p align="center">![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/check-mark_yellow_32.png)</p>|<p align="center">![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/check-mark_32.png)</p>
+&nbsp;|<p align="center">OGNTP</p>||<p align="center">![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/check-mark_32.png)</p>|||<p align="center">![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/check-mark_32.png)</p>
+&nbsp;|<p align="center">P3I</p>|||<p align="center">![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/check-mark_32.png)</p>||<p align="center">![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/check-mark_32.png)</p>
+&nbsp;|<p align="center">FANET+</p>||||<p align="center">![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/check-mark_32.png)</p>|<p align="center">![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/check-mark_32.png)</p>
+Data|FLARM NMEA|<p align="center">![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/check-mark_32.png)</p>|<p align="center">![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/check-mark_32.png)</p>|<p align="center">![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/check-mark_32.png)</p>||<p align="center">![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/check-mark_32.png)</p>
+&nbsp;|Garmin GDL90|||<p align="center">![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/check-mark_32.png)</p>||<p align="center">![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/check-mark_32.png)</p>
+&nbsp;|<p align="center">MAVLINK</p>|<p align="center">![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/check-mark_32.png)</p>|<p align="center">![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/check-mark_32.png)</p>|||<p align="center">![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/check-mark_32.png)</p>
+&nbsp;|<p align="center">Dump1090 &nbsp;</p>|||||<p align="center">![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/check-mark_32.png)</p>
+
+<sup>1</sup> - it is necessary for a reader to distinguish the difference between statement "**compatible**"
+and statement "**fully compatible**".<br>
+&nbsp;&nbsp;&nbsp;&nbsp; SoftRF implements only a reasonable minimum of the protocols specs.
+No "bells and whistles" so far.
+
+## Display views
+
+There are five different screens available:
+* Radar
+* Text
+* Status
+* Baro
+* UTC Clock
+
+You can use [Mode button](https://github.com/lyusupov/SoftRF/wiki/Badge-Edition#mode-button-function) to switch between these screens.
+
+<br>
+
+![](https://raw.githubusercontent.com/lyusupov/SoftRF/master/documents/images/Badge-5.jpg)|![](https://raw.githubusercontent.com/lyusupov/SoftRF/master/documents/images/Badge-6.jpg)|![](https://raw.githubusercontent.com/lyusupov/SoftRF/master/documents/images/Badge-8.jpg)
+:---:|:---:|:---:
+![](https://raw.githubusercontent.com/lyusupov/SoftRF/master/documents/images/Badge-16.jpg)|![](https://raw.githubusercontent.com/lyusupov/SoftRF/master/documents/images/Badge-7.jpg)
+
+<br>
+
+## Comparison with [Prime Edition MkII](https://github.com/lyusupov/SoftRF/wiki/Prime-Edition-MkII)
+
+<img src="https://github.com/lyusupov/SoftRF/raw/master/documents/images/Badge-20.jpg" height="296" width="400">
+
+## Disclaimer
+
+SoftRF firmware for Badge Edition is distributed in the hope that it will be useful, but WITHOUT ANY WARRANTY; without even the implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  
+
+Author of SoftRF firmware:
+- will reject any hardware related claims associated with LilyGO&#174; T-Echo board. Ask for support from seller or manufacturer ;
+- reserves the right to suspend or terminate support of LilyGO&#174; T-Echo in the firmware at any time.
+
+For the time being ( Apr'21 ) there were **no** critical hardware issues reported for current version of the T-Echo board. However things my change over the time...<br>
+If you have issues with bringing up your new LilyGO&#174; T-Echo or just not happy with the board - be prepared to execute your Purchase Protection plan.
+
+## Bill of materials
+
+### Required
+
+Number|Part|Qty|Picture|Source
+---|---|---|---|--- 
+1|LilyGO&#174;<br>T-Echo&nbsp;<sup>2</sup>|1|TBD|TBD<br> 
+
+<sup>2</sup> - **868 MHz** variant is applicable for these world regions: **EU**, **RU**, **NZ**, **SA**, **IN** ;<br>
+&nbsp;&nbsp;&nbsp;&nbsp; **915 MHz** - **US**, **CA**, **AU**, **KR**, **IL** ;<br>
+&nbsp;&nbsp;&nbsp;&nbsp; **433 MHz** - **CN** .<br>
+<br>
+
+### Recommended
+
+Number|Part|Qty|Picture|Source
+---|---|---|---|---
+1|803040 1000mAh Li-Po battery|1|![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/bom/lipo803040.jpg)|[AliExpress](https://s.click.aliexpress.com/e/_9vqJqC)<br>
+2|Antenna <br>868 MHz <sup>3</sup>|1|![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/bom/ant_868_2.jpg)|[AliExpress](https://www.aliexpress.com/item/32879401562.html)
+3|SMA female to uFL adapter|1|![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/bom/SMA-IPEX.jpg)|[AliExpress](https://s.click.aliexpress.com/e/_AZ3TLT)<br>
+4|Double faced adhesive foam tape|1|![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/bom/foamtape.jpg)|[AliExpress](https://www.aliexpress.com/item/32963621683.html)<br> 
+
+<sup>3</sup> - **868 MHz** variant is applicable for these world regions: **EU**, **RU**, **NZ**, **SA**, **IN** ;<br>
+&nbsp;&nbsp;&nbsp;&nbsp; **915 MHz** - **US**, **CA**, **AU**, **KR**, **IL** ;<br>
+&nbsp;&nbsp;&nbsp;&nbsp; **433 MHz** - **CN** .<br>
+<br>
+
+### Optional
+
+Number|Part|Qty|Picture|Source
+---|---|---|---|--- 
+1|868 MHz SMA dipole antenna&nbsp;<sup>4</sup>|1|![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/bom/ant_868_1.jpg)|[AliExpress](https://www.aliexpress.com/item/32811191641.html)
+2|Antenna <br>868 MHz <sup>4</sup>|1|![](https://github.com/lyusupov/SoftRF/blob/master/documents/images/bom/ant1.jpg)|[EBay](http://www.ebay.com/itm/868mhz-antenna-868-mhz-WHIP-ANTENNA-Ham-Radio-long-range-transceiver-RF-Solution-/262595176897)<br>[AliExpress 1](https://www.aliexpress.com/item/868MHz-whip-wireless-antenna-RF-Solution-antenna-SMA-Male-1pcs/32811207766.html)&nbsp;[2](https://www.aliexpress.com/item/Antenna-868-Mhz-3dbi-Rubber-antenna-with-SMA-Plug-straight-connector/1553321879.html)
+3|ST-LINK V2 adapter <sup>5</sup>|1|![](https://raw.githubusercontent.com/lyusupov/SoftRF/master/documents/images/t-watch-lora-2.jpg)|[AliExpress](https://s.click.aliexpress.com/e/_9GLP8Y)
+
+<sup>4</sup> - **868 MHz** variant is applicable for these world regions: **EU**, **RU**, **NZ**, **SA**, **IN** ;<br>
+&nbsp;&nbsp;&nbsp;&nbsp; **915 MHz** - **US**, **CA**, **AU**, **IL**, **KR** ;<br>
+&nbsp;&nbsp;&nbsp;&nbsp; **433 MHz** - **CN** .<br>
+<sup>5</sup> - ST-LINK V2 is able to operate with 3.3V logic levels only. For 1.8V logic levels - you should consider to use genuine SEGGER J-LINK or similar equipment.
+
+<br>
+
+## Quick start
+
+Use [these instructions](https://github.com/lyusupov/SoftRF/wiki/Badge-Edition.-Quick-start) to start operating with your delivered **Badge** board.
+
+## Settings
+
+Procedure of settings change is very similar to that the [Dongle Edition has](https://github.com/lyusupov/SoftRF/wiki/Dongle-settings).<br>
+Settings description is located [there](https://github.com/lyusupov/SoftRF/wiki/Settings).
+
+If you are an application developer and you think about to add the **Badge** configuration menu into your software, please, use:
+* [C/C++ header file](https://github.com/lyusupov/SoftRF/blob/master/software/app/interface/SoftRF.h) and
+* [example of usage](https://github.com/lyusupov/SoftRF/blob/master/software/firmware/source/SkyWatch/NMEAHelper.cpp#L467) (in **SkyWatch**)
+
+## Enclosure
+
+STL files of 3D printable enclosure are available. For details, please, read [this page](https://github.com/lyusupov/SoftRF/tree/master/case/Badge).
+
+<br>
+
+<img src="https://github.com/lyusupov/SoftRF/raw/master/documents/images/Badge-19.jpg" height="312" width="400">
+
+<br>
+<br>
+
+## Buttons
+
+<img src="https://github.com/lyusupov/SoftRF/raw/master/documents/images/Badge-21.jpg" height="289" width="400">
+
+### Mode button function
+
+When unit is **Off**:<br>
+- press and release mode button to turn the unit **On**.
+
+When unit is **On**:<br>
+- press and release mode button to cycle between display view modes, or
+- press and release mode button 2 times to toggle display backlight On/Off, or
+- press and keep holding mode button for 2-3 seconds to turn the unit **Off**.
+
+### Touch button function
+
+- **Radar** view - cycle between zoom levels <br>
+- **Text** view &nbsp;&nbsp; - cycle between aircraft info pages <br>
+
+### Reset button function
+
+- press and release reset button one time to restart the SoftRF unit, or
+- press and release reset button 2 times to proceed into [firmware download mode](https://github.com/lyusupov/SoftRF/tree/master/software/firmware/binaries#nrf52840).
+
+<br>
+
+## LEDs
+
+<img src="https://github.com/lyusupov/SoftRF/raw/master/documents/images/Badge-22.jpg" height="276" width="400">
+
+<br>
+<br>
+
+Red &nbsp;&nbsp;&nbsp; LED - indicates battery charging status and/or power supply over micro-USB port _(when battery is not connected)_ ;<br>
+Green LED - indicates unit power on status ;<br>
+Blue &nbsp;&nbsp; LED - indicates Bluetooth LE activity.<br>
+
+## Battery life
+
+Current consumption from 3.7 Volt battery:
+
+Mode|Average current
+---|--- 
+Active<br>backlight OFF|<p align="center">42 mA</p>
+Active<br>backlight ON|<p align="center">55 mA</p>
+Sleep|<p align="center">0.15 mA</p> 
+
+Operating time from a full charge depends on your actual battery capacity.
+
+## Additional information on T-Echo board
+
+1. [LilyGO&#174; website](http://www.lilygo.cn/) <!-- prod_view.aspx?Id=1265) -->
+
