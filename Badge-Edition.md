@@ -206,7 +206,7 @@ Mode|Average current
 ---|--- 
 Active<br>backlight OFF|<p align="center">42 mA</p>
 Active<br>backlight ON|<p align="center">55 mA</p>
-Sleep|<p align="center">0.15 mA</p> 
+Sleep|<p align="center">0.25 mA</p> 
 
 Operating time from a full charge depends on your actual battery capacity.
 
