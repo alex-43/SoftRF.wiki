@@ -81,7 +81,7 @@ There are five different screens available:
 
 You can use [Mode button](https://github.com/lyusupov/SoftRF/wiki/Badge-Edition#mode-button-function) to switch between these screens.
 
-The display views are explained on [this page](https://github.com/lyusupov/SoftRF/wiki/Badge-Edition.-Display-views).
+The display views are better explained on [this page](https://github.com/lyusupov/SoftRF/wiki/Badge-Edition.-Display-views).
 
 <br>
 
