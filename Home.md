@@ -1,4 +1,3 @@
-Welcome to the SoftRF wiki!
 
 ![](https://github.com/lyusupov/SoftRF/blob/master/documents/images/first-five-units.jpg)
 
