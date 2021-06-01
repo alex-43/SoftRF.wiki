@@ -43,6 +43,8 @@ At least one air traffic object has to be located within operating range of the 
 
 ![](https://raw.githubusercontent.com/lyusupov/SoftRF/master/documents/images/Badge-16.jpg)
 
+**ATTENTION**: 'Baro' page is not available when the air pressure sensor is missing.
+
 ## UTC Clock
 
 ![](https://raw.githubusercontent.com/lyusupov/SoftRF/master/documents/images/Badge-7.jpg)
