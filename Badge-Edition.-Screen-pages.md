@@ -39,3 +39,12 @@ Present GNSS **CoG** is **33** degrees relative to North.<br>
 
 ![](https://raw.githubusercontent.com/lyusupov/SoftRF/master/documents/images/Badge-7.jpg)
 
+The **Badge** uses internal RTC component to operate the clock. The clock are powered by a separate battery and/or main 3.7V Li-Po battery.<br>
+
+Every time you power on the **Badge** - the device will try to sync the clock up with precise GNSS satellites time. So, if you see that the UTC time on the screen is not available or invalid - move your **Badge** into an area of good GPS/GLONASS reception, then wait for a first fix.<br>
+
+Small 'battery' icon in the right upper corner indicates battery charge level.<br>
+
+When the **Badge** has positive Bluetooth LE connection with a wireless client - the Bluetooth icon will show up near the battery one.<br>
+
+
