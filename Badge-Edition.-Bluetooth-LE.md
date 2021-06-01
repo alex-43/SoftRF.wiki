@@ -4,14 +4,14 @@ These BLE services are available:
 * Bluefruit device information
 * OTA firmware update
 
-You cam use [Bluefruit Connect](https://play.google.com/store/apps/details?id=com.adafruit.bluefruit.le.connect) application to read **Badge Edition** device information:
+You can use [Bluefruit Connect](https://play.google.com/store/apps/details?id=com.adafruit.bluefruit.le.connect) application to read **Badge Edition** device information:
  
 ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/Badge-23.jpg)
 
 <br>
 <br>
 
-[XCSoar](https://play.google.com/store/apps/details?id=org.xcsoar) application 'Device Monitor' page:
+'Device Monitor' page of [XCSoar](https://play.google.com/store/apps/details?id=org.xcsoar) application:
 
 <br>
 
@@ -19,7 +19,7 @@ You cam use [Bluefruit Connect](https://play.google.com/store/apps/details?id=co
 
 <br>
 
-[LK8000](https://play.google.com/store/apps/details?id=org.lk8000.beta) application 'Device Monitor' page:
+'Device Monitor' page of [LK8000](https://play.google.com/store/apps/details?id=org.lk8000.beta) application:
 
 <br>
 
@@ -27,7 +27,7 @@ You cam use [Bluefruit Connect](https://play.google.com/store/apps/details?id=co
 
 <br>
 
-[Serial Bluetooth Terminal](https://play.google.com/store/apps/details?id=de.kai_morich.serial_bluetooth_terminal) connection log:
+[Serial Bluetooth Terminal](https://play.google.com/store/apps/details?id=de.kai_morich.serial_bluetooth_terminal) app connection log:
 
 <br>
 
@@ -35,7 +35,7 @@ You cam use [Bluefruit Connect](https://play.google.com/store/apps/details?id=co
 
 <br>
 
-OTA firmware update with [nRF Connect for Mobile](https://play.google.com/store/apps/details?id=no.nordicsemi.android.mcp) application:
+SoftRF OTA firmware update with [nRF Connect for Mobile](https://play.google.com/store/apps/details?id=no.nordicsemi.android.mcp) application:
 
 <br>
 
