@@ -23,6 +23,8 @@ It means that, when your primary traffic display is the XCSoar or LK8000 app run
 
 ![](https://raw.githubusercontent.com/lyusupov/SoftRF/master/documents/images/Badge-5.jpg)
 
+**ATTENTION**: 'Radar' screen needs for the **Badge** to get a positive 3D GNSS fix first. When the fix is not available - '**NO FIX**' message will appear on the display.
+
 This illustration shows **one traffic** object located about **1 km left** and it is **higher** than the **Badge** carrier aircraft.
 
 Present GNSS **CoG** is **33** degrees relative to North.
@@ -32,6 +34,10 @@ Present GNSS **CoG** is **33** degrees relative to North.
 ## Text
 
 ![](https://raw.githubusercontent.com/lyusupov/SoftRF/master/documents/images/Badge-6.jpg)
+
+**ATTENTION**: 'Text' screen needs for the **Badge** to get a positive 3D GNSS fix first. When the fix is not available - '**NO FIX**' message will appear on the display.
+
+At least one air traffic object has to be located within operating range of the device. In the case if there is no any traffic nearby - '**NO TRAFFIC**' message will appear on the display.
 
 ## Baro
 
