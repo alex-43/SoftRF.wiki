@@ -4,7 +4,7 @@
 * [Baro ](https://github.com/lyusupov/SoftRF/wiki/Badge-Edition.-Display-views#baro)
 * [UTC Clock](https://github.com/lyusupov/SoftRF/wiki/Badge-Edition.-Display-views#utc-clock)
 
-Regardless of the display screen being selected the **Badge Edition** does execute the same background tasks all the time.<br>
+Regardless of the screen page being selected, the **Badge Edition** does execute the same background tasks all the time.<br>
 It means that, when your primary traffic display is the XCSoar or LK8000 app running on a mobile device connected to the **Badge** by Bluetooth LE - it is safe to switch the **Badge** into 'UTC clock', 'Status' or 'Baro' screen mode and you will not loose anything this case.
 
 ## Status
