@@ -23,6 +23,10 @@ It means that, when your primary traffic display is the XCSoar or LK8000 app run
 
 ![](https://raw.githubusercontent.com/lyusupov/SoftRF/master/documents/images/Badge-5.jpg)
 
+This illustration shows **one traffic** object located about **1 km left** and it is **higher** than the **Badge** carrier aircraft.<br>
+Present GNSS **CoG** is **33** degrees relative to North.<br>
+**Full scale** of the radar screen is currently set to **4 km** _(2km left, 2 km right, 2 km ahead, 2 km behind)_. 
+
 ## Text
 
 ![](https://raw.githubusercontent.com/lyusupov/SoftRF/master/documents/images/Badge-6.jpg)
