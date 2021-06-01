@@ -71,15 +71,17 @@ No "bells and whistles" so far.
 ## Display views
 
 There are five different screens available:
-* Radar
-* Text
-* Status
-* Baro <sup>3</sup>
-* UTC Clock
+* [Radar](https://github.com/lyusupov/SoftRF/wiki/Badge-Edition.-Display-views#radar)
+* [Text](https://github.com/lyusupov/SoftRF/wiki/Badge-Edition.-Display-views#text)
+* [Status](https://github.com/lyusupov/SoftRF/wiki/Badge-Edition.-Display-views#status)
+* [Baro ](https://github.com/lyusupov/SoftRF/wiki/Badge-Edition.-Display-views#baro) <sup>3</sup>
+* [UTC Clock](https://github.com/lyusupov/SoftRF/wiki/Badge-Edition.-Display-views#utc-clock)
 
 <sup>3</sup> - 'Baro' page is not available when the air pressure sensor is missing.<br>
 
 You can use [Mode button](https://github.com/lyusupov/SoftRF/wiki/Badge-Edition#mode-button-function) to switch between these screens.
+
+The display views are explained on [this page](https://github.com/lyusupov/SoftRF/wiki/Badge-Edition.-Display-views).
 
 <br>
 
