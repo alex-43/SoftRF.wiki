@@ -16,6 +16,7 @@
 * [Enclosure](https://github.com/lyusupov/SoftRF/wiki/Badge-Edition#enclosure)
 * [Buttons](https://github.com/lyusupov/SoftRF/wiki/Badge-Edition#buttons)
 * [LEDs](https://github.com/lyusupov/SoftRF/wiki/Badge-Edition#leds)
+* [Bluetooth LE](https://github.com/lyusupov/SoftRF/wiki/Badge-Edition#bluetooth-le)
 * [Battery life](https://github.com/lyusupov/SoftRF/wiki/Badge-Edition#battery-life)
 * [Links](https://github.com/lyusupov/SoftRF/wiki/Badge-Edition#additional-information-on-t-echo-board)
 
@@ -195,8 +196,32 @@ When unit is **On**:<br>
 <br>
 
 Red &nbsp;&nbsp;&nbsp; LED - indicates battery charging status and/or power supply over micro-USB port _(when battery is not connected)_ ;<br>
-Green LED - indicates unit power on status ;<br>
+Green LED - indicates unit power on status. Flashing green LED indicates low battery charge level ;<br>
 Blue &nbsp;&nbsp; LED - indicates Bluetooth LE activity.<br>
+
+## Bluetooth LE
+
+Factory default data output setting is to deliver GNSS and traffic information over Bluetooth LE in NMEA plain-text format.
+
+![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/Badge-24.jpg)
+
+These Bluetooth LE services are available:
+* UART (both HM-10 and Nordic ones)
+* Battery
+* Bluefruit device information
+* OTA firmware update
+
+<img src="https://github.com/lyusupov/SoftRF/raw/master/documents/images/Badge-26.jpg" height="515" width="300">
+
+<br>
+<br>
+
+This is a list of mobile applications that are known good to operate with the **Badge Edition** over Bluetooth LE:
+* [XCSoar](https://play.google.com/store/apps/details?id=org.xcsoar)
+* [LK8000](https://play.google.com/store/apps/details?id=org.lk8000.beta)
+* [Bluefruit Connect](https://play.google.com/store/apps/details?id=com.adafruit.bluefruit.le.connect)
+* [nRF Connect for Mobile](https://play.google.com/store/apps/details?id=no.nordicsemi.android.mcp)
+* [Serial Bluetooth Terminal](https://play.google.com/store/apps/details?id=de.kai_morich.serial_bluetooth_terminal)
 
 ## Battery life
 
