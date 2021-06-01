@@ -23,9 +23,11 @@ It means that, when your primary traffic display is the XCSoar or LK8000 app run
 
 ![](https://raw.githubusercontent.com/lyusupov/SoftRF/master/documents/images/Badge-5.jpg)
 
-This illustration shows **one traffic** object located about **1 km left** and it is **higher** than the **Badge** carrier aircraft.<br>
-Present GNSS **CoG** is **33** degrees relative to North.<br>
-**Full scale** of the radar screen is currently set to **4 km** _(2km left, 2 km right, 2 km ahead, 2 km behind)_. 
+This illustration shows **one traffic** object located about **1 km left** and it is **higher** than the **Badge** carrier aircraft.
+
+Present GNSS **CoG** is **33** degrees relative to North.
+
+**Full scale** of the radar screen is currently set to **4 km**. Thus, the 'radar' coverage area is 2km left, 2 km right, 2 km ahead and 2 km behind - all relative to your SoftRF device location. 
 
 ## Text
 
@@ -39,12 +41,12 @@ Present GNSS **CoG** is **33** degrees relative to North.<br>
 
 ![](https://raw.githubusercontent.com/lyusupov/SoftRF/master/documents/images/Badge-7.jpg)
 
-The **Badge** uses internal RTC component to operate the clock. The clock are powered by a separate battery and/or main 3.7V Li-Po battery.<br>
+The **Badge** uses internal RTC component to operate the clock. The clock are powered by a separate battery and/or main 3.7V Li-Po battery.
 
-Every time you power on the **Badge** - the device will try to sync the clock up with precise GNSS satellites time. So, if you see that the UTC time on the screen is not available or invalid - move your **Badge** into an area of good GPS/GLONASS reception, then wait for a first fix.<br>
+Every time you power on the **Badge** - the device will try to sync the clock up with precise GNSS satellites time. So, if you see that the UTC time on the screen is not available or invalid - move your **Badge** into an area of good GPS/GLONASS reception, then wait for a first fix.
 
-Small 'battery' icon in the right upper corner indicates battery charge level.<br>
+Small 'battery' icon in the right upper corner indicates battery charge level.
 
-When the **Badge** has positive Bluetooth LE connection with a wireless client - the Bluetooth icon will show up near the battery one.<br>
+When the **Badge** has positive Bluetooth LE connection with a wireless client - the Bluetooth icon will show up near the battery one.
 
 
