@@ -8,7 +8,7 @@
     * [Part 2](https://github.com/lyusupov/SoftRF/raw/master/documents/SoftRF-release-2.pdf) (PDF, March 2017) <!-- ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/new-icon.jpg) -->
 * [Badge Edition](https://github.com/lyusupov/SoftRF/wiki/Badge-Edition) ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/new-icon.jpg)
     * [Quick start](https://github.com/lyusupov/SoftRF/wiki/Badge-Edition.-Quick-start)
-    * [Display views](https://github.com/lyusupov/SoftRF/wiki/Badge-Edition.-Display-views)
+    * [Screen pages](https://github.com/lyusupov/SoftRF/wiki/Badge-Edition.-Screen-pages)
     * [Bluetooth LE](https://github.com/lyusupov/SoftRF/wiki/Badge-Edition.-Bluetooth-LE)
     * [Enclosure](https://github.com/lyusupov/SoftRF/tree/master/case/Badge)
 * [Prime Edition MkII](https://github.com/lyusupov/SoftRF/wiki/Prime-Edition-MkII) ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/hot_icon.jpg)
