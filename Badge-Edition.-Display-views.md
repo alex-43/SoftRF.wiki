@@ -1,8 +1,8 @@
-* [Status]()
-* [Radar]()
-* [Text]()
-* [Baro ]()
-* [UTC Clock]()
+* [Status](https://github.com/lyusupov/SoftRF/wiki/Badge-Edition.-Display-views#status)
+* [Radar](https://github.com/lyusupov/SoftRF/wiki/Badge-Edition.-Display-views#radar)
+* [Text](https://github.com/lyusupov/SoftRF/wiki/Badge-Edition.-Display-views#text)
+* [Baro ](https://github.com/lyusupov/SoftRF/wiki/Badge-Edition.-Display-views#baro)
+* [UTC Clock](https://github.com/lyusupov/SoftRF/wiki/Badge-Edition.-Display-views#utc-clock)
 
 ## Status
 
