@@ -252,5 +252,5 @@ Operating time from a full charge depends on your actual battery capacity.
 ## Additional information on T-Echo board
 
 1. [LilyGO&#174; website](http://www.lilygo.cn/) <!-- prod_view.aspx?Id=1265) -->
-2. LilyGO&#174; video on Twitter [1](https://twitter.com/lilygo9/status/1383323118756712457) , [2](https://twitter.com/lilygo9/status/1399289337997529089)
+2. LilyGO&#174; video on Twitter [1](https://twitter.com/lilygo9/status/1383323118756712457) , [2](https://twitter.com/lilygo9/status/1399289337997529089), [3](https://twitter.com/lilygo9/status/1400454056246616070)
 
