@@ -45,7 +45,7 @@ The **Mini** is based upon third-party's hardware - [**Heltec Cubecell-GPS**](ht
 The **Cubecell-GPS** is an example of cutting edge technology. It contains:
 * Cypress PSoC4100S Low Power MCU ;
 * Semtech SX1262 Long Range Low Power RF Transceiver ;
-* Air530 (GK9501 based) Low Power GNSS (GPS/GLONASS/BD) Receiver module ;
+* Air530 (GK9501 based) or Air530Z (AT6558 based) Low Power GNSS (GPS/GLONASS/BD) Receiver module ;
 * 0.96" 128x64 I<sup>2</sup>C OLED display
 
 ## Compatibility <sup>1</sup>
@@ -205,7 +205,7 @@ Number|Part|Qty|Picture|Source
 
 <br>
 
-The following parts are optional and could make sense for **Autonoumous device** use case.
+The following parts are optional and could make sense for **Autonomous device** use case.
 
 ### Optional
 
@@ -254,7 +254,7 @@ When unit is **Off**:<br>
 - press and release mode button to turn the unit **On**.
 
 When unit is **On**:<br>
-- press and release mode button to scroll onto next OLED infopage, or
+- press and release mode button to scroll onto next OLED information page, or
 - press and keep holding mode button for 2-3 seconds to turn the unit **Off**.
 
 ## LEDs
@@ -271,7 +271,7 @@ Current consumption from 3.7 Volt battery:
 Mode|Average current
 ---|--- 
 Active|<p align="center">56 mA</p>
-Sleep|<p align="center">0.7 mA</p> 
+Sleep|<p align="center">0.4 mA</p> 
 
 Operating time from a full charge depends on your actual battery capacity.
 
