@@ -84,7 +84,7 @@ This is a picture of the **Mini** and **Dongle**, side by side:
 <br>
 
 However, the **Mini**:
-* is certified _(by Heltec)_ to meet FCC and CE requirements,
+* is **certified** _(by Heltec)_ to meet **FCC and CE** requirements,
 * has micro-USB connector to supply power or/and data transfer, and
 * built-in 0.96" 128x64 I<sup>2</sup>C OLED display, and
 * push button with software defined function, and
