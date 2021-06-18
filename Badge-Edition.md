@@ -28,7 +28,9 @@ The **Badge** is a synergy of two leading edge technologies in one miniature uni
 
 It is supposed to require minimal skills from a builder to begin with and gives an opportunity to evaluate if the SoftRF technology is appropriate for your needs.<br>
 <br>
-The **Badge** is based upon a partner's hardware - [**LilyGO&#174; T-Echo**](https://github.com/lyusupov/SoftRF/wiki/Badge-Edition#required) board, which is available for direct purchase from manufacturer at more or less reasonable price<!-- (20+ USD)-->.<br>
+The **Badge** is based upon a partner's hardware - [**LilyGO&#174; T-Echo**](https://github.com/lyusupov/SoftRF/wiki/Badge-Edition#required) board, which is available for direct purchase from manufacturer at more or less reasonable price (40+ USD).<br>
+
+![](https://github.com/lyusupov/SoftRF/blob/master/documents/images/bom/t-echo-3.jpg)
 
 <!-- &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="https://github.com/lyusupov/SoftRF/blob/master/documents/images/bom/CubeCell-GPS.jpg" width="400" height="208"> -->
 
@@ -112,7 +114,7 @@ If you have issues with bringing up your new LilyGO&#174; T-Echo or just not hap
 
 Number|Part|Qty|Picture|Source
 ---|---|---|---|--- 
-1|LilyGO&#174;<br>T-Echo&nbsp;<sup>4</sup>&nbsp;<sup>5</sup>|1|TBD|TBD<br> 
+1|LilyGO&#174;<br>T-Echo&nbsp;<sup>4</sup>&nbsp;<sup>5</sup>|1|![](https://github.com/lyusupov/SoftRF/blob/master/documents/images/bom/t-echo-2.jpg)|[AliExpress](https://s.click.aliexpress.com/e/_9wz3pJ)<br> 
 
 
 <sup>4</sup> - some LilyGO&#174; T-Echo product variants may not have the pressure sensor. If you need it - make sure that the option is selected in your order ;<br>
@@ -126,27 +128,22 @@ Number|Part|Qty|Picture|Source
 Number|Part|Qty|Picture|Source
 ---|---|---|---|---
 1|803040 1000mAh Li-Po battery|1|![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/bom/lipo803040.jpg)|[AliExpress](https://s.click.aliexpress.com/e/_9vqJqC)<br>
-2|Antenna <br>868 MHz <sup>6</sup>|1|![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/bom/ant_868_2.jpg)|[AliExpress](https://www.aliexpress.com/item/32879401562.html)
-3|SMA female to uFL adapter|1|![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/bom/SMA-IPEX.jpg)|[AliExpress](https://s.click.aliexpress.com/e/_AZ3TLT)<br>
-4|Double faced adhesive foam tape|1|![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/bom/foamtape.jpg)|[AliExpress](https://www.aliexpress.com/item/32963621683.html)<br> 
-
-<sup>6</sup> - **868 MHz** variant is applicable for these world regions: **EU**, **RU**, **NZ**, **SA**, **IN** ;<br>
-&nbsp;&nbsp;&nbsp;&nbsp; **915 MHz** - **US**, **CA**, **AU**, **KR**, **IL** ;<br>
-&nbsp;&nbsp;&nbsp;&nbsp; **433 MHz** - **CN** .<br>
-<br>
+2|Double faced adhesive foam tape|1|![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/bom/foamtape.jpg)|[AliExpress](https://www.aliexpress.com/item/32963621683.html)<br> 
 
 ### Optional
 
 Number|Part|Qty|Picture|Source
 ---|---|---|---|--- 
-1|868 MHz SMA dipole antenna&nbsp;<sup>7</sup>|1|![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/bom/ant_868_1.jpg)|[AliExpress](https://www.aliexpress.com/item/32811191641.html)
-2|Antenna <br>868 MHz <sup>7</sup>|1|![](https://github.com/lyusupov/SoftRF/blob/master/documents/images/bom/ant1.jpg)|[EBay](http://www.ebay.com/itm/868mhz-antenna-868-mhz-WHIP-ANTENNA-Ham-Radio-long-range-transceiver-RF-Solution-/262595176897)<br>[AliExpress 1](https://www.aliexpress.com/item/868MHz-whip-wireless-antenna-RF-Solution-antenna-SMA-Male-1pcs/32811207766.html)&nbsp;[2](https://www.aliexpress.com/item/Antenna-868-Mhz-3dbi-Rubber-antenna-with-SMA-Plug-straight-connector/1553321879.html)
-3|ST-LINK V2 adapter <sup>8</sup>|1|![](https://raw.githubusercontent.com/lyusupov/SoftRF/master/documents/images/t-watch-lora-2.jpg)|[AliExpress](https://s.click.aliexpress.com/e/_9GLP8Y)
+1|868 MHz SMA dipole antenna&nbsp;<sup>6</sup>|1|![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/bom/ant_868_1.jpg)|[AliExpress](https://www.aliexpress.com/item/32811191641.html)
+2|Antenna <br>868 MHz <sup>6</sup>|1|![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/bom/ant_868_2.jpg)|[AliExpress](https://www.aliexpress.com/item/32879401562.html)
+3|SMA female to uFL adapter|1|![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/bom/SMA-IPEX.jpg)|[AliExpress](https://s.click.aliexpress.com/e/_AZ3TLT)<br>
+4|Antenna <br>868 MHz <sup>6</sup>|1|![](https://github.com/lyusupov/SoftRF/blob/master/documents/images/bom/ant1.jpg)|[EBay](http://www.ebay.com/itm/868mhz-antenna-868-mhz-WHIP-ANTENNA-Ham-Radio-long-range-transceiver-RF-Solution-/262595176897)<br>[AliExpress 1](https://www.aliexpress.com/item/868MHz-whip-wireless-antenna-RF-Solution-antenna-SMA-Male-1pcs/32811207766.html)&nbsp;[2](https://www.aliexpress.com/item/Antenna-868-Mhz-3dbi-Rubber-antenna-with-SMA-Plug-straight-connector/1553321879.html)
+5|ST-LINK V2 adapter <sup>7</sup>|1|![](https://raw.githubusercontent.com/lyusupov/SoftRF/master/documents/images/t-watch-lora-2.jpg)|[AliExpress](https://s.click.aliexpress.com/e/_9GLP8Y)
 
-<sup>7</sup> - **868 MHz** variant is applicable for these world regions: **EU**, **RU**, **NZ**, **SA**, **IN** ;<br>
+<sup>6</sup> - **868 MHz** variant is applicable for these world regions: **EU**, **RU**, **NZ**, **SA**, **IN** ;<br>
 &nbsp;&nbsp;&nbsp;&nbsp; **915 MHz** - **US**, **CA**, **AU**, **IL**, **KR** ;<br>
 &nbsp;&nbsp;&nbsp;&nbsp; **433 MHz** - **CN** .<br>
-<sup>8</sup> - ST-LINK V2 is able to operate with 3.3V logic levels only. For 1.8V logic levels - you should consider to use genuine SEGGER J-LINK or similar equipment.
+<sup>7</sup> - ST-LINK V2 is able to operate with 3.3V logic levels only. For 1.8V logic levels - you should consider to use genuine SEGGER J-LINK or similar equipment.
 
 <br>
 
@@ -173,6 +170,11 @@ STL files of 3D printable enclosure are available. For details, please, read [th
 
 <br>
 <br>
+
+There is also an option to purchase a molded plastic enclosure as a part of the **LilyGO&#174; T-Echo** board order:
+
+![](https://github.com/lyusupov/SoftRF/blob/master/documents/images/bom/t-echo-1.jpg)
+
 
 ## Buttons
 
