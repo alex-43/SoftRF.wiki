@@ -114,7 +114,7 @@ If you have issues with bringing up your new LilyGO&#174; T-Echo or just not hap
 
 Number|Part|Qty|Picture|Source
 ---|---|---|---|--- 
-1|LilyGO&#174;<br>T-Echo&nbsp;<sup>4</sup>&nbsp;<sup>5</sup>|1|![](https://github.com/lyusupov/SoftRF/blob/master/documents/images/bom/t-echo-2.jpg)|[AliExpress 1](https://s.click.aliexpress.com/e/_9wz3pJ)&nbsp;[2](https://s.click.aliexpress.com/e/_A1u5gH)&nbsp;[3](https://s.click.aliexpress.com/e/_9HVICt)<br> 
+1|LilyGO&#174;<br>T-Echo&nbsp;<sup>4</sup>&nbsp;<sup>5</sup>|1|![](https://github.com/lyusupov/SoftRF/blob/master/documents/images/bom/t-echo-2.jpg)|[AliExpress 1](https://s.click.aliexpress.com/e/_9wz3pJ)&nbsp;[2](https://s.click.aliexpress.com/e/_A1u5gH)&nbsp;[3](https://s.click.aliexpress.com/e/_9HVICt)<br>[Tindie](https://www.tindie.com/products/ttgo/lilygo-t-echo-nrf52840/) 
 
 
 <sup>4</sup> - some LilyGO&#174; T-Echo product variants may not have the pressure sensor. If you need it - make sure that the option is selected in your order ;<br>
