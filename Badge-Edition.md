@@ -17,6 +17,7 @@
 * [Buttons](https://github.com/lyusupov/SoftRF/wiki/Badge-Edition#buttons)
 * [LEDs](https://github.com/lyusupov/SoftRF/wiki/Badge-Edition#leds)
 * [Bluetooth LE](https://github.com/lyusupov/SoftRF/wiki/Badge-Edition#bluetooth-le)
+* [Two seater](https://github.com/lyusupov/SoftRF/wiki/Badge-Edition#two-seater)
 * [Battery life](https://github.com/lyusupov/SoftRF/wiki/Badge-Edition#battery-life)
 * [Links](https://github.com/lyusupov/SoftRF/wiki/Badge-Edition#additional-information-on-t-echo-board)
 
@@ -238,6 +239,22 @@ This is a list of mobile applications that are known good to operate with the **
 * [Serial Bluetooth Terminal](https://play.google.com/store/apps/details?id=de.kai_morich.serial_bluetooth_terminal)
 
 For more information, please, read this [**Bluetooth LE** page](https://github.com/lyusupov/SoftRF/wiki/Badge-Edition.-Bluetooth-LE).
+
+## Two seater
+
+One may consider to use [**SkyView EZ**](https://github.com/lyusupov/SoftRF/wiki/SkyView-EZ) as a second traffic display in a multiple seat aircraft.
+
+<img src="https://github.com/lyusupov/SoftRF/raw/master/documents/images/Badge-29.jpg" height="543" width="600">
+
+<br>
+<br>
+
+Recommended wireless connection method of the **SkyView** to the **Badge** is: **Bluetooth LE**<br>
+This is an example of the [**EZ** settings](https://github.com/lyusupov/SoftRF/wiki/SkyView-settings):
+
+<img src="https://github.com/lyusupov/SoftRF/raw/master/documents/images/Badge-30.jpg" height="457" width="300">
+
+<br>
 
 ## Battery life
 
