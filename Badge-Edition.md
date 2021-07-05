@@ -4,6 +4,7 @@
 <br>
 
 * [Compatibility](https://github.com/lyusupov/SoftRF/wiki/Badge-Edition#compatibility-1)
+* [Operating range](https://github.com/lyusupov/SoftRF/wiki/Badge-Edition#operating-range)
 * [Screen pages](https://github.com/lyusupov/SoftRF/wiki/Badge-Edition#screen-pages)
 * [Comparison with Prime Edition MkII](https://github.com/lyusupov/SoftRF/wiki/Badge-Edition#comparison-with-prime-edition-mkii)
 * [Disclaimer](https://github.com/lyusupov/SoftRF/wiki/Badge-Edition#disclaimer)
@@ -70,6 +71,24 @@ Data|FLARM NMEA|<p align="center">![](https://github.com/lyusupov/SoftRF/raw/mas
 and statement "**fully compatible**".<br>
 &nbsp;&nbsp;&nbsp;&nbsp; SoftRF implements only a reasonable minimum of the protocols specs.
 No "bells and whistles" so far.
+
+## Operating range
+
+Operating range of any radio device varies greatly of numerous factors, such as:
+* obstructions
+* local RF noise and reflection levels
+* frequency band and modulation type
+* antenna type and quality
+* transmit power level
+* weather<br>
+&nbsp; and many others...<br>
+
+This is an example of the **Badge** practical range flight test that has been taken at the following conditions:
+* 'stock' 868 MHz antennas
+* **FANET** (LoRa SF7 BW250 CR5) radio protocol
+* 14 dBm (25mW) transmit power level (**EU**)
+
+![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/Badge-28.jpg)
 
 ## Screen pages
 
