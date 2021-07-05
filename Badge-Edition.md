@@ -78,7 +78,7 @@ Operating range of any radio device varies greatly of numerous factors, such as:
 * obstructions
 * local RF noise and reflection levels
 * frequency band and modulation type
-* antenna type and quality
+* antenna type and quality; ground plane
 * transmit power level
 * weather<br>
 &nbsp; and many others...<br>
