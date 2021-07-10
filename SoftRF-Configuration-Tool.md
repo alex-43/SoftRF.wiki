@@ -35,7 +35,7 @@ If this app works for you - nice, if it doesn't - we basically don't care.
 
 2. Open up the downloaded file. This should trigger an installation procedure to start up ;
 
-It is recommended to do not allow for the app to access any private data sources, except Bluetooth:
+It is recommended to do not allow for the app to access any of private data sources, except Bluetooth:
 
 <img src="https://github.com/lyusupov/SoftRF/blob/master/documents/images/SoftRF_Tool-1.jpg" width="400" height="682">
 
