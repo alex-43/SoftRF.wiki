@@ -49,7 +49,8 @@ It is recommended to do not allow for the app to access any private data sources
 <br>
 
 3. Select your device connection method, such as: Bluetooth LE (BLE) or USB.<br>
-   When BLE is selected, the app will start to look for any available Bluetooth LE device in the vicinity.
+   When BLE is selected, the app will start to look for any available Bluetooth LE device in the vicinity.<br>
+   Tap on your SoftRF device name to connect.
 
 <br>
 
