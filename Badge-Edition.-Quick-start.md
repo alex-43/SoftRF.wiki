@@ -3,7 +3,9 @@
 
 ## General operations
 
-1. Download firmware binaries into your **Badge Edition**. Follow [these instructions](https://github.com/lyusupov/SoftRF/tree/master/software/firmware/binaries#nrf52840).
+1. Download firmware binaries into your **Badge Edition**. Follow [these instructions](https://github.com/lyusupov/SoftRF/tree/master/software/firmware/binaries#nrf52840). <sup>1</sup>
+
+    <sup>1</sup> - this operation is typically not required when the **T-Echo** board comes with factory pre-installed SoftRF firmware.<br>
 
 2. Turn on power of your SoftRF unit. A boot logo like this one should come up:
 
