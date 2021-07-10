@@ -23,10 +23,11 @@ If this app works for you - nice, if it doesn't - we basically don't care.
 
 * SoftRF firmware 1.0-**RC9** or higher
 * Android 5.0 or higher <sup>1</sup>
-* Bluetooth 4.0 or higher
+* Bluetooth 4.0 or higher <sup>2</sup>
 * USB Host
 
-<sup>1</sup> - this tool is not available for iOS yet
+<sup>1</sup> - this tool is not available for iOS yet<br>
+<sup>2</sup> - the app is not fully compatible with HM-10 hardware Bluetooth LE modules yet<br>
 
 ## Installation
 
