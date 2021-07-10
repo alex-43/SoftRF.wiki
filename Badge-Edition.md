@@ -55,6 +55,8 @@ The **T-Echo** is an example of cutting edge technology. It contains:
 
 <sup>1</sup> - some LilyGO&#174; T-Echo product variants may not have the pressure sensor. If you need it - make sure that the option is selected in your order.<br>
 
+Effective from June of year 2021 the **LilyGO&#174;** manufacturer has started to ship the **T-Echo** board with SoftRF firmware been pre-installed **by default**.
+
 ## Compatibility <sup>2</sup>
 Type|Protocol|FLARM|OGN tracker|PilotAware|Skytraxx|SoftRF
 ---|---|---|---|---|---|---
