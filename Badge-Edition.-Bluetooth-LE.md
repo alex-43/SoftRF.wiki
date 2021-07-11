@@ -4,7 +4,7 @@ These BLE services are available:
 * Bluefruit device information
 * OTA firmware update
 
-**ATTENTION**: There is only one active Bluetooth LE connection is possible. Prior to use the **Badge** together with a second application - you will need to terminate connection to the first one.
+**ATTENTION**: There is only one active Bluetooth LE connection possible. Prior to use the **Badge** together with a second application - you will need to terminate connection to the first one.
 
 You can use [Bluefruit Connect](https://play.google.com/store/apps/details?id=com.adafruit.bluefruit.le.connect) application to read **Badge Edition** device information:
  
