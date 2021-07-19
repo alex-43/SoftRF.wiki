@@ -49,7 +49,7 @@ At least one air traffic object has to be located within operating range of the 
 
 ![](https://raw.githubusercontent.com/lyusupov/SoftRF/master/documents/images/Badge-7.jpg)
 
-The **Badge** uses internal RTC component to operate the clock. The clock are powered by a separate battery and/or main 3.7V Li-Po battery.
+The **Badge** uses internal RTC component to operate the clock. The clock is powered by a separate battery and/or main 3.7V Li-Po battery.
 
 Every time you power on the **Badge** - the device will try to sync the clock up with precise GNSS satellites time. So, if you see that the UTC time on the screen is not available or invalid - move your **Badge** into an area of good GPS/GLONASS reception, then wait for a first fix.
 
