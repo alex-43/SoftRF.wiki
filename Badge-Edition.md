@@ -122,7 +122,7 @@ SoftRF operates with [Pressure Altitude](https://en.wikipedia.org/wiki/Pressure_
 
 The values from (optional) Bosch air pressure sensor are in use for:
 1) reporting of your aircraft climb or descent rate over radio. So other traffic will be able to anticipate convergence with you and make an avoidance maneuver well in advance ;
-2) reporting of your aircraft Pressure Altitude and climb/descent rate over NMEA or GDL90 data protocols to an application software connected to your **Badge**, such as **XCSoar** or **LK8000** ;
+2) reporting of your aircraft Pressure Altitude and climb/descent rate over NMEA or GDL90 data protocols to an application software connected to your **Badge**, such as: **XCSoar**, **LK8000**, **ForeFlight**, **Avare**, **SkyDemon**, etc... ;
 3) reporting of your aircraft Pressure Altitude on the [Baro](https://github.com/lyusupov/SoftRF/wiki/Badge-Edition.-Screen-pages#baro) screen. This value can be used as the altitude backup source when your primary instrument is inoperative ;
 4) reporting of the atmosphere pressure value on the [Baro](https://github.com/lyusupov/SoftRF/wiki/Badge-Edition.-Screen-pages#baro) screen. You can monitor it while on the ground to anticipate any upcoming weather change. 
 
