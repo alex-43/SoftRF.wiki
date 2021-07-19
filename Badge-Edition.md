@@ -51,7 +51,7 @@ The **T-Echo** is an example of cutting edge technology. It contains:
 * Semtech SX1262 Long Range Low Power RF Transceiver ;
 * Quectel L76K Low Power GNSS (GPS/GLONASS/BD) Receiver module ;
 * GooDisplay® 1.54" SPI e-Paper display ;
-* Macronix MX25R1635F 2 Mbytes QSPI flash memory storage ;
+* Macronix MX25R1635F or Zetta ZD25WQ16B 2 Mbytes QSPI flash memory storage ;
 * Bosch BME280 I<sup>2</sup>C Humidity and Pressure Sensor <sup>1</sup>
 
 <sup>1</sup> - some LilyGO&#174; T-Echo product variants may not have the pressure sensor. If you need it - make sure that the option is selected in your order.<br>
@@ -121,13 +121,15 @@ The screens are better explained on [this page](https://github.com/lyusupov/Soft
 SoftRF operates with [Pressure Altitude](https://en.wikipedia.org/wiki/Pressure_altitude) that belongs to the [International Standard Atmosphere (ISA)](https://en.wikipedia.org/wiki/International_Standard_Atmosphere) definition.
 
 The values from (optional) Bosch air pressure sensor are in use for:
-1) reporting of your aircraft climb or descent rate over radio. So other traffic will be able to anticipate convergence with you and make an avoidance maneuver well in advance ;
+1) reporting of your aircraft climb or descent rate over radio. So other traffic will be able to anticipate convergence with you and make an avoidance maneuver well in advance ; <sup>4</sup>
 2) reporting of your aircraft Pressure Altitude and climb/descent rate over NMEA or GDL90 data protocols to an application software connected to your **Badge**, such as: **XCSoar**, **LK8000**, **ForeFlight**, **Avare**, **SkyDemon**, etc... ;
 3) reporting of your aircraft Pressure Altitude on the [Baro](https://github.com/lyusupov/SoftRF/wiki/Badge-Edition.-Screen-pages#baro) screen. This value can be used as the altitude backup source when your primary instrument is inoperative ;
 4) reporting of the atmosphere pressure value on the [Baro](https://github.com/lyusupov/SoftRF/wiki/Badge-Edition.-Screen-pages#baro) screen. You can monitor it while on the ground to anticipate any upcoming weather change. 
 
 Is it a lot? Probably, not much...<br>
  However, the sensor option costs only a fraction of the whole **T-Echo** price tag. You should decide yourself - does it worth for you or it does not.
+
+<sup>4</sup> - some of the radio protocols do not support climb/descent rate reporting.<br>
 
 ## Comparison with [Prime Edition MkII](https://github.com/lyusupov/SoftRF/wiki/Prime-Edition-MkII)
 
@@ -150,11 +152,11 @@ If you have issues with bringing up your new LilyGO&#174; T-Echo or just not hap
 
 Number|Part|Qty|Picture|Source
 ---|---|---|---|--- 
-1|LilyGO&#174;<br>T-Echo&nbsp;<sup>4</sup>&nbsp;<sup>5</sup>|1|![](https://github.com/lyusupov/SoftRF/blob/master/documents/images/bom/t-echo-2.jpg)|[AliExpress 1](https://s.click.aliexpress.com/e/_9wz3pJ)&nbsp;[2](https://s.click.aliexpress.com/e/_A1u5gH)&nbsp;[3](https://s.click.aliexpress.com/e/_9HVICt)<br>[Tindie](https://www.tindie.com/products/ttgo/lilygo-t-echo-nrf52840/)<br>[Amazon](https://www.amazon.com/dp/B097T5TC3P) 
+1|LilyGO&#174;<br>T-Echo&nbsp;<sup>5</sup>&nbsp;<sup>6</sup>|1|![](https://github.com/lyusupov/SoftRF/blob/master/documents/images/bom/t-echo-2.jpg)|[AliExpress 1](https://s.click.aliexpress.com/e/_9wz3pJ)&nbsp;[2](https://s.click.aliexpress.com/e/_A1u5gH)&nbsp;[3](https://s.click.aliexpress.com/e/_9HVICt)<br>[Tindie](https://www.tindie.com/products/ttgo/lilygo-t-echo-nrf52840/)<br>[Amazon](https://www.amazon.com/dp/B097T5TC3P) 
 
 
-<sup>4</sup> - some LilyGO&#174; T-Echo product variants may not have the pressure sensor. If you need it - make sure that the option is selected in your order ;<br>
-<sup>5</sup> - **868 MHz** variant is applicable for these world regions: **EU**, **RU**, **NZ**, **SA**, **IN** ;<br>
+<sup>5</sup> - some LilyGO&#174; T-Echo product variants may not have the pressure sensor. If you need it - make sure that the option is selected in your order ;<br>
+<sup>6</sup> - **868 MHz** variant is applicable for these world regions: **EU**, **RU**, **NZ**, **SA**, **IN** ;<br>
 &nbsp;&nbsp;&nbsp;&nbsp; **915 MHz** - **US**, **CA**, **AU**, **KR**, **IL** ;<br>
 &nbsp;&nbsp;&nbsp;&nbsp; **433 MHz** - **CN** .<br>
 <br>
@@ -170,16 +172,16 @@ Number|Part|Qty|Picture|Source
 
 Number|Part|Qty|Picture|Source
 ---|---|---|---|--- 
-1|868 MHz SMA dipole antenna&nbsp;<sup>6</sup>|1|![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/bom/ant_868_1.jpg)|[AliExpress](https://www.aliexpress.com/item/32811191641.html)
-2|Antenna <br>868 MHz <sup>6</sup>|1|![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/bom/ant_868_2.jpg)|[AliExpress](https://www.aliexpress.com/item/32879401562.html)
+1|868 MHz SMA dipole antenna&nbsp;<sup>7</sup>|1|![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/bom/ant_868_1.jpg)|[AliExpress](https://www.aliexpress.com/item/32811191641.html)
+2|Antenna <br>868 MHz <sup>7</sup>|1|![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/bom/ant_868_2.jpg)|[AliExpress](https://www.aliexpress.com/item/32879401562.html)
 3|SMA female to uFL adapter|1|![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/bom/SMA-IPEX.jpg)|[AliExpress](https://s.click.aliexpress.com/e/_AZ3TLT)<br>
-4|Antenna <br>868 MHz <sup>6</sup>|1|![](https://github.com/lyusupov/SoftRF/blob/master/documents/images/bom/ant1.jpg)|[EBay](http://www.ebay.com/itm/868mhz-antenna-868-mhz-WHIP-ANTENNA-Ham-Radio-long-range-transceiver-RF-Solution-/262595176897)<br>[AliExpress 1](https://www.aliexpress.com/item/868MHz-whip-wireless-antenna-RF-Solution-antenna-SMA-Male-1pcs/32811207766.html)&nbsp;[2](https://www.aliexpress.com/item/Antenna-868-Mhz-3dbi-Rubber-antenna-with-SMA-Plug-straight-connector/1553321879.html)
-5|ST-LINK V2 adapter <sup>7</sup>|1|![](https://raw.githubusercontent.com/lyusupov/SoftRF/master/documents/images/t-watch-lora-2.jpg)|[AliExpress](https://s.click.aliexpress.com/e/_9GLP8Y)
+4|Antenna <br>868 MHz <sup>7</sup>|1|![](https://github.com/lyusupov/SoftRF/blob/master/documents/images/bom/ant1.jpg)|[EBay](http://www.ebay.com/itm/868mhz-antenna-868-mhz-WHIP-ANTENNA-Ham-Radio-long-range-transceiver-RF-Solution-/262595176897)<br>[AliExpress 1](https://www.aliexpress.com/item/868MHz-whip-wireless-antenna-RF-Solution-antenna-SMA-Male-1pcs/32811207766.html)&nbsp;[2](https://www.aliexpress.com/item/Antenna-868-Mhz-3dbi-Rubber-antenna-with-SMA-Plug-straight-connector/1553321879.html)
+5|ST-LINK V2 adapter <sup>8</sup>|1|![](https://raw.githubusercontent.com/lyusupov/SoftRF/master/documents/images/t-watch-lora-2.jpg)|[AliExpress](https://s.click.aliexpress.com/e/_9GLP8Y)
 
-<sup>6</sup> - **868 MHz** variant is applicable for these world regions: **EU**, **RU**, **NZ**, **SA**, **IN** ;<br>
+<sup>7</sup> - **868 MHz** variant is applicable for these world regions: **EU**, **RU**, **NZ**, **SA**, **IN** ;<br>
 &nbsp;&nbsp;&nbsp;&nbsp; **915 MHz** - **US**, **CA**, **AU**, **IL**, **KR** ;<br>
 &nbsp;&nbsp;&nbsp;&nbsp; **433 MHz** - **CN** .<br>
-<sup>7</sup> - ST-LINK V2 is able to operate with 3.3V logic levels only. For 1.8V logic levels - you should consider to use genuine SEGGER J-LINK or similar equipment.
+<sup>8</sup> - ST-LINK V2 is able to operate with 3.3V logic levels only. For 1.8V logic levels - you should consider to use genuine SEGGER J-LINK or similar equipment.
 
 <br>
 
@@ -307,7 +309,7 @@ Operating time from a full charge depends on your actual battery capacity.
 
 ## Additional information on T-Echo board
 
-1. [LilyGO&#174; website](http://www.lilygo.cn/claprod_view.aspx?Id=1364)
+1. [LilyGO&#174; product info](http://www.lilygo.cn/claprod_view.aspx?Id=1364)
 2. LilyGO&#174; T-Echo [product support pages on GitHub](https://github.com/Xinyuan-LilyGO/T-Echo)
 3. LilyGO&#174; video on Twitter [1](https://twitter.com/lilygo9/status/1383323118756712457) , [2](https://twitter.com/lilygo9/status/1399289337997529089) , [3](https://twitter.com/lilygo9/status/1400454056246616070)
 4. [Hackster.io article](https://www.hackster.io/news/lilygo-s-t-echo-is-a-tiny-battery-powered-epaper-display-with-lora-bluetooth-nfc-and-gps-radios-5b6e1ad5fb5e)
