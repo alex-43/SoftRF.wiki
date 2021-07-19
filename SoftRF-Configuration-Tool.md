@@ -31,7 +31,7 @@ If this app works for you - nice, if it doesn't - we basically don't care.
 
 ## Installation
 
-1. Download **APK** package file of the application from [this location](https://yadi.sk/d/2F24l3rZFxuPAw) ;
+1. Download **APK** package file of the application from [this location](https://disk.yandex.ru/d/2F24l3rZFxuPAw?ncrnd=8672) ;
 
 2. Open up the downloaded file. This should trigger an installation procedure to start up ;
 
