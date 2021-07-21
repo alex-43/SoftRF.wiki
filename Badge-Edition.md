@@ -127,7 +127,7 @@ The values from (optional) Bosch air pressure sensor are in use for:
 4) reporting of the atmosphere pressure value on the [Baro](https://github.com/lyusupov/SoftRF/wiki/Badge-Edition.-Screen-pages#baro) screen. You can monitor it while on the ground to anticipate any upcoming weather change. 
 
 Is it a lot? Probably, not much...<br>
-However, the sensor option costs only a fraction of the **T-Echo** full price. It is up to you to decide - does the option has a worth for you or it does not.
+However, the sensor option costs only a fraction of the **T-Echo** full price. It is up to you to decide - does this option has a worth for you or it does not.
 
 <sup>4</sup> - some of the radio protocols do not support climb/descent rate reporting.<br>
 
