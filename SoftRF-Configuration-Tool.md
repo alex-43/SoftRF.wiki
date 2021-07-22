@@ -68,7 +68,8 @@ It is recommended to do not allow for the app to access any of private data sour
 <br>
 
 4. Edit your device settings. Read [this page](https://github.com/lyusupov/SoftRF/wiki/Settings) for description of every option available.<br>
-   Don't forget to touch '**Save**' icon before you leave the app.
+   Don't forget to touch '**Save**' icon before you leave the app.<br>
+   _(You need to alter at least one setting for the '**Save**' icon to appear)_
 
 <br>
 
