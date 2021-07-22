@@ -5,13 +5,19 @@
 * [Usage](https://github.com/lyusupov/SoftRF/wiki/SoftRF-Configuration-Tool#usage)
 
 
-**SoftRF Tool** is a cross-platform (Android and iOS) application that is designed to manage device settings of those SoftRF Editions that do not have built-in Wi-Fi and WebUI.
+**SoftRF Tool** is a cross-platform (Android and iOS) application that is designed to manage device settings of those SoftRF Editions that do not have built-in Wi-Fi and WebUI, such as:
+1) [Badge](https://github.com/lyusupov/SoftRF/wiki/Badge-Edition)
+2) [Uni](https://github.com/lyusupov/SoftRF/wiki/Uni-Edition)
+3) [Dongle](https://github.com/lyusupov/SoftRF/wiki/Dongle-Edition)
+4) [Mini](https://github.com/lyusupov/SoftRF/wiki/Mini-Edition)
 
 This application has been solely developed by an independent author [Dmitry Dudkin](https://github.com/dmitrydudkin) as a part of this [Feature Request](https://github.com/lyusupov/SoftRF/issues/101).<br>
 <br>
 
-<p><img src="https://github.com/lyusupov/SoftRF/blob/master/documents/images/SoftRF_Tool-2.jpg" width="300" height="514">
-<img src="https://github.com/lyusupov/SoftRF/blob/master/documents/images/SoftRF_Tool-6.jpg" width="300" height="515"></p>
+<p><img src="https://github.com/lyusupov/SoftRF/blob/master/documents/images/SoftRF_Tool-7.jpg" width="800" height="592"></p>
+
+<!-- <p><img src="https://github.com/lyusupov/SoftRF/blob/master/documents/images/SoftRF_Tool-2.jpg" width="300" height="514">
+<img src="https://github.com/lyusupov/SoftRF/blob/master/documents/images/SoftRF_Tool-6.jpg" width="300" height="515"></p> -->
 
 ## Disclaimer
 
@@ -23,21 +29,24 @@ If this app works for you - nice, if it doesn't - we basically don't care.
 
 * [SoftRF firmware 1.0-**RC9**](https://github.com/lyusupov/SoftRF/releases) or higher
 * Android 5.0 or higher <sup>1</sup>
-* Bluetooth 4.0 or higher <sup>2</sup>
+* Bluetooth 4.0 or higher
 * USB Host
 
 <sup>1</sup> - this tool is not available for iOS yet<br>
-<sup>2</sup> - the app is not fully compatible with HM-10 hardware Bluetooth LE module yet<br>
 
 ## Installation
 
-1. Download **APK** package file of the application from [this location](https://disk.yandex.ru/d/2F24l3rZFxuPAw?ncrnd=8672) ;
+<!--
+ 1. Download **APK** package file of the application from [this location](https://disk.yandex.ru/d/2F24l3rZFxuPAw?ncrnd=8672) ;
 
 2. Open up the downloaded file. This should trigger an installation procedure to start up ;
 
 It is recommended to do not allow for the app to access any of private data sources, except Bluetooth:
 
 <img src="https://github.com/lyusupov/SoftRF/blob/master/documents/images/SoftRF_Tool-1.jpg" width="400" height="682">
+-->
+
+1. Install [the application](https://play.google.com/store/apps/details?id=com.dda.softrftool) from Google Play Store. You can use the QR code above to get quick access to the app.
 
 ## Usage
 
