@@ -1,4 +1,6 @@
 
+<p><img src="https://github.com/lyusupov/SoftRF/blob/master/documents/images/SoftRF_Tool-7.jpg" width="800" height="592"></p>
+
 * [Disclaimer](https://github.com/lyusupov/SoftRF/wiki/SoftRF-Configuration-Tool#disclaimer)
 * [Requirements](https://github.com/lyusupov/SoftRF/wiki/SoftRF-Configuration-Tool#requirements)
 * [Installation](https://github.com/lyusupov/SoftRF/wiki/SoftRF-Configuration-Tool#installation)
@@ -6,15 +8,12 @@
 
 
 **SoftRF Tool** is a cross-platform (Android and iOS) application that is designed to manage device settings of those SoftRF Editions that do not have built-in Wi-Fi and WebUI, such as:
-1) [Badge](https://github.com/lyusupov/SoftRF/wiki/Badge-Edition)
+1) [Badge](https://github.com/lyusupov/SoftRF/wiki/Badge-Edition) ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/new-icon.jpg)
 2) [Uni](https://github.com/lyusupov/SoftRF/wiki/Uni-Edition)
-3) [Dongle](https://github.com/lyusupov/SoftRF/wiki/Dongle-Edition)
+3) [Dongle](https://github.com/lyusupov/SoftRF/wiki/Dongle-Edition) ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/hot_icon.jpg)
 4) [Mini](https://github.com/lyusupov/SoftRF/wiki/Mini-Edition)
 
 This application has been solely developed by an independent author [Dmitry Dudkin](https://github.com/dmitrydudkin) as a part of this [Feature Request](https://github.com/lyusupov/SoftRF/issues/101).<br>
-<br>
-
-<p><img src="https://github.com/lyusupov/SoftRF/blob/master/documents/images/SoftRF_Tool-7.jpg" width="800" height="592"></p>
 
 <!-- <p><img src="https://github.com/lyusupov/SoftRF/blob/master/documents/images/SoftRF_Tool-2.jpg" width="300" height="514">
 <img src="https://github.com/lyusupov/SoftRF/blob/master/documents/images/SoftRF_Tool-6.jpg" width="300" height="515"></p> -->
