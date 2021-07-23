@@ -191,7 +191,9 @@ Use [these instructions](https://github.com/lyusupov/SoftRF/wiki/Badge-Edition.-
 
 ## Settings
 
-Procedure of settings change is very similar to that the [Dongle Edition has](https://github.com/lyusupov/SoftRF/wiki/Dongle-settings).<br>
+<p><img src="https://github.com/lyusupov/SoftRF/blob/master/documents/images/SoftRF_Tool-7.jpg" width="600" height="444"></p>
+
+Procedure of settings change is explained [here](https://github.com/lyusupov/SoftRF/wiki/Badge-settings).<br>
 Settings description is located [there](https://github.com/lyusupov/SoftRF/wiki/Settings).
 
 If you are an application developer and you think about to add the **Badge** configuration menu into your software, please, use:
