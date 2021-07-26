@@ -211,10 +211,11 @@ STL files of 3D printable enclosure are available. For details, please, read [th
 <br>
 <br>
 
-There is also an option to purchase a molded plastic enclosure as a part of the **LilyGO&#174; T-Echo** board order:
+There is also an option to purchase a 3D printed enclosure as a part of the **LilyGO&#174; T-Echo** board order:
 
 ![](https://github.com/lyusupov/SoftRF/blob/master/documents/images/bom/t-echo-1.jpg)
 
+**ATTENTION**: [There were reports](https://meshtastic.discourse.group/t/well-lillygos-t-echo-case-is-definitely-sla/3642) that this enclosure type may deteriorate when exposed to direct sunlight.
 
 ## Buttons
 
