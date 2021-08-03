@@ -140,6 +140,8 @@ Data|Stratux|NMEA|GDL90|Dump1090
 Input||<p align="center">![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/check-mark_32.png)</p>||
 Output||<p align="center">![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/check-mark_32.png)</p>|<p align="center">![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/check-mark_32.png)</p>|<p align="center">![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/check-mark_32.png)</p>
 
+[<img src="https://github.com/lyusupov/SoftRF/blob/master/documents/images/SoftRF_Tool-7.jpg" width="600" height="444">](https://play.google.com/store/apps/details?id=com.dda.softrftool)
+
 Procedure of settings change is [similar to that the **Dongle** has](https://github.com/lyusupov/SoftRF/wiki/Dongle-settings).<br>
 Settings description is located [here](https://github.com/lyusupov/SoftRF/wiki/Settings).
 
