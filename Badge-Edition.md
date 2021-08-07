@@ -34,9 +34,10 @@ It is supposed to require minimal skills from a builder to begin with and gives 
 The **Badge** is based upon a partner's hardware - [**LilyGO&#174; T-Echo**](https://github.com/lyusupov/SoftRF/wiki/Badge-Edition#required) board, which is available for direct purchase from manufacturer at more or less reasonable price (40+ USD).<br>
 
 ![](https://github.com/lyusupov/SoftRF/blob/master/documents/images/bom/t-echo-3.jpg)
+<img src="https://user-images.githubusercontent.com/5849637/128589692-65be8b4f-a426-43bf-af70-daf7f0acbe9b.png" width="500" height="451">
+<br><br>
 
 <!-- &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="https://github.com/lyusupov/SoftRF/blob/master/documents/images/bom/CubeCell-GPS.jpg" width="400" height="208"> -->
-
 
 **T-Echo** is:
 * a multipurpose ,
