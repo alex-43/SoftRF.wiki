@@ -284,7 +284,7 @@ However, it is recommended to consider more solid and much better looking plasti
 
 STL files of this 3D printable enclosure are available. For details, please, read [that page](https://github.com/lyusupov/SoftRF/tree/master/case/Dongle).
 
-There is also an option to purchase a molded plastic enclosure as a part of the **LilyGO&#174; T-Motion 2021** board order:
+There is also an option to purchase a molded plastic enclosure as a part of the **LilyGO&#174;** [**T-Motion 2021**](https://github.com/lyusupov/SoftRF/wiki/Dongle-Edition#t-motion-of-year-2021) board order:
 
 ![](https://user-images.githubusercontent.com/5849637/128623511-4af73ca3-1be6-4ce0-b8ee-9b513cc0304e.png)
 
