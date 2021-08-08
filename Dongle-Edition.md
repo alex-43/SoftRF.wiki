@@ -24,7 +24,7 @@ It is supposed to require minimal skills from a builder to begin with and gives 
 <br>
 The **Dongle** is based upon a partner's hardware - [**TTGO T-Motion**](https://github.com/lyusupov/SoftRF/wiki/Dongle-Edition#required) board, which is available for direct purchase from manufacturer at more or less reasonable price (20+ USD).<br>
 
-<p><img src="https://user-images.githubusercontent.com/5849637/128623511-4af73ca3-1be6-4ce0-b8ee-9b513cc0304e.png" width="400" height="306"><img src="https://github.com/lyusupov/SoftRF/blob/master/documents/images/bom/t-motion.jpg" width="400" height="400"></p>
+<p><img src="https://user-images.githubusercontent.com/5849637/128623511-4af73ca3-1be6-4ce0-b8ee-9b513cc0304e.png" width="350" height="267"><img src="https://github.com/lyusupov/SoftRF/blob/master/documents/images/bom/t-motion.jpg" width="400" height="400"></p>
 
 **T-Motion** is:
 * a multipurpose ,
