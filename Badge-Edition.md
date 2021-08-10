@@ -92,7 +92,7 @@ Operating range of any radio device varies greatly of numerous factors, such as:
 This is an example of the **Badge** practical range flight test that has been taken at the following conditions:
 * 'stock' 868 MHz antenna is in use
 * **FANET** (LoRa SF7 BW250 CR5) radio protocol
-* 14 dBm (25mW) transmit power level (**EU**)
+* 14 dBm (25mW) transmit power level (**EU** legal limit)
 
 ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/Badge-28.jpg)
 
