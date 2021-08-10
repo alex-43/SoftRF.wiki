@@ -90,7 +90,7 @@ Operating range of any radio device varies greatly of numerous factors, such as:
 <sup>3</sup> - due to small size of the **T-Echo** with 'stock' antenna - it definitely needs a proper ground plane component to achieve an appropriate performance with FSK radio protocols, such as 'Air V6', OGNTP and P3I.
 
 This is an example of the **Badge** practical range flight test that has been taken at the following conditions:
-* 'stock' 868 MHz antennas
+* 'stock' 868 MHz antenna is in use
 * **FANET** (LoRa SF7 BW250 CR5) radio protocol
 * 14 dBm (25mW) transmit power level (**EU**)
 
