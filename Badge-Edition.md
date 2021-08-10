@@ -87,7 +87,7 @@ Operating range of any radio device varies greatly of numerous factors, such as:
 * weather<br>
 &nbsp; and many others...<br>
 
-<sup>3</sup> - due to small size of the **T-Echo** with 'stock' antenna - it definitely needs a proper ground plane component to achieve an appropriate performance with FSK radio protocols, such as 'Air V6', OGNTP and P3I.
+<sup>3</sup> - due to small size of the **T-Echo** with 'stock' antenna - it definitely needs a proper ground plane component to achieve an appropriate performance with FSK radio protocols, such as 'Air V6', OGNTP and P3I. You may also think about the 'T-style' or the 'Whip' (20 cm) dipole antennas from the [Optional](https://github.com/lyusupov/SoftRF/wiki/Badge-Edition#optional) list.
 
 This is an example of the **Badge** practical range flight test that has been taken at the following conditions:
 * 'stock' 868 MHz antenna is in use
