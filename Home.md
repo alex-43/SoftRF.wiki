@@ -30,7 +30,7 @@
     * [Firmware installation](https://github.com/lyusupov/SoftRF/wiki/Uni-Edition.-Firmware-maintenance-procedures)
     * [GNSS](https://github.com/lyusupov/SoftRF/wiki/Uni-Edition.-GNSS-module)
     * [Enclosure](https://github.com/lyusupov/SoftRF/tree/master/case/Uni)
-* [Mini Edition](https://github.com/lyusupov/SoftRF/wiki/Mini-Edition) ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/new-icon.jpg)
+* [Mini Edition](https://github.com/lyusupov/SoftRF/wiki/Mini-Edition)
     * [Firmware installation](https://github.com/lyusupov/SoftRF/tree/master/software/firmware/binaries#cubecell)
     * [Quick start](https://github.com/lyusupov/SoftRF/wiki/Mini-Edition.-Quick-start)
     * [Enclosure](https://github.com/lyusupov/SoftRF/tree/master/case/Mini)
