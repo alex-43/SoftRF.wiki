@@ -320,7 +320,7 @@ Operating time from a full charge depends on your actual battery capacity.
 
 ## Additional information on T-Echo board
 
-1. [LilyGO&#174; product info](http://www.lilygo.cn/claprod_view.aspx?Id=1364)
+1. [LilyGO&#174; product info](http://www.lilygo.cn/claprod_view.aspx?Id=1387)
 2. LilyGO&#174; T-Echo [product support pages on GitHub](https://github.com/Xinyuan-LilyGO/T-Echo)
 3. LilyGO&#174; video on Twitter [1](https://twitter.com/lilygo9/status/1383323118756712457) , [2](https://twitter.com/lilygo9/status/1399289337997529089) , [3](https://twitter.com/lilygo9/status/1400454056246616070)
 4. [Hackster.io article](https://www.hackster.io/news/lilygo-s-t-echo-is-a-tiny-battery-powered-epaper-display-with-lora-bluetooth-nfc-and-gps-radios-5b6e1ad5fb5e)
