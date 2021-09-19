@@ -4,6 +4,8 @@
 * [Bill of materials](https://github.com/lyusupov/SoftRF/wiki/Bracelet-Edition#bill-of-materials)
 * [Quick start](https://github.com/lyusupov/SoftRF/wiki/Bracelet-Edition#quick-start)
 * [Settings](https://github.com/lyusupov/SoftRF/wiki/Bracelet-Edition#settings)
+* [Buttons](https://github.com/lyusupov/SoftRF/wiki/Bracelet-Edition#buttons)
+* [Battery life](https://github.com/lyusupov/SoftRF/wiki/Bracelet-Edition#battery-life)
 * [Optional equipment](https://github.com/lyusupov/SoftRF/wiki/Bracelet-Edition#optional-equipment)
 
 **Bracelet Edition** is a variant of [SoftRF](https://github.com/lyusupov/SoftRF) DIY GA proximity awareness device been implemented in a small, lightweight wristband form factor.
@@ -12,7 +14,10 @@ It is supposed to require minimal skills from a builder to begin with and gives 
 <br>
 The **Bracelet** is based upon a partner's hardware - [**TTGO T-Impulse**](https://github.com/lyusupov/SoftRF/wiki/Bracelet-Edition#required) board, which is available for direct purchase from manufacturer at more or less reasonable price (30+ USD).<br>
 
-<img src="https://github.com/lyusupov/SoftRF/blob/master/documents/images/Bracelet-1.jpg" width="400" height="400">
+<img src="https://github.com/lyusupov/SoftRF/blob/master/documents/images/Bracelet-1.jpg" width="600" height="600">
+
+<br>
+<br>
 
 **T-Impulse** is:
 * a multipurpose ,
@@ -58,7 +63,7 @@ Author of SoftRF firmware:
 - reserves the right to suspend or terminate support of TTGO T-Impulse in the firmware at any time.
 
 For the time being ( Sep '21 ) there were **no** critical hardware issues reported for current version of the T-Impulse wristband. However things my change over the time...<br>
-If you have issues with bringing up your new TTGO T-Impulse or just not happy with the board - be prepared to execute your Purchase Protection plan.
+If you have issues with bringing up your new TTGO T-Impulse or just not happy with the device - be prepared to execute your Purchase Protection plan.
 
 ## Bill of materials
 
@@ -66,13 +71,82 @@ If you have issues with bringing up your new TTGO T-Impulse or just not happy wi
 
 Number|Part|Qty|Picture|Source
 ---|---|---|---|--- 
-1|LilyGO&#174;<br>T-Impulse&nbsp;<sup>1</sup>|1|![](https://github.com/lyusupov/SoftRF/blob/master/documents/images/Bracelet-2.jpg)|[AliExpress](https://s.click.aliexpress.com/e/_AVK1N4)
+1|LilyGO&#174;<br>T-Impulse&nbsp;<sup>2</sup>|1|![](https://github.com/lyusupov/SoftRF/blob/master/documents/images/Bracelet-2.jpg)|[AliExpress](https://s.click.aliexpress.com/e/_AVK1N4)
 
 
-<sup>1</sup> - **868 MHz** variant is applicable for these world regions: **EU**, **RU**, **NZ**, **SA**, **IN** ;<br>
+<sup>2</sup> - **868 MHz** variant is applicable for these world regions: **EU**, **RU**, **NZ**, **SA**, **IN** ;<br>
 &nbsp;&nbsp;&nbsp;&nbsp; **915 MHz** - **US**, **CA**, **AU**, **IL**, **KR** ;<br>
 &nbsp;&nbsp;&nbsp;&nbsp; **433 MHz** - **CN** .<br>
 <br>
 
 **NOTICE**: Use comments area of your order to ask seller if they can pre-install SoftRF firmware into your T-Impulse wristband(s) before shipping.<br>
+
+### Optional
+
+Number|Part|Qty|Picture|Source
+---|---|---|---|--- 
+1|SMA female to uFL adapter|1|![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/bom/SMA-IPEX.jpg)|[AliExpress](https://s.click.aliexpress.com/e/_AZ3TLT)<br>
+2|Antenna <br>868 MHz <sup>3</sup>|1|![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/bom/ant_868_2.jpg)|[AliExpress](https://www.aliexpress.com/item/32879401562.html)
+3|Antenna <br>868 MHz <sup>3</sup>|1|![](https://github.com/lyusupov/SoftRF/blob/master/documents/images/bom/ant1.jpg)|[EBay](http://www.ebay.com/itm/868mhz-antenna-868-mhz-WHIP-ANTENNA-Ham-Radio-long-range-transceiver-RF-Solution-/262595176897)<br>[AliExpress 1](https://www.aliexpress.com/item/868MHz-whip-wireless-antenna-RF-Solution-antenna-SMA-Male-1pcs/32811207766.html)&nbsp;[2](https://www.aliexpress.com/item/Antenna-868-Mhz-3dbi-Rubber-antenna-with-SMA-Plug-straight-connector/1553321879.html)
+4|868 MHz SMA dipole antenna&nbsp;<sup>3</sup>|1|![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/bom/ant_868_1.jpg)|[AliExpress](https://www.aliexpress.com/item/32811191641.html)
+5|micro-USB or Type-C OTG adapter|1|![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/bom/musb-typec.jpg)|[AliExpress](http://s.click.aliexpress.com/e/B3mumMaM)<br>
+
+<sup>3</sup> - **868 MHz** variant is applicable for these world regions: **EU**, **RU**, **NZ**, **SA**, **IN** ;<br>
+&nbsp;&nbsp;&nbsp;&nbsp; **915 MHz** - **US**, **CA**, **AU**, **IL**, **KR** ;<br>
+&nbsp;&nbsp;&nbsp;&nbsp; **433 MHz** - **CN** .<br>
+
+## Quick start
+
+Use [these instructions](https://github.com/lyusupov/SoftRF/wiki/Dongle-Edition.-Quick-start) to start operating with your delivered **Bracelet** device.
+
+## Settings
+
+[<img src="https://github.com/lyusupov/SoftRF/blob/master/documents/images/SoftRF_Tool-7.jpg" width="600" height="444">](https://play.google.com/store/apps/details?id=com.dda.softrftool)
+
+The **T-Impulse** wristband comes with a Type-C USB cable that is applicable to alter the device configuration.
+
+<img src="https://github.com/lyusupov/SoftRF/raw/master/documents/images/Bracelet-2.jpg" height="453" width="600">
+
+Procedure of settings change is explained [here](https://github.com/lyusupov/SoftRF/wiki/Dongle-settings).<br>
+Settings description is located [there](https://github.com/lyusupov/SoftRF/wiki/Settings).
+
+If you are an application developer and you think about to add the Bracelet configuration menu into your software, please, use:
+* [C/C++ header file](https://github.com/lyusupov/SoftRF/blob/master/software/app/interface/SoftRF.h) and
+* [example of usage](https://github.com/lyusupov/SoftRF/blob/master/software/firmware/source/SkyWatch/NMEAHelper.cpp#L467) (in **SkyWatch**)
+
+## Buttons
+
+<img src="https://github.com/lyusupov/SoftRF/raw/master/documents/images/Bracelet-3.jpg" height="635" width="600">
+
+### Touch button function
+
+When unit is **Off**:<br>
+- touch and release Touch button to turn the unit **On**.
+
+When unit is **On**:<br>
+- touch and release Touch button to cycle between display view modes, or
+- touch and keep holding Touch button for 2-3 seconds to turn the unit **Off**.
+
+### Reset button function
+
+- press and release Reset button one time to restart the SoftRF unit.
+
+### Boot button function
+
+- press and keep holding Reset button, then
+- press and keep holding Boot button, then
+- release Reset button, then
+- release Boot button, to enter the device into programming mode.
+
+## Battery life
+
+Current consumption from 3.7 Volt battery:
+
+Mode|Average current
+---|--- 
+Active<br>receive OFF|<p align="center">25 mA</p>
+Active<br>receive ON|<p align="center">35 mA</p>
+Sleep|<p align="center">0.1 mA</p> 
+
+Operating time from a full charge depends on your actual battery capacity.
 
