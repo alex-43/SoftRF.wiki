@@ -248,7 +248,7 @@ Number|Part|Qty|Picture|Source
 5|micro-USB or Type-C OTG adapter|1|![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/bom/musb-typec.jpg)|[AliExpress](http://s.click.aliexpress.com/e/B3mumMaM)<br>
 
 <sup>5</sup> - **868 MHz** variant is applicable for these world regions: **EU**, **RU**, **NZ**, **SA**, **IN** ;<br>
-&nbsp;&nbsp;&nbsp;&nbsp; **915 MHz** - **US**, **CA**, **AU** ;<br>
+&nbsp;&nbsp;&nbsp;&nbsp; **915 MHz** - **US**, **CA**, **AU**, **IL**, **KR** ;<br>
 &nbsp;&nbsp;&nbsp;&nbsp; **433 MHz** - **CN** .<br>
 
 ## Quick start
