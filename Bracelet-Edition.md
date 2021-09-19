@@ -55,6 +55,34 @@ and statement "**fully compatible**".<br>
 &nbsp;&nbsp;&nbsp;&nbsp; SoftRF implements only a reasonable minimum of the protocols specs.
 No "bells and whistles" so far.
 
+## Use cases
+
+### 1) Transmitter
+
+**Aircraft**, **UAV**, **balloon** or ground **vehicle** onboard location beacon.
+
+Just turn your **Bracelet** on, then wait until the device will pick up GNSS satellites. It will start transmitting automatically.
+
+By default, the **Bracelet** is configured to operate over **FANET** radio protocol. You can further select other protocol through [settings change procedure](https://github.com/lyusupov/SoftRF/wiki/Bracelet-Edition#settings).   
+
+When other air traffic with the same radio protocol been enabled will fly around - the pilot will be able to see you and avoid.
+
+You may consider to use it in conjunction with SoftRF [**Badge Edition**](https://github.com/lyusupov/SoftRF/wiki/Badge-Edition) ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/new-icon.jpg).
+
+<br>
+
+<img src="https://user-images.githubusercontent.com/5849637/128589692-65be8b4f-a426-43bf-af70-daf7f0acbe9b.png" width="500" height="451">
+
+<br>
+
+### 2) OGN network traffic source
+
+Depending on the protocol selection and availability of proper ground stations nearby you may or may not see your active **Bracelet** device on a [Open Glider Network](http://wiki.glidernet.org/) live traffic portal(s), such as: http://glidertracker.org/
+
+![](https://raw.githubusercontent.com/lyusupov/SoftRF/master/documents/images/t-motion-5.jpg)
+
+<br>
+
 ## Disclaimer
 
 SoftRF firmware for Bracelet Edition is distributed in the hope that it will be useful, but WITHOUT ANY WARRANTY; without even the implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  
