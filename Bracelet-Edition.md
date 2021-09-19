@@ -7,6 +7,7 @@
 * [Buttons](https://github.com/lyusupov/SoftRF/wiki/Bracelet-Edition#buttons)
 * [Battery life](https://github.com/lyusupov/SoftRF/wiki/Bracelet-Edition#battery-life)
 * [Optional equipment](https://github.com/lyusupov/SoftRF/wiki/Bracelet-Edition#optional-equipment)
+* [Links](https://github.com/lyusupov/SoftRF/wiki/Bracelet-Edition#additional-information-on-t-impulse-wristband)
 
 **Bracelet Edition** is a variant of [SoftRF](https://github.com/lyusupov/SoftRF) DIY GA proximity awareness device been implemented in a small, lightweight wristband form factor.
 
@@ -149,4 +150,16 @@ Active<br>receive ON|<p align="center">35 mA</p>
 Sleep|<p align="center">0.1 mA</p> 
 
 Operating time from a full charge depends on your actual battery capacity.
+
+## Optional equipment
+1. [**SoftRF Badge Edition**](https://github.com/lyusupov/SoftRF/wiki/Badge-Edition) ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/new-icon.jpg) is a companion device for the **Bracelet**.
+
+<br>
+
+<img src="https://user-images.githubusercontent.com/5849637/128589692-65be8b4f-a426-43bf-af70-daf7f0acbe9b.png" width="500" height="451">
+
+## Additional information on T-Impulse wristband
+
+1. LilyGO&#174; T-Impulse [product support pages on GitHub](https://github.com/Xinyuan-LilyGO/LilyGo-T-Impulse)
+2. [touch sensor function video](https://drive.google.com/file/d/1x43FG6ydkH6SPIshF08DeZ86DqYLWhOC/view?usp=sharing)
 
