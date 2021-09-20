@@ -13,7 +13,7 @@
 
 It is supposed to require minimal skills from a builder to begin with and gives an opportunity to evaluate if the SoftRF technology is appropriate for your needs.<br>
 <br>
-The **Bracelet** is based upon a partner's hardware - [**TTGO T-Impulse**](https://github.com/lyusupov/SoftRF/wiki/Bracelet-Edition#required) board, which is available for direct purchase from manufacturer at more or less reasonable price (30+ USD).<br>
+The **Bracelet** is based upon a partner's hardware - [**LilyGO&#174;TTGO T-Impulse**](https://github.com/lyusupov/SoftRF/wiki/Bracelet-Edition#required) board, which is available for direct purchase from manufacturer at more or less reasonable price (30+ USD).<br>
 
 <img src="https://github.com/lyusupov/SoftRF/blob/master/documents/images/Bracelet-1.jpg" width="600" height="600">
 
@@ -88,11 +88,11 @@ Depending on the protocol selection and availability of proper ground stations n
 SoftRF firmware for Bracelet Edition is distributed in the hope that it will be useful, but WITHOUT ANY WARRANTY; without even the implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  
 
 Author of SoftRF firmware:
-- will reject any hardware related claims associated with TTGO T-Impulse wristband. Ask for support from seller or manufacturer ;
-- reserves the right to suspend or terminate support of TTGO T-Impulse in the firmware at any time.
+- will reject any hardware related claims associated with LilyGO&#174;TTGO T-Impulse wristband. Ask for support from seller or manufacturer ;
+- reserves the right to suspend or terminate support of LilyGO&#174;TTGO T-Impulse in the firmware at any time.
 
 For the time being ( Sep '21 ) there were **no** critical hardware issues reported for current version of the T-Impulse wristband. However things my change over the time...<br>
-If you have issues with bringing up your new TTGO T-Impulse or just not happy with the device - be prepared to execute your Purchase Protection plan.
+If you have issues with bringing up your new LilyGO&#174;TTGO T-Impulse or just not happy with the device - be prepared to execute your Purchase Protection plan.
 
 ## Bill of materials
 
@@ -100,7 +100,7 @@ If you have issues with bringing up your new TTGO T-Impulse or just not happy wi
 
 Number|Part|Qty|Picture|Source
 ---|---|---|---|--- 
-1|LilyGO&#174;<br>T-Impulse&nbsp;<sup>2</sup>|1|![](https://github.com/lyusupov/SoftRF/blob/master/documents/images/Bracelet-2.jpg)|[AliExpress](https://s.click.aliexpress.com/e/_AVK1N4)
+1|LilyGO&#174;TTGO<br>T-Impulse&nbsp;<sup>2</sup>|1|![](https://github.com/lyusupov/SoftRF/blob/master/documents/images/Bracelet-2.jpg)|[AliExpress](https://s.click.aliexpress.com/e/_AVK1N4)
 
 
 <sup>2</sup> - **868 MHz** variant is applicable for these world regions: **EU**, **RU**, **NZ**, **SA**, **IN** ;<br>
