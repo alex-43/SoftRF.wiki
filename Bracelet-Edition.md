@@ -59,9 +59,15 @@ No "bells and whistles" so far.
 
 ### 1) Transmitter
 
-**Aircraft**, **UAV**, **balloon** or ground **vehicle** onboard location beacon.
+* In the air:
 
-Just turn your **Bracelet** on, then wait until the device will pick up GNSS satellites. It will start transmitting automatically.
+    **Aircraft**, **UAV** or **balloon** onboard location beacon.
+
+* On the ground:
+
+    You can use it track your **elderly relative**, **kid**, **pet**, **vehicle** & etc. location.
+
+Just turn your **Bracelet** on, then wait until the device will pick GNSS satellites up. It will start transmitting automatically afterwards.
 
 By default, the **Bracelet** is configured to operate over **FANET** radio protocol. You can further select other protocol through [settings change procedure](https://github.com/lyusupov/SoftRF/wiki/Bracelet-Edition#settings).   
 
