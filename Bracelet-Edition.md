@@ -161,7 +161,7 @@ When unit is **Off**:<br>
 - touch and release Touch button to turn the unit **On**.
 
 When unit is **On**:<br>
-- touch and release Touch button to cycle between display view modes, or
+- touch and release Touch button to cycle between [screen pages](https://github.com/lyusupov/SoftRF/wiki/Bracelet-Edition#screen-pages) available, or
 - touch and keep holding Touch button for 2-3 seconds to turn the unit **Off**.
 
 ### Reset button function
@@ -173,7 +173,7 @@ When unit is **On**:<br>
 - press and keep holding Reset button, then
 - press and keep holding Boot button, then
 - release Reset button, then
-- release Boot button, to enter the device into programming mode.
+- release Boot button, to enter the device into (firmware) service mode.
 
 ## Screen pages
 
