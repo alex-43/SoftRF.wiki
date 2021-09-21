@@ -13,7 +13,7 @@
     * [Settings](https://github.com/lyusupov/SoftRF/wiki/Badge-settings)
     * [Bluetooth LE](https://github.com/lyusupov/SoftRF/wiki/Badge-Edition.-Bluetooth-LE)
     * [Enclosure](https://github.com/lyusupov/SoftRF/tree/master/case/Badge)
-* [Bracelet](https://github.com/lyusupov/SoftRF/wiki/Bracelet-Edition) ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/new-icon.jpg)
+* [Bracelet Edition](https://github.com/lyusupov/SoftRF/wiki/Bracelet-Edition) ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/new-icon.jpg)
 * [Prime Edition MkII](https://github.com/lyusupov/SoftRF/wiki/Prime-Edition-MkII) ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/hot_icon.jpg)
     * [Quick start](https://github.com/lyusupov/SoftRF/wiki/Prime-Edition-MkII.-Quick-start) <!-- ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/new-icon.jpg) -->
     * [Enclosure](https://github.com/lyusupov/SoftRF/tree/master/case/v5) <!-- ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/new-icon.jpg) -->
