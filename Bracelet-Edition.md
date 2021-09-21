@@ -14,7 +14,7 @@
 
 It is supposed to require minimal skills from a user to begin with and gives an opportunity to evaluate if the SoftRF technology is appropriate for your needs.<br>
 <br>
-The **Bracelet** is based upon a partner's hardware - [**LilyGO&#174;TTGO T-Impulse**](https://github.com/lyusupov/SoftRF/wiki/Bracelet-Edition#required) board, which is available for direct purchase from manufacturer at more or less reasonable price (30+ USD).<br>
+The **Bracelet** is based upon a partner's hardware - [**LilyGO&#174;TTGO T-Impulse**](https://github.com/lyusupov/SoftRF/wiki/Bracelet-Edition#required) product, which is available for direct purchase from manufacturer at more or less reasonable price (30+ USD).<br>
 
 <img src="https://github.com/lyusupov/SoftRF/blob/master/documents/images/Bracelet-1.jpg" width="600" height="600">
 
