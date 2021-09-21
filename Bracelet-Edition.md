@@ -5,6 +5,7 @@
 * [Quick start](https://github.com/lyusupov/SoftRF/wiki/Bracelet-Edition#quick-start)
 * [Settings](https://github.com/lyusupov/SoftRF/wiki/Bracelet-Edition#settings)
 * [Buttons](https://github.com/lyusupov/SoftRF/wiki/Bracelet-Edition#buttons)
+* [Screen pages](https://github.com/lyusupov/SoftRF/wiki/Bracelet-Edition#screen-pages)
 * [Battery life](https://github.com/lyusupov/SoftRF/wiki/Bracelet-Edition#battery-life)
 * [Optional equipment](https://github.com/lyusupov/SoftRF/wiki/Bracelet-Edition#optional-equipment)
 * [Links](https://github.com/lyusupov/SoftRF/wiki/Bracelet-Edition#additional-information-on-t-impulse-wristband)
@@ -173,6 +174,10 @@ When unit is **On**:<br>
 - press and keep holding Boot button, then
 - release Reset button, then
 - release Boot button, to enter the device into programming mode.
+
+## Screen pages
+
+<img src="https://user-images.githubusercontent.com/5849637/121484632-135e5400-c9d8-11eb-80e7-fb70bc3a43e6.jpg" width="600">
 
 ## Battery life
 
