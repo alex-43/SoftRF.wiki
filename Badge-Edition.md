@@ -49,7 +49,7 @@ The **Badge** is based upon a partner's hardware - [**LilyGO&#174; T-Echo**](htt
 <br>
 The **T-Echo** is an example of cutting edge technology. It contains:
 * Nordic nRF52840 Low Power MCU ;
-* Semtech SX1262 Long Range Low Power RF Transceiver ;
+* Semtech SX1262 Long Range Low Power RF Transceiver **with TCXO** clock source ;
 * Quectel L76K Low Power GNSS (GPS/GLONASS/BD) Receiver module ;
 * GooDisplay® 1.54" SPI e-Paper display ;
 * Macronix MX25R1635F or Zetta ZD25WQ16B 2 Mbytes QSPI flash memory storage ;
