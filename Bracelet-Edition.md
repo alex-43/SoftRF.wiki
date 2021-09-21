@@ -29,7 +29,7 @@ The **Bracelet** is based upon a partner's hardware - [**LilyGO&#174;TTGO T-Impu
 
 \- LoRaWAN wristband with GNSS receiver and 9DOF sensor.<br>
 <br>
-The **T-Impulse** is a direct successor of [**LilyGO&#174;&nbsp;&&nbsp;SoftRF T-Motion**](https://github.com/lyusupov/SoftRF/wiki/Dongle-Edition) product that had entered the market in January of 2020 and got a lot of positive user's appreciations since then.<br>
+The **T-Impulse** is a direct successor of [**LilyGO&#174;&nbsp;&&nbsp;SoftRF T-Motion**](https://github.com/lyusupov/SoftRF/wiki/Dongle-Edition) product that had entered into this market in January of 2020 and got a lot of positive user's appreciations since then.<br>
 <br>
 The **T-Impulse** is an example of cutting edge technology. It contains (_some of the most popular_):
 * STMicroelectronics STM32L073Z Low Power MCU ;
