@@ -12,7 +12,7 @@
 &nbsp;&nbsp;&nbsp;&nbsp; **Serial** &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; - wired connection (3.3V logic levels) ;<br>
 &nbsp;&nbsp;&nbsp;&nbsp; **WiFi UDP** <sup>2</sup> &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; - WiFi wireless connection ;<br>
 &nbsp;&nbsp;&nbsp;&nbsp; **Bluetooth SPP** &nbsp; - 'Classic' Bluetooth wireless connection ;<br>
-&nbsp;&nbsp;&nbsp;&nbsp; **Bluetooth LE** &nbsp;&nbsp;&nbsp;&nbsp; - Bluetooth LE connection (HM-10 compatible).  ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/new-icon.jpg)<br>
+&nbsp;&nbsp;&nbsp;&nbsp; **Bluetooth LE** &nbsp;&nbsp;&nbsp;&nbsp; - Bluetooth LE connection (HM-10 compatible).<br>
 
 <sup>2</sup> - port 10110 for NMEA, port 4000 for GDL90 ;<br>
 
@@ -54,6 +54,17 @@ For a Bluetooth connection - 'Pin' of the Bluetooth device mentioned above. <sup
 &nbsp;&nbsp;&nbsp;&nbsp; **imperial** - display and say information in imperial system of measurement ;<br>
 &nbsp;&nbsp;&nbsp;&nbsp; **mixed** &nbsp;&nbsp;&nbsp; - almost the same as **metric**, but all the altitudes are in feet .<br>
 
+### Screen rotation <sup>4</sup>
+
+Rotate the screen _(in degrees)_ to match device installation position.
+
+&nbsp;&nbsp;&nbsp;&nbsp; **0** <br>
+&nbsp;&nbsp;&nbsp;&nbsp; **90** <br>
+&nbsp;&nbsp;&nbsp;&nbsp; **180** <br>
+&nbsp;&nbsp;&nbsp;&nbsp; **270** <br>
+
+<sup>4</sup> - this option is currently applicable for [**Badge Edition**](https://github.com/lyusupov/SoftRF/wiki/Badge-Edition) only.<br>
+
 ### View mode
 
 An option to choose from two different display views.<br>
@@ -86,9 +97,9 @@ This option makes sense only when you've inserted **proper** memory card in **Sk
 &nbsp;&nbsp;&nbsp;&nbsp; **auto** &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; - selection is to be made based upon aircraft's NMEA "ID type" value (when available) .<br>
 &nbsp;&nbsp;&nbsp;&nbsp; **FlarmNet** <br>
 &nbsp;&nbsp;&nbsp;&nbsp; **GliderNet** <br>
-&nbsp;&nbsp;&nbsp;&nbsp; **ICAO** <sup>4</sup><br>
+&nbsp;&nbsp;&nbsp;&nbsp; **ICAO** <sup>5</sup><br>
 
-<sup>4</sup> - [OpenSky](https://opensky-network.org/aircraft-database) aircraft database
+<sup>5</sup> - [OpenSky](https://opensky-network.org/aircraft-database) aircraft database
 
 ### ID preference
 
@@ -121,17 +132,17 @@ It helps to remove residual traces of previous information, so-called 'ghosts'.<
 &nbsp;&nbsp;&nbsp;&nbsp; **5 minutes** &nbsp;&nbsp; - enforce full screen refresh every 5 minutes ;<br>
 &nbsp;&nbsp;&nbsp;&nbsp; **10 minutes** &nbsp; - enforce full screen refresh every 10 minutes (little or no 'ghosting') .<br>
 
-### Traffic filter ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/new-icon.jpg)
+### Traffic filter
 
 &nbsp;&nbsp;&nbsp;&nbsp; **off** &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; - do not apply any filters ;<br>
 &nbsp;&nbsp;&nbsp;&nbsp; **by Altitude (&#177; 500 meters)** &nbsp;&nbsp; - process air traffic that is not higher and not lower than 500 meters relative to your aircraft's altitude .<br>
 
-### Power save ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/new-icon.jpg)
+### Power save
 
 &nbsp;&nbsp;&nbsp;&nbsp; **Disabled** &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; - do not use any of power saving methods ;<br>
 &nbsp;&nbsp;&nbsp;&nbsp; **WiFi OFF (10 min.)** - turn SkyView Wi-Fi AP off in 10 minutes after last client has closed it's connection .<br>
 
-### Team Member Id ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/new-icon.jpg)
+### Team Member Id
 
 **Team Id** is a 6-digit hexadecimal unique identifier of your team member's device _( SoftRF, ICAO, FLARM, Skytraxx, OGN, PAW, etc ...)_<br>
 **SkyView** will depict this team member on the _Radar screen_ in a different manner.<br>
