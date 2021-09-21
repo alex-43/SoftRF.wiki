@@ -33,7 +33,7 @@ The **T-Impulse** is a direct successor of [**LilyGO&#174;&nbsp;&&nbsp;SoftRF T-
 <br>
 The **T-Impulse** is an example of cutting edge technology. It contains (_some of the most popular_):
 * STMicroelectronics STM32L073Z Low Power MCU ;
-* Semtech SX127x Long Range Low Power RF Transceiver ;
+* Semtech SX127x Long Range Low Power RF Transceiver **with TCXO** clock source ;
 * Sony CXD5603GF Low Power GNSS Receiver ;
 * TDK InvenSense ICM-20948 Inertial Measurement Unit ;
 * 0.49" I<sup>2</sup>C OLED display
