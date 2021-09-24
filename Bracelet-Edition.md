@@ -67,7 +67,7 @@ No "bells and whistles" so far.<br>
 
 * On the ground:
 
-    You can use it track an **elderly relative**, **kid**, **pet**, **alpine climber**, **vehicle** & etc. location.
+    One can use it to track an **elderly relative**, **kid**, **pet**, **alpine climber**, **vehicle** & etc. location.
 
 Just turn your **Bracelet** on, then wait until the device will pick GNSS satellites up. It will start transmitting automatically afterwards.
 
