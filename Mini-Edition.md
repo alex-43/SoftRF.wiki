@@ -99,6 +99,10 @@ However, the **Mini**:
 * (EU) CE [Certificate of compliance](https://resource.heltec.cn/download/CubeCell/E028.190.912.006.HAT_EMC_Certificate-EN.pdf)
 * (US) FCC [Verification of conformity](https://resource.heltec.cn/download/CubeCell/E028.190.912.008.HAT_FCC_Certificate.pdf)
 
+These approvals are typically applicable for:
+- land use and
+- with genuine factory firmware.
+
 ## Use cases
 
 ### Embedded component
