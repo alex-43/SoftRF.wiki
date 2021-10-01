@@ -138,7 +138,9 @@ Use [these instructions](https://github.com/lyusupov/SoftRF/wiki/Dongle-Edition.
 
 ## Settings
 
+<!--
 [<img src="https://github.com/lyusupov/SoftRF/blob/master/documents/images/SoftRF_Tool-7.jpg" width="600" height="444">](https://play.google.com/store/apps/details?id=com.dda.softrftool)
+-->
 
 The **T-Impulse** wristband comes with a Type-C USB cable that is applicable to alter the device configuration.
 
