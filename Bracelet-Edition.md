@@ -1,8 +1,8 @@
 
 ![](https://via.placeholder.com/800x100/FF0000/000000?text=ATTENTION)
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**Validation of the LilyGO T-Impulse product is still in progress...**<br>
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**It is currently not recommended to use the information below to make any purchase decision !**<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**Validation of the LilyGO&#174;TTGO T-Impulse wristband is still in progress...**<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**It is currently NOT recommended to use the information below to make any purchase decision !**<br>
 <br><br><br>
 
 * [Compatibility](https://github.com/lyusupov/SoftRF/wiki/Bracelet-Edition#compatibility-1)
