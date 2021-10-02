@@ -1,3 +1,10 @@
+
+![](https://via.placeholder.com/800x100/FF0000/000000?text=ATTENTION)
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**Validation of the LilyGO T-Impulse product is still in progress...**<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**It is currently not recommended to use the information below to make any purchase decision !**<br>
+<br><br><br>
+
 * [Compatibility](https://github.com/lyusupov/SoftRF/wiki/Bracelet-Edition#compatibility-1)
 * [Use cases](https://github.com/lyusupov/SoftRF/wiki/Bracelet-Edition#use-cases)
 * [Disclaimer](https://github.com/lyusupov/SoftRF/wiki/Bracelet-Edition#disclaimer)
@@ -99,7 +106,7 @@ Author of SoftRF firmware:
 - will reject any hardware related claims associated with LilyGO&#174;TTGO T-Impulse wristband. Ask for support from seller or manufacturer ;
 - reserves the right to suspend or terminate support of LilyGO&#174;TTGO T-Impulse in the firmware at any time.
 
-For the time being ( Sep '21 ) there were **no** critical hardware issues reported for current version of the T-Impulse wristband. However things my change over the time...<br>
+<!-- For the time being ( Sep '21 ) there were **no** critical hardware issues reported for current version of the T-Impulse wristband. However things my change over the time...<br> -->
 If you have issues with bringing up your new LilyGO&#174;TTGO T-Impulse or just not happy with the device - be prepared to execute your Purchase Protection plan.
 
 ## Bill of materials
@@ -108,7 +115,7 @@ If you have issues with bringing up your new LilyGO&#174;TTGO T-Impulse or just 
 
 Number|Part|Qty|Picture|Source
 ---|---|---|---|--- 
-1|LilyGO&#174;TTGO<br>T-Impulse&nbsp;<sup>3</sup>|1|![](https://github.com/lyusupov/SoftRF/blob/master/documents/images/Bracelet-2.jpg)|[AliExpress](https://s.click.aliexpress.com/e/_AVK1N4)
+1|LilyGO&#174;TTGO<br>T-Impulse&nbsp;<sup>3</sup>|1|![](https://github.com/lyusupov/SoftRF/blob/master/documents/images/Bracelet-2.jpg)|<!-- [AliExpress](https://s.click.aliexpress.com/e/_AVK1N4) -->TBD
 
 
 <sup>3</sup> - **868 MHz** variant is applicable for these world regions: **EU**, **RU**, **NZ**, **SA**, **IN** ;<br>
