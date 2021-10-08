@@ -20,6 +20,7 @@
 * [LEDs](https://github.com/lyusupov/SoftRF/wiki/Badge-Edition#leds)
 * [Bluetooth LE](https://github.com/lyusupov/SoftRF/wiki/Badge-Edition#bluetooth-le)
 * [Two seater](https://github.com/lyusupov/SoftRF/wiki/Badge-Edition#two-seater)
+* [Aircrafts database](https://github.com/lyusupov/SoftRF/wiki/Badge-Edition#aircrafts-database)
 * [Battery life](https://github.com/lyusupov/SoftRF/wiki/Badge-Edition#battery-life)
 * [Links](https://github.com/lyusupov/SoftRF/wiki/Badge-Edition#additional-information-on-t-echo-board)
 
@@ -305,6 +306,20 @@ This is an example of the [**EZ** settings](https://github.com/lyusupov/SoftRF/w
 <br>
 
 **ATTENTION**: There is only one active Bluetooth LE connection possible. When the [**SkyView EZ**](https://github.com/lyusupov/SoftRF/wiki/SkyView-EZ) is connected to the **Badge** - you will not be able to use your smartphone app together with the SoftRF unit at the same time.
+
+<br>
+
+## Aircrafts database
+
+The **Badge Edition** is able to use internal 2 Mbyte flash memory storage to operate with 'Aircrafts Database' (OGN DDB): <sup>10</sup><br>
+
+<p><img src="https://user-images.githubusercontent.com/5849637/136584746-423e06e7-c133-45ca-8c7b-e5e3244c59b4.png" width="300">&nbsp;&nbsp;<img src="https://user-images.githubusercontent.com/5849637/136586891-8462f9f0-c3cb-47b1-92a6-121f27d7f63c.png" width="300"></p>
+
+For details, please, read this [**Aircrafts database** page](https://github.com/lyusupov/SoftRF/wiki/Badge-Edition.-Aircrafts-database.)
+
+<sup>10</sup> - this feature in **NOT** included yet in the factory pre-installed 1.0-**RC9** version of the SoftRF firmware. To use this function you need either to build & install the firmware from source code by yourself or wait until next official release.
+
+<br>
 
 ## Battery life
 
