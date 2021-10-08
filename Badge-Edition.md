@@ -311,7 +311,7 @@ This is an example of the [**EZ** settings](https://github.com/lyusupov/SoftRF/w
 
 ## Aircrafts database
 
-The **Badge Edition** is able to use internal 2 Mbyte flash memory storage to operate with 'Aircrafts Database' (OGN DDB): <sup>10</sup><br>
+The **Badge Edition** is able to use internal 2 Mbyte flash memory storage to operate with 'Aircrafts Database' ( [OGN DDB](http://wiki.glidernet.org/ddb) ): <sup>10</sup><br>
 
 <p><img src="https://user-images.githubusercontent.com/5849637/136584746-423e06e7-c133-45ca-8c7b-e5e3244c59b4.png" width="300">&nbsp;&nbsp;<img src="https://user-images.githubusercontent.com/5849637/136586891-8462f9f0-c3cb-47b1-92a6-121f27d7f63c.png" width="300"></p>
 
