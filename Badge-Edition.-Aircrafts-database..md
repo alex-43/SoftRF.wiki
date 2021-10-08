@@ -13,7 +13,7 @@ It is indicated at the device boot time with the following message:<br>
 
 1. Power on the **Badge** and wait until completion of the boot sequence. Connect the device to a PC with USB cable ;
 
-2. A pop-up message may come up that some DISK needs to apply format procedure. Format the small 2 Mbyte storage with default filesystem settings. Recommended volume name is **SOFTRF** ;
+2. A pop-up message may come up to indicate that some disk needs to apply a certain format procedure. Confirm to format this 2 Mbyte storage with default FAT filesystem settings. Recommended volume name is **SOFTRF** ;
 
 3. Create 'Aircrafts' folder on the disk ;
 
