@@ -1,5 +1,6 @@
 * [Installation](https://github.com/lyusupov/SoftRF/wiki/Badge-Edition.-Aircrafts-database.#database-installation)
 * [Usage](https://github.com/lyusupov/SoftRF/wiki/Badge-Edition.-Aircrafts-database.#usage)
+* [Add your device into OGN DDB](https://github.com/lyusupov/SoftRF/wiki/Badge-Edition.-Aircrafts-database.#add-your-device-into-ogn-ddb)
 
 The **Badge** typically comes with no database been pre-installed.<br>
 It is indicated at the device boot time with the following message:<br>
@@ -27,15 +28,34 @@ It is indicated at the device boot time with the following message:<br>
 ![image](https://user-images.githubusercontent.com/5849637/136582889-7023b43f-238a-4ead-ac93-4e7f6846f5b1.png)
 
 <br>
-<br>
 
 ## Usage
 
-Use **SoftRF Tool** for Android to choose _'make & model'_ traffic identification method:<br>
+Use [**SoftRF Tool**](https://github.com/lyusupov/SoftRF/wiki/SoftRF-Configuration-Tool) for Android to choose _'make & model'_ traffic identification method:<br>
 
 ![image](https://user-images.githubusercontent.com/5849637/136583781-7a098ce2-2d3c-472d-b227-8f9233313b5f.png)
 
+<br>
+
 When an air traffic _(already registered in the OGN DDB)_ will be received by your **Badge**, it should indicate it on the _'Text Screen'_:<br>
- 
+
+<br>
+
 ![image](https://user-images.githubusercontent.com/5849637/136584746-423e06e7-c133-45ca-8c7b-e5e3244c59b4.png)
+
+<br>
+
+## Add your device into OGN DDB
+
+1. Visit OGN DDB Wiki page at [this location](http://wiki.glidernet.org/ddb). Register your **Badge** in the database in accordance with the instructions provided there. Use the **Badge** Device ID HEX number from the ['Status Screen'](https://github.com/lyusupov/SoftRF/wiki/Badge-Edition.-Screen-pages#status) ;
+
+2. Wait until **3:01** or **15:01** of **UTC time** (whatever is closest). The .CDB file at [this location](http://soaringweather.no-ip.info/ADB/data/ogn.cdb) gets converted from OGN DDB twice a day ;
+
+3. Download the .CDB file and copy it into 'Aircrafts' folder of your **Badge** internal storage ;
+
+4. Shut the **Badge** down, then restart. When the data gets loaded - it should identify your device as follows:<br>
+
+<br>
+
+![image](https://user-images.githubusercontent.com/5849637/136586891-8462f9f0-c3cb-47b1-92a6-121f27d7f63c.png)
 
