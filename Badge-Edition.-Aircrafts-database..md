@@ -1,7 +1,12 @@
+* [Installation](https://github.com/lyusupov/SoftRF/wiki/Badge-Edition.-Aircrafts-database.#database-installation)
+* [Usage](https://github.com/lyusupov/SoftRF/wiki/Badge-Edition.-Aircrafts-database.#usage)
+
 The **Badge** typically comes with no database been pre-installed.<br>
 It is indicated at the device boot time with the following message:<br>
 
 ![image](https://user-images.githubusercontent.com/5849637/136579929-2f601bd8-de0a-4aa9-8306-fd26ed7aed85.png)
+
+<br>
 
 ## Database installation
 
@@ -21,5 +26,16 @@ It is indicated at the device boot time with the following message:<br>
 
 ![image](https://user-images.githubusercontent.com/5849637/136582889-7023b43f-238a-4ead-ac93-4e7f6846f5b1.png)
 
+<br>
+<br>
+
+## Usage
+
+Use **SoftRF Tool** for Android to choose _'make & model'_ traffic identification method:<br>
+
+![image](https://user-images.githubusercontent.com/5849637/136583781-7a098ce2-2d3c-472d-b227-8f9233313b5f.png)
+
+When an air traffic _(already registered in the OGN DDB)_ will be received by your **Badge**, it should indicate it on the _'Text Screen'_:<br>
  
+![image](https://user-images.githubusercontent.com/5849637/136584746-423e06e7-c133-45ca-8c7b-e5e3244c59b4.png)
 
