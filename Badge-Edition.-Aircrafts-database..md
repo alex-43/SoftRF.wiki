@@ -37,7 +37,7 @@ Use [**SoftRF Tool**](https://github.com/lyusupov/SoftRF/wiki/SoftRF-Configurati
 
 <br>
 
-When an air traffic _(already registered in the OGN DDB)_ will be received by your **Badge**, it should indicate it on the _'Text Screen'_:<br>
+When an air traffic _(already registered in the OGN DDB)_ will be received by your **Badge**, it should indicate it on the _['Text Screen'](https://github.com/lyusupov/SoftRF/wiki/Badge-Edition.-Screen-pages#text)_:<br>
 
 <br>
 
