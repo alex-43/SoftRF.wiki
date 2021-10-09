@@ -51,5 +51,5 @@ Then the screen will become clear from any black pixels:<br>
 
 <br>
 
-Your **Badge Edition** e-Paper screen is now safe for long term storage purpose.
+Your **Badge Edition** e-Paper screen is now safe for the long term storage purpose.
 
