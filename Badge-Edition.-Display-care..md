@@ -12,7 +12,7 @@ Thus, it is generally not recommended to use the **Badge Edition** for any other
 
 ## Residual screen shade
 
-Prolonged use _(more than 20-30 minutes)_ of the device may cause for a residual picture to remain on the screen upon power off.<br>
+Prolonged use _(more than 20-30 minutes)_ of the device may cause for a residual picture of most used [_'Screen Page'_](https://github.com/lyusupov/SoftRF/wiki/Badge-Edition.-Screen-pages) to remain visible after power off.<br>
 
 <br>
 
