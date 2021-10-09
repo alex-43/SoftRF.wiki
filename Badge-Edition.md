@@ -21,6 +21,7 @@
 * [Bluetooth LE](https://github.com/lyusupov/SoftRF/wiki/Badge-Edition#bluetooth-le)
 * [Two seater](https://github.com/lyusupov/SoftRF/wiki/Badge-Edition#two-seater)
 * [Aircrafts database](https://github.com/lyusupov/SoftRF/wiki/Badge-Edition#aircrafts-database) ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/new-icon.jpg)
+* [Display care](https://github.com/lyusupov/SoftRF/wiki/Badge-Edition#display-care) ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/new-icon.jpg)
 * [Battery life](https://github.com/lyusupov/SoftRF/wiki/Badge-Edition#battery-life)
 * [Links](https://github.com/lyusupov/SoftRF/wiki/Badge-Edition#additional-information-on-t-echo-board)
 
@@ -332,6 +333,10 @@ Active<br>backlight ON|<p align="center">55 mA</p>
 Sleep|<p align="center">0.25 mA</p> 
 
 Operating time from a full charge depends on your actual battery capacity.
+
+## Display care
+
+For e-Paper display care recommendations, please, read [this page](https://github.com/lyusupov/SoftRF/wiki/Badge-Edition.-Display-care.).
 
 ## Additional information on T-Echo board
 
