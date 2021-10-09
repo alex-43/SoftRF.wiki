@@ -30,7 +30,7 @@ This is a recommendation from Good Display manufacturer:<br>
 
 <br>
 
-SoftRF firmware has implemented a screen saver method to extend the service life of the screen. <sup>1</sup> <br>
+SoftRF firmware has implemented a 'screen saver' method to extend service life of the GDEH0154D67 display. <sup>1</sup> <br>
 
 <sup>1</sup> - this feature in **NOT** included yet in the factory pre-installed 1.0-**RC9** version of the SoftRF firmware. To use this function you need either to build & install the firmware from source code by yourself or wait until next official release.
 
