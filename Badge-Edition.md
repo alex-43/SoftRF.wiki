@@ -21,8 +21,8 @@
 * [Bluetooth LE](https://github.com/lyusupov/SoftRF/wiki/Badge-Edition#bluetooth-le)
 * [Two seater](https://github.com/lyusupov/SoftRF/wiki/Badge-Edition#two-seater)
 * [Aircrafts database](https://github.com/lyusupov/SoftRF/wiki/Badge-Edition#aircrafts-database) ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/new-icon.jpg)
-* [Display care](https://github.com/lyusupov/SoftRF/wiki/Badge-Edition#display-care) ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/new-icon.jpg)
 * [Battery life](https://github.com/lyusupov/SoftRF/wiki/Badge-Edition#battery-life)
+* [Display care](https://github.com/lyusupov/SoftRF/wiki/Badge-Edition#display-care) ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/new-icon.jpg)
 * [Links](https://github.com/lyusupov/SoftRF/wiki/Badge-Edition#additional-information-on-t-echo-board)
 
 **Badge Edition** is a variant of [SoftRF](https://github.com/lyusupov/SoftRF) DIY GA proximity awareness device been implemented in a small, lightweight board form factor.
