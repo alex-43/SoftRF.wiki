@@ -45,6 +45,15 @@ When an air traffic _(if registered in the OGN DDB already)_ is received by your
 
 <br>
 
+There are few other options of the _'ID preference'_ setting available, such as:<br>
+* aircraft type
+* tail/CN
+* registration number
+
+For more details, please, read [this section](https://github.com/lyusupov/SoftRF/wiki/SkyView-settings#id-preference).
+
+<br>
+
 ## Add your device into OGN DDB
 
 1. Visit OGN DDB Wiki page at [this location](http://wiki.glidernet.org/ddb). Register your **Badge Edition** in the database in accordance with the instructions provided there. Use the **Badge** Device ID HEX number from the ['Status Screen'](https://github.com/lyusupov/SoftRF/wiki/Badge-Edition.-Screen-pages#status) ;
