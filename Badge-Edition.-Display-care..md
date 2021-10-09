@@ -1,10 +1,10 @@
 ## Service life
 
-The Good Display GDEH0154D67 display manufacturer typically estimates the product lifetime as:
+The Good Display GDEH0154D67 e-Paper panel manufacturer typically estimates the product lifetime as follows:
 - minimum of 5 years or
 - the times of refresh is 1,000,000.
 
-SoftRF firmware makes 1 screen refresh every 2 seconds.
+SoftRF firmware for **Badge Edition** makes one screen refresh every 2 seconds.
 
 Estimated refresh limit is about (1000000 / 3600) * 2 = 554 hours = 23 days.
 
