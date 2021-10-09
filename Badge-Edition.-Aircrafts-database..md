@@ -3,7 +3,7 @@
 * [Add your device into OGN DDB](https://github.com/lyusupov/SoftRF/wiki/Badge-Edition.-Aircrafts-database.#add-your-device-into-ogn-ddb)
 
 The **Badge** typically comes with no database been pre-installed.<br>
-It is indicated at the device boot time with the following message:<br>
+It is indicated at device boot time by the following message:<br>
 
 ![image](https://user-images.githubusercontent.com/5849637/136579929-2f601bd8-de0a-4aa9-8306-fd26ed7aed85.png)
 
