@@ -37,7 +37,7 @@ Use [**SoftRF Tool**](https://github.com/lyusupov/SoftRF/wiki/SoftRF-Configurati
 
 <br>
 
-When an air traffic _(already registered in the OGN DDB)_ will be received by your **Badge**, it should indicate it on the _['Text Screen'](https://github.com/lyusupov/SoftRF/wiki/Badge-Edition.-Screen-pages#text)_:<br>
+When an air traffic _(if registered in the OGN DDB already)_ is received by your **Badge** - the device will show some additional traffic info on the _['Text Screen'](https://github.com/lyusupov/SoftRF/wiki/Badge-Edition.-Screen-pages#text)_:<br>
 
 <br>
 
@@ -47,13 +47,13 @@ When an air traffic _(already registered in the OGN DDB)_ will be received by yo
 
 ## Add your device into OGN DDB
 
-1. Visit OGN DDB Wiki page at [this location](http://wiki.glidernet.org/ddb). Register your **Badge** in the database in accordance with the instructions provided there. Use the **Badge** Device ID HEX number from the ['Status Screen'](https://github.com/lyusupov/SoftRF/wiki/Badge-Edition.-Screen-pages#status) ;
+1. Visit OGN DDB Wiki page at [this location](http://wiki.glidernet.org/ddb). Register your **Badge Edition** in the database in accordance with the instructions provided there. Use the **Badge** Device ID HEX number from the ['Status Screen'](https://github.com/lyusupov/SoftRF/wiki/Badge-Edition.-Screen-pages#status) ;
 
-2. Wait until **3:01** or **15:01** of **UTC time** (whatever is closest). The .CDB file at [this location](http://soaringweather.no-ip.info/ADB/data/ogn.cdb) gets converted from OGN DDB twice a day ;
+2. Wait until **3:01** or **15:01** of **UTC time** (whatever is closer). The .CDB file at [this location](http://soaringweather.no-ip.info/ADB/data/ogn.cdb) gets converted from data of official OGN DDB server twice a day automatically ;
 
 3. Download the .CDB file and copy it into 'Aircrafts' folder of your **Badge** internal storage ;
 
-4. Shut the **Badge** down, then restart. When the data gets loaded - it should identify your device as follows:<br>
+4. Shut the **Badge** down, then restart. When the data gets loaded - it will identify your device as follows:<br>
 
 <br>
 
