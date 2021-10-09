@@ -20,7 +20,7 @@
 * [LEDs](https://github.com/lyusupov/SoftRF/wiki/Badge-Edition#leds)
 * [Bluetooth LE](https://github.com/lyusupov/SoftRF/wiki/Badge-Edition#bluetooth-le)
 * [Two seater](https://github.com/lyusupov/SoftRF/wiki/Badge-Edition#two-seater)
-* [Aircrafts database](https://github.com/lyusupov/SoftRF/wiki/Badge-Edition#aircrafts-database)
+* [Aircrafts database](https://github.com/lyusupov/SoftRF/wiki/Badge-Edition#aircrafts-database) ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/new-icon.jpg)
 * [Battery life](https://github.com/lyusupov/SoftRF/wiki/Badge-Edition#battery-life)
 * [Links](https://github.com/lyusupov/SoftRF/wiki/Badge-Edition#additional-information-on-t-echo-board)
 
