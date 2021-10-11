@@ -16,7 +16,7 @@ Prolonged use _(more than 20-30 minutes)_ of the device may cause for a residual
 
 <br>
 
-![P11009-112553-001](https://user-images.githubusercontent.com/5849637/136651179-f0172450-da5e-4c1f-9c6d-74f140084253.jpg)
+![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/Badge-41.jpg)
 
 <br>
 
@@ -26,7 +26,7 @@ To get rid of the shade, we recommend to wait 1-2 hours after power off, then ap
 
 This is a recommendation from Good Display manufacturer:<br>
 
-![image](https://user-images.githubusercontent.com/5849637/136651479-ba9a452f-9010-4625-8bfa-968293e8e174.png)
+![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/Badge-42.jpg)
 
 <br>
 
@@ -39,7 +39,7 @@ The **Badge** will proceed into the power off screen saver mode, as follows:<br>
 
 <br>
 
-![image](https://user-images.githubusercontent.com/5849637/136588815-35401c45-fa44-43d7-ba1d-2600243e107a.png)
+![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/Badge-39.jpg)
 
 <br>
 
@@ -47,7 +47,7 @@ Then the screen will become clear from any black pixels:<br>
 
 <br>
 
-![image](https://user-images.githubusercontent.com/5849637/136651168-73c9c3bd-8b95-428a-95dd-968443ed8474.png)
+![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/Badge-40.jpg)
 
 <br>
 
