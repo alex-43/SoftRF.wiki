@@ -5,7 +5,7 @@
 The **Badge** typically comes with no database been pre-installed.<br>
 It is indicated at device boot time by the following message:<br>
 
-![image](https://user-images.githubusercontent.com/5849637/136579929-2f601bd8-de0a-4aa9-8306-fd26ed7aed85.png)
+![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/Badge-34.jpg)
 
 <br>
 
@@ -21,11 +21,11 @@ It is indicated at device boot time by the following message:<br>
 
 5. Copy _ogn.cdb_ file into 'Aircrafts' folder. This is how the disk should look like:<br>
 
-![image](https://user-images.githubusercontent.com/5849637/136578763-996bc9f1-5c68-4a98-9662-1185f58a715a.png)
+![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/Badge-33.jpg)
 
 6. Make safe disconnect of the **Badge** disk from the PC. Then apply power off & power on cycle. When the data is loaded properly - it is indicated by the following screen:<br>
 
-![image](https://user-images.githubusercontent.com/5849637/136582889-7023b43f-238a-4ead-ac93-4e7f6846f5b1.png)
+![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/Badge-35.jpg)
 
 <br>
 
@@ -33,7 +33,7 @@ It is indicated at device boot time by the following message:<br>
 
 Use [**SoftRF Tool**](https://github.com/lyusupov/SoftRF/wiki/SoftRF-Configuration-Tool) for Android to choose _'make & model'_ traffic identification method:<br>
 
-![image](https://user-images.githubusercontent.com/5849637/136583781-7a098ce2-2d3c-472d-b227-8f9233313b5f.png)
+![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/Badge-36.jpg)
 
 <br>
 
@@ -41,7 +41,7 @@ When an air traffic _(if registered in the OGN DDB already)_ is received by your
 
 <br>
 
-![image](https://user-images.githubusercontent.com/5849637/136584746-423e06e7-c133-45ca-8c7b-e5e3244c59b4.png)
+![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/Badge-37.jpg)
 
 <br>
 
@@ -66,5 +66,5 @@ For more details, please, read [this section](https://github.com/lyusupov/SoftRF
 
 <br>
 
-![image](https://user-images.githubusercontent.com/5849637/136586891-8462f9f0-c3cb-47b1-92a6-121f27d7f63c.png)
+![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/Badge-38.jpg)
 
