@@ -201,7 +201,7 @@ Sleep|<p align="center">0.1 mA</p>
 Operating time from a full charge depends on your actual battery capacity.<br>
 T-Impulse 'stock' 250 mAh battery is confirmed to operate over 9 hours in 'active' mode.<br>
 
-![image](https://user-images.githubusercontent.com/5849637/136512652-cfcbc9e0-001e-462c-a1ec-482381fc920c.png)
+![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/Bracelet-4.jpg)
 
 ## Optional equipment
 1. [**SoftRF Badge Edition**](https://github.com/lyusupov/SoftRF/wiki/Badge-Edition) ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/new-icon.jpg) is a companion device for the **Bracelet**.
