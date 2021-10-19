@@ -226,7 +226,7 @@ Two enclosure variants, side by side:
 
 **ATTENTION**: [There were reports](https://meshtastic.discourse.group/t/well-lillygos-t-echo-case-is-definitely-sla/3642) that this enclosure type may deteriorate when exposed to direct sunlight.
 
-You may consider to apply a paint onto the enclosure to reduce this negative effect of the sun.
+One may consider to apply a paint onto the enclosure to reduce this negative effect of the sun.
 
 ![](https://raw.githubusercontent.com/lyusupov/SoftRF/master/documents/images/Badge-43.jpg)
 
