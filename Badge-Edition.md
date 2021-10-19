@@ -220,11 +220,19 @@ There is also an option to purchase a 3D printed enclosure as a part of the **Li
 
 ![](https://github.com/lyusupov/SoftRF/blob/master/documents/images/bom/t-echo-1.jpg)
 
-**ATTENTION**: [There were reports](https://meshtastic.discourse.group/t/well-lillygos-t-echo-case-is-definitely-sla/3642) that this enclosure type may deteriorate when exposed to direct sunlight.
-
 Two enclosure variants, side by side:
 
 <img src="https://github.com/lyusupov/SoftRF/blob/master/documents/images/Badge-32.jpg" width="600" height="680">
+
+**ATTENTION**: [There were reports](https://meshtastic.discourse.group/t/well-lillygos-t-echo-case-is-definitely-sla/3642) that this enclosure type may deteriorate when exposed to direct sunlight.
+
+You may consider to apply a paint onto the enclosure to reduce this negative effect of the sun.
+
+![](https://raw.githubusercontent.com/lyusupov/SoftRF/master/documents/images/Badge-43.jpg)
+
+This result was achieved by utilizing the **Tamiya** white surface primer designated for RC models market:
+
+![](https://github.com/lyusupov/SoftRF/blob/master/documents/images/bom/t-echo-4.jpg)
 
 ## Buttons
 
