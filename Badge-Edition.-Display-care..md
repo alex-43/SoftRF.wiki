@@ -32,7 +32,7 @@ This is a recommendation from Good Display manufacturer:<br>
 
 SoftRF firmware has implemented a 'screen saver' method to extend service life of the GDEH0154D67 display. <sup>1</sup> <br>
 
-<sup>1</sup> - this feature in **NOT** included yet in the factory pre-installed 1.0-**RC9** version of the SoftRF firmware. To use this function you need either to build & install the firmware from source code by yourself or wait until next official release.
+<sup>1</sup> - this feature is a part of [Stable **Release 1.0** firmware](https://github.com/lyusupov/SoftRF/releases/tag/1.0) update.
 
 While doing **regular power off procedure**, please, **keep Touch Sensor button activated**.<br>
 The **Badge** will proceed into the power off screen saver mode, as follows:<br>
