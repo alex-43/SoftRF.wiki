@@ -31,6 +31,9 @@ Software
 * [Settings](https://github.com/lyusupov/SoftRF/wiki/Settings)
 * [Source code](https://github.com/lyusupov/SoftRF/tree/master/software/firmware/source)
 
+**Tools**
+* [SoftRF Tool](https://github.com/lyusupov/SoftRF/wiki/SoftRF-Configuration-Tool) ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/new-icon.jpg)
+
 **Protocols**
 * Radio
     * AIR V6
