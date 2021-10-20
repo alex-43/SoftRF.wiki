@@ -32,7 +32,7 @@ Software
 * [Source code](https://github.com/lyusupov/SoftRF/tree/master/software/firmware/source)
 
 **Tools**
-* [SoftRF Tool](https://github.com/lyusupov/SoftRF/wiki/SoftRF-Configuration-Tool) ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/new-icon.jpg)
+* [SoftRF Tool](https://github.com/lyusupov/SoftRF/wiki/SoftRF-Configuration-Tool)
 
 **Protocols**
 * Radio
