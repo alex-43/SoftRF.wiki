@@ -164,7 +164,7 @@ Below is an illustration of default settings for SoftRF firmware rev. 1.0-RC9
 
 # Backup and restore
 
-To **backup** your settings - take a screenshot of the WebUI settings page.<br>
-To **restore** your settings - manually set all necessary selectors, buttons and knobs of the WebUI settings page while using earlier saved screenshot as a reference.
+To **backup** your settings - take a screenshot of the WebUI or [**SoftRF Tool**](https://github.com/lyusupov/SoftRF/wiki/SoftRF-Configuration-Tool) ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/new-icon.jpg) settings page.<br>
+To **restore** your settings - manually set all necessary selectors, buttons and knobs of the WebUI or [**SoftRF Tool**](https://github.com/lyusupov/SoftRF/wiki/SoftRF-Configuration-Tool) settings page while using earlier saved screenshot as a reference.
 
  
