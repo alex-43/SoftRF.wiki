@@ -324,7 +324,7 @@ The **Badge Edition** is able to use internal 2 Mbyte flash memory storage to op
 
 <p><img src="https://github.com/lyusupov/SoftRF/raw/master/documents/images/Badge-37.jpg" width="300">&nbsp;&nbsp;<img src="https://github.com/lyusupov/SoftRF/raw/master/documents/images/Badge-38.jpg" width="300"></p>
 
-For details, please, read this [**Aircrafts database** page](https://github.com/lyusupov/SoftRF/wiki/Badge-Edition.-Aircrafts-database.)
+For details, please, read this [**Aircrafts database** page](https://github.com/lyusupov/SoftRF/wiki/Badge-Edition.-Aircrafts-database)
 
 <sup>10</sup> - this feature is a part of [Stable **Release 1.0** firmware](https://github.com/lyusupov/SoftRF/releases/tag/1.0) update.
 
@@ -344,7 +344,7 @@ Operating time from a full charge depends on your actual battery capacity.
 
 ## Display care
 
-For e-Paper display care recommendations, please, read [this page](https://github.com/lyusupov/SoftRF/wiki/Badge-Edition.-Display-care.).
+For e-Paper display care recommendations, please, read [this page](https://github.com/lyusupov/SoftRF/wiki/Badge-Edition.-Display-care).
 
 ## Additional information on T-Echo board
 
