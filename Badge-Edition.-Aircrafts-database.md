@@ -1,6 +1,6 @@
-* [Installation](https://github.com/lyusupov/SoftRF/wiki/Badge-Edition.-Aircrafts-database.#database-installation)
-* [Usage](https://github.com/lyusupov/SoftRF/wiki/Badge-Edition.-Aircrafts-database.#usage)
-* [Add your device into OGN DDB](https://github.com/lyusupov/SoftRF/wiki/Badge-Edition.-Aircrafts-database.#add-your-device-into-ogn-ddb)
+* [Installation](https://github.com/lyusupov/SoftRF/wiki/Badge-Edition.-Aircrafts-database#database-installation)
+* [Usage](https://github.com/lyusupov/SoftRF/wiki/Badge-Edition.-Aircrafts-database#usage)
+* [Add your device into OGN DDB](https://github.com/lyusupov/SoftRF/wiki/Badge-Edition.-Aircrafts-database#add-your-device-into-ogn-ddb)
 
 The **Badge** typically comes with no database been pre-installed.<br>
 It is indicated at device boot time by the following message:<br>
