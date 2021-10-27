@@ -29,7 +29,7 @@
 
 <br>
 
-4. Open up a browser and follow [this URL](http://soaringweather.no-ip.info/SoftRF/settings.html) to access _**SoftRF on-line settings tool**_.<br>
+4. Open up a browser and follow [this URL](http://soaringweather.no-ip.info/SoftRF/basic.html) to access _**SoftRF on-line settings tool**_.<br>
     **Tip**: If you'll save the HTML file to your local filesystem - you will be able to open and use it in your browser while offline.
 
 5. Select your desired SoftRF unit settings.<br>
@@ -63,7 +63,7 @@
 
 1. Install [**Serial USB Terminal** app](https://play.google.com/store/apps/details?id=de.kai_morich.serial_usb_terminal) onto your Android tablet from Google Play
 
-2. Open up a browser and follow [this URL](http://soaringweather.no-ip.info/SoftRF/settings.html) to access _**SoftRF on-line settings tool**_.<br>
+2. Open up a browser and follow [this URL](http://soaringweather.no-ip.info/SoftRF/basic.html) to access _**SoftRF on-line settings tool**_.<br>
     **Tip**: If you'll save the HTML file to your local filesystem - you will be able to open and use it in your browser while offline.
 
 3. Select your desired SoftRF unit settings.<br>
