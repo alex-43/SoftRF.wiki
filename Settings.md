@@ -163,7 +163,7 @@ Read [**IGC secure flight data trackers**](https://www.fai.org/sites/default/fil
 
 # Defaults
 
-Below is an illustration of default settings for SoftRF firmware rev. 1.0-RC9
+Below is an illustration of default settings for SoftRF firmware [**version 1,0**](https://github.com/lyusupov/SoftRF/releases/tag/1.0)
 
 <br>
 
