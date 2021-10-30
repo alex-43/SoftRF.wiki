@@ -152,8 +152,9 @@ Most likely that you don't need to change anything here. [This page](https://git
 
 ### IGC key <sup>15</sup> <sup>16</sup> ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/new-icon.jpg)
 
-A 128-bit hexadecimal key that is in use to encrypt an aircraft position information. This feature is designed to provide secure data transfer through OGN network toward FAI server while FAI/IGC Category 1 sport event is taking place.
+A 128-bit hexadecimal key that is in use to encrypt an aircraft position information. This feature is designed to ensure secure data transfer through OGN network toward FAI server while FAI/IGC Category 1 sport event is taking place.
 
+Use a key provided by your gliding contest organizer.<br>
 Read [**IGC secure flight data trackers**](https://www.fai.org/sites/default/files/6_3_1_bussiness_plan_for_secure_igc_flight_data_trackers_v1.5.pdf) document for more information.
 
 <sup>15</sup> - this setting is applicable for OGNTP radio protocol only ;<br>
