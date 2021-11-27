@@ -144,9 +144,13 @@ However, the sensor option costs only a fraction of the **T-Echo** full price. I
 
 SoftRF firmware for Badge Edition is distributed in the hope that it will be useful, but WITHOUT ANY WARRANTY; without even the implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  
 
+In general a lot of Chinese DIY electronics manufacturers are known to behave this way:
+* sometimes they may not apply necessary **Q.C.** before releasing of a product from factory ;
+* they may arbitrary change schematics and electronic components from one batch to the next one.
+
 Author of SoftRF firmware:
-- will reject any hardware related claims associated with LilyGO&#174; T-Echo board. Ask for support from seller or manufacturer ;
-- reserves the right to suspend or terminate support of LilyGO&#174; T-Echo in the firmware at any time.
+* will reject any hardware related claims associated with LilyGO&#174; T-Echo board. Ask for support from seller or manufacturer ;
+* reserves the right to suspend or terminate support of LilyGO&#174; T-Echo in the firmware at any time.
 
 For the time being ( Apr'21 ) there were **no** critical hardware issues reported for current version of the T-Echo board. However things my change over the time...<br>
 If you have issues with bringing up your new LilyGO&#174; T-Echo or just not happy with the board - be prepared to execute your Purchase Protection plan.
