@@ -1,5 +1,5 @@
 
-![](https://raw.githubusercontent.com/lyusupov/SoftRF/master/documents/bom/Lora_GPS_Shield_1.jpg)
+![](https://raw.githubusercontent.com/lyusupov/SoftRF/master/documents/images/bom/Lora_GPS_Shield_2.jpg)
 
 * [Compatibility](https://github.com/lyusupov/SoftRF/wiki/Academy-Edition#compatibility-1)
 * [Disclaimer](https://github.com/lyusupov/SoftRF/wiki/Academy-Edition#disclaimer)
@@ -34,14 +34,14 @@ Because of that, author of SoftRF:
 - will reject any hardware related claims associated with Dragino Lora/GPS Shield. Ask for support from seller or manufacturer ;
 - reserves the right to suspend or terminate support of Dragino Lora/GPS in the firmware at any time.
 
-For the time being ( June '18 ) there were **no** critical hardware issues reported for current version of the Dragino Lora/GPS Shield. However things my change over the time...<br>
-If you have issues with bringing up your new T-Beam or just not happy with the board - be prepared to execute your Purchase Protection plan.
+For the time being ( December '21 ) there were **no** critical hardware issues reported for current version of the Dragino Lora/GPS Shield. However things my change over the time...<br>
+If you have issues with bringing up your new Lora/GPS Shield or just not happy with the board - be prepared to execute your Purchase Protection plan.
 
 ## Bill of materials
 
 Number|Part|Qty|Picture|Source
 ---|---|---|---|--- 
-1|Dragino Lora/GPS Shield <sup>2</sup>|1| PIC | TBD<br> 
+1|Dragino Lora/GPS Shield <sup>2</sup>|1|![](https://raw.githubusercontent.com/lyusupov/SoftRF/master/documents/images/bom/Lora_GPS_Shield_1.jpg)| TBD<br> 
 2|Antenna <br>868 MHz <sup>2</sup>|1|![](https://github.com/lyusupov/SoftRF/blob/master/documents/images/bom/ant1.jpg)|[EBay](http://www.ebay.com/itm/868mhz-antenna-868-mhz-WHIP-ANTENNA-Ham-Radio-long-range-transceiver-RF-Solution-/262595176897)<br>[AliExpress 1](https://www.aliexpress.com/item/868MHz-whip-wireless-antenna-RF-Solution-antenna-SMA-Male-1pcs/32811207766.html)&nbsp;[2](https://www.aliexpress.com/item/Antenna-868-Mhz-3dbi-Rubber-antenna-with-SMA-Plug-straight-connector/1553321879.html)  
 
 <sup>2</sup> - **868 MHz** variant is applicable for these world regions: **EU**, **RU**, **NZ**, **SA**, **IN** ;<br>
