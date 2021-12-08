@@ -5,6 +5,14 @@
 * [Disclaimer](https://github.com/lyusupov/SoftRF/wiki/Academy-Edition#disclaimer)
 * [Bill of materials](https://github.com/lyusupov/SoftRF/wiki/Academy-Edition#bill-of-materials)
 * [Quick start](https://github.com/lyusupov/SoftRF/wiki/Academy-Edition#quick-start)
+* [Settings](https://github.com/lyusupov/SoftRF/wiki/Academy-Edition#settings)
+* [Links](https://github.com/lyusupov/SoftRF/wiki/Acasemy-Edition#additional-information)
+
+![](https://raw.githubusercontent.com/lyusupov/SoftRF/master/documents/images/bom/arduino_m0.jpg)
+
+<br>
+
+![](https://raw.githubusercontent.com/lyusupov/SoftRF/master/documents/images/bom/Lora_GPS_Shield_1.jpg)
 
 ## Compatibility <sup>1</sup>
 Type|Protocol|FLARM|OGN tracker|PilotAware|Skytraxx|SoftRF
@@ -41,10 +49,29 @@ If you have issues with bringing up your new Lora/GPS Shield or just not happy w
 
 Number|Part|Qty|Picture|Source
 ---|---|---|---|--- 
-1|Dragino Lora/GPS Shield <sup>2</sup>|1|![](https://raw.githubusercontent.com/lyusupov/SoftRF/master/documents/images/bom/Lora_GPS_Shield_1.jpg)| TBD<br> 
-2|Antenna <br>868 MHz <sup>2</sup>|1|![](https://github.com/lyusupov/SoftRF/blob/master/documents/images/bom/ant1.jpg)|[EBay](http://www.ebay.com/itm/868mhz-antenna-868-mhz-WHIP-ANTENNA-Ham-Radio-long-range-transceiver-RF-Solution-/262595176897)<br>[AliExpress 1](https://www.aliexpress.com/item/868MHz-whip-wireless-antenna-RF-Solution-antenna-SMA-Male-1pcs/32811207766.html)&nbsp;[2](https://www.aliexpress.com/item/Antenna-868-Mhz-3dbi-Rubber-antenna-with-SMA-Plug-straight-connector/1553321879.html)  
+1|Arduino m0 or Zero|1|![](https://raw.githubusercontent.com/lyusupov/SoftRF/master/documents/images/bom/hw819.jpg)| TBD
+2|Dragino Lora/GPS Shield <sup>2</sup>|1|![](https://raw.githubusercontent.com/lyusupov/SoftRF/master/documents/images/bom/Lora_GPS_Shield_1.jpg)| TBD<br>
+<!-- 3|Antenna <br>868 MHz <sup>2</sup>|1|![](https://github.com/lyusupov/SoftRF/blob/master/documents/images/bom/ant1.jpg)|[EBay](http://www.ebay.com/itm/868mhz-antenna-868-mhz-WHIP-ANTENNA-Ham-Radio-long-range-transceiver-RF-Solution-/262595176897)<br>[AliExpress 1](https://www.aliexpress.com/item/868MHz-whip-wireless-antenna-RF-Solution-antenna-SMA-Male-1pcs/32811207766.html)&nbsp;[2](https://www.aliexpress.com/item/Antenna-868-Mhz-3dbi-Rubber-antenna-with-SMA-Plug-straight-connector/1553321879.html) -->
 
 <sup>2</sup> - **868 MHz** variant is applicable for these world regions: **EU**, **RU**, **NZ**, **SA**, **IN** ;<br>
 &nbsp;&nbsp;&nbsp;&nbsp; **915 MHz** - **US**, **CA**, **AU**, **IL**, **KR** ;<br>
 &nbsp;&nbsp;&nbsp;&nbsp; **433 MHz** - **CN** .<br>
 <br>
+
+## Quick start
+
+TBD
+
+## Settings
+
+[<img src="https://github.com/lyusupov/SoftRF/blob/master/documents/images/SoftRF_Tool-7.jpg" width="600" height="444">](https://play.google.com/store/apps/details?id=com.dda.softrftool)
+
+Procedure of settings change is very similar to that the [Dongle Edition has](https://github.com/lyusupov/SoftRF/wiki/Dongle-settings).<br>
+Settings description is located [there](https://github.com/lyusupov/SoftRF/wiki/Settings).
+<br>
+
+## Additional information
+
+1. (Dragino Lora/GPS Shield wiki)[://wiki.dragino.com/index.php?title=Lora/GPS_Shield]
+2. (Dragino Lora/GPS Shield schematic)[https://github.com/dragino/Lora/raw/master/Lora%20GPS%20Shield/mother%20board/v1.3/Lora%20GPS%20Shield%20v1.3.sch.pdf] and [GitHub page](https://github.com/dragino/Lora/tree/master/Lora%20GPS%20Shield)
+3. [Arduino m0 schematic](https://www.arduino.cc/en/uploads/Main/arduino-M0-schematic.pdf)
