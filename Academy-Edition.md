@@ -72,6 +72,6 @@ Settings description is located [there](https://github.com/lyusupov/SoftRF/wiki/
 
 ## Additional information
 
-1. (Dragino Lora/GPS Shield wiki)[://wiki.dragino.com/index.php?title=Lora/GPS_Shield]
-2. (Dragino Lora/GPS Shield schematic)[https://github.com/dragino/Lora/raw/master/Lora%20GPS%20Shield/mother%20board/v1.3/Lora%20GPS%20Shield%20v1.3.sch.pdf] and [GitHub page](https://github.com/dragino/Lora/tree/master/Lora%20GPS%20Shield)
+1. [Dragino Lora/GPS Shield wiki](https://wiki.dragino.com/index.php?title=Lora/GPS_Shield)
+2. [Dragino Lora/GPS Shield schematic](https://github.com/dragino/Lora/raw/master/Lora%20GPS%20Shield/mother%20board/v1.3/Lora%20GPS%20Shield%20v1.3.sch.pdf) and [GitHub page](https://github.com/dragino/Lora/tree/master/Lora%20GPS%20Shield)
 3. [Arduino m0 schematic](https://www.arduino.cc/en/uploads/Main/arduino-M0-schematic.pdf)
