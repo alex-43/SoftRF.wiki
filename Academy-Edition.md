@@ -8,6 +8,10 @@
 * [Settings](https://github.com/lyusupov/SoftRF/wiki/Academy-Edition#settings)
 * [Links](https://github.com/lyusupov/SoftRF/wiki/Acasemy-Edition#additional-information)
 
+**Academy Edition** is a variant of SoftRF technology which is recommended for use by aviation education facilities, such as Flight Academy or Akaflieg.
+
+This SoftRF model is based upon an award-winning and world famous **Arduino** (Zero/M0) hardware platform:
+
 ![](https://raw.githubusercontent.com/lyusupov/SoftRF/master/documents/images/bom/arduino_m0.jpg)
 
 **Arduino M0** or **Zero** tech specs:<br>
@@ -18,12 +22,16 @@
 
 <br>
 
+License free ISM band radio receive/transmit and GPS location features are provided by the **Dragino Lora/GPS** shield:
+
 ![](https://raw.githubusercontent.com/lyusupov/SoftRF/master/documents/images/bom/Lora_GPS_Shield_1.jpg)
 
 **Dragino Lora/GPS Shield** tech specs:<br>
 - Semtech SX1276 Long Range Low Power RF Transceiver
 - Quectel L80 (based on MT3339) GPS Receiver
 - operating voltage is 3.3V, but the board inputs are 5V tolerant
+
+<br>
 
 ## Compatibility <sup>1</sup>
 Type|Protocol|FLARM|OGN tracker|PilotAware|Skytraxx|SoftRF
@@ -71,7 +79,9 @@ Number|Part|Qty|Picture|Source
 
 ## Quick start
 
-TBD
+1. plug the Dragino board on top of your Arduino Zero; connect antenna to the LoRa sub-module ;
+2. use an USB cable to Connect the Arduino to a PC ;
+3. follow [these instructions](https://github.com/lyusupov/SoftRF/tree/master/software/firmware/source#samd21) to upload **SoftRF** sketch into your Arduino board
 
 ## Settings
 
