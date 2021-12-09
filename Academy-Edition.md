@@ -61,15 +61,15 @@ Because of that, author of SoftRF:
 - will reject any hardware related claims associated with Dragino Lora/GPS Shield. Ask for support from seller or manufacturer ;
 - reserves the right to suspend or terminate support of Dragino Lora/GPS in the firmware at any time.
 
-For the time being ( December '21 ) there were **no** critical hardware issues reported for current version of the Dragino Lora/GPS Shield. However things my change over the time...<br>
+For the time being ( December '21 ) there were no critical hardware issues reported for current version (1.3) of the Dragino Lora/GPS Shield. However things my change over the time...<br>
 If you have issues with bringing up your new Lora/GPS Shield or just not happy with the board - be prepared to execute your Purchase Protection plan.
 
 ## Bill of materials
 
 Number|Part|Qty|Picture|Source
 ---|---|---|---|--- 
-1|Arduino m0 or Zero|1|![](https://raw.githubusercontent.com/lyusupov/SoftRF/master/documents/images/bom/hw819.jpg)| TBD
-2|Dragino Lora/GPS Shield <sup>2</sup>|1|![](https://raw.githubusercontent.com/lyusupov/SoftRF/master/documents/images/bom/Lora_GPS_Shield_1.jpg)| TBD<br>
+1|Wemos Arduino m0 or Zero|1|![](https://raw.githubusercontent.com/lyusupov/SoftRF/master/documents/images/bom/hw819.jpg)|[AliExpress 1](https://s.click.aliexpress.com/e/_A3rOnm)&nbsp;[2](https://s.click.aliexpress.com/e/_9I6nr2)
+2|Dragino Lora/GPS Shield v1.3<sup>2</sup>|1|![](https://raw.githubusercontent.com/lyusupov/SoftRF/master/documents/images/bom/Lora_GPS_Shield_1.jpg)|[AliExpress 1](https://s.click.aliexpress.com/e/_AVJsJI)&nbsp;[2](https://s.click.aliexpress.com/e/_9h8FNA)<br>[Seeed Studio](https://www.seeedstudio.com/LoRa-GPS-Shield-For-Arduino-p-2802.html)
 <!-- 3|Antenna <br>868 MHz <sup>2</sup>|1|![](https://github.com/lyusupov/SoftRF/blob/master/documents/images/bom/ant1.jpg)|[EBay](http://www.ebay.com/itm/868mhz-antenna-868-mhz-WHIP-ANTENNA-Ham-Radio-long-range-transceiver-RF-Solution-/262595176897)<br>[AliExpress 1](https://www.aliexpress.com/item/868MHz-whip-wireless-antenna-RF-Solution-antenna-SMA-Male-1pcs/32811207766.html)&nbsp;[2](https://www.aliexpress.com/item/Antenna-868-Mhz-3dbi-Rubber-antenna-with-SMA-Plug-straight-connector/1553321879.html) -->
 
 <sup>2</sup> - **868 MHz** variant is applicable for these world regions: **EU**, **RU**, **NZ**, **SA**, **IN** ;<br>
@@ -80,7 +80,7 @@ Number|Part|Qty|Picture|Source
 ## Quick start
 
 1. plug the Dragino board on top of your Arduino Zero; connect antenna to the LoRa sub-module ;
-2. use an USB cable to Connect the Arduino to a PC ;
+2. use an USB cable to connect the Arduino to a PC ;
 3. follow [these instructions](https://github.com/lyusupov/SoftRF/tree/master/software/firmware/source#samd21) to upload **SoftRF** sketch into your Arduino board
 
 ## Settings
