@@ -10,9 +10,20 @@
 
 ![](https://raw.githubusercontent.com/lyusupov/SoftRF/master/documents/images/bom/arduino_m0.jpg)
 
+**Arduino M0** or **Zero** tech specs:<br>
+- ATSAMD21G18, 32-Bit ARM Cortex M0+ MCU @ 48 Mhz
+- 256 KB FLASH, 32 KB SRAM
+- 3.3V operating voltage
+- Arduino standard 68x53mm form factor
+
 <br>
 
 ![](https://raw.githubusercontent.com/lyusupov/SoftRF/master/documents/images/bom/Lora_GPS_Shield_1.jpg)
+
+**Dragino Lora/GPS Shield** tech specs:<br>
+- Semtech SX1276 Long Range Low Power RF Transceiver
+- Quectel L80 (based on MT3339) GPS Receiver
+- operating voltage is 3.3V, but the board inputs are 5V tolerant
 
 ## Compatibility <sup>1</sup>
 Type|Protocol|FLARM|OGN tracker|PilotAware|Skytraxx|SoftRF
