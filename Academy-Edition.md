@@ -6,7 +6,7 @@
 * [Bill of materials](https://github.com/lyusupov/SoftRF/wiki/Academy-Edition#bill-of-materials)
 * [Quick start](https://github.com/lyusupov/SoftRF/wiki/Academy-Edition#quick-start)
 * [Settings](https://github.com/lyusupov/SoftRF/wiki/Academy-Edition#settings)
-* [Links](https://github.com/lyusupov/SoftRF/wiki/Acasemy-Edition#additional-information)
+* [Links](https://github.com/lyusupov/SoftRF/wiki/Academy-Edition#additional-information)
 
 **Academy Edition** is a variant of SoftRF technology which is recommended for use by aviation education facilities, such as Flight Academy or Akaflieg.
 
