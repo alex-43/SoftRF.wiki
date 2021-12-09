@@ -69,7 +69,7 @@ If you have issues with bringing up your new Lora/GPS Shield or just not happy w
 Number|Part|Qty|Picture|Source
 ---|---|---|---|--- 
 1|Wemos Arduino m0 or Zero|1|![](https://raw.githubusercontent.com/lyusupov/SoftRF/master/documents/images/bom/hw819.jpg)|[AliExpress 1](https://s.click.aliexpress.com/e/_A3rOnm)&nbsp;[2](https://s.click.aliexpress.com/e/_9I6nr2)
-2|Dragino Lora/GPS Shield v1.3<sup>2</sup>|1|![](https://raw.githubusercontent.com/lyusupov/SoftRF/master/documents/images/bom/Lora_GPS_Shield_1.jpg)|[AliExpress 1](https://s.click.aliexpress.com/e/_AVJsJI)&nbsp;[2](https://s.click.aliexpress.com/e/_9h8FNA)<br>[Seeed Studio](https://www.seeedstudio.com/LoRa-GPS-Shield-For-Arduino-p-2802.html)
+2|Dragino Lora/GPS Shield v1.3 <sup>2</sup>|1|![](https://raw.githubusercontent.com/lyusupov/SoftRF/master/documents/images/bom/Lora_GPS_Shield_1.jpg)|[AliExpress 1](https://s.click.aliexpress.com/e/_AVJsJI)&nbsp;[2](https://s.click.aliexpress.com/e/_9h8FNA)<br>[Seeed Studio](https://www.seeedstudio.com/LoRa-GPS-Shield-For-Arduino-p-2802.html)
 <!-- 3|Antenna <br>868 MHz <sup>2</sup>|1|![](https://github.com/lyusupov/SoftRF/blob/master/documents/images/bom/ant1.jpg)|[EBay](http://www.ebay.com/itm/868mhz-antenna-868-mhz-WHIP-ANTENNA-Ham-Radio-long-range-transceiver-RF-Solution-/262595176897)<br>[AliExpress 1](https://www.aliexpress.com/item/868MHz-whip-wireless-antenna-RF-Solution-antenna-SMA-Male-1pcs/32811207766.html)&nbsp;[2](https://www.aliexpress.com/item/Antenna-868-Mhz-3dbi-Rubber-antenna-with-SMA-Plug-straight-connector/1553321879.html) -->
 
 <sup>2</sup> - **868 MHz** variant is applicable for these world regions: **EU**, **RU**, **NZ**, **SA**, **IN** ;<br>
