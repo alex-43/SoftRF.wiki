@@ -77,6 +77,14 @@ Number|Part|Qty|Picture|Source
 &nbsp;&nbsp;&nbsp;&nbsp; **433 MHz** - **CN** .<br>
 <br>
 
+### Optional
+
+Number|Part|Qty|Picture|Source
+---|---|---|---|---
+1|GNSS antenna|1|![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/bom/gnss-antenna.jpg)|[AliExpress](http://s.click.aliexpress.com/e/cmHDmNTK)
+
+<br>
+
 ## Quick start
 
 1. plug the Dragino board on top of your Arduino Zero; connect antenna to the LoRa sub-module ;
