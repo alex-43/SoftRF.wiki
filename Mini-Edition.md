@@ -180,6 +180,11 @@ An example of proper XCSoar Device assignment:
 
 SoftRF firmware for Mini Edition is distributed in the hope that it will be useful, but WITHOUT ANY WARRANTY; without even the implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  
 
+In general a lot of Chinese DIY electronics manufacturers are known to behave this way:
+- sometimes they may not apply necessary **Q.C.** before releasing of a product from factory ;
+- they may arbitrary change schematics and electronic components from one batch to the next one ;
+- they may terminate manufacturing of a board just few month after initial production.
+
 Author of SoftRF firmware:
 - will reject any hardware related claims associated with Heltec CubeCell-GPS development kit. Ask for support from seller or manufacturer ;
 - reserves the right to suspend or terminate support of Heltec CubeCell-GPS in the firmware at any time.

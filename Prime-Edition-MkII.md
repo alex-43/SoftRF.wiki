@@ -75,6 +75,8 @@ In this case, follow [these instructions](https://github.com/lyusupov/SoftRF/tre
 
 ## Disclaimer
 
+SoftRF firmware for Prime Edition Mark II is distributed in the hope that it will be useful, but WITHOUT ANY WARRANTY; without even the implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.
+
 In general a lot of Chinese DIY electronics manufacturers are known to behave this way:
 - sometimes they may not apply necessary **Q.C.** before releasing of a product from factory ;
 - they may arbitrary change schematics and electronic components from one batch to the next one ;
