@@ -11,6 +11,7 @@ Hardware
 * [Dongle](https://github.com/lyusupov/SoftRF/wiki/Dongle-Edition) ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/hot_icon.jpg) <!-- ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/updated-icon.gif) -->
 * [Uni](https://github.com/lyusupov/SoftRF/wiki/Uni-Edition)
 * [Mini](https://github.com/lyusupov/SoftRF/wiki/Mini-Edition)
+* [Academy](https://github.com/lyusupov/SoftRF/wiki/Academy-Edition)&nbsp;![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/new-icon.jpg)
 * [Raspberry](https://github.com/lyusupov/SoftRF/wiki/Raspberry-Edition)
 * [Retro](https://github.com/lyusupov/SoftRF/wiki/Retro-Edition)
 
