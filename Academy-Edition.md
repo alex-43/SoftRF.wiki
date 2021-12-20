@@ -106,10 +106,10 @@ Settings description is located [there](https://github.com/lyusupov/SoftRF/wiki/
 
 ## Power supply
 
-Typical average active current value of the Arduino board with the Dragino shield while operating with SoftRF firmware is about 40-50 mA.
+Typical average active current value of the Arduino board with the Dragino shield while operating with SoftRF firmware is around 40-50 mA.
 
 There are two main options of connecting the **Academy** to a power supply:
-1) mucro-USB port (5 Volt only), or
+1) micro-USB port (5 Volt only), or
 2) dedicated power port.
 
 ![](https://raw.githubusercontent.com/lyusupov/SoftRF/master/documents/images/Academy-1.jpg)
