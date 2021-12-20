@@ -7,6 +7,7 @@
 * [Quick start](https://github.com/lyusupov/SoftRF/wiki/Academy-Edition#quick-start)
 * [Settings](https://github.com/lyusupov/SoftRF/wiki/Academy-Edition#settings)
 * [Power supply](https://github.com/lyusupov/SoftRF/wiki/Academy-Edition#power-supply)
+* [Optional equipment](https://github.com/lyusupov/SoftRF/wiki/Academy-Edition#optional-equipment)
 * [Links](https://github.com/lyusupov/SoftRF/wiki/Academy-Edition#additional-information)
 
 **Academy Edition** is a variant of SoftRF technology which is recommended for use by aviation education facilities, such as Flight Academy or Akaflieg.
@@ -83,6 +84,8 @@ Number|Part|Qty|Picture|Source
 Number|Part|Qty|Picture|Source
 ---|---|---|---|---
 1|GNSS antenna|1|![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/bom/gnss-antenna.jpg)|[AliExpress](http://s.click.aliexpress.com/e/cmHDmNTK)
+2|TTGO 0.96" I<sup>2</sup>C OLED display|1|![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/bom/oled-096.jpg)|[AliExpress](https://www.aliexpress.com/item/32922106384.html)
+3|Bosch BMP280<br>pressure<br>sensor|1|![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/bom/bmp-280.jpg)|[AliExpress](http://s.click.aliexpress.com/e/Ole590MC)<br>
 
 <br>
 
@@ -115,6 +118,18 @@ The power port of the Wemos board is rated up to 24 Volt which makes it possible
 You may use this picture as a reference if you have plans to connect your own extensions to the **Academy Edition**:
 
 ![](https://raw.githubusercontent.com/lyusupov/SoftRF/master/documents/images/Academy-2.jpg)
+
+<br>
+
+## Optional equipment
+
+Below is an illustration of how to solder Bosch BMP280 air pressure sensor direct onto the  0.96" I<sup>2</sup>C OLED display:
+
+![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/Uni-baro.jpg)
+
+Use this pins mapping to connect the sensor and/or OLED display to the **Academy Edition** with jumper wires:
+
+![](https://raw.githubusercontent.com/lyusupov/SoftRF/master/documents/images/Academy-3.jpg)
 
 <br>
 
