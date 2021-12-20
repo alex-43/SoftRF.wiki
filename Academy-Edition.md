@@ -6,6 +6,7 @@
 * [Bill of materials](https://github.com/lyusupov/SoftRF/wiki/Academy-Edition#bill-of-materials)
 * [Quick start](https://github.com/lyusupov/SoftRF/wiki/Academy-Edition#quick-start)
 * [Settings](https://github.com/lyusupov/SoftRF/wiki/Academy-Edition#settings)
+* [Power supply](https://github.com/lyusupov/SoftRF/wiki/Academy-Edition#power-supply)
 * [Links](https://github.com/lyusupov/SoftRF/wiki/Academy-Edition#additional-information)
 
 **Academy Edition** is a variant of SoftRF technology which is recommended for use by aviation education facilities, such as Flight Academy or Akaflieg.
@@ -97,6 +98,24 @@ Number|Part|Qty|Picture|Source
 
 Procedure of settings change is very similar to that the [Dongle Edition has](https://github.com/lyusupov/SoftRF/wiki/Dongle-settings).<br>
 Settings description is located [there](https://github.com/lyusupov/SoftRF/wiki/Settings).
+<br>
+
+## Power supply
+
+Typical average active current value of the Arduino board with the Dragino shield while operating with SoftRF firmware is about 40-50 mA.
+
+There are two main options of connecting the **Academy** to a power supply:
+1) mucro-USB port (5 Volt only), or
+2) dedicated power port.
+
+![](https://raw.githubusercontent.com/lyusupov/SoftRF/master/documents/images/Academy-1.jpg)
+
+The power port of the Wemos board is rated up to 24 Volt which makes it possible to connect the device direct to an aircraft's power supply source.
+
+You may use this picture as a reference if you have plans to connect your own extensions to the **Academy Edition**:
+
+![](https://raw.githubusercontent.com/lyusupov/SoftRF/master/documents/images/Academy-2.jpg)
+
 <br>
 
 ## Additional information
