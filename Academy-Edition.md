@@ -7,6 +7,7 @@
 * [Quick start](https://github.com/lyusupov/SoftRF/wiki/Academy-Edition#quick-start)
 * [Settings](https://github.com/lyusupov/SoftRF/wiki/Academy-Edition#settings)
 * [Power supply](https://github.com/lyusupov/SoftRF/wiki/Academy-Edition#power-supply)
+* [Enclosure](https://github.com/lyusupov/SoftRF/wiki/Academy-Edition#enclosure)
 * [Optional equipment](https://github.com/lyusupov/SoftRF/wiki/Academy-Edition#optional-equipment)
 * [Links](https://github.com/lyusupov/SoftRF/wiki/Academy-Edition#additional-information)
 
@@ -120,6 +121,14 @@ You may use this picture as a reference if you have plans to connect your own ex
 ![](https://raw.githubusercontent.com/lyusupov/SoftRF/master/documents/images/Academy-2.jpg)
 
 <br>
+
+## Enclosure
+
+One may consider to use these links to purchase or 3D print an appropriate enclosure for his/her **Academy Edition**:
+1) [Google](https://www.google.com/search?q=arduino+enclosure)
+2) [Amazon](https://www.amazon.com/s?k=arduino+enclosure)
+3) [AliExpress](https://www.aliexpress.com/wholesale?SearchText=arduino+enclosure)
+4) [Thingiverse](https://www.thingiverse.com/search?q=arduino+enclosure)
 
 ## Optional equipment
 
