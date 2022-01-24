@@ -147,3 +147,4 @@ Use this pins mapping to connect the sensor and/or OLED display to the **Academy
 1. [Dragino Lora/GPS Shield wiki](https://wiki.dragino.com/index.php?title=Lora/GPS_Shield)
 2. [Dragino Lora/GPS Shield schematic](https://github.com/dragino/Lora/raw/master/Lora%20GPS%20Shield/mother%20board/v1.3/Lora%20GPS%20Shield%20v1.3.sch.pdf) and [GitHub page](https://github.com/dragino/Lora/tree/master/Lora%20GPS%20Shield)
 3. [Arduino m0 schematic](https://www.arduino.cc/en/uploads/Main/arduino-M0-schematic.pdf)
+4. [Dragino LoRa Shield range test video](https://www.youtube.com/watch?v=adhWIo-7gr4), made by Andreas Spiess ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/hot_icon.jpg)
