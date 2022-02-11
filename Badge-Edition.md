@@ -230,16 +230,17 @@ Two enclosure variants, side by side:
 <img src="https://github.com/lyusupov/SoftRF/blob/master/documents/images/Badge-32.jpg" width="600" height="680">
 
 <br>
+<br>
 
-Effective from February of year 2022, the LilyGO company has started to ship T-Echo product with molded ABS plastic enclosure.<br>
+Effective from February of year 2022, the LilyGO company has started to ship T-Echo product with molded ABS plastic enclosure.
+
 There are four choices of color available.
 
 <br>
 
-<img src="https://user-images.githubusercontent.com/5849637/153628696-f4c8f306-1f6d-4178-a8b7-e79b31bb6c3e.jpg" width="800" height="880">
-<!--
+<img src="https://user-images.githubusercontent.com/5849637/153628696-f4c8f306-1f6d-4178-a8b7-e79b31bb6c3e.jpg" width="600" height="600">
 
-**ATTENTION**: [There were reports](https://meshtastic.discourse.group/t/well-lillygos-t-echo-case-is-definitely-sla/3642) that this enclosure type may deteriorate when exposed to direct sunlight.
+<!-- **ATTENTION**: [There were reports](https://meshtastic.discourse.group/t/well-lillygos-t-echo-case-is-definitely-sla/3642) that this enclosure type may deteriorate when exposed to direct sunlight.
 
 One may consider to apply a paint onto the enclosure to reduce this negative effect of the sun.
 
@@ -247,8 +248,7 @@ One may consider to apply a paint onto the enclosure to reduce this negative eff
 
 This result was achieved by utilizing the **Tamiya** white surface primer designated for RC models market:
 
-![](https://github.com/lyusupov/SoftRF/blob/master/documents/images/bom/t-echo-4.jpg)
--->
+![](https://github.com/lyusupov/SoftRF/blob/master/documents/images/bom/t-echo-4.jpg) -->
 
 ## Buttons
 
