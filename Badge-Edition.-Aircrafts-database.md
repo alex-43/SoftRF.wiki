@@ -19,6 +19,8 @@ It is indicated at device boot time by the following message:<br>
 
 4. Download most recent .CDB file that contains OGN Aircrafts Data from [this location](http://soaringweather.no-ip.info/ADB/data/ogn.cdb) ;
 
+**ATTENTION**: Make sure that the file you've downloaded has [valid size](http://soaringweather.no-ip.info/ADB/data/) and MD5 hash ('checksum').
+
 5. Copy _ogn.cdb_ file into 'Aircrafts' folder. This is how the disk should look like:<br>
 
 ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/Badge-33.jpg)
@@ -61,6 +63,8 @@ For more details, please, read [this section](https://github.com/lyusupov/SoftRF
 2. Wait until **3:01** or **15:01** of **UTC time** (whatever is closer). The .CDB file at [this location](http://soaringweather.no-ip.info/ADB/data/ogn.cdb) gets converted from data of official OGN DDB server twice a day automatically ;
 
 3. Download the .CDB file and copy it into 'Aircrafts' folder of your **Badge** internal storage ;
+
+**ATTENTION**: Make sure that the file you've downloaded has [valid size](http://soaringweather.no-ip.info/ADB/data/) and MD5 hash ('checksum').
 
 4. Shut the **Badge** down, then restart. When the data gets loaded - it will identify your device as follows:<br>
 
