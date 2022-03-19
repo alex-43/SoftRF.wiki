@@ -1,6 +1,9 @@
 ![](https://raw.githubusercontent.com/lyusupov/SoftRF/master/documents/images/Lego-11.png)
 
+<br>
+
 * [Compatibility](https://github.com/lyusupov/SoftRF/wiki/Lego-Edition#compatibility-1)
+* [Certificates](https://github.com/lyusupov/SoftRF/wiki/Lego-Edition#certificates)
 * [Disclaimer](https://github.com/lyusupov/SoftRF/wiki/Lego-Edition#disclaimer)
 * [Bill of materials](https://github.com/lyusupov/SoftRF/wiki/Lego-Edition#bill-of-materials)
 * [Quick start](https://github.com/lyusupov/SoftRF/wiki/Lego-Edition#quick-start)
@@ -26,6 +29,17 @@ Data|FLARM NMEA|<p align="center">![](https://github.com/lyusupov/SoftRF/raw/mas
 and statement "**fully compatible**".<br>
 &nbsp;&nbsp;&nbsp;&nbsp; SoftRF implements only a reasonable minimum of the protocols specs.
 No "bells and whistles" so far.
+
+## Certificates
+
+It was reported by RAKWireless that the RAK11300 module's RF design is approved by appropriate government agencies.<br>
+The FCC ID and CE mark are located on it's label:
+
+![](https://raw.githubusercontent.com/lyusupov/SoftRF/master/documents/images/Lego-3.png)
+
+These approvals are typically applicable for:
+- land use and
+- with genuine factory firmware.
 
 ## Disclaimer
 
