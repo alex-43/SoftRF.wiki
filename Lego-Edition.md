@@ -69,6 +69,8 @@ If you have issues with bringing up your new RAK WisBlock products or just not h
 Number|Part|Qty|Picture|Source
 ---|---|---|---|--- 
 1|RAK11310 WisBlock<br>LPWAN Module&nbsp;<sup>2</sup>|1|![](https://raw.githubusercontent.com/lyusupov/SoftRF/master/documents/images/Lego-3.png)|[AliExpress 1](https://www.aliexpress.com/item/1005003411490536.html)
+2|RAK5005-O WisBlock<br>Base Board|1|![](https://raw.githubusercontent.com/lyusupov/SoftRF/master/documents/images/Lego-4-1.png)|[AliExpress 1](https://www.aliexpress.com/item/1005001656626828.html)
+3|RAK1910 WisBlock<br>GNSS Module|1|![](https://raw.githubusercontent.com/lyusupov/SoftRF/master/documents/images/Lego-5.png)|[AliExpress 1](https://www.aliexpress.com/item/1005001640248420.html)
 
 <sup>2</sup> - **868 MHz** variant is applicable for these world regions: **EU**, **RU**, **NZ**, **SA**, **IN** ;<br>
 &nbsp;&nbsp;&nbsp;&nbsp; **915 MHz** - **US**, **CA**, **AU**, **KR**, **IL** ;<br>
@@ -76,7 +78,24 @@ Number|Part|Qty|Picture|Source
 <br>
 
 ### Recommended
+1|WisBlock RAKBox-B2<br>Enclosure|1|![](https://raw.githubusercontent.com/lyusupov/SoftRF/master/documents/images/Lego-12.png)|[AliExpress 1](https://www.aliexpress.com/item/1005001656579699.html)
+2|SMA female to uFL adapter|1|![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/bom/SMA-IPEX.jpg)|[AliExpress](https://s.click.aliexpress.com/e/_AZ3TLT)<br>
+3|Antenna <br>868 MHz <sup>3</sup>|1|![](https://github.com/lyusupov/SoftRF/blob/master/documents/images/bom/ant1.jpg)|[EBay](http://www.ebay.com/itm/868mhz-antenna-868-mhz-WHIP-ANTENNA-Ham-Radio-long-range-transceiver-RF-Solution-/262595176897)<br>[AliExpress 1](https://www.aliexpress.com/item/868MHz-whip-wireless-antenna-RF-Solution-antenna-SMA-Male-1pcs/32811207766.html)&nbsp;[2](https://www.aliexpress.com/item/Antenna-868-Mhz-3dbi-Rubber-antenna-with-SMA-Plug-straight-connector/1553321879.html)
 
+<sup>3</sup> - **868 MHz** variant is applicable for these world regions: **EU**, **RU**, **NZ**, **SA**, **IN** ;<br>
+&nbsp;&nbsp;&nbsp;&nbsp; **915 MHz** - **US**, **CA**, **AU**, **IL**, **KR** ;<br>
+&nbsp;&nbsp;&nbsp;&nbsp; **433 MHz** - **CN** .<br>
+
+### Optional
+
+Number|Part|Qty|Picture|Source
+---|---|---|---|--- 
+1|868 MHz SMA dipole antenna&nbsp;<sup>8</sup>|1|![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/bom/ant_868_1.jpg)|[AliExpress](https://www.aliexpress.com/item/32811191641.html)
+2|Antenna <br>868 MHz <sup>4</sup>|1|![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/bom/ant_868_2.jpg)|[AliExpress](https://www.aliexpress.com/item/32879401562.html)
+
+<sup>4</sup> - **868 MHz** variant is applicable for these world regions: **EU**, **RU**, **NZ**, **SA**, **IN** ;<br>
+&nbsp;&nbsp;&nbsp;&nbsp; **915 MHz** - **US**, **CA**, **AU**, **IL**, **KR** ;<br>
+&nbsp;&nbsp;&nbsp;&nbsp; **433 MHz** - **CN** .<br>
 
 ## Settings
 
