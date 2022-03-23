@@ -12,6 +12,7 @@
 * [Quick start](https://github.com/lyusupov/SoftRF/wiki/Lego-Edition#quick-start)
 * [Settings](https://github.com/lyusupov/SoftRF/wiki/Lego-Edition#settings)
 * [Enclosure](https://github.com/lyusupov/SoftRF/wiki/Lego-Edition#enclosure)
+* [Alternative hardware option](https://github.com/lyusupov/SoftRF/wiki/Lego-Edition#alternative-hardware-option)
 * [Links](https://github.com/lyusupov/SoftRF/wiki/Lego-Edition#additional-information)
 
 <br>
@@ -79,6 +80,8 @@ Number|Part|Qty|Picture|Source
 
 ### Recommended
 
+Number|Part|Qty|Picture|Source
+---|---|---|---|--- 
 1|WisBlock RAKBox-B2<br>Enclosure|1|![](https://raw.githubusercontent.com/lyusupov/SoftRF/master/documents/images/Lego-12.png)|[AliExpress 1](https://www.aliexpress.com/item/1005001656579699.html)
 2|SMA female to uFL adapter|1|![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/bom/SMA-IPEX.jpg)|[AliExpress](https://s.click.aliexpress.com/e/_AZ3TLT)<br>
 3|Antenna <br>868 MHz <sup>3</sup>|1|![](https://github.com/lyusupov/SoftRF/blob/master/documents/images/bom/ant1.jpg)|[EBay](http://www.ebay.com/itm/868mhz-antenna-868-mhz-WHIP-ANTENNA-Ham-Radio-long-range-transceiver-RF-Solution-/262595176897)<br>[AliExpress 1](https://www.aliexpress.com/item/868MHz-whip-wireless-antenna-RF-Solution-antenna-SMA-Male-1pcs/32811207766.html)&nbsp;[2](https://www.aliexpress.com/item/Antenna-868-Mhz-3dbi-Rubber-antenna-with-SMA-Plug-straight-connector/1553321879.html)
@@ -123,6 +126,28 @@ The most advanced one is probably **RAKBox-B2** product. It has built-in solar p
 
 <br>
 
+## Alternative hardware option
+
+There is also a possibility to build the **Lego Edition** with WaveShare 'building blocks' products designed for genuine **Raspberry Pi Pico** board:<br>
+
+![](https://raw.githubusercontent.com/lyusupov/SoftRF/master/documents/images/Lego-6.jpg)
+
+The required minimum of modules is:<br>
+
+1. **WaveShare Pico-LoRa-SX1262-868M**
+
+![](https://raw.githubusercontent.com/lyusupov/SoftRF/master/documents/images/Lego-7.jpg)
+
+2. **WaveShare Pico-GPS-L76B**
+
+![](https://raw.githubusercontent.com/lyusupov/SoftRF/master/documents/images/Lego-8.jpg)
+
+When you need an air pressure sensor, you may also consider the **WaveShare Pico Environment Sensor** module as well:
+
+![](https://raw.githubusercontent.com/lyusupov/SoftRF/master/documents/images/Lego-9.jpg)
+
+<br>
+
 ## Additional information
 
 1. [RAK11310 WisBlock LPWAN Module](https://docs.rakwireless.com/Product-Categories/WisBlock/RAK11310/Overview/)
@@ -131,3 +156,7 @@ The most advanced one is probably **RAKBox-B2** product. It has built-in solar p
 4. [WisBlock RAKBox-B2 Enclosure](https://docs.rakwireless.com/Product-Categories/Accessories/RAKBox-B2/Overview/)
 5. [RAK1921 WisBlock OLED Display](https://docs.rakwireless.com/Product-Categories/WisBlock/RAK1921/Overview/)
 6. [RAK18001 WisBlock Buzzer Module](https://docs.rakwireless.com/Product-Categories/WisBlock/RAK18001/Overview/)
+7. [WaveShare Pico-LoRa-SX1262-868M](https://www.waveshare.com/wiki/Pico-LoRa-SX1262-868M)
+8. [WaveShare Pico-GPS-L76B](https://www.waveshare.com/wiki/Pico-GPS-L76B)
+9. [WaveShare Pico Environment Sensor](https://www.waveshare.com/wiki/Pico-Environment-Sensor)
+
