@@ -128,21 +128,21 @@ The most advanced one is probably **RAKBox-B2** product. It has built-in solar p
 
 ## Alternative hardware option
 
-There is also a possibility to build the **Lego Edition** with WaveShare 'building blocks' products designed for genuine **Raspberry Pi Pico** board:<br>
+There is also a possibility to build the **Lego Edition** with WaveShare 'building blocks' products in combination with genuine **Raspberry Pi Pico** board:<br>
 
 ![](https://raw.githubusercontent.com/lyusupov/SoftRF/master/documents/images/Lego-6.jpg)
 
 The required minimum of modules is:<br>
 
-1. **WaveShare Pico-LoRa-SX1262-868M**
+1. [**WaveShare Pico-LoRa-SX1262-868M**](https://www.aliexpress.com/item/1005003273874362.html) sub-1GHz ISM band radio daughter board
 
 ![](https://raw.githubusercontent.com/lyusupov/SoftRF/master/documents/images/Lego-7.jpg)
 
-2. **WaveShare Pico-GPS-L76B**
+2. [**WaveShare Pico-GPS-L76B**](https://www.aliexpress.com/item/1005002921170993.html) GNSS daughter board
 
 ![](https://raw.githubusercontent.com/lyusupov/SoftRF/master/documents/images/Lego-8.jpg)
 
-When you need an air pressure sensor, you may also consider the **WaveShare Pico Environment Sensor** module as well:
+When you need an air pressure sensor (Bosch BME280), you should consider to purchase the [**WaveShare Pico Environment Sensor**](https://s.click.aliexpress.com/e/_9jpXcX) module as well:
 
 ![](https://raw.githubusercontent.com/lyusupov/SoftRF/master/documents/images/Lego-9.jpg)
 
