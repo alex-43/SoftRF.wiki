@@ -15,6 +15,40 @@
 * [Alternative hardware option](https://github.com/lyusupov/SoftRF/wiki/Lego-Edition#alternative-hardware-option)
 * [Links](https://github.com/lyusupov/SoftRF/wiki/Lego-Edition#additional-information)
 
+**Lego Edition** is a variant of [SoftRF](https://github.com/lyusupov/SoftRF) DIY GA proximity awareness device been implemented as a set of factory made 'building blocks'.
+
+Core of the system is WisBlock RAK11310 (MCU + LoRa 'combo') module produced by RAKwireless company.
+
+![](https://raw.githubusercontent.com/lyusupov/SoftRF/master/documents/images/Lego-1.png)
+
+The specifications:
+* MCU – Raspberry Pi RP2040 dual-core Cortex-M0+ microcontroller @ 133MHz with 246 kB RAM
+* LoRa connectivity
+    * SX1262 LoRa transceiver
+    * Worldwide frequency coverage
+        * RAK11310L – EU433, CN470
+        * RAK11310  – EU868, US915, AU915, KR920, AS923, IN865, RU865
+* I/O ports – UART, I2C, GPIO, USB
+* Debugging – Serial Wire Debug (SWD) interface
+* Supply Voltage – 2.0 V ~ 3.6 V
+
+The WisBlock RAK11310 Core sits on top of **RAK5005-O** WisBlock Base Board:
+
+![](https://raw.githubusercontent.com/lyusupov/SoftRF/master/documents/images/Lego-2.png)
+
+RAK1910 WisBlock **GNSS Location** Module is based upon ublox-7 chipset.
+
+![](https://raw.githubusercontent.com/lyusupov/SoftRF/master/documents/images/Lego-5.png)
+
+It occupies 'Sensor Slot A' of the Base:
+
+![](https://raw.githubusercontent.com/lyusupov/SoftRF/master/documents/images/Lego-10.png)
+
+There is a possibility to connect Bosch BMP280 air pressure (I<sup>2</sup>C) sensor and/or (I<sup>2</sup>C) OLED display.<br>
+Use **J12** connector for this purpose.
+
+![](https://raw.githubusercontent.com/lyusupov/SoftRF/master/documents/images/Lego-4-2.png)
+
 <br>
 
 ## Compatibility <sup>1</sup>
@@ -96,7 +130,7 @@ Number|Part|Qty|Picture|Source
 
 Number|Part|Qty|Picture|Source
 ---|---|---|---|--- 
-1|868 MHz SMA dipole antenna&nbsp;<sup>8</sup>|1|![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/bom/ant_868_1.jpg)|[AliExpress](https://www.aliexpress.com/item/32811191641.html)
+1|868 MHz SMA dipole antenna&nbsp;<sup>4</sup>|1|![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/bom/ant_868_1.jpg)|[AliExpress](https://www.aliexpress.com/item/32811191641.html)
 2|RAK1921 WisBlock<br>OLED Display|1|![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/bom/oled-096.jpg)|[AliExpress](https://www.aliexpress.com/item/1005001656906482.html)
 3|RAK18001 WisBlock<br>Buzzer Module|1|![](https://raw.githubusercontent.com/lyusupov/SoftRF/master/documents/images/Lego-13.png)|[AliExpress 1](https://www.aliexpress.com/item/1005002498902191.html)
 
@@ -128,7 +162,7 @@ The most advanced one is probably **RAKBox-B2** product. It has built-in solar p
 
 ## Alternative hardware option
 
-There is also a possibility to build the **Lego Edition** with WaveShare 'building blocks' products in combination with genuine **Raspberry Pi Pico** board:<br>
+There is also a possibility to build the **Lego Edition** with WaveShare 'building block' products in combination with genuine **Raspberry Pi Pico** board:<br>
 
 ![](https://raw.githubusercontent.com/lyusupov/SoftRF/master/documents/images/Lego-6.jpg)
 
