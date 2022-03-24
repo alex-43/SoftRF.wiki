@@ -162,7 +162,7 @@ The most advanced one is probably **RAKBox-B2** product. It has built-in solar p
 
 ## Alternative hardware option
 
-There is also a possibility to build the **Lego Edition** with WaveShare 'building block' products in combination with genuine **Raspberry Pi Pico** board:<br>
+There is also a possibility to create the **Lego Edition** from WaveShare brand 'building blocks' in combination with genuine **Raspberry Pi Pico** board:<br>
 
 ![](https://raw.githubusercontent.com/lyusupov/SoftRF/master/documents/images/Lego-6.jpg)
 
@@ -179,6 +179,11 @@ The required minimum of modules is:<br>
 When you need an air pressure sensor (Bosch BME280), you should consider to purchase the [**WaveShare Pico Environment Sensor**](https://s.click.aliexpress.com/e/_9jpXcX) module as well:
 
 ![](https://raw.githubusercontent.com/lyusupov/SoftRF/master/documents/images/Lego-9.jpg)
+
+However, please, be aware that:
+1. we see no indication that WaveShare Pico-LoRa-SX1262-868M module is FCC/CE compliant ;
+2. we don't know if any enclosure can accommodate the modules set listed above ; 
+3. we do not provide SoftRF firmware binaries for this variant - you will need [to built the firmware](https://github.com/lyusupov/SoftRF/tree/master/software/firmware/source#rp2040) by yourself.
 
 <br>
 
