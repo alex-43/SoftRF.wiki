@@ -183,8 +183,9 @@ When you need an air pressure sensor (Bosch BME280), you should consider to purc
 However, please, be aware that:
 1. we see no indication that WaveShare Pico-LoRa-SX1262-868M module is FCC/CE compliant ;
 2. we don't know if any enclosure can accommodate the modules set listed above ; 
-3. we do not provide SoftRF firmware binaries for this variant - you will need [to built the firmware](https://github.com/lyusupov/SoftRF/tree/master/software/firmware/source#rp2040) by yourself.
-
+3. we do not provide SoftRF firmware binaries for this variant - you will need [to build the firmware](https://github.com/lyusupov/SoftRF/tree/master/software/firmware/source#rp2040) by yourself ;
+4. it is recommended to solder R20 resistor ('factory' state is NC) of Pico-GPS-L76B board to provide precise pulse-per-second signal to GPIO16 of RP2040 MCU.
+ 
 <br>
 
 ## Additional information
