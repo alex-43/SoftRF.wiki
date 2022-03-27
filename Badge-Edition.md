@@ -293,9 +293,15 @@ Factory default data output setting is to deliver GNSS and air traffic informati
 
 ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/Badge-24.jpg)
 
+<br>
+
 This data is sufficient for an app _(such as XCSoar)_ to facilitate a **Radar** view: 
 
+<br>
+
 ![](https://raw.githubusercontent.com/lyusupov/SoftRF/master/documents/images/Badge-13.jpg)
+
+<br>
 
 These Bluetooth LE services are available:
 * UART (both HM-10 and Nordic ones)
