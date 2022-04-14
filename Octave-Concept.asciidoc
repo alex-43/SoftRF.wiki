@@ -1,0 +1,72 @@
+![](https://raw.githubusercontent.com/lyusupov/SoftRF/master/documents/images/Octave-1.jpg)
+
+<br>
+
+* [Compatibility](https://github.com/lyusupov/SoftRF/wiki/Octave-Concept#compatibility-1)
+* [Disclaimer](https://github.com/lyusupov/SoftRF/wiki/Octave-Concept#disclaimer)
+
+
+
+<br>
+
+## Compatibility <sup>1</sup>
+Type|Protocol|FLARM|OGN tracker|PilotAware|Skytraxx|SoftRF
+---|---|---|---|---|---|---
+Radio|FLARM AIR V6|<p align="center">![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/check-mark_32.png)</p>|||<p align="center">![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/check-mark_yellow_32.png)</p>|<p align="center">![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/check-mark_32.png)</p>
+&nbsp;|<p align="center">OGNTP</p>||<p align="center">![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/check-mark_32.png)</p>|||<p align="center">![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/check-mark_32.png)</p>
+&nbsp;|<p align="center">P3I</p>|||<p align="center">![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/check-mark_32.png)</p>||<p align="center">![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/check-mark_32.png)</p>
+&nbsp;|<p align="center">FANET+</p>||||<p align="center">![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/check-mark_32.png)</p>|<p align="center">![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/check-mark_32.png)</p>
+Data|FLARM NMEA|<p align="center">![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/check-mark_32.png)</p>|<p align="center">![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/check-mark_32.png)</p>|<p align="center">![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/check-mark_32.png)</p>||<p align="center">![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/check-mark_32.png)</p>
+&nbsp;|Garmin GDL90|||<p align="center">![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/check-mark_32.png)</p>||<p align="center">![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/check-mark_32.png)</p>
+&nbsp;|<p align="center">Dump1090 &nbsp;</p>|||||<p align="center">![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/check-mark_32.png)</p>
+<!-- &nbsp;|<p align="center">MAVLINK</p>|<p align="center">![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/check-mark_32.png)</p>|<p align="center">![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/check-mark_32.png)</p>|||<p align="center">![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/check-mark_32.png)</p> -->
+
+<sup>1</sup> - it is necessary for a reader to distinguish the difference between statement "**compatible**"
+and statement "**fully compatible**".<br>
+&nbsp;&nbsp;&nbsp;&nbsp; SoftRF implements only a reasonable minimum of the protocols specs.
+No "bells and whistles" so far.
+
+## Disclaimer
+
+TBD
+
+### Android
+
+![](https://raw.githubusercontent.com/lyusupov/SoftRF/master/documents/images/Octave-2.jpg)
+
+<br>
+
+### Linux
+
+```
+$ hcitool scan
+Scanning ...
+	20:17:03:06:09:81	SOFTRF-OGN
+	20:17:02:27:04:01	SOFTRF-FAN
+	20:17:03:06:06:44	SOFTRF-LEG
+	20:16:10:31:77:28	SOFTRF-P3I
+	20:17:03:13:14:40	SOFTRF-UAT
+$ sudo rfcomm bind rfcomm0 20:17:03:06:06:44
+$ sudo rfcomm bind rfcomm1 20:17:03:06:09:81
+$ sudo rfcomm bind rfcomm2 20:17:03:13:14:40
+$ sudo rfcomm bind rfcomm3 20:17:02:27:04:01
+$ sudo rfcomm bind rfcomm4 20:16:10:31:77:28
+$ rfcomm
+rfcomm0: 20:17:03:06:06:44 channel 1 clean 
+rfcomm1: 20:17:03:06:09:81 channel 1 clean 
+rfcomm2: 20:17:03:13:14:40 channel 1 clean 
+rfcomm3: 20:17:02:27:04:01 channel 1 clean 
+rfcomm4: 20:16:10:31:77:28 channel 1 clean 
+$ stty -F /dev/rfcomm0 raw
+$ stty -F /dev/rfcomm1 raw
+$ stty -F /dev/rfcomm2 raw
+$ stty -F /dev/rfcomm3 raw
+$ stty -F /dev/rfcomm4 raw
+$ xcsoar
+
+```
+
+<br>
+
+![](https://raw.githubusercontent.com/lyusupov/SoftRF/master/documents/images/Octave-3.jpg)
+
