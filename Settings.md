@@ -125,7 +125,7 @@ Applicable for Standalone Edition only.
 &nbsp;&nbsp;&nbsp;&nbsp; **Disabled** &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; - do not use any of power saving methods ;<br>
 &nbsp;&nbsp;&nbsp;&nbsp; **WiFi OFF (10 min.)** - turn SoftRF Wi-Fi AP off in 10 minutes after last client has closed it's connection ;<br>
 &nbsp;&nbsp;&nbsp;&nbsp; **GNSS** &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; - use GNSS power save method when able ; <sup>12</sup><br>
-&nbsp;&nbsp;&nbsp;&nbsp; **No Receive** &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; - disable radio receive feature to reduce the device power consumption . <sup>13</sup><br>
+&nbsp;&nbsp;&nbsp;&nbsp; **No Receive** &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; - disable radio receive feature to reduce device power consumption . <sup>13</sup><br>
 
 <sup>12</sup> - this setting is currently applicable for [**Uni Edition**](https://github.com/lyusupov/SoftRF/wiki/Uni-Edition) only ;<br>
 <sup>13</sup> - this setting is applicable for [**Bracelet Edition**](https://github.com/lyusupov/SoftRF/wiki/Bracelet-Edition) .
@@ -150,15 +150,26 @@ Most likely that you don't need to change anything here. [This page](https://git
 
 <sup>14</sup> - this setting is applicable for SX1276 radio only.
 
-### IGC key <sup>15</sup> <sup>16</sup> ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/new-icon.jpg)
+### IGC key <sup>15</sup> ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/new-icon.jpg)
 
 A 128-bit hexadecimal key that is in use to encrypt an aircraft position information. This feature is designed to ensure secure data transfer through OGN network toward FAI server while FAI/IGC Category 1 sport event is taking place.
 
 Use a key provided by your gliding contest organizer.<br>
 Read [**IGC secure flight data trackers**](https://www.fai.org/sites/default/files/6_3_1_bussiness_plan_for_secure_igc_flight_data_trackers_v1.5.pdf) document for more information.
 
+This feature is available in recent [**Release 1.1**](https://github.com/lyusupov/SoftRF/releases/tag/1.1).<br>
+It is applicable for certain platforms only:
+- ESP32
+- nRF52
+- CC1352R
+- RP2040
+
+Access to the hexadecimal key on the ESP32 is provided through WebUI. For other platforms one should use [NMEA command line method](http://soaringweather.no-ip.info/SoftRF/security.html).
+
+**ATTENTION**: if you are uncertain - leave the key value to stay 00000000000000000000000000000000 all the time.
+
 <sup>15</sup> - this setting is applicable for OGNTP radio protocol only ;<br>
-<sup>16</sup> - to use this function you need either to build & install the firmware from source code by yourself or wait until next official release.
+
 
 <br>
 
