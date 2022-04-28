@@ -12,7 +12,7 @@
 &nbsp;&nbsp;&nbsp;&nbsp; **FANET** <sup>3</sup>&nbsp; - [Skytraxx](https://raw.githubusercontent.com/3s1d/fanet-stm32/master/Src/fanet/radio/protocol.txt) ;<br>
 &nbsp;&nbsp;&nbsp;&nbsp; **UAT** <sup>4</sup> &nbsp;&nbsp;&nbsp;&nbsp; - [ADS-B @ 978 MHz](https://en.wikipedia.org/wiki/Automatic_dependent_surveillance_%E2%80%93_broadcast#Universal_Access_Transceiver_(UAT)).<br>
 
-<sup>1</sup> - protocol selection is available for SX1276/SX1262 ([SoftRF LoRa](https://github.com/lyusupov/SoftRF/wiki/SoftRF-LoRa-module), [Prime MkII](https://github.com/lyusupov/SoftRF/wiki/Prime-Edition-MkII), [Dongle](https://github.com/lyusupov/SoftRF/wiki/Dongle-Edition), [Mini](https://github.com/lyusupov/SoftRF/wiki/Mini-Edition), [Badge](https://github.com/lyusupov/SoftRF/wiki/Badge-Edition)) or CC1352 ([Uni](https://github.com/lyusupov/SoftRF/wiki/Uni-Edition)) radios only ;<br>
+<sup>1</sup> - protocol selection is available for SX1276/SX1262 ([SoftRF LoRa](https://github.com/lyusupov/SoftRF/wiki/SoftRF-LoRa-module), [Prime MkII](https://github.com/lyusupov/SoftRF/wiki/Prime-Edition-MkII), [Dongle](https://github.com/lyusupov/SoftRF/wiki/Dongle-Edition), [Mini](https://github.com/lyusupov/SoftRF/wiki/Mini-Edition), [Badge](https://github.com/lyusupov/SoftRF/wiki/Badge-Edition), [Academy](https://github.com/lyusupov/SoftRF/wiki/Academy-Edition), [Lego](https://github.com/lyusupov/SoftRF/wiki/Lego-Edition)) or CC1352 ([Uni](https://github.com/lyusupov/SoftRF/wiki/Uni-Edition)) radios only ;<br>
 <sup>2</sup> - **Legacy** is the only protocol available for nRF905 radio. It is active by default in this case ;<br>
 <sup>3</sup> - **FANET** protocol is not applicable for CC1352 ([Uni](https://github.com/lyusupov/SoftRF/wiki/Uni-Edition)) radio ;<br>
 <sup>4</sup> - **UAT** protocol selection is applicable for CC1352 ([Uni](https://github.com/lyusupov/SoftRF/wiki/Uni-Edition)) radio only.
@@ -166,7 +166,7 @@ It is applicable for certain platforms only:
 
 Access to the hexadecimal key on the ESP32 is provided through WebUI. For other platforms one should use [NMEA command line method](http://soaringweather.no-ip.info/SoftRF/security.html).
 
-**ATTENTION**: if you are uncertain - leave the key value to stay 00000000000000000000000000000000 all the time.
+**ATTENTION**: Use of **wrong key will make your device ignored** by both air traffic and OGN ground stations. If you are uncertain - leave the key value to stay 00000000000000000000000000000000 (i.e. no encryption) all the time.
 
 <sup>15</sup> - this setting is applicable for OGNTP radio protocol only ;<br>
 
