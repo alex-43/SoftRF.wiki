@@ -16,7 +16,7 @@
 <sup>1</sup> - protocol selection is available for SX1276/SX1262 ([SoftRF LoRa](https://github.com/lyusupov/SoftRF/wiki/SoftRF-LoRa-module), [Prime MkII](https://github.com/lyusupov/SoftRF/wiki/Prime-Edition-MkII), [Dongle](https://github.com/lyusupov/SoftRF/wiki/Dongle-Edition), [Mini](https://github.com/lyusupov/SoftRF/wiki/Mini-Edition), [Badge](https://github.com/lyusupov/SoftRF/wiki/Badge-Edition), [Academy](https://github.com/lyusupov/SoftRF/wiki/Academy-Edition), [Lego](https://github.com/lyusupov/SoftRF/wiki/Lego-Edition)) or CC1352 ([Uni](https://github.com/lyusupov/SoftRF/wiki/Uni-Edition)) radios only ;<br>
 <sup>2</sup> - **Legacy** is the only protocol available for nRF905 radio. It is active by default in this case ;<br>
 <sup>3</sup> - **FANET** protocol is not applicable for CC1352 ([Uni](https://github.com/lyusupov/SoftRF/wiki/Uni-Edition)) radio ;<br>
-<sup>4</sup> - **UAT** protocol selection is applicable for CC1352 ([Uni](https://github.com/lyusupov/SoftRF/wiki/Uni-Edition)) radio only ;
+<sup>4</sup> - **UAT** protocol selection is applicable for CC1352 ([Uni](https://github.com/lyusupov/SoftRF/wiki/Uni-Edition)) radio only ;<br>
 <sup>5</sup> - **1090ES** protocol selection is applicable for SDR (**ES Edition**) radio only.
 
 ### Region <sup>6</sup>
@@ -33,7 +33,7 @@
 &nbsp;&nbsp;&nbsp;&nbsp; **KR** &nbsp;&nbsp;&nbsp;&nbsp; - South Korea, 920.9 MHz band ;<br>
 &nbsp;&nbsp;&nbsp;&nbsp; **IL** &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; - Israel, 916.2 MHz band.<br>
 
-<sup>6</sup> - the region selection is applicable for ISM band radio protocols only. For North America ADS-B UAT (978 MHz) and worldwide ADS-B 1090ES (1090 MHz) ones - your are safe to leave the region value intact ;
+<sup>6</sup> - the region selection is applicable for ISM band radio protocols only. For North America ADS-B UAT (978 MHz) and worldwide ADS-B 1090ES (1090 MHz) ones - your are safe to leave the region value intact ;<br>
 <sup>7</sup> - it is **not recommended** to use AUTO region setting right now. It may not work as expected.
 
 ### Aircraft type
