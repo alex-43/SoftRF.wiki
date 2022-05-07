@@ -33,7 +33,7 @@ The **Badge** is a synergy of two leading edge technologies in one miniature uni
 
 It is supposed to require minimal skills from a builder to begin with and gives an opportunity to evaluate if the SoftRF technology is appropriate for your needs.<br>
 <br>
-The **Badge** is based upon a partner's hardware - [**LilyGO&#174; T-Echo**](https://github.com/lyusupov/SoftRF/wiki/Badge-Edition#required) board, which is available for direct purchase from manufacturer at more or less reasonable price (40+ USD).<br>
+The **Badge** is based upon a partner's hardware - [**LilyGO&#174; T-Echo**](https://github.com/lyusupov/SoftRF/wiki/Badge-Edition#required) board, which is available for direct purchase from manufacturer at more or less reasonable price (50+ USD).<br>
 
 ![](https://github.com/lyusupov/SoftRF/blob/master/documents/images/bom/t-echo-3.jpg)
 ![](https://user-images.githubusercontent.com/5849637/149492017-2e44c8ef-4e5a-4792-9c5b-416dabea61e1.jpg)
