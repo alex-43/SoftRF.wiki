@@ -20,9 +20,10 @@
 * [LEDs](https://github.com/lyusupov/SoftRF/wiki/Badge-Edition#leds)
 * [Bluetooth LE](https://github.com/lyusupov/SoftRF/wiki/Badge-Edition#bluetooth-le)
 * [Two seater](https://github.com/lyusupov/SoftRF/wiki/Badge-Edition#two-seater)
-* [Aircrafts database](https://github.com/lyusupov/SoftRF/wiki/Badge-Edition#aircrafts-database) ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/new-icon.jpg)
+* [Aircrafts database](https://github.com/lyusupov/SoftRF/wiki/Badge-Edition#aircrafts-database)
 * [Battery life](https://github.com/lyusupov/SoftRF/wiki/Badge-Edition#battery-life)
-* [Display care](https://github.com/lyusupov/SoftRF/wiki/Badge-Edition#display-care) ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/new-icon.jpg)
+* [Display care](https://github.com/lyusupov/SoftRF/wiki/Badge-Edition#display-care)
+* [Expansion module](https://github.com/lyusupov/SoftRF/wiki/Badge-Edition#expansion-module) ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/new-icon.jpg)
 * [Links](https://github.com/lyusupov/SoftRF/wiki/Badge-Edition#additional-information-on-t-echo-board)
 
 **Badge Edition** is a variant of [SoftRF](https://github.com/lyusupov/SoftRF) DIY GA proximity awareness device been implemented in a small, lightweight board form factor.
@@ -59,6 +60,8 @@ The **T-Echo** is an example of cutting edge technology. It contains:
 * Bosch BME280 I<sup>2</sup>C Humidity and Pressure Sensor <sup>1</sup>
 
 <sup>1</sup> - some LilyGO&#174; T-Echo product variants may not have the pressure sensor. If you need it - make sure that the option is selected in your order.<br>
+
+![](https://raw.githubusercontent.com/lyusupov/SoftRF/master/documents/images/Badge-48.jpg)
 
 Effective from June of year 2021 the **LilyGO&#174;** manufacturer has started to ship the **T-Echo** board with SoftRF firmware been pre-installed **by default**.
 
@@ -371,6 +374,29 @@ Operating time from a full charge depends on your actual battery capacity.
 ## Display care
 
 For e-Paper display care recommendations, please, read [this page](https://github.com/lyusupov/SoftRF/wiki/Badge-Edition.-Display-care).
+
+## Expansion module
+
+There are two types of the expansion module available.<br>
+The first one is a bare-bone pin-to-pin cable. The second one is populated with MPU9250 IMU sensor and MSM261 MEMS microphone.
+
+![](https://raw.githubusercontent.com/lyusupov/SoftRF/master/documents/images/Badge-44.jpg)
+
+The module occupies a miniature slot on the T-Echo main board.
+
+![](https://raw.githubusercontent.com/lyusupov/SoftRF/master/documents/images/Badge-45.jpg)
+
+Just plug it in like that and you are all set.
+
+![](https://raw.githubusercontent.com/lyusupov/SoftRF/master/documents/images/Badge-46.jpg)
+
+Certain pads of the cable have direct match to pinout of most I2C sensors on the market. One can use it to connect a BMP280 air pressure sensor (if your T-Echo variant does not have it built-in) 
+
+![](https://raw.githubusercontent.com/lyusupov/SoftRF/master/documents/images/Badge-47.jpg)
+
+When a sensor is connected properly - it gets detected at boot time. 
+
+![](https://raw.githubusercontent.com/lyusupov/SoftRF/master/documents/images/Badge-49.jpg)
 
 ## Additional information on T-Echo board
 
