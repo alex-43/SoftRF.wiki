@@ -110,7 +110,7 @@ This is an example of the **Badge** practical range flight test that has been ta
 
 ## Antenna
 
-This is a picture of 'stock' 868 MHz antenna SWR parameter, provided by the antenna supplier.
+This is a picture of 'stock' 868 MHz antenna SWR parameter _(presented by the antenna supplier)_.
 
 <br>
 
@@ -118,11 +118,13 @@ This is a picture of 'stock' 868 MHz antenna SWR parameter, provided by the ante
 
 <br>
 
+<!--
 And this picture was taken with amateur quality N1201SA antenna analyzer.
 
 <br>
 
 <img src="https://github.com/lyusupov/SoftRF/raw/master/documents/images/t-echo-ant-2.jpg" width="600" height="713">
+-->
 
 ## Screen pages
 
