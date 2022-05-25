@@ -5,7 +5,7 @@
 
 * [Compatibility](https://github.com/lyusupov/SoftRF/wiki/Badge-Edition#compatibility-1)
 * [Operating range](https://github.com/lyusupov/SoftRF/wiki/Badge-Edition#operating-range)
-* [Antenna](https://github.com/lyusupov/SoftRF/wiki/Badge-Edition#antenna)
+* [Antenna](https://github.com/lyusupov/SoftRF/wiki/Badge-Edition#antenna) ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/new-icon.jpg)
 * [Screen pages](https://github.com/lyusupov/SoftRF/wiki/Badge-Edition#screen-pages)
 * [Air pressure option](https://github.com/lyusupov/SoftRF/wiki/Badge-Edition#air-pressure-option)
 * [Comparison with Prime Edition MkII](https://github.com/lyusupov/SoftRF/wiki/Badge-Edition#comparison-with-prime-edition-mkii)
@@ -122,7 +122,7 @@ And this picture was taken with amateur quality N1201SA antenna analyzer.
 
 <br>
 
-![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/t-echo-ant-2.jpg)
+<img src="https://github.com/lyusupov/SoftRF/raw/master/documents/images/t-echo-ant-2.jpg" width="600" height="713">
 
 ## Screen pages
 
