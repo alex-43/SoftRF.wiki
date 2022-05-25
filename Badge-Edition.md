@@ -5,6 +5,7 @@
 
 * [Compatibility](https://github.com/lyusupov/SoftRF/wiki/Badge-Edition#compatibility-1)
 * [Operating range](https://github.com/lyusupov/SoftRF/wiki/Badge-Edition#operating-range)
+* [Antenna](https://github.com/lyusupov/SoftRF/wiki/Badge-Edition#antenna)
 * [Screen pages](https://github.com/lyusupov/SoftRF/wiki/Badge-Edition#screen-pages)
 * [Air pressure option](https://github.com/lyusupov/SoftRF/wiki/Badge-Edition#air-pressure-option)
 * [Comparison with Prime Edition MkII](https://github.com/lyusupov/SoftRF/wiki/Badge-Edition#comparison-with-prime-edition-mkii)
@@ -106,6 +107,22 @@ This is an example of the **Badge** practical range flight test that has been ta
 * 14 dBm (25mW) transmit power level (**EU** legal limit)
 
 ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/Badge-28.jpg)
+
+## Antenna
+
+This is a picture of 'stock' 868 MHz antenna SWR parameter, provided by the antenna supplier.
+
+<br>
+
+![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/t-echo-ant-1.jpg)
+
+<br>
+
+And this picture was taken with amateur quality N1201SA antenna analyzer.
+
+<br>
+
+![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/t-echo-ant-2.jpg)
 
 ## Screen pages
 
@@ -388,7 +405,7 @@ The first one is a bare-bone pin-to-pin cable. The second one is populated with 
 
 ![](https://raw.githubusercontent.com/lyusupov/SoftRF/master/documents/images/Badge-44.jpg)
 
-For more details, please, read a separate [**Expansion module** page](https://github.com/lyusupov/SoftRF/wiki/Badge-Edition.-Expansion-module)
+For more details, please, read a separate [**Expansion module** page](https://github.com/lyusupov/SoftRF/wiki/Badge-Edition.-Expansion-module).
 
 ## Additional information on T-Echo board
 
