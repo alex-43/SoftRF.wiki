@@ -1,5 +1,5 @@
 There are two types of the expansion module available.<br>
-The first one is a bare-bone pin-to-pin cable. The second one is populated with MPU9250 IMU sensor and MSM261 MEMS microphone.
+The first one is a bare-bone pin-to-pin cable. The second one is populated with MPU-9250 IMU sensor and MSM261 MEMS microphone.
 
 ![](https://raw.githubusercontent.com/lyusupov/SoftRF/master/documents/images/Badge-44.jpg)
 
