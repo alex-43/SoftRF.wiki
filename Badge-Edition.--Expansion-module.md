@@ -1,0 +1,20 @@
+There are two types of the expansion module available.<br>
+The first one is a bare-bone pin-to-pin cable. The second one is populated with MPU9250 IMU sensor and MSM261 MEMS microphone.
+
+![](https://raw.githubusercontent.com/lyusupov/SoftRF/master/documents/images/Badge-44.jpg)
+
+The module occupies a miniature slot on the T-Echo main board.
+
+![](https://raw.githubusercontent.com/lyusupov/SoftRF/master/documents/images/Badge-45.jpg)
+
+Just plug it in like that and you are all set.
+
+![](https://raw.githubusercontent.com/lyusupov/SoftRF/master/documents/images/Badge-46.jpg)
+
+Certain pads of the cable have direct match to pinout of most I2C sensors on the market. One can use it to connect a BMP280 air pressure sensor (if your T-Echo variant does not have it built-in) 
+
+![](https://raw.githubusercontent.com/lyusupov/SoftRF/master/documents/images/Badge-47.jpg)
+
+When a sensor is connected properly - it gets detected at boot time. 
+
+![](https://raw.githubusercontent.com/lyusupov/SoftRF/master/documents/images/Badge-49.jpg)
