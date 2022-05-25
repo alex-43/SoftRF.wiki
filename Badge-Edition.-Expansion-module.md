@@ -18,3 +18,12 @@ Certain pads of the cable have direct match to pinout of most I2C sensors on the
 When a sensor is connected properly - it gets detected at boot time. 
 
 ![](https://raw.githubusercontent.com/lyusupov/SoftRF/master/documents/images/Badge-49.jpg)
+
+<br>
+
+## Bill of materials
+
+Number|Part|Qty|Picture|Source
+---|---|---|---|--- 
+1|LilyGO&#174;<br>T-Echo&nbsp; Expansion module|1|![](https://github.com/lyusupov/SoftRF/blob/master/documents/images/bom/gpio_module.jpg)|[AliExpress](https://s.click.aliexpress.com/e/_AXinRH)
+2|Bosch BMP280<br>pressure<br>sensor|1|![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/bom/bmp-280.jpg)|[AliExpress](http://s.click.aliexpress.com/e/Ole590MC)<br>
