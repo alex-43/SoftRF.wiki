@@ -7,7 +7,7 @@
 * SoftRF overview
     * [Part 1](https://github.com/lyusupov/SoftRF/blob/master/documents/SoftRF-release-1.pdf) (PDF, December 2015)
     * [Part 2](https://github.com/lyusupov/SoftRF/raw/master/documents/SoftRF-release-2.pdf) (PDF, March 2017) <!-- ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/new-icon.jpg) -->
-* [Badge Edition](https://github.com/lyusupov/SoftRF/wiki/Badge-Edition) ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/new-icon.jpg)&nbsp;![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/hot_icon.jpg)
+* [Badge Edition](https://github.com/lyusupov/SoftRF/wiki/Badge-Edition) ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/hot_icon.jpg)
     * [Quick start](https://github.com/lyusupov/SoftRF/wiki/Badge-Edition.-Quick-start)
     * [Screen pages](https://github.com/lyusupov/SoftRF/wiki/Badge-Edition.-Screen-pages)
     * [Settings](https://github.com/lyusupov/SoftRF/wiki/Badge-settings)
@@ -15,6 +15,7 @@
     * [Aircrafts database](https://github.com/lyusupov/SoftRF/wiki/Badge-Edition.-Aircrafts-database)
     * [Enclosure](https://github.com/lyusupov/SoftRF/tree/master/case/Badge)
     * [Display care](https://github.com/lyusupov/SoftRF/wiki/Badge-Edition.-Display-care)
+    * [Expansion module](https://github.com/lyusupov/SoftRF/wiki/Badge-Edition.-Expansion-module) ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/new-icon.jpg)
 <!-- * [Bracelet Edition](https://github.com/lyusupov/SoftRF/wiki/Bracelet-Edition) ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/new-icon.jpg) -->
 * [Prime Edition MkII](https://github.com/lyusupov/SoftRF/wiki/Prime-Edition-MkII) ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/hot_icon.jpg)
     * [Quick start](https://github.com/lyusupov/SoftRF/wiki/Prime-Edition-MkII.-Quick-start) <!-- ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/new-icon.jpg) -->
