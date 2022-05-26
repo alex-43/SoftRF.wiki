@@ -128,7 +128,7 @@ And this picture was taken with amateur quality N1201SA antenna analyzer.
 
 ## Screen pages
 
-There are five different screens available:
+There are six different screens available:
 * [Radar](https://github.com/lyusupov/SoftRF/wiki/Badge-Edition.-Screen-pages#radar)
 * [Text](https://github.com/lyusupov/SoftRF/wiki/Badge-Edition.-Screen-pages#text)
 * [Status](https://github.com/lyusupov/SoftRF/wiki/Badge-Edition.-Screen-pages#status)
