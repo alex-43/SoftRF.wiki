@@ -2,19 +2,23 @@
 ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/ES-1.jpg)
 
 * [Compatibility](https://github.com/lyusupov/SoftRF/wiki/ES-Edition#compatibility-1)
+* [ADS-B Out remark](https://github.com/lyusupov/SoftRF/wiki/ES-Edition#ads-b-out-remark)
 * [Disclaimer](https://github.com/lyusupov/SoftRF/wiki/ES-Edition#disclaimer)
 * [Bill of materials](https://github.com/lyusupov/SoftRF/wiki/ES-Edition#bill-of-materials)
+    * [Required](https://github.com/lyusupov/SoftRF/wiki/ES-Edition#required)
+    * [Recommended](https://github.com/lyusupov/SoftRF/wiki/ES-Edition#recommended)
+    * [Optional](https://github.com/lyusupov/SoftRF/wiki/ES-Edition#optional)
 * [Quick start](https://github.com/lyusupov/SoftRF/wiki/ES-Edition#quick-start)
 * [Settings](https://github.com/lyusupov/SoftRF/wiki/ES-Edition#settings)
 * [Enclosure](https://github.com/lyusupov/SoftRF/wiki/ES-Edition#enclosure)
 
 # Compatibility <sup>1</sup>
+
 Type|Protocol|FLARM|OGN tracker|PilotAware|Skytraxx|SoftRF
 ---|---|---|---|---|---|---
 Radio|<p align="center">1090&nbsp;ES<br>ADS-B</p>|||||<p align="center">![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/check-mark_32.png)<sup>2</sup></p>
 Data|FLARM NMEA|<p align="center">![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/check-mark_32.png)</p>|<p align="center">![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/check-mark_32.png)</p>|<p align="center">![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/check-mark_32.png)</p>||<p align="center">![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/check-mark_32.png)</p>
 &nbsp;|Garmin GDL90|||<p align="center">![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/check-mark_32.png)</p>||<p align="center">![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/check-mark_32.png)</p>
-&nbsp;|<p align="center">MAVLINK</p>|<p align="center">![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/check-mark_32.png)</p>|<p align="center">![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/check-mark_32.png)</p>|||<p align="center">![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/check-mark_32.png)</p>
 &nbsp;|<p align="center">Dump1090 &nbsp;<sup>3</sup></p>|||||<p align="center">![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/check-mark_32.png)</p>
 
 <sup>1</sup> - it is necessary for a reader to distinguish the difference between statement "**compatible**" and statement "**fully compatible**".<br>
@@ -22,13 +26,31 @@ Data|FLARM NMEA|<p align="center">![](https://github.com/lyusupov/SoftRF/raw/mas
 <sup>2</sup> - Reception of traffic 'downlink' frames only.<br>
 <sup>3</sup> - also known as "raw ADS-B"<br>
 
+## ADS-B Out remark
+
+No doubts that an amateur-built non-certified low-cost ADS-B transponder is possible.<br>
+It was shown to public by our own "proof-of-concept" study for :
+- 1090 ES (["ADSB-Out" GitHub project](https://github.com/lyusupov/ADSB-Out)) in 2017, and
+- 978 UAT (["UAT-test-signal" GitHub project](https://github.com/lyusupov/UAT-test-signal)) in 2018 .
+
+However, as a certified and instrument rated pilot with 20+ years of experience, in no way I will give a tool for every looser in the world, all he/she can afford is to spend 100 USD for the HackRF One, to abuse the ADS-B technology and compromise my own flight safety and flight safety of every other air law abiding pilot.
+
+SoftRF firmware does intentionally exclude every possibilities to transmit anything on 1090 MHz radio frequency.<br>
+Any attempt to contribute the transmit feature into SoftRF from aside will be blocked at very early stage. 
+
 ### Basic
 
 TBD
 
 ### Wireless
 
-TBD
+![](https://raw.githubusercontent.com/lyusupov/SoftRF/master/documents/images/bom/t-dongle-1.jpg
+
+![](https://raw.githubusercontent.com/lyusupov/SoftRF/master/documents/images/bom/t-dongle-2.jpg
+
+![](https://user-images.githubusercontent.com/5849637/167352786-9f39ece6-aa9e-42b9-a186-7bafe30af97e.jpg)
+
+![](https://user-images.githubusercontent.com/5849637/167352840-c44c72ed-8a93-411d-a958-a62e796e40a2.jpg)
 
 ### Portapack
 
@@ -55,9 +77,27 @@ If you have issues with bringing up your new HackRF One or just not happy with t
 
 ## Bill of materials
 
+### Required
+
 Number|Part|Qty|Picture|Source
 ---|---|---|---|--- 
 1|HackRF One|1|TBD|TBD
+2|1090 MHz SMA dipole antenna|1|![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/bom/ant_868_1.jpg)|TBD
+
+### Recommended
+
+Number|Part|Qty|Picture|Source
+---|---|---|---|---
+1|LilyGO&#174;<br>T-Dongle|1|![](https://raw.githubusercontent.com/lyusupov/SoftRF/master/documents/images/bom/t-dongle-3.jpg)|[AliExpress](https://s.click.aliexpress.com/e/_AEPlEb)
+
+### Optional
+
+Number|Part|Qty|Picture|Source
+---|---|---|---|--- 
+1|Bosch BMP280<br>pressure<br>sensor|1|![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/bom/bmp-280.jpg)|[AliExpress](http://s.click.aliexpress.com/e/Ole590MC)<br>
+2|'noname' NEO-6M GPS module|1|<img src="https://github.com/lyusupov/SoftRF/raw/master/documents/images/Uni-gnss-2.jpg" height="266" width="317">|[AliExpress](https://www.aliexpress.com/item/32647149909.html)
+3|TTGO 0.96" I<sup>2</sup>C OLED display|1|![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/bom/oled-096.jpg)|[AliExpress](https://www.aliexpress.com/item/32922106384.html)
+4|Bluetooth<br>HC-05|1|<img src="https://github.com/lyusupov/SoftRF/blob/master/documents/images/bom/hc05.jpg" width="300">|[AliExpress](https://www.aliexpress.com/item/-/32995406065.html)
 
 <br>
 
