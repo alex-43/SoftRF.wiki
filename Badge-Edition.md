@@ -3,7 +3,7 @@
 <br>
 <br>
 
-* [Compatibility](https://github.com/lyusupov/SoftRF/wiki/Badge-Edition#compatibility-1)
+* [Compatibility](https://github.com/lyusupov/SoftRF/wiki/Badge-Edition#compatibility-3)
 * [Operating range](https://github.com/lyusupov/SoftRF/wiki/Badge-Edition#operating-range)
 * [Antenna](https://github.com/lyusupov/SoftRF/wiki/Badge-Edition#antenna) ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/new-icon.jpg)
 * [Screen pages](https://github.com/lyusupov/SoftRF/wiki/Badge-Edition#screen-pages)
@@ -62,7 +62,7 @@ The **T-Echo** is an example of cutting edge technology. It contains:
 * _optional_ TDK InvenSense MPU-9250 Inertial Measurement Unit <sup>2</sup>
 
 <sup>1</sup> - some LilyGO&#174; T-Echo product variants may not have the pressure sensor. If you need it - make sure that the option is selected in your order ;<br>
-<sup>2</sup> - InvenSense MPU-9250 is a part of [Expansion module](https://github.com/lyusupov/SoftRF/wiki/Badge-Edition#expansion-module)<br>
+<sup>2</sup> - InvenSense MPU-9250 is a part of [Expansion module](https://github.com/lyusupov/SoftRF/wiki/Badge-Edition#expansion-module) ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/new-icon.jpg)<br>
 <br>
 
 ![](https://raw.githubusercontent.com/lyusupov/SoftRF/master/documents/images/Badge-48.jpg)
