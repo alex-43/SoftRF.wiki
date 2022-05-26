@@ -164,6 +164,8 @@ The values from (optional) Bosch air pressure sensor are in use for:
 Is it a lot? Probably, not much...<br>
 However, the sensor option costs only a fraction of the **T-Echo** full price. It is up to you to decide - does this option has a worth for you or it does not.
 
+One can also add BMP280 air pressure sensor into the **T-Echo** device by means of this new [Expansion module](https://github.com/lyusupov/SoftRF/wiki/Badge-Edition#expansion-module) ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/new-icon.jpg)
+
 <sup>7</sup> - some of the radio protocols do not support climb/descent rate reporting.<br>
 
 ## Comparison with [Prime Edition MkII](https://github.com/lyusupov/SoftRF/wiki/Prime-Edition-MkII)
