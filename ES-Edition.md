@@ -44,9 +44,9 @@ TBD
 
 ### Wireless
 
-![](https://raw.githubusercontent.com/lyusupov/SoftRF/master/documents/images/bom/t-dongle-1.jpg
+![](https://raw.githubusercontent.com/lyusupov/SoftRF/master/documents/images/bom/t-dongle-1.jpg)
 
-![](https://raw.githubusercontent.com/lyusupov/SoftRF/master/documents/images/bom/t-dongle-2.jpg
+![](https://raw.githubusercontent.com/lyusupov/SoftRF/master/documents/images/bom/t-dongle-2.jpg)
 
 ![](https://user-images.githubusercontent.com/5849637/167352786-9f39ece6-aa9e-42b9-a186-7bafe30af97e.jpg)
 
@@ -82,7 +82,7 @@ If you have issues with bringing up your new HackRF One or just not happy with t
 Number|Part|Qty|Picture|Source
 ---|---|---|---|--- 
 1|HackRF One|1|TBD|TBD
-2|1090 MHz SMA dipole antenna|1|![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/bom/ant_868_1.jpg)|TBD
+2|Antenna <br>1090 MHz|1|![](https://github.com/lyusupov/SoftRF/blob/master/documents/images/bom/ant1.jpg)|TBD
 
 ### Recommended
 
