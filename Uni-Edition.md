@@ -43,6 +43,7 @@
 ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/bom/LPSTK-CC1352R.png)
 
 ## Compatibility <sup>1</sup>
+
 Type|Protocol|FLARM|OGN tracker|PilotAware|Skytraxx|SoftRF
 ---|---|---|---|---|---|---
 Radio|<p align="center">UAT&nbsp;978<br>ADS-B</p>|||||<p align="center">![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/check-mark_yellow_32.png)<sup>2</sup></p>
@@ -96,7 +97,7 @@ It was shown to public by our own "proof-of-concept" study for :
 - 1090 ES (["ADSB-Out" GitHub project](https://github.com/lyusupov/ADSB-Out)) in 2017, and
 - 978 UAT (["UAT-test-signal" GitHub project](https://github.com/lyusupov/UAT-test-signal)) in 2018 .
 
-However, as a certified and instrument rated pilot with 18+ years of experience, in no way I will give a tool for every looser in the world, all he/she can afford is to spend 30 USD for the TI SensorTag, to abuse the ADS-B technology and compromise my own flight safety and flight safety of every other air law abiding pilot.
+However, as a certified and instrument rated pilot with 20+ years of experience, in no way I will give a tool for every looser in the world, all he/she can afford is to spend 30 USD for the TI SensorTag, to abuse the ADS-B technology and compromise my own flight safety and flight safety of every other air law abiding pilot.
 
 SoftRF firmware does intentionally exclude every possibilities to transmit anything on 978 MHz radio frequency.<br>
 Any attempt to contribute the transmit feature into SoftRF from aside will be blocked at very early stage. 
