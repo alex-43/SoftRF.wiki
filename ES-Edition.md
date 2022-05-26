@@ -48,11 +48,9 @@ TBD
 
 ![](https://raw.githubusercontent.com/lyusupov/SoftRF/master/documents/images/bom/t-dongle-2.jpg)
 
-![](https://user-images.githubusercontent.com/5849637/167352786-9f39ece6-aa9e-42b9-a186-7bafe30af97e.jpg)
+<p><img src="https://user-images.githubusercontent.com/5849637/167352786-9f39ece6-aa9e-42b9-a186-7bafe30af97e.jpg" width="360"><img src="https://user-images.githubusercontent.com/5849637/167352840-c44c72ed-8a93-411d-a958-a62e796e40a2.jpg" width="360"></p>
 
-![](https://user-images.githubusercontent.com/5849637/167352840-c44c72ed-8a93-411d-a958-a62e796e40a2.jpg)
-
-### Portapack
+### PortaPack
 
 ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/ES-1.jpg)
 
@@ -81,14 +79,15 @@ If you have issues with bringing up your new HackRF One or just not happy with t
 
 Number|Part|Qty|Picture|Source
 ---|---|---|---|--- 
-1|HackRF One|1|TBD|TBD
-2|Antenna <br>1090 MHz|1|![](https://github.com/lyusupov/SoftRF/blob/master/documents/images/bom/ant1.jpg)|TBD
+1|HackRF One|1|TBD|[AliExpress](https://www.aliexpress.com/item/32824172488.html)
+2|Antenna <br>1090 MHz|1|![](https://github.com/lyusupov/SoftRF/blob/master/documents/images/bom/ant1.jpg)|[AliExpress](https://www.aliexpress.com/item/1000002017540.html)
 
 ### Recommended
 
 Number|Part|Qty|Picture|Source
 ---|---|---|---|---
 1|LilyGO&#174;<br>T-Dongle|1|![](https://raw.githubusercontent.com/lyusupov/SoftRF/master/documents/images/bom/t-dongle-3.jpg)|[AliExpress](https://s.click.aliexpress.com/e/_AEPlEb)
+2|PortaPack H2+|1|TBD|[AliExpress](https://s.click.aliexpress.com/e/_AkvfNN)<br>
 
 ### Optional
 
