@@ -8,9 +8,11 @@
     * [Required](https://github.com/lyusupov/SoftRF/wiki/ES-Edition#required)
     * [Recommended](https://github.com/lyusupov/SoftRF/wiki/ES-Edition#recommended)
     * [Optional](https://github.com/lyusupov/SoftRF/wiki/ES-Edition#optional)
-* [Quick start](https://github.com/lyusupov/SoftRF/wiki/ES-Edition#quick-start)
+<!-- * [Quick start](https://github.com/lyusupov/SoftRF/wiki/ES-Edition#quick-start) -->
 * [Settings](https://github.com/lyusupov/SoftRF/wiki/ES-Edition#settings)
 * [Enclosure](https://github.com/lyusupov/SoftRF/wiki/ES-Edition#enclosure)
+
+![](https://raw.githubusercontent.com/lyusupov/SoftRF/master/documents/images/bom/Hackrf_One.jpg)
 
 # Compatibility <sup>1</sup>
 
@@ -38,9 +40,13 @@ However, as a certified and instrument rated pilot with 20+ years of experience,
 SoftRF firmware does intentionally exclude every possibilities to transmit anything on 1090 MHz radio frequency.<br>
 Any attempt to contribute the transmit feature into SoftRF from aside will be blocked at very early stage. 
 
+## Use cases
+
 ### Basic
 
 TBD
+
+![](https://raw.githubusercontent.com/lyusupov/SoftRF/master/documents/images/ES-6.png)
 
 ### Wireless
 
@@ -56,11 +62,15 @@ TBD
 
 ### Advanced
 
+<p>![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/ES-4.jpg)&nbsp;![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/ES-3.jpg)</p>
+
 ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/ES-2.jpg)
 
-![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/ES-3.jpg)
+![](https://raw.githubusercontent.com/lyusupov/SoftRF/master/documents/images/ES-7.png)
 
-![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/ES-4.jpg)
+![](https://raw.githubusercontent.com/lyusupov/SoftRF/master/documents/images/ES-8.jpg)
+
+![](https://raw.githubusercontent.com/lyusupov/SoftRF/master/documents/images/ES-9.jpg)
 
 ## Disclaimer
 
@@ -79,7 +89,7 @@ If you have issues with bringing up your new HackRF One or just not happy with t
 
 Number|Part|Qty|Picture|Source
 ---|---|---|---|--- 
-1|HackRF One|1|TBD|genuine:<br>[GREAT SCOTT GADGETS](https://greatscottgadgets.com/hackrf/one/)<br><br>clone:<br>[AliExpress](https://www.aliexpress.com/item/32824172488.html)
+1|HackRF One|1|![](https://raw.githubusercontent.com/lyusupov/SoftRF/master/documents/images/bom/Hackrf_One.jpg)|genuine:<br>[GREAT SCOTT GADGETS](https://greatscottgadgets.com/hackrf/one/)<br><br>clone:<br>[AliExpress](https://www.aliexpress.com/item/32824172488.html)
 2|Antenna <br>1090 MHz|1|![](https://github.com/lyusupov/SoftRF/blob/master/documents/images/bom/ant1.jpg)|[AliExpress](https://www.aliexpress.com/item/1000002017540.html)
 
 ### Recommended
@@ -87,7 +97,7 @@ Number|Part|Qty|Picture|Source
 Number|Part|Qty|Picture|Source
 ---|---|---|---|---
 1|LilyGO&#174;<br>T-Dongle|1|![](https://raw.githubusercontent.com/lyusupov/SoftRF/master/documents/images/bom/t-dongle-3.jpg)|[AliExpress](https://s.click.aliexpress.com/e/_AEPlEb)
-2|PortaPack H2+|1|TBD|[AliExpress](https://s.click.aliexpress.com/e/_AkvfNN)<br>
+2|PortaPack H2+|1|![](https://raw.githubusercontent.com/lyusupov/SoftRF/master/documents/images/bom/PortaPack_H2.jpg)|[AliExpress](https://s.click.aliexpress.com/e/_AkvfNN)<br>
 
 ### Optional
 
@@ -95,8 +105,9 @@ Number|Part|Qty|Picture|Source
 ---|---|---|---|--- 
 1|Bosch BMP280<br>pressure<br>sensor|1|![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/bom/bmp-280.jpg)|[AliExpress](http://s.click.aliexpress.com/e/Ole590MC)<br>
 2|'noname' NEO-6M GPS module|1|<img src="https://github.com/lyusupov/SoftRF/raw/master/documents/images/Uni-gnss-2.jpg" height="266" width="317">|[AliExpress](https://www.aliexpress.com/item/32647149909.html)
-3|TTGO 0.96" I<sup>2</sup>C OLED display|1|![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/bom/oled-096.jpg)|[AliExpress](https://www.aliexpress.com/item/32922106384.html)
-4|Bluetooth<br>HC-05|1|<img src="https://github.com/lyusupov/SoftRF/blob/master/documents/images/bom/hc05.jpg" width="300">|[AliExpress](https://www.aliexpress.com/item/-/32995406065.html)
+3|ESP-01 module|1|![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/bom/esp-01.jpg)|[AliExpress](https://www.aliexpress.com/item/32693314450.html)
+4|TTGO 0.96" I<sup>2</sup>C OLED display|1|![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/bom/oled-096.jpg)|[AliExpress](https://www.aliexpress.com/item/32922106384.html)
+5|Bluetooth<br>HC-05|1|<img src="https://github.com/lyusupov/SoftRF/blob/master/documents/images/bom/hc05.jpg" width="300">|[AliExpress](https://www.aliexpress.com/item/-/32995406065.html)
 
 <br>
 
