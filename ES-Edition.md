@@ -58,7 +58,18 @@ Any attempt to contribute the transmit feature into SoftRF from aside will be bl
 
 ### Basic
 
+Follow [these instructions](https://github.com/lyusupov/SoftRF/blob/master/software/firmware/binaries/README.md#lpc4320) to install SoftRF firmware binary into your **ES Edition**.
+
+The minimum list of hardware to start using the **ES** is:
+- HackRF One ;
+- USB cable ;
+- 1090 MHz antenna 
+
+Default setting is to output air traffic in GDL90 data format over USB. One can see GDL90 "Heartbeat" message on this screenshot right after completion of the boot sequence:
+
 ![](https://raw.githubusercontent.com/lyusupov/SoftRF/master/documents/images/ES-6.png)
+
+Be aware, that when GNSS module is not connected to HackRF One - the SoftRF is unable to supply GDL90 **OwnShip Location Report** message. Your EFB software should use some other GNSS source to locate itself.
 
 ### Wireless
 
@@ -109,7 +120,7 @@ If you have issues with bringing up your new HackRF One or just not happy with t
 
 Number|Part|Qty|Picture|Source
 ---|---|---|---|--- 
-1|HackRF One|1|![](https://raw.githubusercontent.com/lyusupov/SoftRF/master/documents/images/bom/Hackrf_One.jpg)|genuine:<br>[GREAT SCOTT GADGETS](https://greatscottgadgets.com/hackrf/one/)<br><br>clone:<br>[AliExpress 1](https://s.click.aliexpress.com/e/_AOMbXD)<br>[2](https://www.aliexpress.com/item/32824172488.html)&nbsp;[3](https://www.aliexpress.com/item/32972753170.html)<br>[Banggood](https://www.banggood.com/custlink/mKDE2zmU6a)
+1|HackRF One|1|![](https://raw.githubusercontent.com/lyusupov/SoftRF/master/documents/images/bom/Hackrf_One.jpg)|genuine:<br>[GREAT SCOTT GADGETS](https://greatscottgadgets.com/hackrf/one/)<br><br>clone:<br>[AliExpress 1](https://s.click.aliexpress.com/e/_AOMbXD)&nbsp;[2](https://www.aliexpress.com/item/32824172488.html)&nbsp;[3](https://www.aliexpress.com/item/32972753170.html)<br>[Banggood](https://www.banggood.com/custlink/mKDE2zmU6a)
 2|Antenna <br>1090 MHz|1|![](https://github.com/lyusupov/SoftRF/blob/master/documents/images/bom/ant1.jpg)|[AliExpress](https://www.aliexpress.com/item/1000002017540.html)
 
 ### Recommended
