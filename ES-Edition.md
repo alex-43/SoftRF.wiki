@@ -91,11 +91,23 @@ The **ES Edition** is able to use **PortaPack** add-on board for HackRF One to d
 
 ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/ES-1.jpg)
 
-**PortaPack** is NOT a required component for SoftRF but it is quite useful HackRF One extension for an amateur radio operator when he or she is not flying.
+**PortaPack** is NOT a required component for SoftRF but it is quite useful HackRF One extension for an amateur radio operator when he or she is not flying.<br>
+
+Specific advantages of PortaPack **H2** are:
+* bigger screen
+* internal battery
+* battery charging circuitry
+* internal speaker
 
 ### Advanced
 
+One should think about to use an add-on board like this one to achieve full-featured SoftRF **ES Edition**:
+ 
 <p><img src="https://github.com/lyusupov/SoftRF/raw/master/documents/images/ES-4.jpg" width="360">&nbsp;<img src="https://github.com/lyusupov/SoftRF/raw/master/documents/images/ES-3.jpg" width="360"></p>
+
+<br>
+
+The add-on board occupies one of the HackRF extension ports:
 
 <br>
 
@@ -103,13 +115,20 @@ The **ES Edition** is able to use **PortaPack** add-on board for HackRF One to d
 
 <br>
 
+GNSS module, BMP280 air pressure sensor and (optional) I<sup>2</sup>C OLED display are to be detected at boot time.<br>
+To operate with FLARM NMEA over Wi-Fi or Bluetooth one should make an appropriate [settings](https://github.com/lyusupov/SoftRF/wiki/SoftRF-Configuration-Tool) change prior to next boot.
+
 ![](https://raw.githubusercontent.com/lyusupov/SoftRF/master/documents/images/ES-7.png)
 
 <br>
 
+When everything is fine - the **WebTop** interface should look as follows:
+
 ![](https://raw.githubusercontent.com/lyusupov/SoftRF/master/documents/images/ES-8.jpg)
 
 <br>
+
+Now you can connect to the **ES Edition** with your favorite FLARM NMEA application, such as **XCSoar**:
 
 ![](https://raw.githubusercontent.com/lyusupov/SoftRF/master/documents/images/ES-9.jpg)
 
