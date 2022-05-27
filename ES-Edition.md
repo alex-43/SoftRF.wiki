@@ -22,7 +22,7 @@
 
 **ATTENTION** ! **Purpose of this SoftRF Edition is NOT for new users!** Instead, [Badge](https://github.com/lyusupov/SoftRF/wiki/Badge-Edition),
  [Prime Mk II](https://github.com/lyusupov/SoftRF/wiki/Prime-Edition-MkII) or [Dongle](https://github.com/lyusupov/SoftRF/wiki/Dongle-Edition) Editions are recommended for you to start with.<br>
-**ES Edition** is for those of **current** SoftRF users who already familiar with other devices and ready to spend own time and efforts to evaluate if unique UAT ADS-B reception feature works appropriately for his or her needs.<br>
+**ES Edition** is for those of **current** SoftRF users who already familiar with other devices and ready to spend own time and efforts to evaluate if unique 1090ES ADS-B reception feature works appropriately for his or her needs.<br>
 <br>
 The **ES** is based upon third-party's hardware - [**HackRF One**](https://github.com/lyusupov/SoftRF/wiki/ES-Edition#required) board, which is available for purchase at more or less reasonable price.<br>
 
@@ -145,7 +145,16 @@ Settings description is located [there](https://github.com/lyusupov/SoftRF/wiki/
 
 ## LEDs
 
+There are three (out of six) LEDs under control by SoftRF firmware.<br>
+
 ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/ES-5.jpg)
+
+<br>
+<br>
+
+Red &nbsp;&nbsp;&nbsp;&nbsp; LED - indicates a system error or malfunction ;<br>
+Yellow LED - indicates 1090 MHz radio receive activity ;<br>
+Green &nbsp; LED - indicates positive USB connection with an application software.<br>
 
 ## Enclosure
 
@@ -159,7 +168,7 @@ One may consider to use these links to purchase or 3D print an appropriate enclo
 
 ## Additional information
 
-1. [HackRF One Home Page](https://greatscottgadgets.com/hackrf/)
+1. [HackRF One Home Page](https://greatscottgadgets.com/hackrf/one/)
 2. [HackRF One on GitHub](https://github.com/greatscottgadgets/hackrf)
 3. [LilyGO&#174; T-Dongle on GitHub](https://github.com/Xinyuan-LilyGO/T-Dongle-ESP32S2)
 4. [PortaPack Mayhem](https://github.com/eried/portapack-mayhem)
