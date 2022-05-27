@@ -87,7 +87,11 @@ When **LilyGO&#174; T-Dongle** is driven by **SoftRF WebTop** firmware - it take
 
 ### PortaPack
 
+The **ES Edition** is able to use **PortaPack** add-on board for HackRF One to display certain information on it's TFT screen:
+
 ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/ES-1.jpg)
+
+**PortaPack** is NOT a required component for SoftRF but it is quite useful HackRF One extension for an amateur radio operator when he or she is not flying.
 
 ### Advanced
 
