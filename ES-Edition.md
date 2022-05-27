@@ -73,9 +73,15 @@ Be aware, that when GNSS module is not connected to HackRF One - the SoftRF is u
 
 ### Wireless
 
+When USB connection to EFB software is unwise or impossible - one can use this **LilyGO&#174; T-Dongle** as a bridge from USB into Wi-Fi:
+
 ![](https://raw.githubusercontent.com/lyusupov/SoftRF/master/documents/images/bom/t-dongle-1.jpg)
 
+This Espressif ESP32-S2 SoC based device contains a Type-A connector that can operate in USB-OTG mode:
+
 ![](https://raw.githubusercontent.com/lyusupov/SoftRF/master/documents/images/bom/t-dongle-2.jpg)
+
+When **LilyGO&#174; T-Dongle** is driven by **SoftRF WebTop** firmware - it takes GDL90 messages from **HackRF One** over USB, then transfers the data through Wi-Fi to a connected EFB software client, such as [Avare application](https://play.google.com/store/apps/details?id=com.ds.avare):
 
 <p><img src="https://user-images.githubusercontent.com/5849637/167352786-9f39ece6-aa9e-42b9-a186-7bafe30af97e.jpg" width="360">&nbsp;<img src="https://user-images.githubusercontent.com/5849637/167352840-c44c72ed-8a93-411d-a958-a62e796e40a2.jpg" width="360"></p>
 
