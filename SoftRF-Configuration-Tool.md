@@ -8,12 +8,13 @@
 
 
 **SoftRF Tool** is a cross-platform (Android and iOS) application that is designed to manage device settings of those SoftRF Editions that do not have built-in Wi-Fi and WebUI, such as:
-1) [Badge](https://github.com/lyusupov/SoftRF/wiki/Badge-Edition) ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/new-icon.jpg) ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/hot_icon.jpg)
-2) [Lego](https://github.com/lyusupov/SoftRF/wiki/Lego-Edition) ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/new-icon.jpg)
-3) [Academy](https://github.com/lyusupov/SoftRF/wiki/Academy-Edition) ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/new-icon.jpg)
-4) [Uni](https://github.com/lyusupov/SoftRF/wiki/Uni-Edition)
-5) [Dongle](https://github.com/lyusupov/SoftRF/wiki/Dongle-Edition) ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/hot_icon.jpg)
-6) [Mini](https://github.com/lyusupov/SoftRF/wiki/Mini-Edition)
+1) [Badge](https://github.com/lyusupov/SoftRF/wiki/Badge-Edition) ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/hot_icon.jpg)
+2) [ES](https://github.com/lyusupov/SoftRF/wiki/ES-Edition) ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/new-icon.jpg)
+3) [Lego](https://github.com/lyusupov/SoftRF/wiki/Lego-Edition) ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/new-icon.jpg)
+4) [Academy](https://github.com/lyusupov/SoftRF/wiki/Academy-Edition)
+5) [Uni](https://github.com/lyusupov/SoftRF/wiki/Uni-Edition)
+6) [Dongle](https://github.com/lyusupov/SoftRF/wiki/Dongle-Edition) ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/hot_icon.jpg)
+7) [Mini](https://github.com/lyusupov/SoftRF/wiki/Mini-Edition)
 
 This application has been solely developed by an independent author [Dmitry Dudkin](https://github.com/dmitrydudkin) as a part of this [Feature Request](https://github.com/lyusupov/SoftRF/issues/101).<br>
 
