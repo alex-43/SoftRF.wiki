@@ -17,7 +17,7 @@
 <sup>2</sup> - **Legacy** is the only protocol available for nRF905 radio. It is active by default in this case ;<br>
 <sup>3</sup> - **FANET** protocol is not applicable for CC1352 ([Uni](https://github.com/lyusupov/SoftRF/wiki/Uni-Edition)) radio ;<br>
 <sup>4</sup> - **UAT** protocol selection is applicable for CC1352 ([Uni](https://github.com/lyusupov/SoftRF/wiki/Uni-Edition)) radio only ;<br>
-<sup>5</sup> - **1090ES** protocol selection is applicable for SDR (**ES Edition**) radio only.
+<sup>5</sup> - **1090ES** protocol selection is applicable for SDR ([ES Edition](https://github.com/lyusupov/SoftRF/wiki/ES-Edition)) radio only.
 
 ### Region <sup>6</sup>
 
