@@ -4,6 +4,10 @@
 * [Compatibility](https://github.com/lyusupov/SoftRF/wiki/ES-Edition#compatibility-1)
 * [ADS-B Out remark](https://github.com/lyusupov/SoftRF/wiki/ES-Edition#ads-b-out-remark)
 * [Use cases](https://github.com/lyusupov/SoftRF/wiki/ES-Edition#use-cases)
+    * [Basic](https://github.com/lyusupov/SoftRF/wiki/ES-Edition#basic)
+    * [Wireless](https://github.com/lyusupov/SoftRF/wiki/ES-Edition#wireless)
+    * [PortaPack](https://github.com/lyusupov/SoftRF/wiki/ES-Edition#portapack)
+    * [Advanced](https://github.com/lyusupov/SoftRF/wiki/ES-Edition#advanced)
 * [Disclaimer](https://github.com/lyusupov/SoftRF/wiki/ES-Edition#disclaimer)
 * [Bill of materials](https://github.com/lyusupov/SoftRF/wiki/ES-Edition#bill-of-materials)
     * [Required](https://github.com/lyusupov/SoftRF/wiki/ES-Edition#required)
@@ -12,6 +16,15 @@
 <!-- * [Quick start](https://github.com/lyusupov/SoftRF/wiki/ES-Edition#quick-start) -->
 * [Settings](https://github.com/lyusupov/SoftRF/wiki/ES-Edition#settings)
 * [Enclosure](https://github.com/lyusupov/SoftRF/wiki/ES-Edition#enclosure)
+* [Links](https://github.com/lyusupov/SoftRF/wiki/ES-Edition#additional-information)
+
+**ES Edition** is a variant of [SoftRF](https://github.com/lyusupov/SoftRF) DIY GA proximity awareness device that receives air traffic information over worldwide-standard ADS-B 1090 MHz **E**xtended **S**quitter aviation data link.
+
+**ATTENTION** ! **Purpose of this SoftRF Edition is NOT for new users!** Instead, [Badge](https://github.com/lyusupov/SoftRF/wiki/Badge-Edition),
+ [Prime Mk II](https://github.com/lyusupov/SoftRF/wiki/Prime-Edition-MkII) or [Dongle](https://github.com/lyusupov/SoftRF/wiki/Dongle-Edition) Editions are recommended for you to start with.<br>
+**ES Edition** is for those of **current** SoftRF users who already familiar with other devices and ready to spend own time and efforts to evaluate if unique UAT ADS-B reception feature works appropriately for his or her needs.<br>
+<br>
+The **ES** is based upon third-party's hardware - [**HackRF One**](https://github.com/lyusupov/SoftRF/wiki/ES-Edition#required) board, which is available for purchase at more or less reasonable price.<br>
 
 ![](https://raw.githubusercontent.com/lyusupov/SoftRF/master/documents/images/bom/Hackrf_One.jpg)
 
@@ -118,9 +131,7 @@ Number|Part|Qty|Picture|Source
 
 <br>
 
-## Quick start
-
-TBD
+<!-- ## Quick start -->
 
 ## Settings
 
@@ -143,3 +154,12 @@ One may consider to use these links to purchase or 3D print an appropriate enclo
 2) [Amazon](https://www.amazon.com/s?k=hackrf+enclosure)
 3) [AliExpress](https://www.aliexpress.com/wholesale?SearchText=hackrf+enclosure)
 4) [Thingiverse](https://www.thingiverse.com/search?q=hackrf+enclosure)
+
+<br>
+
+## Additional information
+
+1. [HackRF One Home Page](https://greatscottgadgets.com/hackrf/)
+2. [HackRF One on GitHub](https://github.com/greatscottgadgets/hackrf)
+3. [LilyGO&#174; T-Dongle on GitHub](https://github.com/Xinyuan-LilyGO/T-Dongle-ESP32S2)
+4. [PortaPack Mayhem](https://github.com/eried/portapack-mayhem)
