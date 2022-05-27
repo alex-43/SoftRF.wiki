@@ -109,7 +109,7 @@ If you have issues with bringing up your new HackRF One or just not happy with t
 
 Number|Part|Qty|Picture|Source
 ---|---|---|---|--- 
-1|HackRF One|1|![](https://raw.githubusercontent.com/lyusupov/SoftRF/master/documents/images/bom/Hackrf_One.jpg)|genuine:<br>[GREAT SCOTT GADGETS](https://greatscottgadgets.com/hackrf/one/)<br><br>clone:<br>[AliExpress](https://www.aliexpress.com/item/32824172488.html)
+1|HackRF One|1|![](https://raw.githubusercontent.com/lyusupov/SoftRF/master/documents/images/bom/Hackrf_One.jpg)|genuine:<br>[GREAT SCOTT GADGETS](https://greatscottgadgets.com/hackrf/one/)<br><br>clone:<br>[AliExpress](https://www.aliexpress.com/item/32824172488.html)<br>[Banggood](https://www.banggood.com/custlink/mKDE2zmU6a)
 2|Antenna <br>1090 MHz|1|![](https://github.com/lyusupov/SoftRF/blob/master/documents/images/bom/ant1.jpg)|[AliExpress](https://www.aliexpress.com/item/1000002017540.html)
 
 ### Recommended
@@ -117,7 +117,7 @@ Number|Part|Qty|Picture|Source
 Number|Part|Qty|Picture|Source
 ---|---|---|---|---
 1|LilyGO&#174;<br>T-Dongle|1|![](https://raw.githubusercontent.com/lyusupov/SoftRF/master/documents/images/bom/t-dongle-3.jpg)|[AliExpress](https://s.click.aliexpress.com/e/_AEPlEb)
-2|PortaPack H2+|1|![](https://raw.githubusercontent.com/lyusupov/SoftRF/master/documents/images/bom/PortaPack_H2.jpg)|[AliExpress](https://s.click.aliexpress.com/e/_AkvfNN)<br>
+2|PortaPack H2+|1|![](https://raw.githubusercontent.com/lyusupov/SoftRF/master/documents/images/bom/PortaPack_H2.jpg)|[AliExpress](https://s.click.aliexpress.com/e/_AkvfNN)<br>[Banggood](https://www.banggood.com/custlink/v3GdkMv24e)
 
 ### Optional
 
@@ -141,8 +141,6 @@ Procedure of settings change is very similar to that the [Dongle Edition has](ht
 Settings description is located [there](https://github.com/lyusupov/SoftRF/wiki/Settings).
 <br>
 
-<br>
-
 ## LEDs
 
 There are three (out of six) LEDs under control by SoftRF firmware.<br>
@@ -150,11 +148,10 @@ There are three (out of six) LEDs under control by SoftRF firmware.<br>
 ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/ES-5.jpg)
 
 <br>
-<br>
 
-Red &nbsp;&nbsp;&nbsp;&nbsp; LED - indicates a system error or malfunction ;<br>
+Red &nbsp;&nbsp;&nbsp; LED - indicates a system error or malfunction ;<br>
 Yellow LED - indicates 1090 MHz radio receive activity ;<br>
-Green &nbsp; LED - indicates positive USB connection with an application software.<br>
+Green  LED - indicates positive USB connection with an application software.<br>
 
 ## Enclosure
 
@@ -163,8 +160,6 @@ One may consider to use these links to purchase or 3D print an appropriate enclo
 2) [Amazon](https://www.amazon.com/s?k=hackrf+enclosure)
 3) [AliExpress](https://www.aliexpress.com/wholesale?SearchText=hackrf+enclosure)
 4) [Thingiverse](https://www.thingiverse.com/search?q=hackrf+enclosure)
-
-<br>
 
 ## Additional information
 
