@@ -3,6 +3,7 @@
 
 * [Compatibility](https://github.com/lyusupov/SoftRF/wiki/ES-Edition#compatibility-1)
 * [ADS-B Out remark](https://github.com/lyusupov/SoftRF/wiki/ES-Edition#ads-b-out-remark)
+* [Use cases](https://github.com/lyusupov/SoftRF/wiki/ES-Edition#use-cases)
 * [Disclaimer](https://github.com/lyusupov/SoftRF/wiki/ES-Edition#disclaimer)
 * [Bill of materials](https://github.com/lyusupov/SoftRF/wiki/ES-Edition#bill-of-materials)
     * [Required](https://github.com/lyusupov/SoftRF/wiki/ES-Edition#required)
@@ -44,8 +45,6 @@ Any attempt to contribute the transmit feature into SoftRF from aside will be bl
 
 ### Basic
 
-TBD
-
 ![](https://raw.githubusercontent.com/lyusupov/SoftRF/master/documents/images/ES-6.png)
 
 ### Wireless
@@ -62,13 +61,21 @@ TBD
 
 ### Advanced
 
-<p>![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/ES-4.jpg)&nbsp;![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/ES-3.jpg)</p>
+<p><img src="https://github.com/lyusupov/SoftRF/raw/master/documents/images/ES-4.jpg" width="360">&nbsp;<img src="https://github.com/lyusupov/SoftRF/raw/master/documents/images/ES-3.jpg" width="360"></p>
+
+<br>
 
 ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/ES-2.jpg)
 
+<br>
+
 ![](https://raw.githubusercontent.com/lyusupov/SoftRF/master/documents/images/ES-7.png)
 
+<br>
+
 ![](https://raw.githubusercontent.com/lyusupov/SoftRF/master/documents/images/ES-8.jpg)
+
+<br>
 
 ![](https://raw.githubusercontent.com/lyusupov/SoftRF/master/documents/images/ES-9.jpg)
 
