@@ -25,7 +25,7 @@ Hardware
 * [Watch](https://github.com/lyusupov/SoftRF/wiki/Flight-Recorder)
 
 **Adapters**
-* [WebTop](https://github.com/lyusupov/SoftRF/wiki/WebTop-WiFi-adapter)
+* [WebTop Serial](https://github.com/lyusupov/SoftRF/wiki/WebTop-Serial-adapter)
 
 Software
 ---

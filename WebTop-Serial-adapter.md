@@ -1,14 +1,14 @@
-* [Disclaimer](https://github.com/lyusupov/SoftRF/wiki/WebTop-WiFi-adapter#disclaimer)
-* [Bill of materials](https://github.com/lyusupov/SoftRF/wiki/WebTop-WiFi-adapter#bill-of-materials)
-* [Quick start](https://github.com/lyusupov/SoftRF/wiki/WebTop-WiFi-adapter#quick-start)
-* [Wiring](https://github.com/lyusupov/SoftRF/wiki/WebTop-WiFi-adapter#wiring)
-* [Web interface](https://github.com/lyusupov/SoftRF/wiki/WebTop-WiFi-adapter#web-interface)
+* [Disclaimer](https://github.com/lyusupov/SoftRF/wiki/WebTop-Serial-adapter#disclaimer)
+* [Bill of materials](https://github.com/lyusupov/SoftRF/wiki/WebTop-Serial-adapter#bill-of-materials)
+* [Quick start](https://github.com/lyusupov/SoftRF/wiki/WebTop-Serial-adapter#quick-start)
+* [Wiring](https://github.com/lyusupov/SoftRF/wiki/WebTop-Serial-adapter#wiring)
+* [Web interface](https://github.com/lyusupov/SoftRF/wiki/WebTop-Serial-adapter#web-interface)
 
 
 ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/WebTop-3.jpg)
 
 
-**SoftRF WebTop** is an extremely low budget (**less than 5 USD**) Wi-Fi Wireless Access Point add-on, which is applicable for almost every of wired SoftRF Editions, such as:<br>
+**SoftRF WebTop Serial** is an extremely low budget (**less than 5 USD**) Wi-Fi Wireless Access Point add-on, which is applicable for almost every of wired SoftRF Editions, such as:<br>
 * [**Uni**](https://github.com/lyusupov/SoftRF/wiki/Uni-Edition) ,
 * [**Dongle**](https://github.com/lyusupov/SoftRF/wiki/Dongle-Edition) ,
 * [**Mini**](https://github.com/lyusupov/SoftRF/wiki/Mini-Edition) ,
@@ -17,12 +17,12 @@
 
 <sup>1</sup> - unlike other Editions, [**Raspberry**](https://github.com/lyusupov/SoftRF/wiki/Raspberry-Edition) one have no support of NMEA remote control feature at this time.
 
-The **WebTop** provides a Web interface and data transport to:
+The **WebTop Serial** provides a Web interface and data transport to:
 * monitor status of connected SoftRF device , and
 * change settings , and
 * deliver own position and air traffic data from the SoftRF device to a smartphone/tablet by UDP over Wi-Fi.
 
-The **WebTop** is based upon a third-party's hardware - ["Serial WiFi" adapter](https://github.com/lyusupov/SoftRF/wiki/WebTop-WiFi-adapter#bill-of-materials), which is available for purchase from numerous online webstores:
+The **WebTop** is based upon a third-party's hardware - ["Serial WiFi" adapter](https://github.com/lyusupov/SoftRF/wiki/WebTop-Serial-adapter#bill-of-materials), which is available for purchase from numerous online webstores:
 
 ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/WebTop-4.jpg)
 
@@ -50,7 +50,7 @@ Number|Part|Qty|Picture|Source
 
 ### Recommended
 
-In order to install the SoftRF **WebTop** firmware into the "Serial WiFi adapter" at first time - you will need to utilize a USB to serial converter. 
+In order to install the SoftRF **WebTop Serial** firmware into the "Serial WiFi adapter" at first time - you will need to utilize a USB to serial converter. 
 
 Number|Part|Qty|Picture|Source
 ---|---|---|---|--- 
@@ -59,7 +59,7 @@ Number|Part|Qty|Picture|Source
 
 ## Quick start
 
-Use [these instructions](https://github.com/lyusupov/SoftRF/wiki/WebTop.-Quick-Start) to start operating with your delivered **WebTop** Wi-Fi adapter.
+Use [these instructions](https://github.com/lyusupov/SoftRF/wiki/WebTop-Serial.-Quick-Start) to start operating with your delivered **WebTop Serial** Wi-Fi adapter.
 
 ## Wiring
 

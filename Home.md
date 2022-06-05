@@ -62,8 +62,8 @@
         * [Dual boot](https://github.com/lyusupov/SoftRF/wiki/SkyView.-Dual-boot)
     * [Pi](https://github.com/lyusupov/SoftRF/wiki/SkyView-Pi)
 
-* [WebTop](https://github.com/lyusupov/SoftRF/wiki/WebTop-WiFi-adapter)
-    * [Quick start](https://github.com/lyusupov/SoftRF/wiki/WebTop.-Quick-Start)
+* [WebTop Serial](https://github.com/lyusupov/SoftRF/wiki/WebTop-Serial-adapter)
+    * [Quick start](https://github.com/lyusupov/SoftRF/wiki/WebTop-Serial.-Quick-Start)
 * [Flight Recorder](https://github.com/lyusupov/SoftRF/wiki/Flight-Recorder)
     * [Quick start](https://github.com/lyusupov/SoftRF/wiki/Flight-Recorder.-Quick-Start)
 

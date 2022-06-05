@@ -90,7 +90,7 @@ However, the **Dongle** is:
 * **does not contain flammable materials**
 * less expensive
 * a bit easier to start with
-* can (optionally) do Wi-Fi and WebUI with assistance of [**WebTop** adapter](https://github.com/lyusupov/SoftRF/wiki/WebTop-WiFi-adapter)
+* can (optionally) do Wi-Fi and WebUI with assistance of [**WebTop Serial** adapter](https://github.com/lyusupov/SoftRF/wiki/WebTop-Serial-adapter)
 
 ## Use cases
 
@@ -236,7 +236,7 @@ Number|Part|Qty|Picture|Source
 
 Depending on your Dongle installation location, you may need to use a USB extension cable and/or alternative RF antenna to get better satellites reception and/or "line of sight" radio signal propagation.<br>
 When a wireless connection to your smartphone or tablet is required (while use of [Prime Mk II](https://github.com/lyusupov/SoftRF/wiki/Prime-Edition-MkII) is not applicable) - there are few options to choose from :
-* [SoftRF **WebTop**](https://github.com/lyusupov/SoftRF/wiki/WebTop-WiFi-adapter) Wi-Fi to serial adapter ; 
+* [SoftRF **WebTop Serial**](https://github.com/lyusupov/SoftRF/wiki/WebTop-Serial-adapter) Wi-Fi to RS-232C adapter ;
 * HC-05 Bluetooth SPP module.
 
 Number|Part|Qty|Picture|Source
@@ -289,7 +289,7 @@ There is also an option to purchase a molded plastic enclosure as a part of the 
 ![](https://user-images.githubusercontent.com/5849637/128623511-4af73ca3-1be6-4ce0-b8ee-9b513cc0304e.png)
 
 ## Optional equipment
-1. **SoftRF** [**WebTop**](https://github.com/lyusupov/SoftRF/wiki/WebTop-WiFi-adapter) Wi-Fi adapter
+1. **SoftRF** [**WebTop Serial**](https://github.com/lyusupov/SoftRF/wiki/WebTop-Serial-adapter) adapter
 
 <img src="https://github.com/lyusupov/SoftRF/raw/master/documents/images/WebTop-6.jpg" height="322" width="350">
 

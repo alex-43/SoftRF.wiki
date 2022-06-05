@@ -6,7 +6,7 @@
 **GND <---> GND**<br>
 ![](https://raw.githubusercontent.com/lyusupov/SoftRF/master/documents/images/WebTop-7.jpg)
 
-2. Download most recent **WebTop** firmware binary from [this location](https://github.com/lyusupov/SoftRF/tree/master/software/firmware/binaries/NodeMCU/WebTop) ;
+2. Download most recent **WebTop Serial** firmware binary from [this location](https://github.com/lyusupov/SoftRF/tree/master/software/firmware/binaries/NodeMCU/WebTop) ;
 
 3. Turn "SWITCH" on your "Serial WiFi" adapter into "PROGRAM" position ;
 
