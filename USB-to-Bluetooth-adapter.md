@@ -1,5 +1,7 @@
 ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/ES-10.jpg)
 
+<br>
+
 The adapter is based upon third-party's hardware - [**Seeeduino XIAO**](https://github.com/lyusupov/SoftRF/wiki/USB-to-Bluetooth-adapter#bill-of-materials) board.
 
 ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/bom/XIAO-1.jpg)
@@ -13,6 +15,8 @@ Features:
 * coin size(20mm x 17.5mm)
 * Logic level:3.3V
 
+<br>
+
 ## Variants
 
 "Classic" Bluetooth (with HC-05 module)
@@ -22,6 +26,8 @@ Features:
 Bluetooth LE (with Huamao Tech HM-10 module)
 
 ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/USB-Bluetooth-2.jpg)
+
+<br>
 
 ## Bill of materials
 
