@@ -8,7 +8,7 @@
 * [Bill of materials](https://github.com/lyusupov/SoftRF/wiki/USB-to-Bluetooth-adapter#bill-of-materials)
 * [Quick start](https://github.com/lyusupov/SoftRF/wiki/USB-to-Bluetooth-adapter#quick-start)
 
-**SoftRF USB to Bluetooth adapter** is a low budget (**6-10 USD**) wireless add-on device, which is applicable for certain SoftRF Editions, such as:<br>
+SoftRF **USB to Bluetooth adapter** is a low budget (**6-10 USD**) wireless add-on device, which is applicable for certain SoftRF Editions, such as:<br>
 * [**Dongle**](https://github.com/lyusupov/SoftRF/wiki/Dongle-Edition) ,
 * [**Badge**](https://github.com/lyusupov/SoftRF/wiki/Badge-Edition) ,
 * [**Academy**](https://github.com/lyusupov/SoftRF/wiki/Academy-Edition) ,
@@ -21,12 +21,12 @@ The adapter is based upon third-party's hardware - [**Seeeduino XIAO**](https://
 
 Features:
 
-* ARM Cortex M0 + CPU (SAMD21G18) 48MHz
+* ARM Cortex M0+ CPU (SAMD21G18) 48MHz
 * 256 KB Flash, 32 KB SRAM
 * USB Type-C **with OTG function**&nbsp;![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/hot_icon.jpg)
 * SPI, I2C, UART, DMA available
-* coin size(20mm x 17.5mm)
-* Logic level:3.3V
+* coin size (20mm x 17.5mm)
+* Logic level: 3.3V
 
 <br>
 
