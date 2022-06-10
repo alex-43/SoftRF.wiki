@@ -30,11 +30,17 @@ No "bells and whistles" so far ;<br>
 
 ## Disclaimer
 
-TBD
+SoftRF firmware for Octave Concept is distributed in the hope that it will be useful, but WITHOUT ANY WARRANTY; without even the implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  
 
-### Android
+### Android 5
 
 ![](https://raw.githubusercontent.com/lyusupov/SoftRF/master/documents/images/Octave-2.jpg)
+
+<br>
+
+### Android 11
+
+![](https://raw.githubusercontent.com/lyusupov/SoftRF/master/documents/images/Octave-4.jpg)
 
 <br>
 
@@ -72,3 +78,6 @@ $ xcsoar
 
 ![](https://raw.githubusercontent.com/lyusupov/SoftRF/master/documents/images/Octave-3.jpg)
 
+## Epilogue
+
+![](https://raw.githubusercontent.com/lyusupov/SoftRF/master/documents/images/Octave-5.jpg)
