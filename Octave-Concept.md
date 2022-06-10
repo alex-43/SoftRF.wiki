@@ -16,8 +16,6 @@ BMP280 I<sup>2</sup>C air pressure sensors and HC-05 UART-to-Bluetooth wireless 
 
 Mix of air traffic data coming from every node is to be done at application level. There are certain EFB apps that can do this in software. One known good example is **XCSoar 7**. [It was already explained before](https://github.com/lyusupov/SoftRF/wiki/Combined-use-of-multiple-SoftRF-units) on how to mix two streams from different SoftRF devices. However, the **XCSoar 7** can actually handle up to six NMEA sources simultaneously...
 
-<br>
-
 ## Compatibility <sup>1</sup>
 Type|Protocol|FLARM|OGN tracker|PilotAware|Skytraxx|SoftRF
 ---|---|---|---|---|---|---
@@ -41,11 +39,17 @@ No "bells and whistles" so far ;<br>
 
 SoftRF firmware for Octave Concept is distributed in the hope that it will be useful, but WITHOUT ANY WARRANTY; without even the implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  
 
+## Use case
+
+Be aware that certain old Android versions can not handle more that two Bluetooth SPP connections at the same time.
+
 ### Android 5
 
 ![](https://raw.githubusercontent.com/lyusupov/SoftRF/master/documents/images/Octave-2.jpg)
 
 <br>
+
+However it is no longer a factor for the recent Android releases, such as **Android 11**:
 
 ### Android 11
 
@@ -54,6 +58,8 @@ SoftRF firmware for Octave Concept is distributed in the hope that it will be us
 <br>
 
 ### Linux
+
+It was also confirmed that the **Octave Edition** can operate with **XCSoar 7 for Linux** as well:
 
 ```
 $ hcitool scan
