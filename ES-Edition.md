@@ -7,6 +7,7 @@
     * [Basic](https://github.com/lyusupov/SoftRF/wiki/ES-Edition#basic)
     * [Wireless](https://github.com/lyusupov/SoftRF/wiki/ES-Edition#wireless)
     * [PortaPack](https://github.com/lyusupov/SoftRF/wiki/ES-Edition#portapack)
+    * [PortaPack with USB-to-Bluetooth adapter](https://github.com/lyusupov/SoftRF/wiki/ES-Edition#portapack-with-usb-to-bluetooth-adapter)
     * [Advanced](https://github.com/lyusupov/SoftRF/wiki/ES-Edition#advanced)
 * [Disclaimer](https://github.com/lyusupov/SoftRF/wiki/ES-Edition#disclaimer)
 * [Bill of materials](https://github.com/lyusupov/SoftRF/wiki/ES-Edition#bill-of-materials)
@@ -71,6 +72,8 @@ Default setting is to output air traffic in GDL90 data format over USB. One can 
 
 Be aware, that when GNSS module is not connected to HackRF One - the SoftRF is unable to supply GDL90 **OwnShip Location Report** message. Your EFB software should use some other GNSS source to locate itself.
 
+<br>
+
 ### Wireless
 
 When USB connection to EFB software is unwise or impossible - one can use this **LilyGO&#174; T-Dongle** as a bridge from USB into Wi-Fi:
@@ -85,6 +88,8 @@ When **LilyGO&#174; T-Dongle** is driven by SoftRF **WebTop USB** firmware - it 
 
 <p><img src="https://user-images.githubusercontent.com/5849637/167352786-9f39ece6-aa9e-42b9-a186-7bafe30af97e.jpg" width="360">&nbsp;<img src="https://user-images.githubusercontent.com/5849637/167352840-c44c72ed-8a93-411d-a958-a62e796e40a2.jpg" width="360"></p>
 
+<br>
+
 ### PortaPack
 
 The **ES Edition** is able to use **PortaPack** add-on board for HackRF One to display certain information on it's TFT screen:
@@ -98,6 +103,24 @@ Specific advantages of PortaPack **H2+** over H1 are:
 * internal **battery with USB voltage output function**
 * battery charging circuitry
 * internal speaker
+
+## PortaPack with Wi-Fi and GNSS
+
+![](https://user-images.githubusercontent.com/5849637/171600106-7911c66a-c9fa-440e-bad1-ca46c2b1504b.jpg)
+
+<br>
+
+![](https://user-images.githubusercontent.com/5849637/171600232-fb3b7dca-5e98-4c3e-ac06-38a0287f8ba5.jpg)
+
+<br>
+
+![](github.com/lyusupov/SoftRF/blob/master/documents/images/ES-12.jpg)
+
+<br>
+
+![](https://user-images.githubusercontent.com/5849637/171604609-eb859d1d-e3c1-4a83-b6b0-3527a779fefe.png
+
+<br>
 
 ## PortaPack with USB-to-Bluetooth adapter
 
