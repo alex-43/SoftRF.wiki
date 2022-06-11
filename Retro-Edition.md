@@ -2,7 +2,7 @@
 **ATTENTION** !
 
 **Purpose of this SoftRF Edition is NOT for new users!** Instead, [Prime Mk II](https://github.com/lyusupov/SoftRF/wiki/Prime-Edition-MkII) or [Dongle](https://github.com/lyusupov/SoftRF/wiki/Dongle-Edition) Editions are recommended for you to start with.<br>
-It has also little sense for current users of ESP-, RPi-, S76G-, CC13-, ASR65- or nRF52- based Editions to consider this device as any kind of an alternative.
+It has also a little sense for current users of ESP-, RPi-, S76G-, CC13-, ASR6x-, nRF52-, SAMD-, RP2040- or LPC43- based Editions to consider this device as any kind of an alternative.
 
 * [Purpose](https://github.com/lyusupov/SoftRF/wiki/Retro-Edition#purpose)
 * [Benefits](https://github.com/lyusupov/SoftRF/wiki/Retro-Edition#benefits)
@@ -56,19 +56,19 @@ Pins assignment and wiring was intentionally chosen to match those of that genui
 
 Number|Component|Status|Comment
 ---|---|---|---
-1|STM32F103C8 MCU|![](https://via.placeholder.com/100x50/00A000/000000?text=Yes)|revision with 128Kb of flash memory only
-2|GNSS module|![](https://via.placeholder.com/100x50/00A000/000000?text=Yes)|
-3|RFM95W radio|![](https://via.placeholder.com/100x50/00A000/000000?text=Yes)|
-4|RFM69W radio|![](https://via.placeholder.com/100x50/FFFF00/000000?text=Yes)|operates through OGN driver with OGNTP protocol only
-5|BMPx80 barometric sensor|![](https://via.placeholder.com/100x50/00A000/000000?text=Yes)|
-6|buzzer|![](https://via.placeholder.com/100x50/FFFF00/000000?text=Yes)|test tones only
-7|battery voltage meter (on PB1)|![](https://via.placeholder.com/100x50/00A000/000000?text=Yes)|
-8|0.96 OLED display|![](https://via.placeholder.com/100x50/00A000/000000?text=Yes)|optional
-9|HC-05 Bluetooth module|![](https://via.placeholder.com/100x50/FFFF00/000000?text=Yes)|optional, output only
-10|USB port|![](https://via.placeholder.com/100x50/00A000/000000?text=Yes)|optional, Serial-over-USB mode only
-11|built-in LED (on PC13)|![](https://via.placeholder.com/100x50/00A000/000000?text=Yes)|
-12|SD card adapter|![](https://via.placeholder.com/100x50/FF0000/000000?text=No)|
-13|potentiometer|![](https://via.placeholder.com/100x50/FF0000/000000?text=No)|
+1|STM32F103C8 MCU|![](https://raw.githubusercontent.com/lyusupov/SoftRF/master/documents/images/icon_yes.png)|revision with 128Kb of flash memory only
+2|GNSS module|![](https://raw.githubusercontent.com/lyusupov/SoftRF/master/documents/images/icon_yes.png)|
+3|RFM95W radio|![](https://raw.githubusercontent.com/lyusupov/SoftRF/master/documents/images/icon_yes.png)|
+4|RFM69W radio|![](https://raw.githubusercontent.com/lyusupov/SoftRF/master/documents/images/icon_yes.png)|operates through OGN driver with OGNTP protocol only
+5|BMPx80 barometric sensor|![](https://raw.githubusercontent.com/lyusupov/SoftRF/master/documents/images/icon_yes.png)|
+6|buzzer|![](https://raw.githubusercontent.com/lyusupov/SoftRF/master/documents/images/icon_yes.png)|test tones only
+7|battery voltage meter (on PB1)|![](https://raw.githubusercontent.com/lyusupov/SoftRF/master/documents/images/icon_yes.png)|
+8|0.96 OLED display|![](https://raw.githubusercontent.com/lyusupov/SoftRF/master/documents/images/icon_yes.png)|optional
+9|HC-05 Bluetooth module|![](https://raw.githubusercontent.com/lyusupov/SoftRF/master/documents/images/icon_yes.png)|optional, output only
+10|USB port|![](https://raw.githubusercontent.com/lyusupov/SoftRF/master/documents/images/icon_yes.png)|optional, Serial-over-USB mode only
+11|built-in LED (on PC13)|![](hhttps://raw.githubusercontent.com/lyusupov/SoftRF/master/documents/images/icon_yes.png)|
+12|SD card adapter|![](https://raw.githubusercontent.com/lyusupov/SoftRF/master/documents/images/icon_no.png)|
+13|potentiometer|![](https://raw.githubusercontent.com/lyusupov/SoftRF/master/documents/images/icon_no.png)|
 
 
 <br>
