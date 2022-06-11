@@ -66,7 +66,7 @@ Number|Component|Status|Comment
 8|0.96 OLED display|![](https://raw.githubusercontent.com/lyusupov/SoftRF/master/documents/images/icon_yes.png)|optional
 9|HC-05 Bluetooth module|![](https://raw.githubusercontent.com/lyusupov/SoftRF/master/documents/images/icon_yes.png)|optional, output only
 10|USB port|![](https://raw.githubusercontent.com/lyusupov/SoftRF/master/documents/images/icon_yes.png)|optional, Serial-over-USB mode only
-11|built-in LED (on PC13)|![](hhttps://raw.githubusercontent.com/lyusupov/SoftRF/master/documents/images/icon_yes.png)|
+11|built-in LED (on PC13)|![](https://raw.githubusercontent.com/lyusupov/SoftRF/master/documents/images/icon_yes.png)|
 12|SD card adapter|![](https://raw.githubusercontent.com/lyusupov/SoftRF/master/documents/images/icon_no.png)|
 13|potentiometer|![](https://raw.githubusercontent.com/lyusupov/SoftRF/master/documents/images/icon_no.png)|
 
