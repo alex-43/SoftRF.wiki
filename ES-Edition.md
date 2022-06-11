@@ -85,7 +85,7 @@ This Espressif ESP32-S2 SoC based device contains a Type-A connector that can op
 
 ![](https://raw.githubusercontent.com/lyusupov/SoftRF/master/documents/images/bom/t-dongle-2.jpg)
 
-When **LilyGO&#174; T-Dongle** is driven by SoftRF **WebTop USB** firmware - it takes GDL90 messages from **HackRF One** over USB, then transfers the data through Wi-Fi to a connected EFB software client, such as [**Avare** application](https://play.google.com/store/apps/details?id=com.ds.avare):
+When **LilyGO&#174; T-Dongle** is driven by SoftRF [**WebTop USB**](https://github.com/lyusupov/SoftRF/wiki/WebTop-USB) firmware - it takes GDL90 messages from **HackRF One** over USB, then transfers the data through Wi-Fi to a connected EFB software client, such as [**Avare** application](https://play.google.com/store/apps/details?id=com.ds.avare):
 
 <p><img src="https://user-images.githubusercontent.com/5849637/167352786-9f39ece6-aa9e-42b9-a186-7bafe30af97e.jpg" width="360">&nbsp;<img src="https://user-images.githubusercontent.com/5849637/167352840-c44c72ed-8a93-411d-a958-a62e796e40a2.jpg" width="360"></p>
 
@@ -99,7 +99,7 @@ The **ES Edition** is able to use **PortaPack** add-on board for HackRF One to d
 
 **PortaPack** is NOT a required component for SoftRF but it is quite useful HackRF One extension for an amateur radio operator when he or she is not flying.<br>
 
-Specific advantages of PortaPack **H2+** over H1 are:
+Specific advantages of PortaPack **H2+** over previous H1 version are:
 * bigger screen
 * internal **battery with USB voltage output function**
 * battery charging circuitry
@@ -107,13 +107,7 @@ Specific advantages of PortaPack **H2+** over H1 are:
 
 ## PortaPack with Wi-Fi and GNSS
 
-![](https://user-images.githubusercontent.com/5849637/171600106-7911c66a-c9fa-440e-bad1-ca46c2b1504b.jpg)
-
-<br>
-
-![](https://user-images.githubusercontent.com/5849637/171600232-fb3b7dca-5e98-4c3e-ac06-38a0287f8ba5.jpg)
-
-<br>
+It is sufficient to use the PortaPack H2+ built-in battery power supply circuit to drive external [**WebTop USB**](https://github.com/lyusupov/SoftRF/wiki/WebTop-USB) adapter:
 
 ![](https://github.com/lyusupov/SoftRF/blob/master/documents/images/ES-12.jpg)
 
