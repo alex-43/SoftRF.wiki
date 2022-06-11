@@ -7,6 +7,7 @@
     * [Basic](https://github.com/lyusupov/SoftRF/wiki/ES-Edition#basic)
     * [Wireless](https://github.com/lyusupov/SoftRF/wiki/ES-Edition#wireless)
     * [PortaPack](https://github.com/lyusupov/SoftRF/wiki/ES-Edition#portapack)
+    * [PortaPack with Wi-Fi and GNSS](https://github.com/lyusupov/SoftRF/wiki/ES-Edition#portapack-with-wi-fi-and-gnss)
     * [PortaPack with USB-to-Bluetooth adapter](https://github.com/lyusupov/SoftRF/wiki/ES-Edition#portapack-with-usb-to-bluetooth-adapter)
     * [Advanced](https://github.com/lyusupov/SoftRF/wiki/ES-Edition#advanced)
 * [Disclaimer](https://github.com/lyusupov/SoftRF/wiki/ES-Edition#disclaimer)
@@ -114,11 +115,11 @@ Specific advantages of PortaPack **H2+** over H1 are:
 
 <br>
 
-![](github.com/lyusupov/SoftRF/blob/master/documents/images/ES-12.jpg)
+![](https://github.com/lyusupov/SoftRF/blob/master/documents/images/ES-12.jpg)
 
 <br>
 
-![](https://user-images.githubusercontent.com/5849637/171604609-eb859d1d-e3c1-4a83-b6b0-3527a779fefe.png
+![](https://user-images.githubusercontent.com/5849637/171604609-eb859d1d-e3c1-4a83-b6b0-3527a779fefe.png)
 
 <br>
 
