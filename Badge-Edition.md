@@ -13,7 +13,7 @@
 * [Bill of materials](https://github.com/lyusupov/SoftRF/wiki/Badge-Edition#bill-of-materials)
     * [Required](https://github.com/lyusupov/SoftRF/wiki/Badge-Edition#required)
     * [Recommended](https://github.com/lyusupov/SoftRF/wiki/Badge-Edition#recommended)
-    * [Optional](https://github.com/lyusupov/SoftRF/wiki/Badge-Edition#optional)
+    * [Optional](https://github.com/lyusupov/SoftRF/wiki/Badge-Edition#optional)&nbsp;![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/updated-icon.gif)
 * [Quick start](https://github.com/lyusupov/SoftRF/wiki/Badge-Edition#quick-start)
 * [Settings](https://github.com/lyusupov/SoftRF/wiki/Badge-Edition#settings)
 * [Enclosure](https://github.com/lyusupov/SoftRF/wiki/Badge-Edition#enclosure)
@@ -193,13 +193,14 @@ If you have issues with bringing up your new LilyGO&#174; T-Echo or just not hap
 
 Number|Part|Qty|Picture|Source
 ---|---|---|---|--- 
-1|LilyGO&#174;<br>T-Echo&nbsp;<sup>8</sup>&nbsp;<sup>9</sup>|1|![](https://github.com/lyusupov/SoftRF/blob/master/documents/images/bom/t-echo-2.jpg)|[AliExpress 1](https://s.click.aliexpress.com/e/_9wz3pJ)&nbsp;[2](https://s.click.aliexpress.com/e/_ArgIo1)&nbsp;[3](https://s.click.aliexpress.com/e/_A1u5gH)&nbsp;[4](https://s.click.aliexpress.com/e/_9HVICt)<br>[Banggood](https://www.banggood.com/custlink/v3mYBJCDSt)<br>[Tindie](https://www.tindie.com/products/ttgo/lilygo-t-echo-nrf52840/)<br>[Amazon](https://www.amazon.com/dp/B099VVFLVW)<br>[Walmart](https://www.walmart.com/ip/HGYCPP-LILYGO-T-Echo-NRF52840-SX1262-LORA-GPS-1-54-E-Paper-BLE-NFC-433-868-915MHz/966927931)
+1|LilyGO&#174;<br>T-Echo&nbsp;<sup>8</sup>&nbsp;<sup>9</sup>&nbsp;<sup>10</sup>|1|![](https://github.com/lyusupov/SoftRF/blob/master/documents/images/bom/t-echo-2.jpg)|[AliExpress 1](https://s.click.aliexpress.com/e/_9wz3pJ)&nbsp;[2](https://s.click.aliexpress.com/e/_ArgIo1)&nbsp;[3](https://s.click.aliexpress.com/e/_A1u5gH)&nbsp;[4](https://s.click.aliexpress.com/e/_9HVICt)<br>[Banggood](https://www.banggood.com/custlink/v3mYBJCDSt)<br>[Tindie](https://www.tindie.com/products/ttgo/lilygo-t-echo-nrf52840/)<br>[Amazon](https://www.amazon.com/dp/B099VVFLVW)<br>[Walmart](https://www.walmart.com/ip/HGYCPP-LILYGO-T-Echo-NRF52840-SX1262-LORA-GPS-1-54-E-Paper-BLE-NFC-433-868-915MHz/966927931)
 
 
 <sup>8</sup> - some LilyGO&#174; T-Echo product variants may not have the pressure sensor. If you need it - make sure that the option is selected in your order ;<br>
 <sup>9</sup> - **868 MHz** variant is applicable for these world regions: **EU**, **RU**, **NZ**, **SA**, **IN** ;<br>
 &nbsp;&nbsp;&nbsp;&nbsp; **915 MHz** - **US**, **CA**, **AU**, **KR**, **IL** ;<br>
 &nbsp;&nbsp;&nbsp;&nbsp; **433 MHz** - **CN** .<br>
+<sup>10</sup> - avoid purchasing of **T-Echo** with pre-installed '_Meshtastic_' unless you want to [install the **SoftRF** firmware](https://github.com/lyusupov/SoftRF/blob/master/software/firmware/binaries/README.md#nrf52840) by yourself<br>
 <br>
 
 ### Recommended
@@ -214,17 +215,17 @@ Number|Part|Qty|Picture|Source
 
 Number|Part|Qty|Picture|Source
 ---|---|---|---|---
-1|T-Echo ABS Shell:&nbsp;![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/new-icon.jpg)<br>White, Black, Brown, Gray|1|![](https://user-images.githubusercontent.com/5849637/149492017-2e44c8ef-4e5a-4792-9c5b-416dabea61e1.jpg)|[AliExpress](https://s.click.aliexpress.com/e/_A9F5O5)
-2|868 MHz SMA dipole antenna&nbsp;<sup>10</sup>|1|![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/bom/ant_868_1.jpg)|[AliExpress](https://www.aliexpress.com/item/32811191641.html)
-3|Antenna <br>868 MHz <sup>10</sup>|1|![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/bom/ant_868_2.jpg)|[AliExpress](https://www.aliexpress.com/item/32879401562.html)
+1|T-Echo ABS shell:&nbsp;![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/new-icon.jpg)<br>White, Black, Brown, Gray|1|![](https://user-images.githubusercontent.com/5849637/149492017-2e44c8ef-4e5a-4792-9c5b-416dabea61e1.jpg)|[AliExpress](https://s.click.aliexpress.com/e/_A9F5O5)
+2|868 MHz SMA dipole antenna&nbsp;<sup>11</sup>|1|![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/bom/ant_868_1.jpg)|[AliExpress](https://www.aliexpress.com/item/32811191641.html)
+3|Antenna <br>868 MHz <sup>11</sup>|1|![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/bom/ant_868_2.jpg)|[AliExpress](https://www.aliexpress.com/item/32879401562.html)
 4|SMA female to uFL adapter|1|![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/bom/SMA-IPEX.jpg)|[AliExpress](https://s.click.aliexpress.com/e/_AZ3TLT)<br>
-5|Antenna <br>868 MHz <sup>10</sup>|1|![](https://github.com/lyusupov/SoftRF/blob/master/documents/images/bom/ant1.jpg)|[EBay](http://www.ebay.com/itm/868mhz-antenna-868-mhz-WHIP-ANTENNA-Ham-Radio-long-range-transceiver-RF-Solution-/262595176897)<br>[AliExpress 1](https://www.aliexpress.com/item/868MHz-whip-wireless-antenna-RF-Solution-antenna-SMA-Male-1pcs/32811207766.html)&nbsp;[2](https://www.aliexpress.com/item/Antenna-868-Mhz-3dbi-Rubber-antenna-with-SMA-Plug-straight-connector/1553321879.html)
-6|ST-LINK V2 adapter <sup>11</sup>|1|![](https://raw.githubusercontent.com/lyusupov/SoftRF/master/documents/images/t-watch-lora-2.jpg)|[AliExpress](https://s.click.aliexpress.com/e/_9GLP8Y)
+5|Antenna <br>868 MHz <sup>11</sup>|1|![](https://github.com/lyusupov/SoftRF/blob/master/documents/images/bom/ant1.jpg)|[EBay](http://www.ebay.com/itm/868mhz-antenna-868-mhz-WHIP-ANTENNA-Ham-Radio-long-range-transceiver-RF-Solution-/262595176897)<br>[AliExpress 1](https://www.aliexpress.com/item/868MHz-whip-wireless-antenna-RF-Solution-antenna-SMA-Male-1pcs/32811207766.html)&nbsp;[2](https://www.aliexpress.com/item/Antenna-868-Mhz-3dbi-Rubber-antenna-with-SMA-Plug-straight-connector/1553321879.html)
+6|ST-LINK V2 adapter <sup>12</sup>|1|![](https://raw.githubusercontent.com/lyusupov/SoftRF/master/documents/images/t-watch-lora-2.jpg)|[AliExpress](https://s.click.aliexpress.com/e/_9GLP8Y)
 
-<sup>10</sup> - **868 MHz** variant is applicable for these world regions: **EU**, **RU**, **NZ**, **SA**, **IN** ;<br>
+<sup>11</sup> - **868 MHz** variant is applicable for these world regions: **EU**, **RU**, **NZ**, **SA**, **IN** ;<br>
 &nbsp;&nbsp;&nbsp;&nbsp; **915 MHz** - **US**, **CA**, **AU**, **IL**, **KR** ;<br>
 &nbsp;&nbsp;&nbsp;&nbsp; **433 MHz** - **CN** .<br>
-<sup>11</sup> - ST-LINK V2 is able to operate with 3.3V logic levels only. For 1.8V logic levels - you should consider to use genuine SEGGER J-LINK or similar equipment.
+<sup>12</sup> - ST-LINK V2 is able to operate with 3.3V logic levels only. For 1.8V logic levels - you should consider to use genuine SEGGER J-LINK or similar equipment.
 
 <br>
 
@@ -266,9 +267,9 @@ Two enclosure variants, side by side:
 <br>
 
 Effective from February of year 2022, the LilyGO company has started to ship T-Echo product with molded ABS plastic enclosure.<br>
-Effective from June, this enclosure type can be [ordered separately](https://github.com/lyusupov/SoftRF/wiki/Badge-Edition#optional) as well.
+Effective from June, this enclosure type can be [ordered separately](https://github.com/lyusupov/SoftRF/wiki/Badge-Edition#optional) as well. ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/new-icon.jpg)
 
-There are four choices of color available.
+There are four choices of color available: cream white, black, brown, gray.
 
 <br>
 
@@ -380,13 +381,13 @@ This is an example of the [**EZ** settings](https://github.com/lyusupov/SoftRF/w
 
 ## Aircrafts database
 
-The **Badge Edition** is able to use internal 2 Mbyte flash memory storage to operate with 'Aircrafts Database' ( [OGN DDB](http://wiki.glidernet.org/ddb) ): <sup>12</sup><br>
+The **Badge Edition** is able to use internal 2 Mbyte flash memory storage to operate with 'Aircrafts Database' ( [OGN DDB](http://wiki.glidernet.org/ddb) ): <sup>13</sup><br>
 
 <p><img src="https://github.com/lyusupov/SoftRF/raw/master/documents/images/Badge-37.jpg" width="300">&nbsp;&nbsp;<img src="https://github.com/lyusupov/SoftRF/raw/master/documents/images/Badge-38.jpg" width="300"></p>
 
 For details, please, read this [**Aircrafts database** page](https://github.com/lyusupov/SoftRF/wiki/Badge-Edition.-Aircrafts-database)
 
-<sup>12</sup> - this feature is a part of [Stable **Release 1.0** firmware](https://github.com/lyusupov/SoftRF/releases/tag/1.0) update.
+<sup>13</sup> - this feature is a part of [Stable **Release 1.0** firmware](https://github.com/lyusupov/SoftRF/releases/tag/1.0) update.
 
 <br>
 
