@@ -1,11 +1,12 @@
 * [Status](https://github.com/lyusupov/SoftRF/wiki/Badge-Edition.-Screen-pages#status)
 * [Radar](https://github.com/lyusupov/SoftRF/wiki/Badge-Edition.-Screen-pages#radar)
 * [Text](https://github.com/lyusupov/SoftRF/wiki/Badge-Edition.-Screen-pages#text)
-* [Baro ](https://github.com/lyusupov/SoftRF/wiki/Badge-Edition.-Screen-pages#baro)
+* [Baro](https://github.com/lyusupov/SoftRF/wiki/Badge-Edition.-Screen-pages#baro)
+* [G load](https://github.com/lyusupov/SoftRF/wiki/Badge-Edition.-Screen-pages#g-load)
 * [UTC Clock](https://github.com/lyusupov/SoftRF/wiki/Badge-Edition.-Screen-pages#utc-clock)
 
 Regardless of the screen page being selected, the **Badge Edition** does execute the same background tasks all the time.<br>
-It means that, when your primary traffic display is the XCSoar or LK8000 app running on a mobile device connected to the **Badge** by Bluetooth LE - it is safe to switch the **Badge** into 'UTC clock', 'Status' or 'Baro' screen mode and you will not loose anything this case.
+It means that, when your primary traffic display is the XCSoar or LK8000 app running on a mobile device connected to the **Badge** by Bluetooth LE - it is safe to switch the **Badge** into 'UTC clock', 'Status', 'Baro' or 'G load' screen mode and you will not loose anything this case.
 
 ## Status
 
@@ -44,6 +45,12 @@ At least one air traffic object has to be located within operating range of the 
 ![](https://raw.githubusercontent.com/lyusupov/SoftRF/master/documents/images/Badge-16.jpg)
 
 **ATTENTION**: 'Baro' page is not available when the air pressure sensor is missing.
+
+## G load
+
+![](https://raw.githubusercontent.com/lyusupov/SoftRF/master/documents/images/Badge-52.jpg)
+
+**ATTENTION**: 'G load' page is not available when the IMU sensor is missing.
 
 ## UTC Clock
 
