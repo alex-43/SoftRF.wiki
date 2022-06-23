@@ -21,6 +21,16 @@ When a sensor is connected properly - it gets detected at boot time.
 
 <br>
 
+The data from air pressure and/or IMU sensors gets displayed on the [Baro](https://github.com/lyusupov/SoftRF/wiki/Badge-Edition.-Screen-pages#baro) and [G load](https://github.com/lyusupov/SoftRF/wiki/Badge-Edition.-Screen-pages#g-load) UI pages respectively.
+
+![](https://raw.githubusercontent.com/lyusupov/SoftRF/master/documents/images/Badge-16.jpg)
+
+<br>
+
+![](https://raw.githubusercontent.com/lyusupov/SoftRF/master/documents/images/Badge-52.jpg)
+
+<br>
+
 There is an option to connect an external RS-232C _(3.3V signal levels)_ device to UART _(P0.06 and P0.08)_ pins of the **T-Echo** MCU.
 
 ![](https://raw.githubusercontent.com/lyusupov/SoftRF/master/documents/images/Badge-50.jpg)
