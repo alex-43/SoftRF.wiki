@@ -21,6 +21,16 @@ When a sensor is connected properly - it gets detected at boot time.
 
 <br>
 
+There is an option to connect an external RS-232C _(3.3V signal levels)_ device to UART _(P0.06 and P0.08)_ pins of the **T-Echo** MCU.
+
+![](https://raw.githubusercontent.com/lyusupov/SoftRF/master/documents/images/Badge-50.jpg)
+
+Use the [**SoftRF Configuration Tool**](https://github.com/lyusupov/SoftRF/wiki/SoftRF-Configuration-Tool) then to alter direction of data output.
+
+![](https://raw.githubusercontent.com/lyusupov/SoftRF/master/documents/images/Badge-51.jpg)
+
+<br>
+
 ## Bill of materials
 
 Number|Part|Qty|Picture|Source
