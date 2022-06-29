@@ -10,7 +10,7 @@
 
 <br>
 
-The **Octave Concept** is an experimental SoftRF design which purpose is to operate with every of air traffic radio protocols within single device.<br>
+The **Octave Concept** is an experimental SoftRF design which purpose is to operate with every of air traffic radio protocols within a single device.<br>
 It can use up to eight independent radio modules, each of them can transmit and receive. Operation over ISM bands (439-470 MHz, 868-915 MHz) is provided by [**Ebyte E78**](https://s.click.aliexpress.com/e/_ArL6AD) component(s). Operation over UAT 978 MHz band - by [**Ebyte E70**](https://s.click.aliexpress.com/e/_DetlwSb) one.<br>  
 
 NMEA data from single **GNSS** module (uBlox or MediaTek based) is shared across every of the radio module connected.
