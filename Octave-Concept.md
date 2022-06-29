@@ -10,7 +10,7 @@
 <br>
 
 The **Octave Concept** is an experimental SoftRF design which purpose is to operate with every of air traffic radio protocols within single device.<br>
-It can use up to eight independent radio modules, each of them can transmit and receive. Operation over ISM bands (439-470 MHz, 868-915 MHz) is provided by **Ebyte E78** component(s). Operation over UAT 978 MHz band - by **Ebyte E70** one.<br>  
+It can use up to eight independent radio modules, each of them can transmit and receive. Operation over ISM bands (439-470 MHz, 868-915 MHz) is provided by [**Ebyte E78**](https://s.click.aliexpress.com/e/_ArL6AD) component(s). Operation over UAT 978 MHz band - by [**Ebyte E70**](https://s.click.aliexpress.com/e/_DetlwSb) one.<br>  
 
 NMEA data from single **GNSS** module (uBlox or MediaTek based) is shared cross every of the radio module connected.
 **BMP280** I<sup>2</sup>C air pressure sensors and **HC-05** UART-to-Bluetooth wireless adapters are bound to every module as a per-node resource.
@@ -95,5 +95,16 @@ $ xcsoar
 ![](https://raw.githubusercontent.com/lyusupov/SoftRF/master/documents/images/Octave-3.jpg)
 
 ## Epilogue
+
+We remind to everyone that the **Octave** is a concept which purpose is to meet our own goals.<br>
+
+No doubts that there are only a few individuals in the world that have a wish and sufficient skills level to build the device by themselves. We are pretty much sure that supplied materials, such as:
+* idea
+* picture
+* [SoftRF source code](https://github.com/lyusupov/SoftRF/blob/master/software/firmware/source/SoftRF/src/platform/ASR66.h)
+* SoftRF firmware binaries for [E78](https://github.com/lyusupov/SoftRF/raw/master/software/firmware/binaries/ASR6601/SoftRF-firmware-v1.1-ASR6601.bin) and [E70](https://github.com/lyusupov/SoftRF/raw/master/software/firmware/binaries/CC13XX/CC1310/SoftRF-Solo-v1.1-CC1310RSM.ihex) modules<br>
+&nbsp;are sufficient for an experienced user to reproduce the design.
+
+For the rest of the world we recommend to use multiple SoftRF [**Dongle Edition**](https://github.com/lyusupov/SoftRF/wiki/Dongle-Edition) devices to achieve the multi-protocol operation.
 
 ![](https://raw.githubusercontent.com/lyusupov/SoftRF/master/documents/images/Octave-5.jpg)
