@@ -12,7 +12,7 @@
 The **Octave Concept** is an experimental SoftRF design which purpose is to operate with every of air traffic radio protocols within single device.<br>
 It can use up to eight independent radio modules, each of them can transmit and receive. Operation over ISM bands (439-470 MHz, 868-915 MHz) is provided by [**Ebyte E78**](https://s.click.aliexpress.com/e/_ArL6AD) component(s). Operation over UAT 978 MHz band - by [**Ebyte E70**](https://s.click.aliexpress.com/e/_DetlwSb) one.<br>  
 
-NMEA data from single **GNSS** module (uBlox or MediaTek based) is shared cross every of the radio module connected.
+NMEA data from single **GNSS** module (uBlox or MediaTek based) is shared across every of the radio module connected.
 **BMP280** I<sup>2</sup>C air pressure sensors and **HC-05** UART-to-Bluetooth wireless adapters are bound to every module as a per-node resource.
 
 Mix of air traffic data coming from every node is to be done at application level. There are certain EFB apps that can do this in software. One known good example is **XCSoar 7**. [It was already explained before](https://github.com/lyusupov/SoftRF/wiki/Combined-use-of-multiple-SoftRF-units) on how to mix two streams from different SoftRF devices. However, the **XCSoar 7** can actually handle up to six NMEA sources simultaneously...
