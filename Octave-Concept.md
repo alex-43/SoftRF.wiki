@@ -5,7 +5,8 @@
 
 * [Compatibility](https://github.com/lyusupov/SoftRF/wiki/Octave-Concept#compatibility-1)
 * [Disclaimer](https://github.com/lyusupov/SoftRF/wiki/Octave-Concept#disclaimer)
-* [Use case](https://github.com/lyusupov/SoftRF/wiki/Octave-Concept#use-case)
+* [Use cases](https://github.com/lyusupov/SoftRF/wiki/Octave-Concept#use-cases)
+* [Epilogue](https://github.com/lyusupov/SoftRF/wiki/Octave-Concept#epilogue)
 
 <br>
 
@@ -40,7 +41,7 @@ No "bells and whistles" so far ;<br>
 
 SoftRF firmware for Octave Concept is distributed in the hope that it will be useful, but WITHOUT ANY WARRANTY; without even the implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  
 
-## Use case
+## Use cases
 
 Be aware that certain old Android versions can not handle more that two Bluetooth SPP connections at the same time.
 
@@ -103,6 +104,7 @@ No doubts that there are only a few individuals in the world that have a wish an
 * picture
 * [SoftRF source code](https://github.com/lyusupov/SoftRF/blob/master/software/firmware/source/SoftRF/src/platform/ASR66.h)
 * SoftRF firmware binaries for [E78](https://github.com/lyusupov/SoftRF/raw/master/software/firmware/binaries/ASR6601/SoftRF-firmware-v1.1-ASR6601.bin) and [E70](https://github.com/lyusupov/SoftRF/raw/master/software/firmware/binaries/CC13XX/CC1310/SoftRF-Solo-v1.1-CC1310RSM.ihex) modules
+* [E7x breakout PCB design](https://github.com/lyusupov/Ebyte-E78-breakout-PCB)
 
 &nbsp;are sufficient for an experienced user to reproduce the design.
 
