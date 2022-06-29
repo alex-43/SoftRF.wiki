@@ -104,7 +104,7 @@ No doubts that there are only a few individuals in the world that have a wish an
 * picture
 * [SoftRF source code](https://github.com/lyusupov/SoftRF/blob/master/software/firmware/source/SoftRF/src/platform/ASR66.h)
 * SoftRF firmware binaries for [E78](https://github.com/lyusupov/SoftRF/raw/master/software/firmware/binaries/ASR6601/SoftRF-firmware-v1.1-ASR6601.bin) and [E70](https://github.com/lyusupov/SoftRF/raw/master/software/firmware/binaries/CC13XX/CC1310/SoftRF-Solo-v1.1-CC1310RSM.ihex) modules
-* [E7x breakout PCB design](https://github.com/lyusupov/Ebyte-E78-breakout-PCB)
+* [E7x breakout PCB](https://github.com/lyusupov/Ebyte-E78-breakout-PCB)
 
 &nbsp;are sufficient for an experienced user to reproduce the design.
 
