@@ -30,7 +30,9 @@ This Espressif ESP32-S2 SoC based device contains a Type-A connector that can op
 ![](https://raw.githubusercontent.com/lyusupov/SoftRF/master/documents/images/bom/t-dongle-2.jpg)
 
 <br>
+
 There is a option to use the **T-Dongle** with a small GNSS module to feed it's NMEA data into USB port of connected SoftRF device.
+
 <br>
 
 ![](https://user-images.githubusercontent.com/5849637/171600106-7911c66a-c9fa-440e-bad1-ca46c2b1504b.jpg)
@@ -40,7 +42,9 @@ There is a option to use the **T-Dongle** with a small GNSS module to feed it's 
 ![](https://user-images.githubusercontent.com/5849637/171600232-fb3b7dca-5e98-4c3e-ac06-38a0287f8ba5.jpg)
 
 <br>
+
 This is how it looks in combination with SoftRF [**ES Edition**](https://github.com/lyusupov/SoftRF/wiki/ES-Edition):
+
 <br>
 
 ![](https://github.com/lyusupov/SoftRF/blob/master/documents/images/ES-12.jpg)
