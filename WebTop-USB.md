@@ -5,6 +5,7 @@
 
 * [Disclaimer](https://github.com/lyusupov/SoftRF/wiki/WebTop-USB#disclaimer)
 * [Bill of materials](https://github.com/lyusupov/SoftRF/wiki/WebTop-USB#bill-of-materials)
+* [Links](https://github.com/lyusupov/SoftRF/wiki/WebTop-USB#additional-information)
 
 <br>
 
@@ -29,6 +30,8 @@ This Espressif ESP32-S2 SoC based device contains a Type-A connector that can op
 ![](https://raw.githubusercontent.com/lyusupov/SoftRF/master/documents/images/bom/t-dongle-2.jpg)
 
 <br>
+There is a option to use the **T-Dongle** with a small GNSS module to feed it's NMEA data into USB port of connected SoftRF device.
+<br>
 
 ![](https://user-images.githubusercontent.com/5849637/171600106-7911c66a-c9fa-440e-bad1-ca46c2b1504b.jpg)
 
@@ -36,6 +39,8 @@ This Espressif ESP32-S2 SoC based device contains a Type-A connector that can op
 
 ![](https://user-images.githubusercontent.com/5849637/171600232-fb3b7dca-5e98-4c3e-ac06-38a0287f8ba5.jpg)
 
+<br>
+This is how it looks in combination with SoftRF [**ES Edition**](https://github.com/lyusupov/SoftRF/wiki/ES-Edition):
 <br>
 
 ![](https://github.com/lyusupov/SoftRF/blob/master/documents/images/ES-12.jpg)
@@ -69,3 +74,7 @@ Number|Part|Qty|Picture|Source
 ---|---|---|---|---
 1|LilyGO&#174; 4 pin cable|1|![](https://raw.githubusercontent.com/lyusupov/SoftRF/master/documents/images/bom/t-dongle-4.jpg)|[AliExpress](https://s.click.aliexpress.com/e/_DdLiquf)
 2|'noname' NEO-6M GPS module|1|<img src="https://github.com/lyusupov/SoftRF/raw/master/documents/images/Uni-gnss-2.jpg" height="266" width="317">|[AliExpress](https://www.aliexpress.com/item/32647149909.html)
+
+## Additional information
+
+1. [LilyGO&#174; T-Dongle on GitHub](https://github.com/Xinyuan-LilyGO/T-Dongle-ESP32S2)
