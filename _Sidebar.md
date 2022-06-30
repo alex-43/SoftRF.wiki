@@ -27,7 +27,7 @@ Hardware
 
 **Adapters**
 * [WebTop Serial](https://github.com/lyusupov/SoftRF/wiki/WebTop-Serial-adapter)
-* WebTop USB
+* [WebTop USB](https://github.com/lyusupov/SoftRF/wiki/WebTop-USB)&nbsp;![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/new-icon.jpg)
 * [USB to Bluetooth](https://github.com/lyusupov/SoftRF/wiki/USB-to-Bluetooth-adapter)&nbsp;![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/new-icon.jpg)
 
 Software
