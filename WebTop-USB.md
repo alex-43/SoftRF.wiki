@@ -28,21 +28,30 @@ This Espressif ESP32-S2 SoC based device contains a Type-A connector that can op
 
 <br>
 
-![](https://user-images.githubusercontent.com/5849637/171604609-eb859d1d-e3c1-4a83-b6b0-3527a779fefe.png)
+![](https://github.com/lyusupov/SoftRF/blob/master/documents/images/WebTop-5.jpg)
 
 ## Disclaimer
 
-SoftRF firmware for **WebTop USB** is distributed in the hope that it will be useful, but WITHOUT ANY WARRANTY; without even the implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  
+The firmware for SoftRF **WebTop USB** is distributed in the hope that it will be useful, but WITHOUT ANY WARRANTY; without even the implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  
 
-Author of SoftRF firmware:
-- will reject any hardware related claims associated with LilyGO&#174;<br>T-Dongle board. Ask for support from seller or manufacturer ;
-- reserves the right to suspend or terminate support of LilyGO&#174;<br>T-Dongle in the firmware at any time.
+Author of the firmware:
+- will reject any hardware related claims associated with LilyGO&#174;T-Dongle board. Ask for support from seller or manufacturer ;
+- reserves the right to suspend or terminate support of LilyGO&#174;T-Dongle in the firmware at any time.
 
-<!-- For the time being ( June '22 ) there were **no** critical hardware issues reported for current version of the HackRF One board. However things my change over the time...<br> -->
-If you have issues with bringing up your new LilyGO&#174;<br>T-Dongle or just not happy with the board - be prepared to execute your Purchase Protection plan.
+<!-- For the time being ( June '22 ) there were **no** critical hardware issues reported for current version of the LilyGO&#174;T-Dongle board. However things my change over the time...<br> -->
+If you have issues with bringing up your new LilyGO&#174;T-Dongle or just not happy with the board - be prepared to execute your Purchase Protection plan.
 
 ## Bill of materials
+
+### Required
 
 Number|Part|Qty|Picture|Source
 ---|---|---|---|---
 1|LilyGO&#174;<br>T-Dongle|1|![](https://raw.githubusercontent.com/lyusupov/SoftRF/master/documents/images/bom/t-dongle-3.jpg)|[AliExpress](https://s.click.aliexpress.com/e/_AEPlEb)
+
+### Recommended
+
+Number|Part|Qty|Picture|Source
+---|---|---|---|---
+1|LilyGO&#174;<br>4Pin Cable|1|![](https://raw.githubusercontent.com/lyusupov/SoftRF/master/documents/images/bom/t-dongle-4.jpg)|[AliExpress](https://s.click.aliexpress.com/e/_DdLiquf)
+2|'noname' NEO-6M GPS module|1|<img src="https://github.com/lyusupov/SoftRF/raw/master/documents/images/Uni-gnss-2.jpg" height="266" width="317">|[AliExpress](https://www.aliexpress.com/item/32647149909.html)
