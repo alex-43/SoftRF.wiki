@@ -32,6 +32,7 @@
     * [Enclosure](https://github.com/lyusupov/SoftRF/tree/master/case/v4)
     * [ESP32 adapter](https://github.com/lyusupov/ESP32-NODEMCU-ADAPTER)
 * [ES Edition](https://github.com/lyusupov/SoftRF/wiki/ES-Edition)&nbsp;![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/new-icon.jpg)
+* [Octave Concept](https://github.com/lyusupov/SoftRF/wiki/Octave-Concept)&nbsp;![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/new-icon.jpg)
 * [Uni Edition](https://github.com/lyusupov/SoftRF/wiki/Uni-Edition)
     * [Firmware installation](https://github.com/lyusupov/SoftRF/wiki/Uni-Edition.-Firmware-maintenance-procedures)
     * [GNSS](https://github.com/lyusupov/SoftRF/wiki/Uni-Edition.-GNSS-module)
@@ -62,6 +63,7 @@
         * [Dual boot](https://github.com/lyusupov/SoftRF/wiki/SkyView.-Dual-boot)
     * [Pi](https://github.com/lyusupov/SoftRF/wiki/SkyView-Pi)
 
+* [WebTop USB](https://github.com/lyusupov/SoftRF/wiki/WebTop-USB)&nbsp;![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/new-icon.jpg)
 * [WebTop Serial](https://github.com/lyusupov/SoftRF/wiki/WebTop-Serial-adapter)
     * [Quick start](https://github.com/lyusupov/SoftRF/wiki/WebTop-Serial.-Quick-Start)
 * [Flight Recorder](https://github.com/lyusupov/SoftRF/wiki/Flight-Recorder)
