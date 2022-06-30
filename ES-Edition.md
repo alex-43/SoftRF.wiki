@@ -23,7 +23,7 @@
 **ES Edition** is a variant of [SoftRF](https://github.com/lyusupov/SoftRF) DIY GA proximity awareness device that receives air traffic information over worldwide-standard ADS-B 1090 MHz **E**xtended **S**quitter aviation data link.
 
 **ATTENTION** ! **Purpose of this SoftRF Edition is NOT for new users!** Instead, [Badge](https://github.com/lyusupov/SoftRF/wiki/Badge-Edition),
- [Prime Mk II](https://github.com/lyusupov/SoftRF/wiki/Prime-Edition-MkII) or [Dongle](https://github.com/lyusupov/SoftRF/wiki/Dongle-Edition) Editions are recommended for you to start with.<br>
+ [Prime Mk II](https://github.com/lyusupov/SoftRF/wiki/Prime-Edition-MkII) or [Dongle](https://github.com/lyusupov/SoftRF/wiki/Dongle-Edition) Editions are recommended for you to begin with.<br>
 **ES Edition** is for those of **current** SoftRF users who already familiar with other devices and ready to spend own time and efforts to evaluate if unique 1090ES ADS-B reception feature works appropriately for his or her needs.<br>
 <br>
 The **ES** is based upon third-party's hardware - [**HackRF One**](https://github.com/lyusupov/SoftRF/wiki/ES-Edition#required) board, which is available for purchase at more or less reasonable price.<br>
@@ -51,7 +51,7 @@ It was shown to public by our own "proof-of-concept" study for :
 - 1090 ES (["ADSB-Out" GitHub project](https://github.com/lyusupov/ADSB-Out)) in 2017, and
 - 978 UAT (["UAT-test-signal" GitHub project](https://github.com/lyusupov/UAT-test-signal)) in 2018 .
 
-However, as a certified and instrument rated pilot with 20+ years of experience, in no way I will give a tool for every looser in the world, all he/she can afford is to spend 100 USD for the HackRF One, to abuse the ADS-B technology and compromise my own flight safety and flight safety of every other air law abiding pilot.
+However, as a certified and instrument rated pilot with 20+ years of experience, in no way I will give a tool for every looser in the world, all he/she can afford is to spend 100 USD for the "clone" of HackRF One, to abuse the ADS-B technology and compromise my own flight safety and flight safety of every other air law abiding pilot.
 
 SoftRF firmware does intentionally exclude every possibilities to transmit anything on 1090 MHz radio frequency.<br>
 Any attempt to contribute the transmit feature into SoftRF from aside will be blocked at very early stage. 
@@ -113,7 +113,7 @@ It is sufficient to use the PortaPack H2+ built-in battery power supply circuit 
 
 <br>
 
-![](https://user-images.githubusercontent.com/5849637/171604609-eb859d1d-e3c1-4a83-b6b0-3527a779fefe.png)
+![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/WebTop-5.jpg)
 
 <br>
 
