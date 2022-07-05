@@ -25,6 +25,7 @@
 * [Battery life](https://github.com/lyusupov/SoftRF/wiki/Badge-Edition#battery-life)
 * [Display care](https://github.com/lyusupov/SoftRF/wiki/Badge-Edition#display-care)
 * [Expansion module](https://github.com/lyusupov/SoftRF/wiki/Badge-Edition#expansion-module) ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/new-icon.jpg)
+* [Optional equipment](https://github.com/lyusupov/SoftRF/wiki/Badge-Edition#optional-equipment) ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/new-icon.jpg)
 * [Links](https://github.com/lyusupov/SoftRF/wiki/Badge-Edition#additional-information-on-t-echo-board)
 
 **Badge Edition** is a variant of [SoftRF](https://github.com/lyusupov/SoftRF) DIY GA proximity awareness device been implemented in a small, lightweight board form factor.
@@ -415,6 +416,16 @@ The first one is a bare-bone pin-to-pin cable. The second one is populated with 
 ![](https://raw.githubusercontent.com/lyusupov/SoftRF/master/documents/images/Badge-44.jpg)
 
 For more details, please, read a separate [**Expansion module** page](https://github.com/lyusupov/SoftRF/wiki/Badge-Edition.-Expansion-module).
+
+<br>
+
+## Optional equipment
+
+**SoftRF** [**WebTop USB**](https://github.com/lyusupov/SoftRF/wiki/WebTop-USB) (USB to Wi-Fi adapter) ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/new-icon.jpg)
+
+<img src="https://user-images.githubusercontent.com/5849637/172063987-6241aa4b-cb31-4df0-961c-80d815bdd052.jpg" width="500"><br>
+
+<br>
 
 ## Additional information on T-Echo board
 
