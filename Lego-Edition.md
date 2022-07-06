@@ -13,6 +13,7 @@
 * [Settings](https://github.com/lyusupov/SoftRF/wiki/Lego-Edition#settings)
 * [Enclosure](https://github.com/lyusupov/SoftRF/wiki/Lego-Edition#enclosure)
 * [Alternative hardware option](https://github.com/lyusupov/SoftRF/wiki/Lego-Edition#alternative-hardware-option)
+* [Optional equipment](https://github.com/lyusupov/SoftRF/wiki/Lego-Edition#optional-equipment) ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/new-icon.jpg)
 * [Links](https://github.com/lyusupov/SoftRF/wiki/Lego-Edition#additional-information)
 
 **Lego Edition** is a variant of [SoftRF](https://github.com/lyusupov/SoftRF) DIY GA proximity awareness device been implemented as a set of factory made 'building blocks'.
@@ -134,6 +135,7 @@ Number|Part|Qty|Picture|Source
 1|868 MHz SMA dipole antenna&nbsp;<sup>4</sup>|1|![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/bom/ant_868_1.jpg)|[AliExpress](https://www.aliexpress.com/item/32811191641.html)
 2|RAK1921 WisBlock<br>OLED Display|1|![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/bom/oled-096.jpg)|[AliExpress](https://www.aliexpress.com/item/1005001656906482.html)
 3|RAK18001 WisBlock<br>Buzzer Module|1|![](https://raw.githubusercontent.com/lyusupov/SoftRF/master/documents/images/Lego-13.png)|[AliExpress 1](https://www.aliexpress.com/item/1005002498902191.html)
+4|LilyGO&#174; T-Dongle|1|![](https://raw.githubusercontent.com/lyusupov/SoftRF/master/documents/images/bom/t-dongle-3.jpg)|[AliExpress](https://s.click.aliexpress.com/e/_AEPlEb)
 
 <sup>4</sup> - **868 MHz** variant is applicable for these world regions: **EU**, **RU**, **NZ**, **SA**, **IN** ;<br>
 &nbsp;&nbsp;&nbsp;&nbsp; **915 MHz** - **US**, **CA**, **AU**, **IL**, **KR** ;<br>
@@ -187,6 +189,14 @@ However, please, be aware that:
 3. we do not provide SoftRF firmware binaries for this variant - you will need [to build the firmware](https://github.com/lyusupov/SoftRF/tree/master/software/firmware/source#rp2040) by yourself ;
 4. it is recommended to solder R20 _(0 Ohm)_ resistor ('factory' state is NC) of Pico-GPS-L76B board to provide precise pulse-per-second signal to GPIO16 of RP2040 MCU.
  
+<br>
+
+## Optional equipment
+
+**SoftRF** [**WebTop USB**](https://github.com/lyusupov/SoftRF/wiki/WebTop-USB) (USB to Wi-Fi adapter) ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/new-icon.jpg)
+
+<img src="https://github.com/lyusupov/SoftRF/raw/master/documents/images/WebTop-8.jpg" width="500"><br>
+
 <br>
 
 ## Additional information
