@@ -219,6 +219,7 @@ Number|Part|Qty|Picture|Source
 ---|---|---|---|--- 
 1|TTGO 0.96" I<sup>2</sup>C OLED display|1|![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/bom/oled-096.jpg)|[AliExpress](https://www.aliexpress.com/item/32922106384.html)
 2|Bosch BMP280<br>pressure<br>sensor|1|![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/bom/bmp-280.jpg)|[AliExpress](http://s.click.aliexpress.com/e/Ole590MC)<br>
+3|LilyGO&#174; T-Dongle|1|![](https://raw.githubusercontent.com/lyusupov/SoftRF/master/documents/images/bom/t-dongle-3.jpg)|[AliExpress](https://s.click.aliexpress.com/e/_AEPlEb)
 
 #### Example:
 
@@ -296,7 +297,13 @@ There is also an option to purchase a molded plastic enclosure as a part of the 
 <br>
 <br>
 
-2. [**SkyView EZ**](https://github.com/lyusupov/SoftRF/wiki/SkyView-EZ) and [**SkyView Pi**](https://github.com/lyusupov/SoftRF/wiki/SkyView-Pi) are DIY companion devices for **SoftRF Dongle Edition**.
+2. **SoftRF** [**WebTop USB**](https://github.com/lyusupov/SoftRF/wiki/WebTop-USB) (USB to Wi-Fi adapter) ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/new-icon.jpg)
+
+<img src="https://files.gitter.im/5a0a9683d73408ce4f7e7d3e/4BBO/WT-USB-1.jpg" width="500"><br>
+
+<br>
+
+3. [**SkyView EZ**](https://github.com/lyusupov/SoftRF/wiki/SkyView-EZ) and [**SkyView Pi**](https://github.com/lyusupov/SoftRF/wiki/SkyView-Pi) are DIY companion devices for **SoftRF Dongle Edition**.
 
 <br>
 
