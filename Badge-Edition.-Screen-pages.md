@@ -32,6 +32,8 @@ Present GNSS **CoG** is **33** degrees relative to North.
 
 **Full scale** of the radar screen is currently set to **4 km**. Thus, the 'radar' coverage area is 2km left, 2 km right, 2 km ahead and 2 km behind - all relative to your SoftRF device location. 
 
+**ATTENTION**: 'Radar' screen may depict less traffic objects than reported by '_Aircrafts in sight_' value when the ['**Traffic filter**'](https://github.com/lyusupov/SoftRF/wiki/SkyView-settings#traffic-filter) setting is active.
+
 ## Text
 
 ![](https://raw.githubusercontent.com/lyusupov/SoftRF/master/documents/images/Badge-6.jpg)
