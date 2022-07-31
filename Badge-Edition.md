@@ -62,7 +62,7 @@ The **T-Echo** is an example of cutting edge technology. It contains:
 * Bosch BME280 I<sup>2</sup>C Humidity and Pressure Sensor <sup>1</sup> ;
 * _optional_ TDK InvenSense MPU-9250 Inertial Measurement Unit <sup>2</sup>
 
-<sup>1</sup> - some LilyGO&#174; T-Echo product variants may not have the pressure sensor. If you need it - make sure that the option is selected in your order ;<br>
+<sup>1</sup> - some of the LilyGO&#174; T-Echo product variants may not have the pressure sensor. If you need it - make sure that the option is selected in your order ;<br>
 <sup>2</sup> - InvenSense MPU-9250 is a part of [Expansion module](https://github.com/lyusupov/SoftRF/wiki/Badge-Edition#expansion-module) ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/new-icon.jpg)<br>
 <br>
 
@@ -84,7 +84,7 @@ Data|FLARM NMEA|<p align="center">![](https://github.com/lyusupov/SoftRF/raw/mas
 &nbsp;|<p align="center">Dump1090 &nbsp;</p>|||||<p align="center">![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/check-mark_32.png)</p>
 <!-- &nbsp;|<p align="center">MAVLINK</p>|<p align="center">![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/check-mark_32.png)</p>|<p align="center">![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/check-mark_32.png)</p>|||<p align="center">![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/check-mark_32.png)</p> -->
 
-<sup>3</sup> - it is necessary for a reader to distinguish the difference between statement "**compatible**"
+<sup>3</sup> - it is necessary for a reader to feel the difference between statement "**compatible**"
 and statement "**fully compatible**".<br>
 &nbsp;&nbsp;&nbsp;&nbsp; SoftRF implements only a reasonable minimum of the protocols specs.
 No "bells and whistles" so far.
@@ -100,7 +100,7 @@ Operating range of any radio device varies greatly of numerous factors, such as:
 * weather<br>
 &nbsp; and many others...<br>
 
-<sup>4</sup> - due to small size of the **T-Echo** with 'stock' antenna - it definitely needs a proper ground plane component to achieve an appropriate performance with FSK radio protocols, such as 'Air V6', OGNTP and P3I. You may also think about a 'T-style' or 'Whip' (20 cm) dipole antennas from the [Optional](https://github.com/lyusupov/SoftRF/wiki/Badge-Edition#optional) list when deployment of the ground plane is not feasible.
+<sup>4</sup> - due to a small size of the **T-Echo** with 'stock' antenna - it definitely needs a proper ground plane component to achieve an appropriate performance with FSK radio protocols, such as 'Air V6', OGNTP and P3I. You may also think about a 'T-style' or 'Whip' (20 cm) dipole antennas from the [Optional](https://github.com/lyusupov/SoftRF/wiki/Badge-Edition#optional) list when deployment of the ground plane is not feasible.
 
 This is an example of the **Badge** practical range flight test that has been taken at the following conditions:
 * 'stock' 868 MHz antenna is in use
@@ -194,7 +194,7 @@ If you have issues with bringing up your new LilyGO&#174; T-Echo or just not hap
 
 Number|Part|Qty|Picture|Source
 ---|---|---|---|--- 
-1|LilyGO&#174;<br>T-Echo&nbsp;<sup>8</sup>&nbsp;<sup>9</sup>&nbsp;<sup>10</sup>|1|![](https://github.com/lyusupov/SoftRF/blob/master/documents/images/bom/t-echo-2.jpg)|[AliExpress 1](https://s.click.aliexpress.com/e/_9wz3pJ)&nbsp;[2](https://s.click.aliexpress.com/e/_ArgIo1)&nbsp;[3](https://s.click.aliexpress.com/e/_A1u5gH)&nbsp;[4](https://s.click.aliexpress.com/e/_9HVICt)<br>[Banggood](https://www.banggood.com/custlink/v3mYBJCDSt)<br>[Tindie](https://www.tindie.com/products/ttgo/lilygo-t-echo-nrf52840/)<br>[Amazon](https://www.amazon.com/dp/B099VVFLVW)<br>[Walmart](https://www.walmart.com/ip/HGYCPP-LILYGO-T-Echo-NRF52840-SX1262-LORA-GPS-1-54-E-Paper-BLE-NFC-433-868-915MHz/966927931)
+1|LilyGO&#174;<br>T-Echo&nbsp;<sup>8</sup>&nbsp;<sup>9</sup>&nbsp;<sup>10</sup>|1|![](https://github.com/lyusupov/SoftRF/blob/master/documents/images/bom/t-echo-2.jpg)|[AliExpress 1](https://s.click.aliexpress.com/e/_9wz3pJ)&nbsp;[2](https://s.click.aliexpress.com/e/_ArgIo1)&nbsp;[3](https://s.click.aliexpress.com/e/_A1u5gH)&nbsp;[4](https://s.click.aliexpress.com/e/_9HVICt)<br>[Banggood](https://www.banggood.com/custlink/v3mYBJCDSt)<br>[Tindie](https://www.tindie.com/products/ttgo/lilygo-t-echo-nrf52840/)<br>[Amazon](https://www.amazon.com/dp/B0B658DZ9Z)<br>[Walmart](https://www.walmart.com/ip/HGYCPP-LILYGO-T-Echo-NRF52840-SX1262-LORA-GPS-1-54-E-Paper-BLE-NFC-433-868-915MHz/966927931)
 
 
 <sup>8</sup> - some LilyGO&#174; T-Echo product variants may not have the pressure sensor. If you need it - make sure that the option is selected in your order ;<br>
@@ -233,14 +233,16 @@ Number|Part|Qty|Picture|Source
 
 ## Quick start
 
-Use [these instructions](https://github.com/lyusupov/SoftRF/wiki/Badge-Edition.-Quick-start) to start operating with your delivered **Badge** board.
+Use [these instructions](https://github.com/lyusupov/SoftRF/wiki/Badge-Edition.-Quick-start) to start operating with your delivered **Badge** device.
 
 ## Settings
 
 [<img src="https://github.com/lyusupov/SoftRF/blob/master/documents/images/SoftRF_Tool-7.jpg" width="600" height="444">](https://play.google.com/store/apps/details?id=com.dda.softrftool)
 
-Procedure of settings change is explained [here](https://github.com/lyusupov/SoftRF/wiki/Badge-settings).<br>
-Settings description is located [there](https://github.com/lyusupov/SoftRF/wiki/Settings).
+Procedure of settings change is explained [on this page](https://github.com/lyusupov/SoftRF/wiki/Badge-settings).
+
+Basic (radio) settings description is located [here](https://github.com/lyusupov/SoftRF/wiki/Settings).<br>
+e-Paper UI settings description is located [there](https://github.com/lyusupov/SoftRF/wiki/SkyView-settings).
 
 If you are an application developer and you think about to add the **Badge** configuration menu into your software, please, use:
 * [C/C++ header file](https://github.com/lyusupov/SoftRF/blob/master/software/app/interface/SoftRF.h) and
@@ -248,7 +250,7 @@ If you are an application developer and you think about to add the **Badge** con
 
 ## Enclosure
 
-STL files of 3D printable enclosure are available. For details, please, read [this page](https://github.com/lyusupov/SoftRF/tree/master/case/Badge).
+There are free STL files of 3D printable enclosure available for download. For details, please, read [this page](https://github.com/lyusupov/SoftRF/tree/master/case/Badge).
 
 <br>
 
@@ -261,7 +263,7 @@ There is also an option to purchase a 3D printed enclosure as a part of the **Li
 
 ![](https://github.com/lyusupov/SoftRF/blob/master/documents/images/bom/t-echo-1.jpg)
 
-Two enclosure variants, side by side:
+These are two of the enclosure variants, side by side:
 
 <img src="https://github.com/lyusupov/SoftRF/blob/master/documents/images/Badge-32.jpg" width="600" height="680">
 
@@ -431,9 +433,9 @@ For more details, please, read a separate [**Expansion module** page](https://gi
 
 ## Additional information on T-Echo board
 
-1. [LilyGO&#174; product info](http://www.lilygo.cn/claprod_view.aspx?Id=1387)
+1. [LilyGO&#174; product info](http://www.lilygo.cn/claprod_view.aspx?Id=1404)
 2. LilyGO&#174; T-Echo [product support pages on GitHub](https://github.com/Xinyuan-LilyGO/T-Echo)
-3. [Schematics](https://github.com/Xinyuan-LilyGO/LilyGO-T-Echo/blob/main/T-Echo_Schematic.pdf)
+3. [Schematics](https://github.com/Xinyuan-LilyGO/LilyGO-T-Echo/blob/main/T-Echo_Schematic.pdf) ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/hot_icon.jpg)
 4. LilyGO&#174; videos on:<br>
     * Twitter: [1](https://twitter.com/lilygo9/status/1383323118756712457) , [2](https://twitter.com/lilygo9/status/1399289337997529089) , [3](https://twitter.com/lilygo9/status/1400454056246616070)<br>
     * YouTube: [1](https://www.youtube.com/watch?v=1Gyg51ySmrI)
