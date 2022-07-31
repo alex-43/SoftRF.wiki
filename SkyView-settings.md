@@ -150,8 +150,11 @@ It helps to remove residual traces of previous information, so-called 'ghosts'.<
 &nbsp;&nbsp;&nbsp;&nbsp; **Example** _(traffic is above your aircraft)_:<br>
 
 <img src="https://github.com/lyusupov/SoftRF/raw/master/documents/images/skyview-32-team.jpg" height="199" width="600">
- 
+
 <br>
+<br>
+
+**ATTENTION**: 'Team member' may become forced out from the screen by any traffic that impose a higher treat of mid-air collision.
 
 # Defaults
 
