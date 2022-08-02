@@ -52,7 +52,7 @@ GND&nbsp;<sup>1</sup>|GND
 7|TX
 VCC&nbsp;<sup>1</sup>|&nbsp;
 
-<sup>1</sup> - one must connect XIAO's VCC and GND pins to an external 5V source when connected SoftRF device do not supply power over USB port on its own.
+<sup>1</sup> - one must wire XIAO's VCC and GND pins to an external 5V source when connected SoftRF device does not supply power over USB on its own.
 
 ## Disclaimer
 
