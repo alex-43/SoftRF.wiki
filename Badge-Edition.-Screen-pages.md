@@ -2,8 +2,8 @@
 * [Radar](https://github.com/lyusupov/SoftRF/wiki/Badge-Edition.-Screen-pages#radar)
 * [Text](https://github.com/lyusupov/SoftRF/wiki/Badge-Edition.-Screen-pages#text)
 * [Baro](https://github.com/lyusupov/SoftRF/wiki/Badge-Edition.-Screen-pages#baro)
-* [G load](https://github.com/lyusupov/SoftRF/wiki/Badge-Edition.-Screen-pages#g-load)
 * [UTC Clock](https://github.com/lyusupov/SoftRF/wiki/Badge-Edition.-Screen-pages#utc-clock)
+* [G load](https://github.com/lyusupov/SoftRF/wiki/Badge-Edition.-Screen-pages#g-load)
 
 Regardless of the screen page being selected, the **Badge Edition** does execute the same background tasks all the time.<br>
 It means that, when your primary traffic display is the XCSoar or LK8000 app running on a mobile device connected to the **Badge** by Bluetooth LE - it is safe to switch the **Badge** into 'UTC clock', 'Status', 'Baro' or 'G load' screen mode and you will not loose anything this case.
@@ -48,12 +48,6 @@ At least one air traffic object has to be located within operating range of the 
 
 **ATTENTION**: 'Baro' page is not available when the air pressure sensor is missing.
 
-## G load
-
-![](https://raw.githubusercontent.com/lyusupov/SoftRF/master/documents/images/Badge-52.jpg)
-
-**ATTENTION**: 'G load' page is not available when the IMU sensor is missing.
-
 ## UTC Clock
 
 ![](https://raw.githubusercontent.com/lyusupov/SoftRF/master/documents/images/Badge-7.jpg)
@@ -65,5 +59,11 @@ Every time you power on the **Badge** - the device will try to sync the clock up
 Small 'battery' icon in the right upper corner indicates battery charge level.
 
 When the **Badge** has positive Bluetooth LE connection with a wireless client - the Bluetooth icon will show up near the battery one.
+
+## G load
+
+![](https://raw.githubusercontent.com/lyusupov/SoftRF/master/documents/images/Badge-52.jpg)
+
+**ATTENTION**: 'G load' page is not available when the IMU sensor is missing.
 
 
