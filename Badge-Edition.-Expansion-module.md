@@ -21,6 +21,10 @@ When a sensor is connected properly - it gets detected at boot time.
 
 <br>
 
+**ATTENTION**: in order to use the IMU function you need either build & install the firmware from source code by yourself or wait until next official release.
+
+<br>
+
 The data from air pressure and/or IMU sensors gets displayed on the [Baro](https://github.com/lyusupov/SoftRF/wiki/Badge-Edition.-Screen-pages#baro) and [G load](https://github.com/lyusupov/SoftRF/wiki/Badge-Edition.-Screen-pages#g-load) UI pages respectively.
 
 ![](https://raw.githubusercontent.com/lyusupov/SoftRF/master/documents/images/Badge-16.jpg)
