@@ -64,6 +64,8 @@ When the **Badge** has positive Bluetooth LE connection with a wireless client -
 
 ![](https://raw.githubusercontent.com/lyusupov/SoftRF/master/documents/images/Badge-52.jpg)
 
-**ATTENTION**: 'G load' page is not available when the IMU sensor is missing.
+**ATTENTION**:
+1. 'G load' page is not available when the IMU sensor is missing ;
+2. in order to use the IMU function - you need either build & install the firmware from source code by yourself or wait until next official release.
 
 
