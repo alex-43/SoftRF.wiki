@@ -9,7 +9,7 @@
     * [Required](https://github.com/lyusupov/SoftRF/wiki/Balkan-Edition#required)
     * [Recommended](https://github.com/lyusupov/SoftRF/wiki/Balkan-Edition#recommended)
     * [Optional](https://github.com/lyusupov/SoftRF/wiki/Balkan-Edition#optional)
-<!-- * [Quick start](https://github.com/lyusupov/SoftRF/wiki/Balkan-Edition#quick-start) -->
+* [Quick start](https://github.com/lyusupov/SoftRF/wiki/Balkan-Edition#quick-start)
 * [Settings](https://github.com/lyusupov/SoftRF/wiki/Balkan-Edition#settings)
 
 **Balkan Edition** is a variant of [SoftRF](https://github.com/lyusupov/SoftRF) DIY GA proximity awareness device been made from parts provided by manufacturer located in EU.
@@ -25,6 +25,7 @@ The **LoRa-STM32WL-DevKit** is an example of cutting edge technology. It contain
     * 64KB RAM
     * Semtech **SX1262** sub-1 GHz Long Range Low Power RF Transceiver
 * Bosch **BME280** I<sup>2</sup>C Humidity and Pressure Sensor ;
+* micro-USB data port ;
 * Lithium battery connector ;
 * UEXT connector for external sensors
 
@@ -106,6 +107,10 @@ Number|Part|Qty|Picture|Source
 &nbsp;&nbsp;&nbsp;&nbsp; **915 MHz** - **US**, **CA**, **AU**, **IL**, **KR** .<br>
 
 <br>
+
+## Quick start
+
+TBD
 
 ## Settings
 
