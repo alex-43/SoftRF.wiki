@@ -14,6 +14,7 @@ Hardware
 * [Uni](https://github.com/lyusupov/SoftRF/wiki/Uni-Edition)
 * [Mini](https://github.com/lyusupov/SoftRF/wiki/Mini-Edition)
 * [Lego](https://github.com/lyusupov/SoftRF/wiki/Lego-Edition)&nbsp;![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/new-icon.jpg)
+* [Balkan](https://github.com/lyusupov/SoftRF/wiki/Balkan-Edition)&nbsp;![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/new-icon.jpg)
 * [Academy](https://github.com/lyusupov/SoftRF/wiki/Academy-Edition)
 * [Raspberry](https://github.com/lyusupov/SoftRF/wiki/Raspberry-Edition)
 * [Retro](https://github.com/lyusupov/SoftRF/wiki/Retro-Edition)
