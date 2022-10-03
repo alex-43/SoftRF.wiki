@@ -25,7 +25,7 @@ The **LoRa-STM32WL-DevKit** is an example of cutting edge technology. It contain
 * Lithium battery connector ;
 * UEXT connector for external sensors
 
-The Olimex UEXT GPS module based on **U-blox 7** chipset is [sold separately](https://github.com/lyusupov/SoftRF/wiki/Balkan-Edition#required):
+The Olimex UEXT GPS module _(based on **U-blox 7** chipset)_ is [sold separately](https://github.com/lyusupov/SoftRF/wiki/Balkan-Edition#required):
 
 ![](https://raw.githubusercontent.com/lyusupov/SoftRF/master/documents/images/Balkan-5.jpg)
 
