@@ -11,6 +11,8 @@
     * [Optional](https://github.com/lyusupov/SoftRF/wiki/Balkan-Edition#optional)
 * [Quick start](https://github.com/lyusupov/SoftRF/wiki/Balkan-Edition#quick-start)
 * [Settings](https://github.com/lyusupov/SoftRF/wiki/Balkan-Edition#settings)
+* [Optional equipment](https://github.com/lyusupov/SoftRF/wiki/Balkan-Edition#optional-equipment)
+* [Links](https://github.com/lyusupov/SoftRF/wiki/Balkan-Edition#additional-information)
 
 **Balkan Edition** is a variant of [SoftRF](https://github.com/lyusupov/SoftRF) DIY GA proximity awareness device been made from parts provided by manufacturer located in EU.
 
@@ -120,6 +122,17 @@ TBD
 
 Procedure of settings change is very similar to that the [Dongle Edition has](https://github.com/lyusupov/SoftRF/wiki/Dongle-settings).<br>
 Settings description is located [there](https://github.com/lyusupov/SoftRF/wiki/Settings).
-<br>
 
 <br>
+
+## Optional equipment
+
+**SoftRF** [**WebTop USB**](https://github.com/lyusupov/SoftRF/wiki/WebTop-USB) (USB to Wi-Fi adapter) ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/new-icon.jpg)
+
+<img src="https://github.com/lyusupov/SoftRF/raw/master/documents/images/WebTop-8.jpg" width="500"><br>
+
+<br>
+
+## Additional information
+
+1. [Olimex LoRa-STM32WL DevKIT on GitHub](https://github.com/OLIMEX/LoRa-STM32WL-DevKIT)
