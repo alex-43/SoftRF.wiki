@@ -76,7 +76,7 @@ If you have issues with bringing up your new Olimex LoRa-STM32WL-DevKit or just 
 
 Number|Part|Qty|Picture|Source
 ---|---|---|---|--- 
-1|LoRa-STM32WL-DevKit&nbsp;<sup>2</sup>|1|![](https://raw.githubusercontent.com/lyusupov/SoftRF/master/documents/images/Balkan-1.jpg)|[Olimex](https://www.olimex.com/Products/IoT/LoRa/LoRa-STM32WL-DevKit/)
+1|LoRa-STM32WL-DevKit&nbsp;<sup>2</sup>|1|![](https://raw.githubusercontent.com/lyusupov/SoftRF/master/documents/images/Balkan-1.jpg)|[Olimex](https://www.olimex.com/Products/IoT/LoRa/LoRa-STM32WL-DevKit/)<br>[Mouser](https://eu.mouser.com/ProductDetail/Olimex-Ltd/LoRa-STM32WL-DevKit?qs=TCDPyi3sCW2DF%252BZxsX2dXg%3D%3D)
 2|GPS MODULE<br>based on U-BLOX 7|1|![](https://raw.githubusercontent.com/lyusupov/SoftRF/master/documents/images/Balkan-5.jpg)|[Olimex](https://www.olimex.com/Products/Modules/GPS/MOD-GPS/)
 
 <sup>2</sup> - **868 MHz** variant is applicable for these world regions: **EU**, **RU**, **NZ**, **SA**, **IN** ;<br>
