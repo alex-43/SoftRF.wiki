@@ -28,6 +28,7 @@ The **LoRa-STM32WL-DevKit** is an example of cutting edge technology. It contain
 * micro-USB data port ;
 * on-board debug probe which implements the CMSIS-DAP interface ;
 * Lithium battery connector ;
+* IIS2MDCTR 3-axis magnetometer ;
 * UEXT connector for external sensors
 
 The Olimex UEXT GPS module _(based on **U-blox 7** chipset)_ is [sold separately](https://github.com/lyusupov/SoftRF/wiki/Balkan-Edition#required):
