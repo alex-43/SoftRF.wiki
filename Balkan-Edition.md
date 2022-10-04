@@ -26,6 +26,7 @@ The **LoRa-STM32WL-DevKit** is an example of cutting edge technology. It contain
     * Semtech **SX1262** sub-1 GHz Long Range Low Power RF Transceiver
 * Bosch **BME280** I<sup>2</sup>C Humidity and Pressure Sensor ;
 * micro-USB data port ;
+* on-board debug probe which implements the CMSIS-DAP interface ;
 * Lithium battery connector ;
 * UEXT connector for external sensors
 
