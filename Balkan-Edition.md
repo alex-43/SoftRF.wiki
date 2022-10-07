@@ -29,7 +29,7 @@ The **LoRa-STM32WL-DevKit** is an example of cutting edge technology. It contain
 * Bosch **BME280** I<sup>2</sup>C Humidity and Pressure Sensor ;
 * micro-USB data port ;
 * on-board debug probe which implements the CMSIS-DAP interface ;
-* Lithium battery connector ;
+* Lithium AA 3V battery connector ;
 * IIS2MDCTR 3-axis magnetometer ;
 * UEXT connector for external sensors
 
