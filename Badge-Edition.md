@@ -194,7 +194,7 @@ If you have issues with bringing up your new LilyGO&#174; T-Echo or just not hap
 
 Number|Part|Qty|Picture|Source
 ---|---|---|---|--- 
-1|LilyGO&#174;<br>T-Echo&nbsp;<sup>8</sup>&nbsp;<sup>9</sup>&nbsp;<sup>10</sup>|1|![](https://github.com/lyusupov/SoftRF/blob/master/documents/images/bom/t-echo-2.jpg)|[AliExpress 1](https://s.click.aliexpress.com/e/_9wz3pJ)&nbsp;[2](https://s.click.aliexpress.com/e/_ArgIo1)&nbsp;[3](https://s.click.aliexpress.com/e/_A1u5gH)&nbsp;[4](https://s.click.aliexpress.com/e/_9HVICt)<br>[Banggood](https://www.banggood.com/custlink/v3mYBJCDSt)<br>[Tindie](https://www.tindie.com/products/ttgo/lilygo-t-echo-nrf52840/)<br>[Amazon](https://www.amazon.com/dp/B0B658DZ9Z)<br>[Walmart](https://www.walmart.com/ip/HGYCPP-LILYGO-T-Echo-NRF52840-SX1262-LORA-GPS-1-54-E-Paper-BLE-NFC-433-868-915MHz/966927931)
+1|LilyGO&#174;<br>T-Echo&nbsp;<sup>8</sup>&nbsp;<sup>9</sup>&nbsp;<sup>10</sup>|1|![](https://github.com/lyusupov/SoftRF/blob/master/documents/images/bom/t-echo-2.jpg)|[AliExpress 1](https://s.click.aliexpress.com/e/_9wz3pJ)&nbsp;[2](https://s.click.aliexpress.com/e/_ArgIo1)&nbsp;[3](https://s.click.aliexpress.com/e/_A1u5gH)&nbsp;[4](https://s.click.aliexpress.com/e/_9HVICt)<br>[LilyGO Store](https://www.lilygo.cc/products/t-echo-nrf52840)![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/new-icon.jpg)<br>[Banggood](https://www.banggood.com/custlink/v3mYBJCDSt)<br>[Tindie](https://www.tindie.com/products/ttgo/lilygo-t-echo-nrf52840/)<br>[Amazon](https://www.amazon.com/dp/B0B658DZ9Z)<br>[Walmart](https://www.walmart.com/ip/HGYCPP-LILYGO-T-Echo-NRF52840-SX1262-LORA-GPS-1-54-E-Paper-BLE-NFC-433-868-915MHz/966927931)
 
 
 <sup>8</sup> - some LilyGO&#174; T-Echo product variants may not have the pressure sensor. If you need it - make sure that the option is selected in your order ;<br>
@@ -433,7 +433,7 @@ For more details, please, read a separate [**Expansion module** page](https://gi
 
 ## Additional information on T-Echo board
 
-1. [LilyGO&#174; product info](http://www.lilygo.cn/claprod_view.aspx?Id=1404)
+1. [LilyGO&#174; product info](https://www.lilygo.cc/products/t-echo-nrf52840)
 2. LilyGO&#174; T-Echo [product support pages on GitHub](https://github.com/Xinyuan-LilyGO/T-Echo)
 3. [Schematics](https://github.com/Xinyuan-LilyGO/LilyGO-T-Echo/blob/main/T-Echo_Schematic.pdf) ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/hot_icon.jpg)
 4. LilyGO&#174; videos on:<br>
