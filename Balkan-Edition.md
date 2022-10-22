@@ -114,7 +114,7 @@ Number|Part|Qty|Picture|Source
 
 ## Quick start
 
-TBD
+Use [these instructions](https://github.com/lyusupov/SoftRF/wiki/Balkan-Edition.-Quick-start) to start operating with your delivered **Balkan** board.
 
 ## Settings
 
