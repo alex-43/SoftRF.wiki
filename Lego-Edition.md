@@ -9,7 +9,7 @@
     * [Required](https://github.com/lyusupov/SoftRF/wiki/Lego-Edition#required)
     * [Recommended](https://github.com/lyusupov/SoftRF/wiki/Lego-Edition#recommended)
     * [Optional](https://github.com/lyusupov/SoftRF/wiki/Lego-Edition#optional)
-<!-- * [Quick start](https://github.com/lyusupov/SoftRF/wiki/Lego-Edition#quick-start) -->
+* [Quick start](https://github.com/lyusupov/SoftRF/wiki/Lego-Edition#quick-start)
 * [Settings](https://github.com/lyusupov/SoftRF/wiki/Lego-Edition#settings)
 * [Enclosure](https://github.com/lyusupov/SoftRF/wiki/Lego-Edition#enclosure)
 * [Alternative hardware option](https://github.com/lyusupov/SoftRF/wiki/Lego-Edition#alternative-hardware-option)
@@ -142,6 +142,10 @@ Number|Part|Qty|Picture|Source
 &nbsp;&nbsp;&nbsp;&nbsp; **433 MHz** - **CN** .<br>
 
 <br>
+
+## Quick start
+
+Use [these instructions](https://github.com/lyusupov/SoftRF/wiki/Lego-Edition.-Quick-start) to start operating with your delivered **Lego** board.
 
 ## Settings
 
