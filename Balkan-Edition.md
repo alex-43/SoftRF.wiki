@@ -23,7 +23,7 @@ The **Balkan** is based upon third-party's hardware - [**Olimex LoRa-STM32WL-Dev
 The **LoRa-STM32WL-DevKit** is an example of cutting edge technology. It contains:
 * STMicroelectronics STM32**WLE5**CC Low Power System-on-Chip ;
     * 32-bit ARM Cortex-M4 core @ 48 MHz
-    * 256KB Flash
+    * 256KB Flash **with ECC**
     * 64KB RAM
     * Semtech **SX1262** sub-1 GHz Long Range Low Power RF Transceiver
 * Bosch **BME280** I<sup>2</sup>C Humidity and Pressure Sensor ;
