@@ -17,12 +17,11 @@ It is indicated at device boot time by the following message:<br>
 
 3. Create 'Aircrafts' folder on the disk ;
 
-<!--
 4. Download most recent .CDB file that contains OGN Aircrafts Data from [this location](http://soaringweather.no-ip.info/ADB/data/ogn.cdb) ;
 
 **ATTENTION**: Make sure that the file you've downloaded has [valid size](http://soaringweather.no-ip.info/ADB/data/) and MD5 hash ('checksum').
--->
-**ATTENTION**: Effective from October 5th of year 2022 the SoftRF Aircrafts Data file **service is temporarily not available**.
+
+<!-- **ATTENTION**: Effective from October 5th of year 2022 the SoftRF Aircrafts Data file **service is temporarily not available**. -->
 
 5. Copy _ogn.cdb_ file into 'Aircrafts' folder. This is how the disk should look like:<br>
 
@@ -63,15 +62,13 @@ For more details, please, read [this section](https://github.com/lyusupov/SoftRF
 
 1. Visit OGN DDB Wiki page at [this location](http://wiki.glidernet.org/ddb). Register your **Badge Edition** in the database in accordance with the instructions provided there. Use the **Badge** Device ID HEX number from the ['Status Screen'](https://github.com/lyusupov/SoftRF/wiki/Badge-Edition.-Screen-pages#status) ;
 
-<!--
 2. Wait until **3:01** or **15:01** of **UTC time** (whatever is closer). The .CDB file at [this location](http://soaringweather.no-ip.info/ADB/data/ogn.cdb) gets converted from data of official OGN DDB server twice a day automatically ;
 
 3. Download the .CDB file and copy it into 'Aircrafts' folder of your **Badge** internal storage ;
 
 **ATTENTION**: Make sure that the file you've downloaded has [valid size](http://soaringweather.no-ip.info/ADB/data/) and MD5 hash ('checksum').
--->
 
-**ATTENTION**: Effective from October 5th of year 2022 the SoftRF Aircrafts Data file **service is temporarily not available**.
+<!-- **ATTENTION**: Effective from October 5th of year 2022 the SoftRF Aircrafts Data file **service is temporarily not available**. -->
 
 4. Shut the **Badge** down, then restart. When the data gets loaded - it will identify your device as follows:<br>
 
