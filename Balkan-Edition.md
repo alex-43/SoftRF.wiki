@@ -11,6 +11,7 @@
     * [Optional](https://github.com/lyusupov/SoftRF/wiki/Balkan-Edition#optional)
 * [Quick start](https://github.com/lyusupov/SoftRF/wiki/Balkan-Edition#quick-start)
 * [Settings](https://github.com/lyusupov/SoftRF/wiki/Balkan-Edition#settings)
+* [OLED display](https://github.com/lyusupov/SoftRF/wiki/Balkan-Edition#oled-display)
 * [Optional equipment](https://github.com/lyusupov/SoftRF/wiki/Balkan-Edition#optional-equipment)
 * [Links](https://github.com/lyusupov/SoftRF/wiki/Balkan-Edition#additional-information)
 
@@ -124,6 +125,17 @@ Procedure of settings change is very similar to that the [Dongle Edition has](ht
 Settings description is located [there](https://github.com/lyusupov/SoftRF/wiki/Settings).
 
 <br>
+
+## OLED display
+
+This option is useful to monitor the device status.
+
+![](https://raw.githubusercontent.com/lyusupov/SoftRF/master/documents/images/Balkan-8.jpg)
+
+<br>
+
+One may use this button to flip display screens.<br>
+![](https://raw.githubusercontent.com/lyusupov/SoftRF/master/documents/images/Balkan-9.jpg)
 
 ## Optional equipment
 
