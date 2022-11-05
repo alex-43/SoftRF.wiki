@@ -21,7 +21,7 @@ When a sensor is connected properly - it gets detected at boot time.
 
 <br>
 
-**ATTENTION**: in order to use the IMU function you need either build & install the firmware from source code by yourself or wait until next official release.
+**ATTENTION**: the basic IMU support is a part of [**Release 1.2** firmware](https://github.com/lyusupov/SoftRF/releases/tag/1.2) update.
 
 <br>
 
