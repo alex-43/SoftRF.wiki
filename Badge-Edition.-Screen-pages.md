@@ -66,6 +66,6 @@ When the **Badge** has positive Bluetooth LE connection with a wireless client -
 
 **ATTENTION**:
 1. 'G load' page is not available when the IMU sensor is missing ;
-2. in order to use the IMU function - you need either build & install the firmware from source code by yourself or wait until next official release.
+2. **uncalibrated** reading is displayed - it may deviate from true 'G load' value at any time.
 
 
