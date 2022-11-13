@@ -45,7 +45,7 @@ The **Mini** is based upon third-party's hardware - [**Heltec Cubecell-GPS**](ht
 The **Cubecell-GPS** is an example of cutting edge technology. It contains:
 * Cypress PSoC4100S Low Power MCU ;
 * Semtech SX1262 Long Range Low Power RF Transceiver ;
-* Air530 (GK9501 based) Low Power GNSS (GPS/GLONASS/BD) Receiver module ;
+* Air530 (GK9501 based) or Air530Z (AT6558 based) Low Power GNSS (GPS/GLONASS/BD) Receiver module ;
 * 0.96" 128x64 I<sup>2</sup>C OLED display
 
 ## Compatibility <sup>1</sup>
@@ -57,8 +57,8 @@ Radio|FLARM AIR V6|<p align="center">![](https://github.com/lyusupov/SoftRF/raw/
 &nbsp;|<p align="center">FANET+</p>||||<p align="center">![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/check-mark_32.png)</p>|<p align="center">![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/check-mark_32.png)</p>
 Data|FLARM NMEA|<p align="center">![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/check-mark_32.png)</p>|<p align="center">![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/check-mark_32.png)</p>|<p align="center">![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/check-mark_32.png)</p>||<p align="center">![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/check-mark_32.png)</p>
 &nbsp;|Garmin GDL90|||<p align="center">![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/check-mark_32.png)</p>||<p align="center">![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/check-mark_32.png)</p>
-&nbsp;|<p align="center">MAVLINK</p>|<p align="center">![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/check-mark_32.png)</p>|<p align="center">![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/check-mark_32.png)</p>|||<p align="center">![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/check-mark_32.png)</p>
 &nbsp;|<p align="center">Dump1090 &nbsp;</p>|||||<p align="center">![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/check-mark_32.png)</p>
+<!-- &nbsp;|<p align="center">MAVLINK</p>|<p align="center">![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/check-mark_32.png)</p>|<p align="center">![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/check-mark_32.png)</p>|||<p align="center">![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/check-mark_32.png)</p> -->
 
 <sup>1</sup> - it is necessary for a reader to distinguish the difference between statement "**compatible**"
 and statement "**fully compatible**".<br>
@@ -84,7 +84,7 @@ This is a picture of the **Mini** and **Dongle**, side by side:
 <br>
 
 However, the **Mini**:
-* is certified _(by Heltec)_ to meet FCC and CE requirements,
+* is **certified** _(by Heltec)_ to meet **FCC and CE** requirements,
 * has micro-USB connector to supply power or/and data transfer, and
 * built-in 0.96" 128x64 I<sup>2</sup>C OLED display, and
 * push button with software defined function, and
@@ -98,6 +98,10 @@ However, the **Mini**:
 
 * (EU) CE [Certificate of compliance](https://resource.heltec.cn/download/CubeCell/E028.190.912.006.HAT_EMC_Certificate-EN.pdf)
 * (US) FCC [Verification of conformity](https://resource.heltec.cn/download/CubeCell/E028.190.912.008.HAT_FCC_Certificate.pdf)
+
+These approvals are typically applicable for:
+- land use and
+- with genuine factory firmware.
 
 ## Use cases
 
@@ -176,6 +180,11 @@ An example of proper XCSoar Device assignment:
 
 SoftRF firmware for Mini Edition is distributed in the hope that it will be useful, but WITHOUT ANY WARRANTY; without even the implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  
 
+In general a lot of Chinese DIY electronics manufacturers are known to behave this way:
+- sometimes they may not apply necessary **Q.C.** before releasing of a product from factory ;
+- they may arbitrary change schematics and electronic components from one batch to the next one ;
+- they may terminate manufacturing of a board just few month after initial production.
+
 Author of SoftRF firmware:
 - will reject any hardware related claims associated with Heltec CubeCell-GPS development kit. Ask for support from seller or manufacturer ;
 - reserves the right to suspend or terminate support of Heltec CubeCell-GPS in the firmware at any time.
@@ -205,7 +214,7 @@ Number|Part|Qty|Picture|Source
 
 <br>
 
-The following parts are optional and could make sense for **Autonoumous device** use case.
+The following parts are optional and could make sense for **Autonomous device** use case.
 
 ### Optional
 
@@ -214,7 +223,7 @@ Number|Part|Qty|Picture|Source
 1|602248 560mAh Li-Po battery with JST 1.25mm 2pin connector|1|![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/bom/JST125-602248.jpg)|[AliExpress](https://s.click.aliexpress.com/e/_AcmEAN)<br>
 2|Bosch BMP280 pressure sensor|1|![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/bom/bmp-280.jpg)|[AliExpress](http://s.click.aliexpress.com/e/Ole590MC)<br>
 3|HM-10 Bluetooth&nbsp;LE module|1|![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/bom/hm10.jpg)|TBD
-4|SoftRF [**WebTop**](https://github.com/lyusupov/SoftRF/wiki/WebTop-WiFi-adapter)|1|<img src="https://github.com/lyusupov/SoftRF/raw/master/documents/images/WebTop-4.jpg">|[AliExpress 1](http://s.click.aliexpress.com/e/_eO1s3z)&nbsp;[2](http://s.click.aliexpress.com/e/_etRHZz)&nbsp;[3](http://www.aliexpress.com/item/32420325023.html)&nbsp;[4](http://s.click.aliexpress.com/e/_eKB0Wb)&nbsp;[5](http://s.click.aliexpress.com/e/_eMF2bd)
+4|SoftRF [**WebTop Serial**](https://github.com/lyusupov/SoftRF/wiki/WebTop-Serial-adapter)|1|<img src="https://github.com/lyusupov/SoftRF/raw/master/documents/images/WebTop-4.jpg">|[AliExpress 1](http://s.click.aliexpress.com/e/_eO1s3z)&nbsp;[2](http://s.click.aliexpress.com/e/_etRHZz)&nbsp;[3](http://www.aliexpress.com/item/32420325023.html)&nbsp;[4](http://s.click.aliexpress.com/e/_eKB0Wb)&nbsp;[5](http://s.click.aliexpress.com/e/_eMF2bd)
 
 <br>
 
@@ -223,6 +232,8 @@ Number|Part|Qty|Picture|Source
 Use [these instructions](https://github.com/lyusupov/SoftRF/wiki/Mini-Edition.-Quick-start) to start operating with your delivered **Mini** board.
 
 ## Settings
+
+[<img src="https://github.com/lyusupov/SoftRF/blob/master/documents/images/SoftRF_Tool-7.jpg" width="600" height="444">](https://play.google.com/store/apps/details?id=com.dda.softrftool)
 
 Procedure of settings change is very similar to that the [Dongle Edition has](https://github.com/lyusupov/SoftRF/wiki/Dongle-settings).<br>
 Settings description is located [there](https://github.com/lyusupov/SoftRF/wiki/Settings).
@@ -254,7 +265,7 @@ When unit is **Off**:<br>
 - press and release mode button to turn the unit **On**.
 
 When unit is **On**:<br>
-- press and release mode button to scroll onto next OLED infopage, or
+- press and release mode button to scroll onto next OLED information page, or
 - press and keep holding mode button for 2-3 seconds to turn the unit **Off**.
 
 ## LEDs
@@ -271,7 +282,7 @@ Current consumption from 3.7 Volt battery:
 Mode|Average current
 ---|--- 
 Active|<p align="center">56 mA</p>
-Sleep|<p align="center">0.7 mA</p> 
+Sleep|<p align="center">0.4 mA</p> 
 
 Operating time from a full charge depends on your actual battery capacity.
 

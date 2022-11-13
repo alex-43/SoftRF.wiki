@@ -24,8 +24,7 @@ It is supposed to require minimal skills from a builder to begin with and gives 
 <br>
 The **Dongle** is based upon a partner's hardware - [**TTGO T-Motion**](https://github.com/lyusupov/SoftRF/wiki/Dongle-Edition#required) board, which is available for direct purchase from manufacturer at more or less reasonable price (20+ USD).<br>
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="https://github.com/lyusupov/SoftRF/blob/master/documents/images/bom/t-motion.jpg" width="400" height="400">
-
+<p><img src="https://user-images.githubusercontent.com/5849637/128623511-4af73ca3-1be6-4ce0-b8ee-9b513cc0304e.png" width="350" height="267"><img src="https://github.com/lyusupov/SoftRF/blob/master/documents/images/bom/t-motion.jpg" width="400" height="400"></p>
 
 **T-Motion** is:
 * a multipurpose ,
@@ -39,7 +38,7 @@ The board's **design is a joint development** of both **LilyGO&#174;** company a
 <br>
 The **T-Motion** is an example of cutting edge technology. It contains (_some of the most popular_):
 * STMicroelectronics STM32L073Z Low Power MCU ;
-* Semtech SX127x Long Range Low Power RF Transceiver ;
+* Semtech SX1276 Long Range Low Power RF Transceiver **with TCXO** clock source ;
 * Sony CXD5603GF Low Power GNSS Receiver
 
 \- inside very compact [AcSiP's S7xG](http://www.acsip.com.tw/index.php?action=products-detail&fid1=19&fid2=&fid3=&id=41&lang=3) "3-in-1" system-in-package.
@@ -55,8 +54,8 @@ Radio|FLARM AIR V6|<p align="center">![](https://github.com/lyusupov/SoftRF/raw/
 &nbsp;|<p align="center">FANET+</p>||||<p align="center">![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/check-mark_32.png)</p>|<p align="center">![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/check-mark_32.png)</p>
 Data|FLARM NMEA|<p align="center">![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/check-mark_32.png)</p>|<p align="center">![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/check-mark_32.png)</p>|<p align="center">![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/check-mark_32.png)</p>||<p align="center">![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/check-mark_32.png)</p>
 &nbsp;|Garmin GDL90|||<p align="center">![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/check-mark_32.png)</p>||<p align="center">![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/check-mark_32.png)</p>
-&nbsp;|<p align="center">MAVLINK</p>|<p align="center">![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/check-mark_32.png)</p>|<p align="center">![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/check-mark_32.png)</p>|||<p align="center">![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/check-mark_32.png)</p>
 &nbsp;|<p align="center">Dump1090 &nbsp;</p>|||||<p align="center">![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/check-mark_32.png)</p>
+<!-- &nbsp;|<p align="center">MAVLINK</p>|<p align="center">![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/check-mark_32.png)</p>|<p align="center">![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/check-mark_32.png)</p>|||<p align="center">![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/check-mark_32.png)</p> -->
 
 <sup>1</sup> - it is necessary for a reader to distinguish the difference between statement "**compatible**"
 and statement "**fully compatible**".<br>
@@ -91,7 +90,7 @@ However, the **Dongle** is:
 * **does not contain flammable materials**
 * less expensive
 * a bit easier to start with
-* can (optionally) do Wi-Fi and WebUI with assistance of [**WebTop** adapter](https://github.com/lyusupov/SoftRF/wiki/WebTop-WiFi-adapter)
+* can (optionally) do Wi-Fi and WebUI with assistance of [**WebTop Serial** adapter](https://github.com/lyusupov/SoftRF/wiki/WebTop-Serial-adapter)
 
 ## Use cases
 
@@ -220,6 +219,7 @@ Number|Part|Qty|Picture|Source
 ---|---|---|---|--- 
 1|TTGO 0.96" I<sup>2</sup>C OLED display|1|![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/bom/oled-096.jpg)|[AliExpress](https://www.aliexpress.com/item/32922106384.html)
 2|Bosch BMP280<br>pressure<br>sensor|1|![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/bom/bmp-280.jpg)|[AliExpress](http://s.click.aliexpress.com/e/Ole590MC)<br>
+3|LilyGO&#174; T-Dongle|1|![](https://raw.githubusercontent.com/lyusupov/SoftRF/master/documents/images/bom/t-dongle-3.jpg)|[AliExpress](https://s.click.aliexpress.com/e/_AEPlEb)
 
 #### Example:
 
@@ -237,7 +237,7 @@ Number|Part|Qty|Picture|Source
 
 Depending on your Dongle installation location, you may need to use a USB extension cable and/or alternative RF antenna to get better satellites reception and/or "line of sight" radio signal propagation.<br>
 When a wireless connection to your smartphone or tablet is required (while use of [Prime Mk II](https://github.com/lyusupov/SoftRF/wiki/Prime-Edition-MkII) is not applicable) - there are few options to choose from :
-* [SoftRF **WebTop**](https://github.com/lyusupov/SoftRF/wiki/WebTop-WiFi-adapter) Wi-Fi to serial adapter ; 
+* [SoftRF **WebTop Serial**](https://github.com/lyusupov/SoftRF/wiki/WebTop-Serial-adapter) Wi-Fi to RS-232C adapter ;
 * HC-05 Bluetooth SPP module.
 
 Number|Part|Qty|Picture|Source
@@ -249,7 +249,7 @@ Number|Part|Qty|Picture|Source
 5|micro-USB or Type-C OTG adapter|1|![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/bom/musb-typec.jpg)|[AliExpress](http://s.click.aliexpress.com/e/B3mumMaM)<br>
 
 <sup>5</sup> - **868 MHz** variant is applicable for these world regions: **EU**, **RU**, **NZ**, **SA**, **IN** ;<br>
-&nbsp;&nbsp;&nbsp;&nbsp; **915 MHz** - **US**, **CA**, **AU** ;<br>
+&nbsp;&nbsp;&nbsp;&nbsp; **915 MHz** - **US**, **CA**, **AU**, **IL**, **KR** ;<br>
 &nbsp;&nbsp;&nbsp;&nbsp; **433 MHz** - **CN** .<br>
 
 ## Quick start
@@ -257,6 +257,8 @@ Number|Part|Qty|Picture|Source
 Use [these instructions](https://github.com/lyusupov/SoftRF/wiki/Dongle-Edition.-Quick-start) to start operating with your delivered **Dongle** board.
 
 ## Settings
+
+[<img src="https://github.com/lyusupov/SoftRF/blob/master/documents/images/SoftRF_Tool-7.jpg" width="600" height="444">](https://play.google.com/store/apps/details?id=com.dda.softrftool)
 
 Procedure of settings change is explained [here](https://github.com/lyusupov/SoftRF/wiki/Dongle-settings).<br>
 Settings description is located [there](https://github.com/lyusupov/SoftRF/wiki/Settings).
@@ -283,15 +285,25 @@ However, it is recommended to consider more solid and much better looking plasti
 
 STL files of this 3D printable enclosure are available. For details, please, read [that page](https://github.com/lyusupov/SoftRF/tree/master/case/Dongle).
 
+There is also an option to purchase a molded plastic enclosure as a part of the **LilyGO&#174;** [**T-Motion 2021**](https://github.com/lyusupov/SoftRF/wiki/Dongle-Edition#t-motion-of-year-2021) board order:
+
+![](https://user-images.githubusercontent.com/5849637/128623511-4af73ca3-1be6-4ce0-b8ee-9b513cc0304e.png)
+
 ## Optional equipment
-1. **SoftRF** [**WebTop**](https://github.com/lyusupov/SoftRF/wiki/WebTop-WiFi-adapter) Wi-Fi adapter
+1. **SoftRF** [**WebTop Serial**](https://github.com/lyusupov/SoftRF/wiki/WebTop-Serial-adapter) adapter
 
 <img src="https://github.com/lyusupov/SoftRF/raw/master/documents/images/WebTop-6.jpg" height="322" width="350">
 
 <br>
 <br>
 
-2. [**SkyView EZ**](https://github.com/lyusupov/SoftRF/wiki/SkyView-EZ) and [**SkyView Pi**](https://github.com/lyusupov/SoftRF/wiki/SkyView-Pi) are DIY companion devices for **SoftRF Dongle Edition**.
+2. **SoftRF** [**WebTop USB**](https://github.com/lyusupov/SoftRF/wiki/WebTop-USB) (USB to Wi-Fi adapter) ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/new-icon.jpg)
+
+<img src="https://files.gitter.im/5a0a9683d73408ce4f7e7d3e/4BBO/WT-USB-1.jpg" width="500"><br>
+
+<br>
+
+3. [**SkyView EZ**](https://github.com/lyusupov/SoftRF/wiki/SkyView-EZ) and [**SkyView Pi**](https://github.com/lyusupov/SoftRF/wiki/SkyView-Pi) are DIY companion devices for **SoftRF Dongle Edition**.
 
 <br>
 
@@ -314,6 +326,7 @@ If you are going to supply power to the board from a source other than certified
 3. [Schematics](https://github.com/Xinyuan-LilyGO/LilyGO-T-Beam/blob/master/schematic/T-Motion.pdf)
 4. [Outdoor GNSS TTFF test video](https://drive.google.com/open?id=10u-KHQOnb3_quHc_Drc9wpnufucqOCK8)
 5. [AcSiP S7xG resources](https://github.com/lyusupov/POST_S76G/wiki/AcSiP-S7xG-resources)
+6. [CNXSoft article](https://www.cnx-software.com/2021/08/02/ttgo-t-motion-usb-adapter-lora-gps/)
 
 ## T-Motion of year 2021
 

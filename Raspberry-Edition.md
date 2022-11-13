@@ -1,3 +1,4 @@
+![](https://www.dragino.com/media/k2/galleries/106/Lora%20GPS%20Hat_60.png)
 
 * [Architecture](https://github.com/lyusupov/SoftRF/wiki/Raspberry-Edition#architecture)
 * [Hardware](https://github.com/lyusupov/SoftRF/wiki/Raspberry-Edition#hardware)

@@ -34,7 +34,8 @@
 
 **Uni Edition** has taken it's name as an abbreviation of "_**Uni**versal Access Transceiver_" (UAT), which is one of **ADS-B** standards that operates at 978 MHz aviation radio band. Despite "transceiver" word being used in previous sentence, this particular **SoftRF** device does NOT transmit anything on the 978 MHz band _(dedicated for certified aviation equipment)_. Only receiving capabilities of the device are in use.
 
-**ATTENTION** ! **Purpose of this SoftRF Edition is NOT for new users!** Instead, [Prime Mk II](https://github.com/lyusupov/SoftRF/wiki/Prime-Edition-MkII) or [Dongle](https://github.com/lyusupov/SoftRF/wiki/Dongle-Edition) Editions are recommended for you to start with.<br>
+**ATTENTION** ! **Purpose of this SoftRF Edition is NOT for new users!** Instead, [Badge](https://github.com/lyusupov/SoftRF/wiki/Badge-Edition),
+ [Prime Mk II](https://github.com/lyusupov/SoftRF/wiki/Prime-Edition-MkII) or [Dongle](https://github.com/lyusupov/SoftRF/wiki/Dongle-Edition) Editions are recommended for you to start with.<br>
 **Uni Edition** is for those of **current** SoftRF users who already familiar with other devices and ready to spend own time and efforts to evaluate if unique UAT ADS-B reception feature works appropriately for his or her needs.<br>
 
 **Uni Edition** is based on third-party's hardware - [**TI SensorTag LPSTK-CC1352R**](https://github.com/lyusupov/SoftRF/wiki/Uni-Edition#bill-of-materials) development kit, which is available for direct purchase from manufacturer at more or less reasonable price - 30 USD <sub>_(plus shipping)_</sub>.
@@ -42,6 +43,7 @@
 ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/bom/LPSTK-CC1352R.png)
 
 ## Compatibility <sup>1</sup>
+
 Type|Protocol|FLARM|OGN tracker|PilotAware|Skytraxx|SoftRF
 ---|---|---|---|---|---|---
 Radio|<p align="center">UAT&nbsp;978<br>ADS-B</p>|||||<p align="center">![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/check-mark_yellow_32.png)<sup>2</sup></p>
@@ -51,8 +53,8 @@ Radio|<p align="center">UAT&nbsp;978<br>ADS-B</p>|||||<p align="center">![](http
 &nbsp;|<p align="center">FANET+</p>||||<p align="center">![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/check-mark_32.png)</p>|<p align="center">![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/check-mark_yellow_32.png) <sup>3</sup></p>
 Data|FLARM NMEA|<p align="center">![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/check-mark_32.png)</p>|<p align="center">![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/check-mark_32.png)</p>|<p align="center">![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/check-mark_32.png)</p>||<p align="center">![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/check-mark_32.png)</p>
 &nbsp;|Garmin GDL90|||<p align="center">![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/check-mark_32.png)</p>||<p align="center">![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/check-mark_32.png)</p>
-&nbsp;|<p align="center">MAVLINK</p>|<p align="center">![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/check-mark_32.png)</p>|<p align="center">![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/check-mark_32.png)</p>|||<p align="center">![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/check-mark_32.png)</p>
 &nbsp;|<p align="center">Dump1090 &nbsp;</p>|||||<p align="center">![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/check-mark_32.png)</p>
+<!-- &nbsp;|<p align="center">MAVLINK</p>|<p align="center">![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/check-mark_32.png)</p>|<p align="center">![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/check-mark_32.png)</p>|||<p align="center">![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/check-mark_32.png)</p> -->
 
 <sup>1</sup> - it is necessary for a reader to distinguish the difference between statement "**compatible**"
 and statement "**fully compatible**".<br>
@@ -95,7 +97,7 @@ It was shown to public by our own "proof-of-concept" study for :
 - 1090 ES (["ADSB-Out" GitHub project](https://github.com/lyusupov/ADSB-Out)) in 2017, and
 - 978 UAT (["UAT-test-signal" GitHub project](https://github.com/lyusupov/UAT-test-signal)) in 2018 .
 
-However, as a certified and instrument rated pilot with 18+ years of experience, in no way I will give a tool for every looser in the world, all he/she can afford is to spend 30 USD for the TI SensorTag, to abuse the ADS-B technology and compromise my own flight safety and flight safety of every other air law abiding pilot.
+However, as a certified and instrument rated pilot with 20+ years of experience, in no way I will give a tool for every looser in the world, all he/she can afford is to spend 30 USD for the TI SensorTag, to abuse the ADS-B technology and compromise my own flight safety and flight safety of every other air law abiding pilot.
 
 SoftRF firmware does intentionally exclude every possibilities to transmit anything on 978 MHz radio frequency.<br>
 Any attempt to contribute the transmit feature into SoftRF from aside will be blocked at very early stage. 
@@ -139,6 +141,8 @@ Data|Stratux|NMEA|GDL90|Dump1090
 ---|---|---|---|---
 Input||<p align="center">![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/check-mark_32.png)</p>||
 Output||<p align="center">![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/check-mark_32.png)</p>|<p align="center">![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/check-mark_32.png)</p>|<p align="center">![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/check-mark_32.png)</p>
+
+[<img src="https://github.com/lyusupov/SoftRF/blob/master/documents/images/SoftRF_Tool-7.jpg" width="600" height="444">](https://play.google.com/store/apps/details?id=com.dda.softrftool)
 
 Procedure of settings change is [similar to that the **Dongle** has](https://github.com/lyusupov/SoftRF/wiki/Dongle-settings).<br>
 Settings description is located [here](https://github.com/lyusupov/SoftRF/wiki/Settings).

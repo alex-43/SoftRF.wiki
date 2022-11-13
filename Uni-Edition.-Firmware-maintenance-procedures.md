@@ -1,6 +1,7 @@
 * [Initial installation](https://github.com/lyusupov/SoftRF/wiki/Uni-Edition.-Firmware-maintenance-procedures#initial-installation)
 * [Revert back to factory firmware](https://github.com/lyusupov/SoftRF/wiki/Uni-Edition.-Firmware-maintenance-procedures#revert-back-to-factory-firmware)
 * [Update](https://github.com/lyusupov/SoftRF/wiki/Uni-Edition.-Firmware-maintenance-procedures#update)
+* [Alternative application](https://github.com/lyusupov/SoftRF/wiki/Uni-Edition.-Firmware-maintenance-procedures#alternative-application)
 
 # Initial installation
 
@@ -123,3 +124,12 @@
 1. At first, revert the **Sensortag** to the factory state by following [these instructions](https://github.com/lyusupov/SoftRF/wiki/Uni-Edition.-Firmware-maintenance-procedures#revert-back-to-factory-firmware)
 
 2. Then install new firmware by following [these instructions](https://github.com/lyusupov/SoftRF/wiki/Uni-Edition.-Firmware-maintenance-procedures#initial-installation)
+
+# Alternative application
+
+If you have not succeed with **Simplelink SensorTag** app - you may try [**OAD upgrader for TI BLE device**](https://play.google.com/store/apps/details?id=com.brainsystems.OADUpgrade) as an alternative.
+
+<br>
+
+![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/Uni-fw-8.jpg)
+

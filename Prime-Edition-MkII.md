@@ -54,8 +54,8 @@ Radio|FLARM AIR V6|<p align="center">![](https://github.com/lyusupov/SoftRF/raw/
 &nbsp;|<p align="center">FANET+</p>||||<p align="center">![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/check-mark_32.png)</p>|<p align="center">![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/check-mark_32.png)</p>
 Data|FLARM NMEA|<p align="center">![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/check-mark_32.png)</p>|<p align="center">![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/check-mark_32.png)</p>|<p align="center">![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/check-mark_32.png)</p>||<p align="center">![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/check-mark_32.png)</p>
 &nbsp;|Garmin GDL90|||<p align="center">![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/check-mark_32.png)</p>||<p align="center">![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/check-mark_32.png)</p>
-&nbsp;|<p align="center">MAVLINK</p>|<p align="center">![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/check-mark_32.png)</p>|<p align="center">![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/check-mark_32.png)</p>|||<p align="center">![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/check-mark_32.png)</p>
 &nbsp;|<p align="center">Dump1090 &nbsp;</p>|||||<p align="center">![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/check-mark_32.png)</p>
+<!-- &nbsp;|<p align="center">MAVLINK</p>|<p align="center">![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/check-mark_32.png)</p>|<p align="center">![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/check-mark_32.png)</p>|||<p align="center">![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/check-mark_32.png)</p> -->
 
 <sup>1</sup> - it is necessary for a reader to distinguish the difference between statement "**compatible**"
 and statement "**fully compatible**".<br>
@@ -75,6 +75,8 @@ In this case, follow [these instructions](https://github.com/lyusupov/SoftRF/tre
 
 ## Disclaimer
 
+SoftRF firmware for Prime Edition Mark II is distributed in the hope that it will be useful, but WITHOUT ANY WARRANTY; without even the implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.
+
 In general a lot of Chinese DIY electronics manufacturers are known to behave this way:
 - sometimes they may not apply necessary **Q.C.** before releasing of a product from factory ;
 - they may arbitrary change schematics and electronic components from one batch to the next one ;
@@ -92,13 +94,16 @@ If you have issues with bringing up your new T-Beam or just not happy with the b
 
 Number|Part|Qty|Picture|Source
 ---|---|---|---|--- 
-1|TTGO T-Beam <sup>1</sup>|1|<img src="https://github.com/lyusupov/SoftRF/raw/master/documents/images/TTGO_TBeam_1.jpg" height="300" width="300">|V11 with SX12**62**: ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/new-icon.jpg)<br>[AliExpress 1](https://s.click.aliexpress.com/e/_dTnxWSv)&nbsp;[2](https://www.aliexpress.com/item/4001286458852.html)&nbsp;[3](https://s.click.aliexpress.com/e/_dZiTdal)&nbsp;[4](https://www.aliexpress.com/item/4001287221970.html)<br><br>V11 with SX12**76**: ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/updated-icon.gif)<br>[AliExpress 1](http://s.click.aliexpress.com/e/clSbLKmc)&nbsp;[2](https://www.aliexpress.com/store/product/TTGO-T-Beam-ESP32-Wi-Fi-Bluetooth-ESP-32-gps-NEO/2090076_32875743018.html)<!-- https://www.aliexpress.com/item/-/32873069780.html -->&nbsp;[3](http://s.click.aliexpress.com/e/cdQXzJuG)<!--https://www.aliexpress.com/item/-/32873105485.html-->&nbsp;[4](https://www.aliexpress.com/item/-/32908720374.html)<!-- &nbsp;[4](https://www.aliexpress.com/item/-/32889583204.html)-->&nbsp;[5](http://s.click.aliexpress.com/e/gFsSXKg)<!--https://www.aliexpress.com/store/product/TTGO-T-Beam-868-915-ESP32-Wi-Fi-Bluetooth/1983387_32895091799.html --><br>[Banggood](https://www.banggood.com/custlink/vvvGPtjyrJ)<br>[Ebay](https://www.ebay.com/itm/TTGO-T-Beam-ESP32-Wireless-Bluetooth-WiFi-Module-ESP-32-GPS-NEO-6M-SMA-LORA-32-/153024103073)<br>[Amazon US](https://www.amazon.com/T-Beam-wireless-Bluetooth-Module-Battery/dp/B07DGF3S22)<br>[Amazon CA](https://www.amazon.ca/dp/B07DGF3S22)<br>[Alibaba](https://www.alibaba.com/product-detail/TTGO-T-Beam-ESP32-LORA-32_60761266366.html?spm=a2747.manage.list.89.58e971d2Rm1zbW)<br><br><!-- V11: ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/new-icon.jpg)<br>[AliExpress](https://www.aliexpress.com/item/32875743018.html)<br><br> -->V07 (SX12**76** only):<br>[AliExpress](http://s.click.aliexpress.com/e/EKQW70xe)<br> 
+1|TTGO T-Beam <sup>1</sup>&nbsp;<sup>2</sup>|1|<img src="https://github.com/lyusupov/SoftRF/raw/master/documents/images/TTGO_TBeam_1.jpg" height="300" width="300">|V11 with SX12**62**: ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/new-icon.jpg)<br>[AliExpress 1](https://s.click.aliexpress.com/e/_dTnxWSv)&nbsp;[2](https://www.aliexpress.com/item/4001286458852.html)&nbsp;[3](https://s.click.aliexpress.com/e/_dZiTdal)&nbsp;[4](https://www.aliexpress.com/item/4001287221970.html)<br><br>V11 with SX12**76**: ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/updated-icon.gif)<br>[AliExpress 1](http://s.click.aliexpress.com/e/clSbLKmc)&nbsp;[2](https://www.aliexpress.com/store/product/TTGO-T-Beam-ESP32-Wi-Fi-Bluetooth-ESP-32-gps-NEO/2090076_32875743018.html)<!-- https://www.aliexpress.com/item/-/32873069780.html -->&nbsp;[3](http://s.click.aliexpress.com/e/cdQXzJuG)<!--https://www.aliexpress.com/item/-/32873105485.html-->&nbsp;[4](https://www.aliexpress.com/item/-/32908720374.html)<!-- &nbsp;[4](https://www.aliexpress.com/item/-/32889583204.html)-->&nbsp;[5](http://s.click.aliexpress.com/e/gFsSXKg)<!--https://www.aliexpress.com/store/product/TTGO-T-Beam-868-915-ESP32-Wi-Fi-Bluetooth/1983387_32895091799.html --><br>[Banggood](https://www.banggood.com/custlink/vvvGPtjyrJ)<br>[Ebay](https://www.ebay.com/itm/TTGO-T-Beam-ESP32-Wireless-Bluetooth-WiFi-Module-ESP-32-GPS-NEO-6M-SMA-LORA-32-/153024103073)<br>[Amazon US](https://www.amazon.com/T-Beam-wireless-Bluetooth-Module-Battery/dp/B07DGF3S22)<br>[Amazon CA](https://www.amazon.ca/dp/B07DGF3S22)<br>[Alibaba](https://www.alibaba.com/product-detail/TTGO-T-Beam-ESP32-LORA-32_60761266366.html?spm=a2747.manage.list.89.58e971d2Rm1zbW)<br><br><!-- V11: ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/new-icon.jpg)<br>[AliExpress](https://www.aliexpress.com/item/32875743018.html)<br><br> -->V07 (SX12**76** only):<br>[AliExpress](http://s.click.aliexpress.com/e/EKQW70xe)<br> 
 2|Antenna <br>868 MHz <sup>1</sup>|1|![](https://github.com/lyusupov/SoftRF/blob/master/documents/images/bom/ant1.jpg)|[EBay](http://www.ebay.com/itm/868mhz-antenna-868-mhz-WHIP-ANTENNA-Ham-Radio-long-range-transceiver-RF-Solution-/262595176897)<br>[AliExpress 1](https://www.aliexpress.com/item/868MHz-whip-wireless-antenna-RF-Solution-antenna-SMA-Male-1pcs/32811207766.html)&nbsp;[2](https://www.aliexpress.com/item/Antenna-868-Mhz-3dbi-Rubber-antenna-with-SMA-Plug-straight-connector/1553321879.html)  
 3| Samsung 18650 Li-Ion battery|1|![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/bom/samsung-18650.jpg)|Local  
 
 <sup>1</sup> - **868 MHz** variant is applicable for these world regions: **EU**, **RU**, **NZ**, **SA**, **IN** ;<br>
 &nbsp;&nbsp;&nbsp;&nbsp; **915 MHz** - **US**, **CA**, **AU**, **IL**, **KR** ;<br>
 &nbsp;&nbsp;&nbsp;&nbsp; **433 MHz** - **CN** .<br>
+<sup>2</sup> - avoid purchasing of **T-Beam** with pre-installed '_Meshtastic_' unless you want to [install the **SoftRF** firmware](https://github.com/lyusupov/SoftRF/blob/master/software/firmware/binaries/README.md#esp32) by yourself<br>
+<br>
+![](https://raw.githubusercontent.com/lyusupov/SoftRF/master/documents/images/bom/tbeam_variants.jpg)
 <br>
 
 ## Quick start
@@ -140,13 +145,21 @@ Operating time from a full charge depends on your actual battery capacity.
 
 <br>
 
+* [Badge Edition](https://github.com/lyusupov/SoftRF/wiki/Badge-Edition) ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/new-icon.jpg)
+
+<p><img src="https://github.com/lyusupov/SoftRF/raw/master/documents/images/Badge-18.jpg" height="300" width="258">&nbsp;&nbsp;&nbsp;<img src="https://github.com/lyusupov/SoftRF/blob/master/documents/images/bom/t-echo-1.jpg" height="300" width="284"></p>
+
+
+<br>
+
 [**Dongle Edition**](https://github.com/lyusupov/SoftRF/wiki/Dongle-Edition) ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/hot_icon.jpg)
 
 <p><img src="https://github.com/lyusupov/SoftRF/raw/master/documents/images/t-motion-22.jpg" width="303" height="160">&nbsp;<img src="https://github.com/lyusupov/SoftRF/raw/master/documents/images/t-motion-21.jpg" width="340" height="160"></p>
 
 <br>
 
-[**Uni Edition**](https://github.com/lyusupov/SoftRF/wiki/Uni-Edition) ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/new-icon.jpg)
+[**Uni Edition**](https://github.com/lyusupov/SoftRF/wiki/Uni-Edition)
+
 <p><img src="https://github.com/lyusupov/SoftRF/raw/master/documents/images/bom/LPSTK-CC1352R.png" width="275" height="200">&nbsp;<img src="https://github.com/lyusupov/SoftRF/raw/master/documents/images/Uni-3.jpg" width="154" height="200"></p>
 
 <br>

@@ -97,6 +97,10 @@ If your **SkyView** hardware is powered from battery, **BAT** navbox should indi
 
 <br>
 
+**ATTENTION**: 'Radar' screen may depict less traffic objects than reported by '_Aircrafts in sight_' value when the ['**Traffic filter**'](https://github.com/lyusupov/SoftRF/wiki/SkyView-settings#traffic-filter) setting is active.
+
+<br>
+
 14. To switch between **SkyView**'s display modes, press the topmost (close to microSD slot) button once.<br>
 
 <br>
